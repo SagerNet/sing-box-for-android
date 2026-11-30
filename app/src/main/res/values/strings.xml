@@ -139,7 +139,7 @@
     <string name="import_from_file_description">Import configuration from a local file</string>
     <string name="scan_qr_code_description">Scan a configuration QR code</string>
     <string name="create_new_profile_description">Create a new profile from scratch</string>
-    <string name="icloud_profile_unsupported">iCloud profile is not support on current platform</string>
+    <string name="icloud_profile_unsupported">iCloud profile is not supported on current platform</string>
     <string name="profile_name">Name</string>
     <string name="profile_type">Type</string>
     <string name="profile_source">Source</string>

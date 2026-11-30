@@ -563,7 +563,7 @@
     <string name="stun_nat_mapping">نگاشت NAT</string>
     <string name="stun_nat_filtering">فیلتر NAT</string>
     <string name="stun_nat_type_detection">تشخیص نوع NAT</string>
-    <string name="stun_nat_not_supported">پشتیبانی نمی‌شود توسط سرور</string>
+    <string name="stun_nat_not_supported">توسط سرور پشتیبانی نمی‌شود</string>
 
     <!-- Shared Report -->
     <string name="report_empty">خالی</string>

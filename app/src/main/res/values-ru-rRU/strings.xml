@@ -33,7 +33,7 @@
     <string name="collapse_all">Свернуть все</string>
     <string name="previous">Предыдущий</string>
     <string name="next">Следующий</string>
-    <string name="update">Обновление</string>
+    <string name="update">Обновить</string>
     <string name="read_more">Подробнее</string>
     <string name="no_thanks">Нет, спасибо</string>
     <string name="options">Настройки</string>
@@ -530,7 +530,7 @@
     <string name="tailscale_ssh_quick_connect">Быстрое подключение</string>
     <string name="tailscale_ssh_quick_connect_description">Если включено, вы можете быстро подключиться к этому узлу через контекстное меню (долгое нажатие) записи Tailscale в инструментах и записей узлов в списке узлов.\n\nЭтот узел также появится в меню «Новая сессия» при подключении к другим узлам по SSH.</string>
     <string name="tailscale_ssh_terminal_hint">Вы можете настроить внешний вид терминала в разделе Параметры → Конфигурация Ghostty.</string>
-    <string name="tailscale_ssh_connect_button">Подключение</string>
+    <string name="tailscale_ssh_connect_button">Подключиться</string>
     <string name="tailscale_ssh_connecting">Подключение…</string>
     <string name="tailscale_ssh_no_sessions">Нет активных сессий</string>
     <string name="terminal_session_ended">Сеанс завершён</string>
