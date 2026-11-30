@@ -331,26 +331,6 @@ interface PlatformInterfaceWrapper : PlatformInterface {
         options!!
         handler!!
         val binderHandler = object : IAutoRedirectHandler.Stub() {
-            override fun judgeFlow(
-                ipProtocol: Int,
-                sourceAddress: String?,
-                sourcePort: Int,
-                destinationAddress: String?,
-                destinationPort: Int,
-                firstPacket: ByteArray?,
-            ): Int = try {
-                handler.judgeFlow(
-                    ipProtocol,
-                    sourceAddress,
-                    sourcePort,
-                    destinationAddress,
-                    destinationPort,
-                    firstPacket,
-                )
-            } catch (e: Exception) {
-                throw IllegalStateException(e.message ?: e.toString())
-            }
-
             override fun writeLog(level: Int, message: String?) {
                 handler.writeLog(level, message)
             }
@@ -358,6 +338,12 @@ interface PlatformInterfaceWrapper : PlatformInterface {
             // Binder only marshals a handful of exception types; a Go error escaping here
             // reaches the root service as a bare failure without the message, so it is
             // converted to IllegalStateException.
+            override fun getJudgeFlow(): ParcelFileDescriptor = try {
+                ParcelFileDescriptor.adoptFd(handler.judgeFlowFileDescriptor())
+            } catch (e: Exception) {
+                throw IllegalStateException(e.message ?: e.toString())
+            }
+
             override fun getRedirectListener(): ParcelFileDescriptor = try {
                 ParcelFileDescriptor.adoptFd(handler.redirectListenerFileDescriptor())
             } catch (e: Exception) {
