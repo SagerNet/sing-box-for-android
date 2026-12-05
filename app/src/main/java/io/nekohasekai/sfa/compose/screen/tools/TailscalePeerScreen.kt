@@ -30,6 +30,7 @@ import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.ArrowForward
 import androidx.compose.material.icons.automirrored.filled.Logout
 import androidx.compose.material.icons.filled.Check
+import androidx.compose.material.icons.filled.Key
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.Stop
 import androidx.compose.material.icons.filled.Terminal
@@ -195,10 +196,10 @@ fun TailscalePeerScreen(
             .padding(scaffoldPadding)
             .padding(vertical = 8.dp),
     ) {
-        // Network section (self peer only): network name + logout
+        // Network section (self peer only): network name + reauthenticate + logout
         val networkName = endpoint?.networkName
-        val showLogout = isSelf && endpoint?.backendState == "Running" && endpoint?.keyAuth == false
-        if (isSelf && (!networkName.isNullOrEmpty() || showLogout)) {
+        val interactiveAuth = isSelf && endpoint?.backendState == "Running" && endpoint?.keyAuth == false
+        if (isSelf && (!networkName.isNullOrEmpty() || interactiveAuth)) {
             SectionHeader(stringResource(R.string.tailscale_network))
             Card(
                 modifier = Modifier
@@ -222,7 +223,28 @@ fun TailscalePeerScreen(
                             )
                         }
                     }
-                    if (showLogout) {
+                    if (interactiveAuth && state.supportsReauthenticate) {
+                        ListItem(
+                            headlineContent = {
+                                Text(
+                                    stringResource(R.string.tailscale_reauthenticate),
+                                    style = MaterialTheme.typography.bodyMedium,
+                                )
+                            },
+                            leadingContent = {
+                                Icon(
+                                    imageVector = Icons.Filled.Key,
+                                    contentDescription = null,
+                                    tint = MaterialTheme.colorScheme.primary,
+                                )
+                            },
+                            modifier = Modifier.clickable {
+                                scope.launch { if (viewModel.reauthenticate(endpointTag)) navController.navigateUp() }
+                            },
+                            colors = ListItemDefaults.colors(containerColor = Color.Transparent),
+                        )
+                    }
+                    if (interactiveAuth) {
                         ListItem(
                             headlineContent = {
                                 Text(

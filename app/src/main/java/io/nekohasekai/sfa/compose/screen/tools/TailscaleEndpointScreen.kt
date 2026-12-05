@@ -29,6 +29,7 @@ import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.automirrored.outlined.OpenInNew
 import androidx.compose.material.icons.filled.Computer
 import androidx.compose.material.icons.filled.Inbox
+import androidx.compose.material.icons.filled.Key
 import androidx.compose.material.icons.filled.PowerSettingsNew
 import androidx.compose.material.icons.filled.QrCode2
 import androidx.compose.material.icons.filled.Router
@@ -53,6 +54,7 @@ import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -69,6 +71,7 @@ import io.nekohasekai.sfa.compose.theme.LocalStatusColors
 import io.nekohasekai.sfa.compose.topbar.LocalScaffoldPadding
 import io.nekohasekai.sfa.compose.topbar.OverrideTopBar
 import io.nekohasekai.sfa.compose.util.QRCodeGenerator
+import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -108,6 +111,7 @@ fun TailscaleEndpointScreen(
     }
 
     val context = LocalContext.current
+    val scope = rememberCoroutineScope()
     var showAuthQRCode by remember { mutableStateOf(false) }
     val sendSessions by TaildropSendManager.sessions.collectAsState()
     val endpointSends = sendSessions.filter { it.endpointTag == endpointTag }
@@ -128,6 +132,7 @@ fun TailscaleEndpointScreen(
         val hasTaildrop = endpoint.backendState == "Running" &&
             (endpoint.taildropFileCount > 0 || endpointSends.isNotEmpty())
         val hasAuth = endpoint.authURL.isNotEmpty()
+        val canReauthenticate = state.supportsReauthenticate && endpoint.backendState == "NeedsLogin" && !hasAuth && !endpoint.keyAuth
 
         // Status section
         SectionHeader(stringResource(R.string.tailscale_status))
@@ -140,7 +145,7 @@ fun TailscaleEndpointScreen(
             ),
         ) {
             Column {
-                val stateIsLast = !hasThisDevice && !hasExitNode && !hasTaildrop && !hasAuth
+                val stateIsLast = !hasThisDevice && !hasExitNode && !hasTaildrop && !hasAuth && !canReauthenticate
                 ListItem(
                     headlineContent = {
                         Text(
@@ -395,6 +400,27 @@ fun TailscaleEndpointScreen(
                         modifier = Modifier
                             .clip(RoundedCornerShape(bottomStart = 12.dp, bottomEnd = 12.dp))
                             .clickable { showAuthQRCode = true },
+                        colors = ListItemDefaults.colors(containerColor = Color.Transparent),
+                    )
+                }
+                if (canReauthenticate) {
+                    ListItem(
+                        headlineContent = {
+                            Text(
+                                stringResource(R.string.tailscale_reauthenticate),
+                                style = MaterialTheme.typography.bodyLarge,
+                            )
+                        },
+                        leadingContent = {
+                            Icon(
+                                Icons.Filled.Key,
+                                contentDescription = null,
+                                tint = MaterialTheme.colorScheme.primary,
+                            )
+                        },
+                        modifier = Modifier
+                            .clip(RoundedCornerShape(bottomStart = 12.dp, bottomEnd = 12.dp))
+                            .clickable { scope.launch { viewModel.reauthenticate(endpointTag) } },
                         colors = ListItemDefaults.colors(containerColor = Color.Transparent),
                     )
                 }

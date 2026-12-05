@@ -479,6 +479,7 @@
     <string name="tailscale_open_auth_url_qr_code">显示认证链接二维码</string>
     <string name="tailscale_this_device">此设备</string>
     <string name="tailscale_logout">登出</string>
+    <string name="tailscale_reauthenticate">重新认证</string>
     <string name="tailscale_connected">已连接</string>
     <string name="tailscale_not_connected">未连接</string>
     <string name="tailscale_addresses">Tailscale 地址</string>
