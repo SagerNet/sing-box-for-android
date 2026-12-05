@@ -479,6 +479,7 @@
     <string name="tailscale_open_auth_url_qr_code">顯示驗證連結 QR 碼</string>
     <string name="tailscale_this_device">此裝置</string>
     <string name="tailscale_logout">登出</string>
+    <string name="tailscale_reauthenticate">重新驗證</string>
     <string name="tailscale_connected">已連線</string>
     <string name="tailscale_not_connected">未連線</string>
     <string name="tailscale_addresses">Tailscale 位址</string>
