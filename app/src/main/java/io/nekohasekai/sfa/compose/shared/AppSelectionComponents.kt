@@ -4,9 +4,7 @@ import android.Manifest
 import android.content.pm.ApplicationInfo
 import android.content.pm.PackageInfo
 import android.content.pm.PackageManager
-import android.graphics.Bitmap
-import android.graphics.Canvas
-import android.graphics.drawable.BitmapDrawable
+import android.util.LruCache
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.clickable
@@ -15,6 +13,7 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -31,6 +30,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -38,11 +38,19 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asImageBitmap
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import androidx.core.graphics.drawable.toBitmap
 import io.nekohasekai.sfa.R
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.async
+import kotlinx.coroutines.awaitAll
+import kotlinx.coroutines.withContext
 
 enum class SortMode {
     NAME,
@@ -53,46 +61,62 @@ enum class SortMode {
 }
 
 class PackageCache(
-    private val packageInfo: PackageInfo,
-    private val appInfo: ApplicationInfo,
-    private val packageManager: PackageManager,
+    val info: PackageInfo,
+    val appInfo: ApplicationInfo,
+    val applicationLabel: String,
 ) {
-    val packageName: String get() = packageInfo.packageName
+    val packageName: String get() = info.packageName
 
-    val uid: Int get() = packageInfo.applicationInfo!!.uid
+    val uid: Int get() = appInfo.uid
 
-    val installTime: Long get() = packageInfo.firstInstallTime
-    val updateTime: Long get() = packageInfo.lastUpdateTime
+    val installTime: Long get() = info.firstInstallTime
+    val updateTime: Long get() = info.lastUpdateTime
     val isSystem: Boolean get() = appInfo.flags and ApplicationInfo.FLAG_SYSTEM == 1
     val isOffline: Boolean
-        get() = packageInfo.requestedPermissions?.contains(Manifest.permission.INTERNET) != true
+        get() = info.requestedPermissions?.contains(Manifest.permission.INTERNET) != true
     val isDisabled: Boolean get() = appInfo.flags and ApplicationInfo.FLAG_INSTALLED == 0
+}
 
-    val applicationIcon by lazy {
-        val drawable = appInfo.loadIcon(packageManager)
-        val bitmap =
-            if (drawable is BitmapDrawable) {
-                drawable.bitmap
-            } else {
-                val imageBitmap =
-                    Bitmap.createBitmap(
-                        drawable.intrinsicWidth.coerceAtLeast(1),
-                        drawable.intrinsicHeight.coerceAtLeast(1),
-                        Bitmap.Config.ARGB_8888,
-                    )
-                val canvas = Canvas(imageBitmap)
-                drawable.setBounds(0, 0, canvas.width, canvas.height)
-                drawable.draw(canvas)
-                imageBitmap
-            }
-        bitmap.asImageBitmap()
+private val packageResourceDispatcher = Dispatchers.IO.limitedParallelism(4)
+
+suspend fun loadPackageCaches(
+    packageManager: PackageManager,
+    installedPackages: List<PackageInfo>,
+): List<PackageCache> = withContext(packageResourceDispatcher) {
+    installedPackages.mapNotNull { packageInfo ->
+        val appInfo = packageInfo.applicationInfo ?: return@mapNotNull null
+        async {
+            PackageCache(packageInfo, appInfo, appInfo.loadLabel(packageManager).toString())
+        }
+    }.awaitAll()
+}
+
+class AppIconCache(
+    private val packageManager: PackageManager,
+    private val sizePx: Int,
+) {
+    private val icons =
+        object : LruCache<String, ImageBitmap>(8 * 1024 * 1024) {
+            override fun sizeOf(key: String, value: ImageBitmap): Int = value.width * value.height * 4
+        }
+
+    operator fun get(packageName: String): ImageBitmap? = icons[packageName]
+
+    suspend fun load(packageCache: PackageCache): ImageBitmap = withContext(packageResourceDispatcher) {
+        val icon =
+            packageCache.appInfo.loadIcon(packageManager)
+                .toBitmap(sizePx, sizePx)
+                .asImageBitmap()
+        icons.put(packageCache.packageName, icon)
+        icon
     }
+}
 
-    val applicationLabel by lazy {
-        appInfo.loadLabel(packageManager).toString()
-    }
-
-    val info: PackageInfo get() = packageInfo
+@Composable
+fun rememberAppIconCache(): AppIconCache {
+    val packageManager = LocalContext.current.packageManager
+    val sizePx = with(LocalDensity.current) { 40.dp.roundToPx() }
+    return remember(packageManager, sizePx) { AppIconCache(packageManager, sizePx) }
 }
 
 fun buildDisplayPackages(
@@ -147,6 +171,7 @@ fun buildDisplayPackages(
 @Composable
 fun AppSelectionCard(
     packageCache: PackageCache,
+    iconCache: AppIconCache,
     selected: Boolean,
     onToggle: (Boolean) -> Unit,
     enableCopyActions: Boolean = true,
@@ -156,6 +181,12 @@ fun AppSelectionCard(
 ) {
     var showContextMenu by remember { mutableStateOf(false) }
     var showCopyMenu by remember { mutableStateOf(false) }
+    var icon by remember(packageCache) { mutableStateOf(iconCache[packageCache.packageName]) }
+    LaunchedEffect(packageCache) {
+        if (icon == null) {
+            icon = iconCache.load(packageCache)
+        }
+    }
     val cardShape = MaterialTheme.shapes.medium
     val cardModifier =
         if (enableCopyActions) {
@@ -187,11 +218,16 @@ fun AppSelectionCard(
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(12.dp),
             ) {
-                Image(
-                    bitmap = packageCache.applicationIcon,
-                    contentDescription = stringResource(R.string.content_description_app_icon),
-                    modifier = Modifier.size(40.dp),
-                )
+                val loadedIcon = icon
+                if (loadedIcon != null) {
+                    Image(
+                        bitmap = loadedIcon,
+                        contentDescription = stringResource(R.string.content_description_app_icon),
+                        modifier = Modifier.size(40.dp),
+                    )
+                } else {
+                    Spacer(modifier = Modifier.size(40.dp))
+                }
                 Column(
                     modifier = Modifier.weight(1f),
                 ) {

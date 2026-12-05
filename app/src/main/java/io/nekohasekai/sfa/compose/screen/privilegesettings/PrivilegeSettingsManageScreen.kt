@@ -9,7 +9,9 @@ import androidx.compose.animation.expandVertically
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.shrinkVertically
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -60,6 +62,8 @@ import io.nekohasekai.sfa.compose.shared.AppSelectionCard
 import io.nekohasekai.sfa.compose.shared.PackageCache
 import io.nekohasekai.sfa.compose.shared.SortMode
 import io.nekohasekai.sfa.compose.shared.buildDisplayPackages
+import io.nekohasekai.sfa.compose.shared.loadPackageCaches
+import io.nekohasekai.sfa.compose.shared.rememberAppIconCache
 import io.nekohasekai.sfa.compose.topbar.LocalScaffoldPadding
 import io.nekohasekai.sfa.compose.topbar.OverrideTopBar
 import io.nekohasekai.sfa.constant.Status
@@ -173,7 +177,7 @@ fun PrivilegeSettingsManageScreen(
                 sortMode = sortMode,
                 sortReverse = sortReverse,
             )
-        currentPackages = displayPackages
+        updateCurrentPackages(searchQuery)
     }
 
     fun saveSelectedApplications(newUids: Set<Int>) {
@@ -279,12 +283,7 @@ fun PrivilegeSettingsManageScreen(
             withContext(Dispatchers.IO) {
                 try {
                     val installedPackages = PackageQueryManager.getInstalledPackages(packageManagerFlags)
-                    val packageManager = context.packageManager
-                    val packageCaches =
-                        installedPackages.mapNotNull { packageInfo ->
-                            val appInfo = packageInfo.applicationInfo ?: return@mapNotNull null
-                            PackageCache(packageInfo, appInfo, packageManager)
-                        }
+                    val packageCaches = loadPackageCaches(context.packageManager, installedPackages)
                     val selectedPackageNames = Settings.privilegeSettingsList.toMutableSet()
                     val selectedUidSet =
                         packageCaches.mapNotNull { packageCache ->
@@ -315,7 +314,6 @@ fun PrivilegeSettingsManageScreen(
         packages = loadResult.packages
         selectedUids = loadResult.selectedUids
         applyFilter()
-        updateCurrentPackages(searchQuery)
         isLoading = false
     }
 
@@ -462,20 +460,14 @@ fun PrivilegeSettingsManageScreen(
     }
 
     val scaffoldPadding = LocalScaffoldPadding.current
+    val iconCache = rememberAppIconCache()
 
     Column(
         modifier = Modifier
             .fillMaxSize()
+            .background(MaterialTheme.colorScheme.surface)
             .padding(scaffoldPadding),
     ) {
-        AnimatedVisibility(
-            visible = isLoading,
-            enter = fadeIn(),
-            exit = fadeOut(),
-        ) {
-            LinearProgressIndicator(modifier = Modifier.fillMaxWidth())
-        }
-
         Surface(
             modifier = Modifier.fillMaxWidth(),
             color = MaterialTheme.colorScheme.surfaceContainerLow,
@@ -536,26 +528,36 @@ fun PrivilegeSettingsManageScreen(
             )
         }
 
-        LazyColumn(
-            modifier = Modifier.fillMaxSize(),
-            contentPadding =
-            androidx.compose.foundation.layout.PaddingValues(
-                start = 16.dp,
-                end = 16.dp,
-                top = 12.dp,
-                bottom = scaffoldPadding.calculateBottomPadding() + 12.dp,
-            ),
-            verticalArrangement = Arrangement.spacedBy(8.dp),
-        ) {
-            items(currentPackages, key = { it.packageName }) { packageCache ->
-                AppSelectionCard(
-                    packageCache = packageCache,
-                    selected = selectedUids.contains(packageCache.uid),
-                    onToggle = { selected -> toggleSelection(packageCache, selected) },
-                    onCopyLabel = { clipboardText = packageCache.applicationLabel },
-                    onCopyPackage = { clipboardText = packageCache.packageName },
-                    onCopyUid = { clipboardText = packageCache.uid.toString() },
-                )
+        Box(modifier = Modifier.fillMaxSize()) {
+            LazyColumn(
+                modifier = Modifier.fillMaxSize(),
+                contentPadding =
+                androidx.compose.foundation.layout.PaddingValues(
+                    start = 16.dp,
+                    end = 16.dp,
+                    top = 12.dp,
+                    bottom = scaffoldPadding.calculateBottomPadding() + 12.dp,
+                ),
+                verticalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                items(currentPackages, key = { it.packageName }) { packageCache ->
+                    AppSelectionCard(
+                        packageCache = packageCache,
+                        iconCache = iconCache,
+                        selected = selectedUids.contains(packageCache.uid),
+                        onToggle = { selected -> toggleSelection(packageCache, selected) },
+                        onCopyLabel = { clipboardText = packageCache.applicationLabel },
+                        onCopyPackage = { clipboardText = packageCache.packageName },
+                        onCopyUid = { clipboardText = packageCache.uid.toString() },
+                    )
+                }
+            }
+            androidx.compose.animation.AnimatedVisibility(
+                visible = isLoading,
+                enter = fadeIn(),
+                exit = fadeOut(),
+            ) {
+                LinearProgressIndicator(modifier = Modifier.fillMaxWidth())
             }
         }
     }
