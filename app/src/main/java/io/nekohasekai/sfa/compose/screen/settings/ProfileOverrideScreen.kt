@@ -134,13 +134,11 @@ fun ProfileOverrideScreen(
     DisposableEffect(showModeSelector) {
         if (showModeSelector) {
             isShizukuStateInitialized = false
-            PackageQueryManager.registerListeners()
             PackageQueryManager.refreshShizukuState()
             isShizukuStateInitialized = true
         }
         onDispose {
             if (showModeSelector) {
-                PackageQueryManager.unregisterListeners()
                 isShizukuStateInitialized = false
             }
         }

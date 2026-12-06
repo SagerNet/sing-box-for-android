@@ -53,12 +53,6 @@ object ShizukuPackageManager {
         false
     }
 
-    fun unregisterListeners() {
-        Shizuku.removeBinderReceivedListener(binderReceivedListener)
-        Shizuku.removeBinderDeadListener(binderDeadListener)
-        Shizuku.removeRequestPermissionResultListener(permissionResultListener)
-    }
-
     fun isAvailable(): Boolean = ShizukuInstaller.isAvailable()
 
     fun checkPermission(): Boolean = ShizukuInstaller.checkPermission()

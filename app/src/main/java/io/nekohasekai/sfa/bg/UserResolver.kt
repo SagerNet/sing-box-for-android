@@ -1,5 +1,6 @@
 package io.nekohasekai.sfa.bg
 
+import android.content.pm.ApplicationInfo
 import android.content.pm.PackageManager
 import android.os.Process
 import io.nekohasekai.sfa.BuildConfig
@@ -18,16 +19,16 @@ object UserResolver {
     const val TERMUX_PREFIX = "/data/data/com.termux/files/usr"
     const val TERMUX_HOME = "/data/data/com.termux/files/home"
 
-    fun resolve(pm: PackageManager, username: String): ResolvedUser = when (username) {
+    fun resolve(username: String, getApplicationInfo: (String) -> ApplicationInfo?): ResolvedUser = when (username) {
         "root" -> ResolvedUser("root", Process.ROOT_UID, Process.ROOT_UID, "/")
         "shell" -> ResolvedUser("shell", Process.SHELL_UID, Process.SHELL_UID, "/data/local")
-        "termux" -> resolvePackage(pm, TERMUX_PACKAGE)
-        "sing-box" -> resolvePackage(pm, BuildConfig.APPLICATION_ID)
-        else -> resolvePackage(pm, username)
+        "termux" -> resolvePackage(TERMUX_PACKAGE, getApplicationInfo)
+        "sing-box" -> resolvePackage(BuildConfig.APPLICATION_ID, getApplicationInfo)
+        else -> resolvePackage(username, getApplicationInfo)
     }
 
-    private fun resolvePackage(pm: PackageManager, packageName: String): ResolvedUser {
-        val appInfo = pm.getApplicationInfo(packageName, 0)
+    private fun resolvePackage(packageName: String, getApplicationInfo: (String) -> ApplicationInfo?): ResolvedUser {
+        val appInfo = getApplicationInfo(packageName) ?: throw PackageManager.NameNotFoundException(packageName)
         val homeDir = when (packageName) {
             TERMUX_PACKAGE -> TERMUX_HOME
             else -> appInfo.dataDir

@@ -26,6 +26,7 @@ import io.nekohasekai.libbox.WIFIState
 import io.nekohasekai.sfa.Application
 import io.nekohasekai.sfa.ktx.toList
 import io.nekohasekai.sfa.ktx.toStringIterator
+import io.nekohasekai.sfa.vendor.PackageQueryManager
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.runBlocking
 import java.io.File
@@ -72,9 +73,9 @@ interface PlatformInterfaceWrapper : PlatformInterface {
                 } else {
                     Libbox.findConnectionOwner(ipProtocol, sourceAddress, sourcePort, destinationAddress, destinationPort)
                 }
-            val packages = Application.packageManager.getPackagesForUid(owner.userId)
-            owner.userName = packages?.firstOrNull() ?: ""
-            owner.setAndroidPackageNames(StringArray(packages?.toList()?.iterator() ?: emptyList<String>().iterator()))
+            val packages = PackageQueryManager.getPackagesForUid(owner.userId)
+            owner.userName = packages.firstOrNull() ?: ""
+            owner.setAndroidPackageNames(StringArray(packages.iterator()))
             return owner
         } catch (e: Exception) {
             Log.e("PlatformInterface", "findConnectionOwner", e)
@@ -310,7 +311,7 @@ interface PlatformInterfaceWrapper : PlatformInterface {
     }
 
     override fun lookupUser(username: String?): io.nekohasekai.libbox.PlatformUser {
-        val resolved = UserResolver.resolve(Application.packageManager, username!!)
+        val resolved = UserResolver.resolve(username!!, PackageQueryManager::getApplicationInfo)
         val platformUser = io.nekohasekai.libbox.PlatformUser()
         platformUser.username = resolved.packageName
         platformUser.uid = resolved.uid

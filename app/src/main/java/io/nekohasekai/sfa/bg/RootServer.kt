@@ -108,7 +108,7 @@ class RootServer : RootService() {
             rows: Int,
             cols: Int,
         ): IRootShellSession {
-            val resolved = UserResolver.resolve(packageManager, user!!)
+            val resolved = UserResolver.resolve(user!!) { packageManager.getApplicationInfo(it, 0) }
             val shell: String
             val shellEnv: Array<String>
             val cwd: String
