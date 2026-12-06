@@ -1,22 +1,21 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
     <!-- App -->
-    <string name="app_name" translatable="false">sing-box</string>
     <string name="app_version_title">Версия приложения</string>
     <string name="badge_new">Новое</string>
     <string name="language">Язык</string>
-    <string name="system_default">Системный по умолчанию</string>
+    <string name="system_default">Как в системе</string>
 
     <!-- Common Actions -->
     <string name="ok">OK</string>
     <string name="cancel">Отмена</string>
     <string name="save">Сохранить</string>
-    <string name="discard">Отказаться</string>
-    <string name="edit">Редактировать</string>
+    <string name="discard">Не сохранять</string>
+    <string name="edit">Изменить</string>
     <string name="close">Закрыть</string>
     <string name="dismiss">Закрыть</string>
     <string name="stop">Остановить</string>
-    <string name="reset">Сброс</string>
+    <string name="reset">Сбросить</string>
     <string name="destroy">Уничтожить</string>
     <string name="clear">Очистить</string>
     <string name="browse">Просмотр</string>
@@ -36,13 +35,12 @@
     <string name="update">Обновить</string>
     <string name="read_more">Подробнее</string>
     <string name="no_thanks">Нет, спасибо</string>
-    <string name="options">Настройки</string>
     <string name="more_options">Дополнительные параметры</string>
 
     <!-- Common States -->
     <string name="enabled">Включено</string>
     <string name="disabled">Выключено</string>
-    <string name="loading">Загрузка...</string>
+    <string name="loading">Загрузка…</string>
     <string name="calculating">Вычисление...</string>
     <string name="auto">Авто</string>
     <string name="success">Успешно</string>
@@ -51,12 +49,12 @@
     <!-- Navigation Titles -->
     <string name="title_dashboard">Главная</string>
     <string name="title_configuration">Профили</string>
-    <string name="title_log">Логи</string>
-    <string name="title_settings">Параметры</string>
+    <string name="title_log">Журнал</string>
+    <string name="title_settings">Настройки</string>
     <string name="title_app_settings">Приложение</string>
     <string name="title_new_profile">Новый профиль</string>
-    <string name="title_edit_profile">Редактировать профиль</string>
-    <string name="title_edit_configuration">Редактировать конфигурацию</string>
+    <string name="title_edit_profile">Изменить профиль</string>
+    <string name="title_edit_configuration">Изменить конфигурацию</string>
     <string name="title_groups">Группы</string>
     <string name="title_debug">Отладка</string>
     <string name="title_connections">Соединения</string>
@@ -86,7 +84,7 @@
     <string name="reset_order">Сбросить порядок</string>
 
     <!-- Connections -->
-    <string name="search_connections">Поиск подключений...</string>
+    <string name="search_connections">Поиск соединений…</string>
     <string name="close_connections_confirm">Закрыть все соединения?</string>
     <string name="connection_state_all">Все</string>
     <string name="connection_state_active">Активно</string>
@@ -94,26 +92,26 @@
     <string name="connection_empty_all">Нет соединений</string>
     <string name="connection_empty_active">Нет активных соединений</string>
     <string name="connection_empty_closed">Нет закрытых соединений</string>
-    <string name="connection_empty_search">Совпадающих соединений нет</string>
+    <string name="connection_empty_search">Нет подходящих соединений</string>
     <string name="connection_sort_date">Дата</string>
     <string name="connection_sort_traffic">Трафик</string>
     <string name="connection_sort_traffic_total">Общий трафик</string>
     <string name="connection_close">Закрыть</string>
     <string name="connection_close_all">Закрыть все</string>
     <string name="connection_state">Состояние</string>
-    <string name="connection_details">Данные подключения</string>
+    <string name="connection_details">Сведения о соединении</string>
     <string name="connection_section_basic">Основная информация</string>
     <string name="connection_section_metadata">Метаданные</string>
     <string name="connection_section_process">Информация о процессе</string>
-    <string name="connection_created_at">Создано в</string>
-    <string name="connection_closed_at">Закрыто в</string>
+    <string name="connection_created_at">Время создания</string>
+    <string name="connection_closed_at">Время закрытия</string>
     <string name="connection_duration">Продолжительность</string>
     <string name="connection_uplink">Восходящий канал</string>
     <string name="connection_downlink">Нисходящий канал</string>
     <string name="connection_inbound">Входящий</string>
-    <string name="connection_inbound_type">Входящий тип</string>
+    <string name="connection_inbound_type">Тип входящего</string>
     <string name="connection_outbound">Исходящий</string>
-    <string name="connection_outbound_type">Исходящий тип</string>
+    <string name="connection_outbound_type">Тип исходящего</string>
     <string name="connection_ip_version">Версия IP</string>
     <string name="connection_network">Сеть</string>
     <string name="connection_source">Источник</string>
@@ -123,12 +121,12 @@
     <string name="connection_user">Пользователь</string>
     <string name="connection_from_outbound">Из исходящих</string>
     <string name="connection_match_rule">Правило соответствия</string>
-    <string name="connection_chain">Цепь</string>
+    <string name="connection_chain">Цепочка</string>
     <string name="connection_process_id">ID процесса</string>
     <string name="connection_user_id">ID пользователя</string>
     <string name="connection_user_name">Имя пользователя</string>
     <string name="connection_process_path">Путь процесса</string>
-    <string name="connection_package_name">Название пакета</string>
+    <string name="connection_package_name">Имя пакета</string>
 
     <!-- Profiles -->
     <string name="no_profiles">Профили не настроены</string>
@@ -136,14 +134,13 @@
     <string name="update_profile">Обновить профиль</string>
     <string name="import_remote_profile">Импортировать удалённый профиль</string>
     <string name="import_remote_profile_message">Импортировать удалённый профиль %1$s? Для загрузки конфигурации будет установлено соединение с %2$s.</string>
-    <string name="import_from_file_description">Импорт конфигурации из локального файла</string>
-    <string name="scan_qr_code_description">Сканирование QR-кода с конфигурацией</string>
+    <string name="import_from_file_description">Импортировать конфигурацию из локального файла</string>
+    <string name="scan_qr_code_description">Отсканировать QR-код с конфигурацией</string>
     <string name="create_new_profile_description">Создать новый профиль с нуля</string>
     <string name="icloud_profile_unsupported">Профили iCloud не поддерживаются на текущей платформе</string>
     <string name="profile_name">Имя</string>
     <string name="profile_type">Тип</string>
     <string name="profile_source">Источник</string>
-    <string name="profile_url" translatable="false">URL</string>
     <string name="profile_import_file">Импортировать файл</string>
     <string name="profile_create">Создать</string>
     <string name="profile_share_url">Поделиться URL в виде QR-кода</string>
@@ -151,7 +148,7 @@
     <string name="profile_update">Обновить</string>
     <string name="profile_auto_update">Автообновление</string>
     <string name="profile_auto_update_interval">Интервал автообновления (минуты)</string>
-    <string name="profile_auto_update_interval_minimum_hint">Минимальное значение - 15</string>
+    <string name="profile_auto_update_interval_minimum_hint">Минимальное значение — 15</string>
     <string name="profile_type_local">Локальный</string>
     <string name="profile_type_remote">Удалённый</string>
     <string name="profile_type_remote_updated">Удалённый • %s</string>
@@ -160,7 +157,7 @@
     <string name="profile_add_import_file">Импорт из файла</string>
     <string name="profile_add_scan_qr_code">Сканировать QR-код</string>
     <string name="profile_add_create_manually">Создать вручную</string>
-    <string name="profile_override">Перезапись профиля</string>
+    <string name="profile_override">Переопределение профиля</string>
     <string name="basic_information">Основная информация</string>
     <string name="remote_configuration">Удалённая конфигурация</string>
     <string name="last_updated_format">Последнее обновление: %s</string>
@@ -175,22 +172,22 @@
     <string name="unsaved_changes">Несохранённые изменения</string>
     <string name="unsaved_changes_message">Есть несохранённые изменения. Отменить их?</string>
     <string name="import_profile_confirm_title">Импорт профиля</string>
-    <string name="import_profile_confirm_message">Импортировать профиль \'%s\'?</string>
+    <string name="import_profile_confirm_message">Импортировать профиль «%s»?</string>
     <string name="import_action">Импортировать</string>
 
     <!-- Groups -->
     <string name="group_selected_title">Выбрано</string>
     
     <!-- Log -->
-    <string name="log_level">Уровень логов</string>
+    <string name="log_level">Уровень журнала</string>
     <string name="filter_label">Фильтр: %s</string>
     <string name="clear_filter">Очистить</string>
-    <string name="clear_logs">Очистить логи</string>
-    <string name="search_logs_placeholder">Поиск в логах...</string>
-    <string name="logs_copied_to_clipboard">Лог скопирован в буфер обмена</string>
+    <string name="clear_logs">Очистить журнал</string>
+    <string name="search_logs_placeholder">Поиск в журнале…</string>
+    <string name="logs_copied_to_clipboard">Журнал скопирован в буфер обмена</string>
     <string name="no_logs_to_copy">Нет записей для копирования</string>
     <string name="no_logs_to_share">Нет записей для отправки</string>
-    <string name="intent_share_logs">Отправить лог</string>
+    <string name="intent_share_logs">Поделиться журналом</string>
     <string name="selected_count">Выбрано: %d</string>
     <string name="not_selected">Не выбрано</string>
     <string name="save_to_clipboard">В буфер обмена</string>
@@ -229,19 +226,19 @@
     <string name="per_app_proxy_mode_include_description">Только выбранные приложения будут использовать VPN</string>
     <string name="per_app_proxy_mode_exclude">Исключить</string>
     <string name="per_app_proxy_mode_exclude_description">Выбранные приложения не будут использовать VPN</string>
-    <string name="per_app_proxy_action_copy">Копировать</string>
+    <string name="per_app_proxy_action_copy">Скопировать</string>
     <string name="per_app_proxy_action_copy_package_name">Имя пакета</string>
-    <string name="per_app_proxy_action_copy_uid">Уникальный ID</string>
+    <string name="per_app_proxy_action_copy_uid">UID</string>
     <string name="per_app_proxy_sort_mode">Сортировка</string>
     <string name="per_app_proxy_sort_mode_name">По имени</string>
     <string name="per_app_proxy_sort_mode_package_name">По имени пакета</string>
-    <string name="per_app_proxy_sort_mode_uid">По уникальному ID</string>
+    <string name="per_app_proxy_sort_mode_uid">По UID</string>
     <string name="per_app_proxy_sort_mode_install_time">По дате установки</string>
     <string name="per_app_proxy_sort_mode_update_time">По дате обновления</string>
     <string name="per_app_proxy_sort_mode_reverse">В обратном порядке</string>
     <string name="per_app_proxy_filter">Фильтр</string>
     <string name="per_app_proxy_hide_system_apps">Скрыть системные приложения</string>
-    <string name="per_app_proxy_hide_offline_apps">Скрыть оффлайн-приложения</string>
+    <string name="per_app_proxy_hide_offline_apps">Скрыть офлайн-приложения</string>
     <string name="per_app_proxy_hide_disabled_apps">Скрыть отключённые приложения</string>
     <string name="per_app_proxy_select">Выбрать</string>
     <string name="per_app_proxy_select_all">Выбрать все</string>
@@ -249,7 +246,7 @@
     <string name="per_app_proxy_backup">Резервная копия</string>
     <string name="per_app_proxy_import">Импорт из буфера обмена</string>
     <string name="per_app_proxy_export">Экспорт в буфер обмена</string>
-    <string name="per_app_proxy_scan">Сканирование</string>
+    <string name="per_app_proxy_scan">Сканировать</string>
     <string name="per_app_proxy_scan_china_apps">Китайские приложения</string>
     <string name="per_app_proxy_manage">Управление</string>
     <string name="content_description_app_icon">Значок приложения</string>
@@ -261,8 +258,8 @@
     <string name="privileged_access_required">Для полного списка приложений необходимы права ROOT или доступ через Shizuku</string>
 
     <!-- Permissions -->
-    <string name="background_permission">Фоновое разрешение</string>
-    <string name="background_permission_description">Предоставить необходимые разрешения для корректной работы VPN.\n\nЕсли Вы используете устройство китайского производителя, уведомление может не исчезнуть даже после предоставления разрешения.</string>
+    <string name="background_permission">Разрешение на работу в фоне</string>
+    <string name="background_permission_description">Предоставьте необходимые разрешения для корректной работы VPN.\n\nНа устройствах китайских производителей карточка может не исчезнуть даже после предоставления разрешения.</string>
     <string name="request_background_permission">Игнорировать оптимизацию батареи</string>
     <string name="location_permission_title">Разрешение на определение местоположения</string>
     <string name="location_permission_description">Ваш профиль содержит правила маршрутизации &lt;strong&gt;&lt;tt&gt;wifi_ssid&lt;/tt&gt; или &lt;tt&gt;wifi_bssid&lt;/tt&gt;&lt;/strong&gt;. Для их работы sing-box использует разрешение на &lt;strong&gt;определение местоположения&lt;/strong&gt; &lt;strong&gt;в фоновом режиме&lt;/strong&gt;, чтобы получить информацию о подключённой сети Wi-Fi. Эта информация будет использоваться &lt;strong&gt;исключительно для маршрутизации&lt;/strong&gt;.</string>
@@ -272,7 +269,7 @@
     <string name="notification_permission_title">Разрешение на уведомления</string>
     <string name="notification_permission_required_description">Без разрешения на отправку уведомлений sing-box не сможет отображать скорость сети в реальном времени. Предоставьте разрешение или отключите уведомления о скорости перед запуском службы.</string>
     <string name="root_access_required">Требуются права ROOT</string>
-    <string name="root_access_denied">Доступ ROOT запрещен</string>
+    <string name="root_access_denied">В доступе ROOT отказано</string>
 
     <!-- Updates -->
     <string name="check_update">Проверить обновления</string>
@@ -284,8 +281,8 @@
     <string name="update_track_beta">Бета</string>
     <string name="update_track_not_supported">Этот канал пока не поддерживает проверку обновлений</string>
     <string name="view_release">Посмотреть релиз</string>
-    <string name="downloading">Загрузка...</string>
-    <string name="exporting">Экспорт...</string>
+    <string name="downloading">Загрузка…</string>
+    <string name="exporting">Экспорт…</string>
     <string name="no_updates_available">Обновлений нет</string>
     <string name="new_version_available">Доступна новая версия: %s</string>
     <string name="auto_update">Автообновление</string>
@@ -294,13 +291,12 @@
     <string name="update_source_github">GitHub</string>
     <string name="update_source_fdroid">F-Droid</string>
     <string name="github_token">Токен GitHub</string>
-    <string name="github_token_description">Получите более высокие лимиты запросов GitHub API</string>
+    <string name="github_token_description">Повышенные лимиты запросов к GitHub API</string>
     <string name="fdroid_mirror">Зеркало F-Droid</string>
     <string name="fdroid_mirror_test_all">Автовыбор по задержке</string>
     <string name="fdroid_mirror_testing">Тестирование…</string>
     <string name="fdroid_mirror_latency">%d мс</string>
     <string name="fdroid_mirror_failed">Ошибка</string>
-    <string name="fdroid_mirror_untested">—</string>
     <string name="fdroid_mirror_add">Добавить зеркало</string>
     <string name="fdroid_mirror_name_hint">Имя</string>
     <string name="fdroid_mirror_url_hint">URL</string>
@@ -313,7 +309,7 @@
     <string name="silent_install">Тихая установка</string>
     <string name="silent_install_description">Устанавливать обновления без Вашего участия</string>
     <string name="silent_install_method">Метод установки</string>
-    <string name="silent_install_verify_failed">%s недоступен или доступ запрещен</string>
+    <string name="silent_install_verify_failed">%s недоступен или доступ запрещён</string>
     <string name="install_method_package_installer">PackageInstaller</string>
     <string name="install_method_shizuku">Shizuku</string>
     <string name="install_method_root">ROOT</string>
@@ -332,27 +328,27 @@
     <string name="time_just_now">Только что</string>
     <string name="time_yesterday">Вчера</string>
     <string name="time_now">Сейчас</string>
-    <string name="time_yesterday_short">1 день</string>
-    <string name="time_minutes_short">%d мин.</string>
-    <string name="time_hours_short">%d ч.</string>
+    <string name="time_yesterday_short">1 дн.</string>
+    <string name="time_minutes_short">%d мин</string>
+    <string name="time_hours_short">%d ч</string>
     <string name="time_days_short">%d дн.</string>
     <plurals name="time_minutes_ago">
         <item quantity="one">%d минуту назад</item>
         <item quantity="few">%d минуты назад</item>
         <item quantity="many">%d минут назад</item>
-        <item quantity="other">%d минут назад</item>
+        <item quantity="other">%d минуты назад</item>
     </plurals>
     <plurals name="time_hours_ago">
         <item quantity="one">%d час назад</item>
         <item quantity="few">%d часа назад</item>
         <item quantity="many">%d часов назад</item>
-        <item quantity="other">%d часов назад</item>
+        <item quantity="other">%d часа назад</item>
     </plurals>
     <plurals name="time_days_ago">
         <item quantity="one">%d день назад</item>
         <item quantity="few">%d дня назад</item>
         <item quantity="many">%d дней назад</item>
-        <item quantity="other">%d дней назад</item>
+        <item quantity="other">%d дня назад</item>
     </plurals>
     
     <!-- Menu -->
@@ -383,15 +379,15 @@
     
     <!-- Failed Operations -->
     <string name="failed_save_profile">Не удалось сохранить профиль: %s</string>
-    <string name="failed_save_logs">Не удалось сохранить лог: %s</string>
-    <string name="failed_share_logs">Не удалось отправить лог: %s</string>
+    <string name="failed_save_logs">Не удалось сохранить журнал: %s</string>
+    <string name="failed_share_logs">Не удалось поделиться журналом: %s</string>
     <string name="failed_read_configuration">Не удалось прочитать конфигурацию: %s</string>
     <string name="failed_export_configuration">Не удалось экспортировать конфигурацию: %s</string>
     <string name="failed_update_profile">Не удалось обновить профиль: %s</string>
     
     <!-- Success Messages -->
     <string name="success_profile_saved">Профиль успешно сохранён</string>
-    <string name="success_logs_saved">Лог успешно сохранён</string>
+    <string name="success_logs_saved">Журнал успешно сохранён</string>
     <string name="success_configuration_saved">Конфигурация сохранена</string>
     <string name="success_configuration_exported">Конфигурация успешно экспортирована</string>
     <string name="copied_to_clipboard">Скопировано в буфер обмена</string>
@@ -410,30 +406,30 @@
     <string name="message_scan_app_found">Найдены следующие приложения. Выберите нужное действие.</string>
 
     <!-- Icon Selection -->
-    <string name="icon">Иконка</string>
+    <string name="icon">Значок</string>
     <plurals name="icon_count">
-        <item quantity="one">%d иконка</item>
-        <item quantity="few">%d иконки</item>
-        <item quantity="many">%d иконок</item>
-        <item quantity="other">%d иконки</item>
+        <item quantity="one">%d значок</item>
+        <item quantity="few">%d значка</item>
+        <item quantity="many">%d значков</item>
+        <item quantity="other">%d значка</item>
     </plurals>
-    <string name="no_icons_found">Иконки не найдены</string>
-    <string name="no_icons_match">Нет иконок, соответствующих \'%s\'</string>
-    <string name="profile_icon">Иконка профиля</string>
-    <string name="select_icon">Выбрать иконку</string>
-    <string name="select_profile_icon">Выбрать иконку профиля</string>
-    <string name="search_icons_placeholder">Поиск иконок...</string>
-    <string name="search_icons">Поиск иконок</string>
+    <string name="no_icons_found">Значки не найдены</string>
+    <string name="no_icons_match">Нет значков, соответствующих «%s»</string>
+    <string name="profile_icon">Значок профиля</string>
+    <string name="select_icon">Выбрать значок</string>
+    <string name="select_profile_icon">Выбрать значок профиля</string>
+    <string name="search_icons_placeholder">Поиск значков...</string>
+    <string name="search_icons">Поиск значков</string>
     <string name="close_search">Закрыть поиск</string>
-    <string name="current_icon_format">Текущая: %s</string>
+    <string name="current_icon_format">Текущий: %s</string>
     <string name="categories">Категории</string>
-    <string name="all_icons">Все иконки</string>
+    <string name="all_icons">Все значки</string>
     <string name="back_to_categories">Назад к категориям</string>
     
     <!-- QR Code -->
     
     <!-- QR Stream (QRS) -->
-    <string name="share_as_qrs">Отправить как QR Stream</string>
+    <string name="share_as_qrs">Поделиться как QR Stream</string>
     <string name="qrs_fps">Кадров/сек.</string>
     <string name="qrs_slice_size">Размер фрагмента</string>
     <string name="qrs_what_is_qrs">Что такое QRS</string>
@@ -445,13 +441,13 @@
     <string name="content_description_back">Назад</string>
     <string name="content_description_scroll_to_bottom">Прокрутить вниз</string>
     <string name="content_description_exit_selection_mode">Выйти из режима выбора</string>
-    <string name="content_description_copy_selected">Копировать выделенное</string>
+    <string name="content_description_copy_selected">Скопировать выделенное</string>
     <string name="content_description_clear_search">Очистить поиск</string>
     <string name="content_description_qr_code">QR-код</string>
-    <string name="content_description_resume_logs">Возобновить лог</string>
-    <string name="content_description_pause_logs">Приостановить лог</string>
+    <string name="content_description_resume_logs">Возобновить журнал</string>
+    <string name="content_description_pause_logs">Приостановить журнал</string>
     <string name="content_description_collapse_search">Свернуть поиск</string>
-    <string name="content_description_search_logs">Поиск в логе</string>
+    <string name="content_description_search_logs">Поиск в журнале</string>
     <string name="content_description_more_options">Дополнительные параметры</string>
     
     <!-- Tools -->
@@ -462,8 +458,8 @@
     <string name="network_quality_serial">Последовательно</string>
     <string name="network_quality_http3">HTTP/3</string>
     <string name="network_quality_max_runtime">Макс. время</string>
-    <string name="network_quality_max_runtime_30s">30s</string>
-    <string name="network_quality_max_runtime_60s">60s</string>
+    <string name="network_quality_max_runtime_30s">30 с</string>
+    <string name="network_quality_max_runtime_60s">60 с</string>
     <string name="network_quality_start">Начать тест</string>
     <string name="network_quality_cancel">Остановить тест</string>
     <string name="network_quality_idle_latency">Задержка в простое</string>
@@ -517,26 +513,26 @@
     <string name="tailscale_expired">Истёк</string>
     <string name="tailscale_expires_relative">Истекает %1$s</string>
     <string name="tailscale_key_expiry_disabled">Срок действия ключа отключён</string>
-    <string name="tailscale_last_seen">Был(а) в сети</string>
+    <string name="tailscale_last_seen">Последняя активность</string>
     <string name="tailscale_available">Доступно</string>
     <string name="tailscale_yes">Да</string>
 
     <!-- Tailscale SSH -->
-    <string name="tailscale_ssh_connect">Подключение по SSH</string>
+    <string name="tailscale_ssh_connect">Подключиться по SSH</string>
     <string name="tailscale_ssh_options">Параметры SSH</string>
     <string name="tailscale_ssh_username">Имя пользователя</string>
     <string name="tailscale_ssh_terminal_type">Тип терминала</string>
     <string name="tailscale_ssh_remember_options">Запомнить параметры SSH</string>
     <string name="tailscale_ssh_quick_connect">Быстрое подключение</string>
-    <string name="tailscale_ssh_quick_connect_description">Если включено, вы можете быстро подключиться к этому узлу через контекстное меню (долгое нажатие) записи Tailscale в инструментах и записей узлов в списке узлов.\n\nЭтот узел также появится в меню «Новая сессия» при подключении к другим узлам по SSH.</string>
-    <string name="tailscale_ssh_terminal_hint">Вы можете настроить внешний вид терминала в разделе Параметры → Конфигурация Ghostty.</string>
+    <string name="tailscale_ssh_quick_connect_description">Если включено, к этому узлу можно быстро подключиться через контекстное меню (долгое нажатие) записи Tailscale в разделе «Инструменты» и записей узлов в списке узлов.\n\nЭтот узел также появится в меню «Новый сеанс» при подключении к другим узлам по SSH.</string>
+    <string name="tailscale_ssh_terminal_hint">Внешний вид терминала можно настроить в разделе «Настройки» → «Конфигурация Ghostty».</string>
     <string name="tailscale_ssh_connect_button">Подключиться</string>
     <string name="tailscale_ssh_connecting">Подключение…</string>
-    <string name="tailscale_ssh_no_sessions">Нет активных сессий</string>
+    <string name="tailscale_ssh_no_sessions">Нет активных сеансов</string>
     <string name="terminal_session_ended">Сеанс завершён</string>
     <string name="terminal_press_any_key">нажмите любую клавишу</string>
-    <string name="tailscale_ssh_new_session">Новая сессия</string>
-    <string name="tailscale_ssh_close_session">Закрыть сессию</string>
+    <string name="tailscale_ssh_new_session">Новый сеанс</string>
+    <string name="tailscale_ssh_close_session">Закрыть сеанс</string>
     <string name="terminal_notification_channel">Уведомления терминала</string>
 
     <!-- Terminal Configuration -->
@@ -578,9 +574,7 @@
     <string name="report_section_reports">Отчёты</string>
     <string name="report_section_files">Файлы</string>
     <string name="report_delete_all">Удалить все</string>
-    <string name="report_delete">Удалить</string>
     <string name="report_share">Поделиться</string>
-    <string name="report_share_with_config">Поделиться с конфигурацией</string>
     <string name="report_with_config">С конфигурацией</string>
     <string name="report_with_log">С журналом</string>
     <string name="report_share_privacy_warning">Журналы и файлы конфигурации могут содержать личные данные и не должны публиковаться.</string>
@@ -589,31 +583,30 @@
     <string name="report_age_encryption_description">[age](https://github.com/filosottile/age) — современный и безопасный инструмент асимметричного шифрования. При включении ZIP-файл шифруется открытым ключом этого проекта, поэтому его можно публиковать в открытом доступе, например в GitHub issues.</string>
     <string name="report_metadata">Метаданные</string>
     <string name="report_configuration">Конфигурация</string>
-    <string name="report_origin_local">Локальный</string>
     <string name="service_not_started">Служба не запущена</string>
-    <string name="service_reload_required">Для применения изменений необходимо перезагрузить сервис</string>
-    <string name="service_restart_required">Для применения изменений необходимо перезапустить сервис</string>
+    <string name="service_reload_required">Перезагрузите службу, чтобы применить изменения</string>
+    <string name="service_restart_required">Перезапустите службу, чтобы применить изменения</string>
 
     <!-- Crash Report -->
     <string name="crash_report">Отчёт о сбое</string>
-    <string name="crash_report_go_log">Go Crash Log</string>
-    <string name="crash_report_jvm_log">JVM Crash Log</string>
+    <string name="crash_report_go_log">Журнал сбоев Go</string>
+    <string name="crash_report_jvm_log">Журнал сбоев JVM</string>
     <string name="crash_report_description">Вы получите отчёт при возникновении сбоя.</string>
 
     <!-- OOM Report -->
     <string name="oom_report">Отчёт о нехватке памяти</string>
-    <string name="oom_report_description">При включённом ограничении памяти вы получите отчёт, если память сервиса превысит лимит. Вы также можете вручную запросить сбор отчёта.</string>
+    <string name="oom_report_description">При включённом ограничении памяти Вы получите отчёт, если память службы превысит лимит. Сбор отчёта также можно запустить вручную.</string>
     <string name="oom_report_fetch">Получить отчёт о памяти</string>
     <string name="oom_report_enable_memory_limit">Включить ограничение памяти</string>
-    <string name="oom_report_enable_memory_limit_description">Задайте мягкое ограничение памяти для сервиса. Сервис будет выполнять различные процессы, чтобы оставаться в пределах этого ограничения.</string>
+    <string name="oom_report_enable_memory_limit_description">Задать мягкое ограничение памяти для службы. Служба будет принимать различные меры, чтобы не выходить за пределы этого ограничения.</string>
     <string name="oom_report_memory_limit">Ограничение памяти</string>
     <string name="oom_report_kill_connections">Завершить соединения</string>
-    <string name="oom_report_kill_connections_description">Завершить все соединения для освобождения памяти при превышении лимита памяти сервиса.</string>
+    <string name="oom_report_kill_connections_description">Завершать все соединения для освобождения памяти, когда память службы превышает лимит.</string>
 
     <!-- Power Report -->
     <string name="power_report">Отчёт об энергопотреблении</string>
     <string name="power_report_enable">Включить отчёт об энергопотреблении</string>
-    <string name="power_report_enable_description">Записывать статистику процессорного времени, пробуждений и трафика сервиса. Отчёт сохраняется для каждого запуска сервиса.</string>
+    <string name="power_report_enable_description">Отчёт сохраняется при каждом запуске службы</string>
 
     <!-- Xposed Module -->
     <string name="xposed_description">Привилегированное расширение для sing-box</string>
@@ -625,18 +618,18 @@
     <string name="lsposed_module_pending_downgrade">Ожидается откат модуля LSPosed</string>
     <string name="lsposed_module_not_activated">Модуль LSPosed не активирован</string>
     <string name="privilege_settings">Привилегированное расширение</string>
-    <string name="privilege_settings_hide_title">Скрытие настроек</string>
+    <string name="privilege_settings_hide_title">Настройки скрытия</string>
     <string name="privilege_settings_hide_description">Защита от обнаружения VPN для выбранных приложений</string>
     <string name="privilege_settings_hide_manage">Управление</string>
     <string name="privilege_settings_hide_test">Запустить тест</string>
     <string name="privilege_settings_hide_test_result">Результат теста</string>
-    <string name="privilege_settings_hide_test_running">Выполняются тесты на обнаружение...</string>
+    <string name="privilege_settings_hide_test_running">Выполняются тесты на обнаружение…</string>
     <string name="privilege_settings_hide_test_not_detected">Не обнаружено</string>
     <string name="privilege_settings_interface_rename_title">Переименование интерфейса</string>
     <string name="privilege_settings_interface_prefix">Префикс интерфейса</string>
     <string name="privilege_settings_vpn_detection_title">Обнаружение VPN</string>
     <string name="privilege_settings_view_logs">Просмотреть журнал</string>
-    <string name="privilege_settings_export_debug">Экспорт отладочной информации</string>
+    <string name="privilege_settings_export_debug">Экспортировать отладочную информацию</string>
     <string name="privilege_settings_hook_logs_empty">Журнал пуст</string>
     <string name="hook_log_error_service_unavailable">Служба подключений недоступна. Перезагрузите устройство или активируйте модуль LSPosed.</string>
     <string name="hook_log_error_transaction_failed">Транзакция хука отклонена. Перезагрузите устройство, чтобы загрузить модуль LSPosed.</string>
@@ -647,10 +640,10 @@
     <string name="privilege_settings_export_debug_message">Файл содержит конфиденциальную информацию и не должен распространяться публично. Размер: %s</string>
     <string name="privilege_settings_export_debug_failed">Не удалось экспортировать отладочную информацию: %s</string>
     <string name="privilege_settings_risky_app_title">Предупреждение</string>
-    <string name="privilege_settings_risky_vpn_message_single">Это приложение - VPN-клиент. Скрытие VPN может вызвать проблемы: %1$s</string>
-    <string name="privilege_settings_risky_vpn_message_multi">Эти приложения - VPN-клиенты. Скрытие VPN может вызвать проблемы: %1$s</string>
-    <string name="privilege_settings_risky_management_message_single">Это приложение имеет права управления сетью. Скрытие VPN может вызвать проблемы: %1$s</string>
-    <string name="privilege_settings_risky_management_message_multi">Эти приложения имеют права управления сетью. Скрытие VPN может вызвать проблемы: %1$s</string>
+    <string name="privilege_settings_risky_vpn_message_single">Это приложение — VPN-клиент. Защита от обнаружения VPN может вызвать проблемы: %1$s</string>
+    <string name="privilege_settings_risky_vpn_message_multi">Эти приложения — VPN-клиенты. Защита от обнаружения VPN может вызвать проблемы: %1$s</string>
+    <string name="privilege_settings_risky_management_message_single">Это приложение имеет права управления сетью. Защита от обнаружения VPN может вызвать проблемы: %1$s</string>
+    <string name="privilege_settings_risky_management_message_multi">Эти приложения имеют права управления сетью. Защита от обнаружения VPN может вызвать проблемы: %1$s</string>
     <string name="privilege_module_restart_action">Перезагрузить</string>
     <string name="privilege_module_restart_failed">Не удалось запросить перезагрузку: %1$s</string>
     <string name="privilege_module_restart_notification_title">Требуется перезагрузка</string>
@@ -658,8 +651,7 @@
     <string name="privilege_module_restart_channel">Модуль LSPosed</string>
 
     <!-- Remote Control -->
-    <string name="remote_control">Удаленное управление</string>
-    <string name="remote_servers">Серверы</string>
+    <string name="remote_control">Удалённое управление</string>
     <string name="remote_no_servers">Нет серверов</string>
     <string name="remote_new_server">Новый сервер</string>
     <string name="remote_edit_server">Изменить сервер</string>
@@ -670,8 +662,8 @@
     <string name="remote_connecting">Подключение…</string>
     <string name="remote_disconnect">Отключить</string>
     <string name="remote_invalid_url">Неверный URL сервера: %1$s, ожидается host:port, http://host:port или https://host:port</string>
-    <string name="remote_connect_failed">Не удалось подключиться к удаленному серверу %1$s</string>
-    <string name="remote_disconnected_from">Отключено от удаленного сервера %1$s</string>
+    <string name="remote_connect_failed">Не удалось подключиться к удалённому серверу %1$s</string>
+    <string name="remote_disconnected_from">Отключено от удалённого сервера %1$s</string>
     <string name="remote_checking">Проверка…</string>
     <string name="remote_available">Доступно</string>
     <string name="remote_unavailable">Недоступно</string>

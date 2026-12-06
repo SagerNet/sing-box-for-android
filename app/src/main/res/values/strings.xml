@@ -36,7 +36,6 @@
     <string name="update">Update</string>
     <string name="read_more">Read More</string>
     <string name="no_thanks">No, thanks</string>
-    <string name="options">Options</string>
     <string name="more_options">More options</string>
 
     <!-- Common States -->
@@ -300,7 +299,6 @@
     <string name="fdroid_mirror_testing">Testing…</string>
     <string name="fdroid_mirror_latency">%d ms</string>
     <string name="fdroid_mirror_failed">Failed</string>
-    <string name="fdroid_mirror_untested">—</string>
     <string name="fdroid_mirror_add">Add Mirror</string>
     <string name="fdroid_mirror_name_hint">Name</string>
     <string name="fdroid_mirror_url_hint">URL</string>
@@ -599,9 +597,7 @@
     <string name="report_section_reports">Reports</string>
     <string name="report_section_files">Files</string>
     <string name="report_delete_all">Delete All</string>
-    <string name="report_delete">Delete</string>
     <string name="report_share">Share</string>
-    <string name="report_share_with_config">Share With Configuration</string>
     <string name="report_with_config">With Configuration</string>
     <string name="report_with_log">With Log</string>
     <string name="report_share_privacy_warning">Logs and configuration files may contain private content and should not be made public.</string>
@@ -610,7 +606,6 @@
     <string name="report_age_encryption_description">[age](https://github.com/filosottile/age) is a modern and secure asymmetric encryption tool. When enabled, the zip file is encrypted with this project\'s public key so it can be posted publicly, e.g. in GitHub issues.</string>
     <string name="report_metadata">Metadata</string>
     <string name="report_configuration">Configuration</string>
-    <string name="report_origin_local">Local</string>
     <string name="service_not_started">Service not started</string>
     <string name="service_reload_required">Reload service to apply changes</string>
     <string name="service_restart_required">Restart service to apply changes</string>
@@ -680,7 +675,6 @@
 
     <!-- Remote Control -->
     <string name="remote_control">Remote Control</string>
-    <string name="remote_servers">Servers</string>
     <string name="remote_no_servers">No servers</string>
     <string name="remote_new_server">New Server</string>
     <string name="remote_edit_server">Edit Server</string>
