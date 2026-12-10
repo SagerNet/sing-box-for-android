@@ -7,6 +7,7 @@ import android.net.NetworkInfo
 import android.os.Build
 import android.os.IBinder
 import android.os.Parcel
+import android.util.SparseArray
 import de.robv.android.xposed.XC_MethodHook
 import de.robv.android.xposed.XposedHelpers
 import io.nekohasekai.sfa.xposed.HookErrorStore
@@ -15,6 +16,7 @@ import io.nekohasekai.sfa.xposed.VpnAppStore
 import io.nekohasekai.sfa.xposed.VpnSanitizer
 import io.nekohasekai.sfa.xposed.hooks.SafeMethodHook
 import io.nekohasekai.sfa.xposed.hooks.XHook
+import java.lang.reflect.Field
 import java.lang.reflect.Method
 import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.atomic.AtomicBoolean
@@ -46,6 +48,7 @@ class ConnectivityServiceHookHelper(private val classLoader: ClassLoader) : XHoo
     private lateinit var getDefaultNetworkMethod: Method
     private lateinit var isVPNMethod: Method
     private var networkMethod: Method? = null
+    private var networkForNetIdField: Field? = null
 
     override fun injectHook() {
         val foundClass = findConnectivityServiceClass()
@@ -117,6 +120,10 @@ class ConnectivityServiceHookHelper(private val classLoader: ClassLoader) : XHoo
         networkMethod = findDeclaredMethod(naiClass, "network")
         if (networkMethod == null) {
             HookErrorStore.w(SOURCE, "NetworkAgentInfo.network() not found; falling back to field access")
+        }
+        networkForNetIdField = XposedHelpers.findFieldIfExists(cls, "mNetworkForNetId")
+        if (getVpnForUidMethod == null && networkForNetIdField == null) {
+            HookErrorStore.w(SOURCE, "mNetworkForNetId not found; renamed VPN interfaces cannot be detected")
         }
     }
 
@@ -489,6 +496,33 @@ class ConnectivityServiceHookHelper(private val classLoader: ClassLoader) : XHoo
     }
 
     fun isVpnNai(nai: Any): Boolean = isVPNMethod.invoke(nai) as Boolean
+
+    fun getVpnInterfaceNames(connectivityService: Any, uid: Int): Set<String> {
+        val vpnForUidMethod = getVpnForUidMethod
+        val vpnNais = if (vpnForUidMethod != null) {
+            listOfNotNull(vpnForUidMethod.invoke(connectivityService, uid))
+        } else {
+            getVpnNais(connectivityService)
+        }
+        val names = HashSet<String>()
+        for (nai in vpnNais) {
+            val lp = XposedHelpers.getObjectField(nai, "linkProperties") as LinkProperties? ?: continue
+            val iface = lp.interfaceName
+            if (!iface.isNullOrEmpty()) {
+                names.add(iface)
+            }
+        }
+        return names
+    }
+
+    private fun getVpnNais(connectivityService: Any): List<Any> {
+        val field = networkForNetIdField ?: return emptyList()
+        val networkForNetId = field.get(connectivityService) as SparseArray<*>
+        val nais = synchronized(networkForNetId) {
+            (0 until networkForNetId.size()).mapNotNull { networkForNetId.valueAt(it) }
+        }
+        return nais.filter { isVpnNai(it) }
+    }
 
     fun getUnderlyingNetwork(connectivityService: Any, uid: Int): Network? {
         val nai = getUnderlyingNai(connectivityService, uid) ?: return null

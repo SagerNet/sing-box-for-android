@@ -56,11 +56,10 @@ object VpnSanitizer {
         return caps
     }
 
-    fun sanitizeLinkProperties(source: LinkProperties): LinkProperties {
+    fun sanitizeLinkProperties(source: LinkProperties, vpnInterfaceNames: Set<String>): LinkProperties {
         val lp = cloneLinkProperties(source)
         clearHttpProxy(lp)
-        val iface = lp.interfaceName
-        if (isVpnInterface(iface)) {
+        if (isVpnInterface(lp.interfaceName, vpnInterfaceNames)) {
             lp.setInterfaceName(null)
         }
         @Suppress("UNCHECKED_CAST")
@@ -69,7 +68,7 @@ object VpnSanitizer {
             for (link in stacked) {
                 clearHttpProxy(link)
                 val iface = link.interfaceName
-                if (iface != null && isVpnInterface(iface)) {
+                if (iface != null && isVpnInterface(iface, vpnInterfaceNames)) {
                     removeStackedLinkMethod.invoke(lp, iface)
                 }
             }
@@ -77,19 +76,24 @@ object VpnSanitizer {
         return lp
     }
 
-    fun hasVpnInterface(lp: LinkProperties): Boolean {
-        if (isVpnInterface(lp.interfaceName)) {
+    fun hasVpnInterface(lp: LinkProperties, vpnInterfaceNames: Set<String>): Boolean {
+        if (isVpnInterface(lp.interfaceName, vpnInterfaceNames)) {
             return true
         }
         @Suppress("UNCHECKED_CAST")
         val stacked = getStackedLinksMethod.invoke(lp) as? List<LinkProperties> ?: return false
-        return stacked.any { isVpnInterface(it.interfaceName) }
+        return stacked.any { isVpnInterface(it.interfaceName, vpnInterfaceNames) }
     }
 
     fun isVpnInterface(iface: String?): Boolean {
         if (iface.isNullOrEmpty()) return false
         val name = iface.lowercase(Locale.US)
         return vpnInterfacePrefixes.any { name.startsWith(it) }
+    }
+
+    private fun isVpnInterface(iface: String?, vpnInterfaceNames: Set<String>): Boolean {
+        if (iface.isNullOrEmpty()) return false
+        return iface in vpnInterfaceNames || isVpnInterface(iface)
     }
 
     private fun sanitizeTransport(caps: NetworkCapabilities) {
