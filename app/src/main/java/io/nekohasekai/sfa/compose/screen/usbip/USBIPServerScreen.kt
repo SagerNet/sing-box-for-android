@@ -49,7 +49,9 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
-import io.nekohasekai.libbox.Libbox
+import io.nekohasekai.libbox.USBDeviceStateAttached
+import io.nekohasekai.libbox.USBDeviceStateIdle
+import io.nekohasekai.libbox.USBDeviceStateUnavailable
 import io.nekohasekai.sfa.R
 import io.nekohasekai.sfa.compose.topbar.LocalScaffoldPadding
 import io.nekohasekai.sfa.compose.topbar.OverrideTopBar
@@ -291,9 +293,9 @@ private fun DeviceItem(row: UsbDeviceRow, onOpen: () -> Unit, onDetach: (String)
 private fun stateInfo(row: UsbDeviceRow): Pair<String, Tone> {
     row.backendState?.let { backend ->
         return when (backend) {
-            Libbox.USBDeviceStateIdle -> stringResource(R.string.usbip_state_idle) to Tone.GOOD
-            Libbox.USBDeviceStateAttached -> stringResource(R.string.usbip_state_attached) to Tone.MEDIUM
-            Libbox.USBDeviceStateUnavailable -> stringResource(R.string.usbip_state_unavailable) to Tone.BAD
+            USBDeviceStateIdle -> stringResource(R.string.usbip_state_idle) to Tone.GOOD
+            USBDeviceStateAttached -> stringResource(R.string.usbip_state_attached) to Tone.MEDIUM
+            USBDeviceStateUnavailable -> stringResource(R.string.usbip_state_unavailable) to Tone.BAD
             else -> "" to Tone.NEUTRAL
         }
     }

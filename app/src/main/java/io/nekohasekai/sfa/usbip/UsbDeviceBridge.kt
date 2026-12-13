@@ -6,10 +6,11 @@ import android.hardware.usb.UsbDeviceConnection
 import android.hardware.usb.UsbEndpoint
 import android.hardware.usb.UsbInterface
 import android.hardware.usb.UsbManager
-import io.nekohasekai.libbox.Libbox
 import io.nekohasekai.libbox.USBDeviceDescriptor
 import io.nekohasekai.libbox.USBURBRequest
 import io.nekohasekai.libbox.USBURBResponse
+import io.nekohasekai.libbox.newUSBDeviceDescriptor
+import io.nekohasekai.libbox.newUSBURBResponse
 import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.ExecutorService
 import java.util.concurrent.Executors
@@ -57,20 +58,20 @@ class UsbDeviceBridge private constructor(
     private fun buildDescriptor(serverTag: String, configuration: UsbConfiguration?): USBDeviceDescriptor {
         val raw = connection.rawDescriptors
         val (busNum, devNum) = parseBusDevice(device.deviceName)
-        val descriptor = Libbox.newUSBDeviceDescriptor(serverTag, deviceId)
-        descriptor.setBusNum(busNum)
-        descriptor.setDevNum(devNum)
-        descriptor.setSpeed(inferSpeed(readWord(raw, 2)))
-        descriptor.setVendorID(device.vendorId)
-        descriptor.setProductID(device.productId)
-        descriptor.setBCDDevice(readWord(raw, 12))
-        descriptor.setDeviceClass(device.deviceClass)
-        descriptor.setDeviceSubClass(device.deviceSubclass)
-        descriptor.setDeviceProtocol(device.deviceProtocol)
-        descriptor.setConfigurationValue(configuration?.id ?: 0)
-        descriptor.setNumConfigurations(device.configurationCount)
-        descriptor.setSerial(serialNumber())
-        descriptor.setProduct(device.productName ?: "")
+        val descriptor = checkNotNull(newUSBDeviceDescriptor(serverTag, deviceId))
+        descriptor.busNum = busNum
+        descriptor.devNum = devNum
+        descriptor.speed = inferSpeed(readWord(raw, 2))
+        descriptor.vendorID = device.vendorId
+        descriptor.productID = device.productId
+        descriptor.bcdDevice = readWord(raw, 12)
+        descriptor.deviceClass = device.deviceClass
+        descriptor.deviceSubClass = device.deviceSubclass
+        descriptor.deviceProtocol = device.deviceProtocol
+        descriptor.configurationValue = configuration?.id ?: 0
+        descriptor.numConfigurations = device.configurationCount
+        descriptor.serial = serialNumber()
+        descriptor.product = device.productName ?: ""
         if (configuration != null) {
             val seen = HashSet<Int>()
             for (index in 0 until configuration.interfaceCount) {
@@ -98,24 +99,25 @@ class UsbDeviceBridge private constructor(
 
     private fun execute(request: USBURBRequest, endpointNumber: Int) {
         if (closed) return
-        val response = Libbox.newUSBURBResponse(deviceId, request.seq)
-        try {
-            when {
-                endpointNumber == 0 -> executeControl(request, response)
-                request.numberOfPackets > 0 -> response.setStatus(URB_EPROTO)
-                else -> executeBulk(request, endpointNumber, response)
+        checkNotNull(newUSBURBResponse(deviceId, request.seq)).use { response ->
+            try {
+                when {
+                    endpointNumber == 0 -> executeControl(request, response)
+                    request.numberOfPackets > 0 -> response.status = URB_EPROTO
+                    else -> executeBulk(request, endpointNumber, response)
+                }
+            } catch (e: Throwable) {
+                response.status = URB_EPROTO
             }
-        } catch (e: Throwable) {
-            response.setStatus(URB_EPROTO)
+            if (!closed) send(response)
         }
-        if (!closed) send(response)
     }
 
     private fun executeControl(request: USBURBRequest, response: USBURBResponse) {
         val setup = UsbSetup(request.setup)
         if (!setup.directionIn && setup.isStandard && handleManagedControl(setup)) {
-            response.setStatus(URB_OK)
-            response.setActualLength(0)
+            response.status = URB_OK
+            response.actualLength = 0
             return
         }
         if (setup.directionIn) {
@@ -169,7 +171,7 @@ class UsbDeviceBridge private constructor(
         val direction = if (request.directionIn) USB_DIR_IN else 0
         val endpoint = endpoints[endpointNumber or direction]
         if (endpoint == null) {
-            response.setStatus(URB_EPIPE)
+            response.status = URB_EPIPE
             return
         }
         if (request.directionIn) {
@@ -185,13 +187,13 @@ class UsbDeviceBridge private constructor(
 
     private fun applyResult(response: USBURBResponse, transferred: Int, inData: ByteArray?) {
         if (transferred < 0) {
-            response.setStatus(URB_EPROTO)
+            response.status = URB_EPROTO
             return
         }
-        response.setStatus(URB_OK)
-        response.setActualLength(transferred)
+        response.status = URB_OK
+        response.actualLength = transferred
         if (inData != null) {
-            response.setInData(if (transferred == inData.size) inData else inData.copyOf(transferred))
+            response.inData = if (transferred == inData.size) inData else inData.copyOf(transferred)
         }
     }
 

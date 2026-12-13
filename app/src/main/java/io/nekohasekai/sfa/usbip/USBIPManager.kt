@@ -64,7 +64,7 @@ object USBIPManager {
             for (session in current) {
                 session.closed = true
                 for (bridge in session.bridges.values) bridge.close()
-                runCatching { session.session.close() }
+                runCatching { session.session.use { it.goClose() } }
             }
             synchronized(access) { endErrors.clear() }
             publish()
@@ -85,20 +85,22 @@ object USBIPManager {
             val manager = context.getSystemService(Context.USB_SERVICE) as UsbManager
             val (bridge, descriptor) =
                 UsbDeviceBridge.open(deviceId, serverTag, manager, device) { response -> sendResponse(session, response) }
-            val kept =
-                synchronized(access) {
-                    if (session.devices.containsKey(deviceId)) {
-                        session.bridges[deviceId] = bridge
-                        true
-                    } else {
-                        false
+            descriptor.use {
+                val kept =
+                    synchronized(access) {
+                        if (session.devices.containsKey(deviceId)) {
+                            session.bridges[deviceId] = bridge
+                            true
+                        } else {
+                            false
+                        }
                     }
+                if (!kept) {
+                    bridge.close()
+                    return
                 }
-            if (!kept) {
-                bridge.close()
-                return
+                session.session.attachDevice(it)
             }
-            session.session.attachDevice(descriptor)
         } catch (e: Throwable) {
             markError(serverTag, deviceId, e.message ?: "attach failed")
         }
@@ -120,10 +122,10 @@ object USBIPManager {
     // and would otherwise block URB dispatch for already-open sessions.
     private fun ensureSession(serverTag: String): ServerSession {
         synchronized(access) { sessions[serverTag]?.let { return it } }
-        val libboxSession = CommandTarget.standaloneClient().provideUSBDevices(handler(serverTag))
+        val libboxSession = checkNotNull(CommandTarget.standaloneClient().provideUSBDevices(handler(serverTag)))
         synchronized(access) {
             sessions[serverTag]?.let {
-                runCatching { libboxSession.close() }
+                runCatching { libboxSession.use { s -> s.goClose() } }
                 return it
             }
             val session = ServerSession(serverTag, libboxSession)
@@ -193,7 +195,7 @@ object USBIPManager {
                 session.bridges.values.toList().also { session.bridges.clear() }
             }
         for (bridge in bridges) bridge.close()
-        runCatching { session.session.close() }
+        runCatching { session.session.use { it.goClose() } }
         synchronized(access) { sessions.remove(serverTag) }
         publish()
         stopServiceIfIdle()
@@ -225,7 +227,7 @@ object USBIPManager {
                 }
             }
         if (empty) {
-            runCatching { session.session.close() }
+            runCatching { session.session.use { it.goClose() } }
             publish()
             stopServiceIfIdle()
         }

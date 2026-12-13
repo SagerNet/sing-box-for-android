@@ -6,7 +6,8 @@ import android.net.Uri
 import android.widget.Toast
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
-import io.nekohasekai.libbox.Libbox
+import io.nekohasekai.libbox.checkConfig
+import io.nekohasekai.libbox.newStandaloneCommandClient
 import io.nekohasekai.sfa.R
 import io.nekohasekai.sfa.database.Profile
 import io.nekohasekai.sfa.database.ProfileManager
@@ -248,7 +249,7 @@ class EditProfileViewModel(application: Application) : AndroidViewModel(applicat
 
                 // Fetch remote config
                 val content = HTTPClient().use { it.getString(profile.typed.remoteURL) }
-                Libbox.checkConfig(content)
+                checkConfig(content)
 
                 // Check if content changed
                 val file = File(profile.typed.path)
@@ -275,7 +276,7 @@ class EditProfileViewModel(application: Application) : AndroidViewModel(applicat
                 // Reload service if needed
                 if (selectedProfileUpdated) {
                     try {
-                        Libbox.newStandaloneCommandClient().serviceReload()
+                        checkNotNull(newStandaloneCommandClient()).use { it.serviceReload() }
                     } catch (e: Exception) {
                         // Service reload errors are not critical
                     }

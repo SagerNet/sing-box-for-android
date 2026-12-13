@@ -55,7 +55,8 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
-import io.nekohasekai.libbox.Libbox
+import io.nekohasekai.libbox.formatBytes
+import io.nekohasekai.libbox.version
 import io.nekohasekai.sfa.R
 import io.nekohasekai.sfa.compose.topbar.LocalScaffoldPadding
 import io.nekohasekai.sfa.compose.topbar.OverrideTopBar
@@ -85,7 +86,7 @@ fun CoreSettingsScreen(navController: NavController) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     var dataSize by remember { mutableStateOf("") }
-    val version = remember { Libbox.version() }
+    val version = remember { version() }
     var showVersionMenu by remember { mutableStateOf(false) }
     var disableDeprecatedWarnings by remember { mutableStateOf(Settings.disableDeprecatedWarnings) }
 
@@ -98,7 +99,7 @@ fun CoreSettingsScreen(navController: NavController) {
                     .filter { it.isFile }
                     .map { it.length() }
                     .sum()
-            val formattedSize = Libbox.formatBytes(size)
+            val formattedSize = formatBytes(size)
             dataSize = formattedSize
         }
     }
@@ -360,7 +361,7 @@ fun CoreSettingsScreen(navController: NavController) {
                                     .filter { it.isFile }
                                     .map { it.length() }
                                     .sum()
-                            val formattedSize = Libbox.formatBytes(newSize)
+                            val formattedSize = formatBytes(newSize)
                             dataSize = formattedSize
                         }
                     },

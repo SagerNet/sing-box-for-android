@@ -13,7 +13,8 @@ import androidx.camera.view.PreviewView
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.LifecycleOwner
-import io.nekohasekai.libbox.Libbox
+import io.nekohasekai.libbox.decodeProfileContent
+import io.nekohasekai.libbox.parseRemoteProfileImportLink
 import io.nekohasekai.sfa.R
 import io.nekohasekai.sfa.qrs.QRSDecoder
 import io.nekohasekai.sfa.qrs.readIntLE
@@ -369,7 +370,7 @@ class QRScanViewModel(application: Application) : AndroidViewModel(application) 
                 data
             }
             Log.d(TAG, "Decoding profile content, size: ${actualData.size}")
-            Libbox.decodeProfileContent(actualData)
+            checkNotNull(decodeProfileContent(actualData)).close()
             _uiState.update { it.copy(result = QRScanResult.QRSData(actualData)) }
         } catch (e: Exception) {
             _uiState.update { it.copy(errorMessage = e.message ?: e.toString()) }
@@ -383,7 +384,7 @@ class QRScanViewModel(application: Application) : AndroidViewModel(application) 
             require(uri.scheme == "sing-box" && uri.host == "import-remote-profile") {
                 getApplication<Application>().getString(R.string.error_invalid_remote_profile_uri)
             }
-            Libbox.parseRemoteProfileImportLink(uri.toString())
+            checkNotNull(parseRemoteProfileImportLink(uri.toString())).close()
             _uiState.update { it.copy(result = QRScanResult.RemoteProfile(uri)) }
         } catch (e: Exception) {
             lastRejectedQRCode = value

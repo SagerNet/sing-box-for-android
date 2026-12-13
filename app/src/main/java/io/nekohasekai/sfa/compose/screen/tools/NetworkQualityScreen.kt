@@ -49,7 +49,13 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavController
-import io.nekohasekai.libbox.Libbox
+import io.nekohasekai.libbox.NetworkQualityAccuracyHigh
+import io.nekohasekai.libbox.NetworkQualityAccuracyMedium
+import io.nekohasekai.libbox.NetworkQualityPhaseDone
+import io.nekohasekai.libbox.NetworkQualityPhaseDownload
+import io.nekohasekai.libbox.NetworkQualityPhaseIdle
+import io.nekohasekai.libbox.NetworkQualityPhaseUpload
+import io.nekohasekai.libbox.formatBitrate
 import io.nekohasekai.sfa.R
 import io.nekohasekai.sfa.compose.theme.LocalStatusColors
 import io.nekohasekai.sfa.compose.topbar.LocalScaffoldPadding
@@ -317,13 +323,13 @@ fun NetworkQualityScreen(
         }
 
         if (state.phase >= 0) {
-            val phaseDownload = Libbox.NetworkQualityPhaseDownload.toInt()
-            val phaseUpload = Libbox.NetworkQualityPhaseUpload.toInt()
+            val phaseDownload = NetworkQualityPhaseDownload
+            val phaseUpload = NetworkQualityPhaseUpload
             val downloadActive =
                 (state.isRunning && !state.serial && state.phase in phaseDownload..phaseUpload) || state.phase == phaseDownload
             val uploadActive =
                 (state.isRunning && !state.serial && state.phase in phaseDownload..phaseUpload) || state.phase == phaseUpload
-            val done = state.phase == Libbox.NetworkQualityPhaseDone.toInt()
+            val done = state.phase == NetworkQualityPhaseDone
 
             Card(
                 modifier = Modifier.fillMaxWidth(),
@@ -345,7 +351,7 @@ fun NetworkQualityScreen(
                     ResultItem(
                         label = stringResource(R.string.network_quality_idle_latency),
                         value = if (state.idleLatencyMs > 0) "${state.idleLatencyMs} ms" else null,
-                        isActive = state.phase == Libbox.NetworkQualityPhaseIdle.toInt(),
+                        isActive = state.phase == NetworkQualityPhaseIdle,
                         isRunning = state.isRunning,
                     )
                     HorizontalDivider(
@@ -353,7 +359,7 @@ fun NetworkQualityScreen(
                     )
                     ResultItem(
                         label = stringResource(R.string.network_quality_download),
-                        value = if (state.downloadCapacity > 0) Libbox.formatBitrate(state.downloadCapacity) else null,
+                        value = if (state.downloadCapacity > 0) formatBitrate(state.downloadCapacity) else null,
                         isActive = downloadActive,
                         isRunning = state.isRunning,
                         accuracy = if (done) accuracyLabel(state.downloadCapacityAccuracy).first else null,
@@ -375,7 +381,7 @@ fun NetworkQualityScreen(
                     )
                     ResultItem(
                         label = stringResource(R.string.network_quality_upload),
-                        value = if (state.uploadCapacity > 0) Libbox.formatBitrate(state.uploadCapacity) else null,
+                        value = if (state.uploadCapacity > 0) formatBitrate(state.uploadCapacity) else null,
                         isActive = uploadActive,
                         isRunning = state.isRunning,
                         accuracy = if (done) accuracyLabel(state.uploadCapacityAccuracy).first else null,
@@ -402,8 +408,8 @@ fun NetworkQualityScreen(
 private fun accuracyLabel(value: Int): Pair<String, Color> {
     val status = LocalStatusColors.current
     return when (value) {
-        Libbox.NetworkQualityAccuracyHigh -> stringResource(R.string.network_quality_confidence_high) to status.good
-        Libbox.NetworkQualityAccuracyMedium -> stringResource(R.string.network_quality_confidence_medium) to status.medium
+        NetworkQualityAccuracyHigh -> stringResource(R.string.network_quality_confidence_high) to status.good
+        NetworkQualityAccuracyMedium -> stringResource(R.string.network_quality_confidence_medium) to status.medium
         else -> stringResource(R.string.network_quality_confidence_low) to status.bad
     }
 }

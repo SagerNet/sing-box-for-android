@@ -1,7 +1,9 @@
 package io.nekohasekai.sfa.utils
 
-import io.nekohasekai.libbox.Libbox
 import io.nekohasekai.libbox.RemoteConnectionOptions
+import io.nekohasekai.libbox.newRemoteConnectionOptions
+import io.nekohasekai.libbox.newStandaloneCommandClient
+import io.nekohasekai.libbox.newStandaloneRemoteCommandClient
 import io.nekohasekai.sfa.database.RemoteServer
 
 object CommandTarget {
@@ -33,8 +35,8 @@ object CommandTarget {
     }
 
     fun libboxOptions(server: RemoteServer): RemoteConnectionOptions {
-        val options = RemoteConnectionOptions()
-        options.setURL(RemoteServer.connectURL(server.url))
+        val options = newRemoteConnectionOptions()
+        options.url = RemoteServer.connectURL(server.url)
         options.secret = server.secret
         return options
     }
@@ -42,9 +44,9 @@ object CommandTarget {
     // Returns a client for one-shot calls and streamed sessions. In remote mode the
     // client is shared for the whole session — callers must not disconnect it.
     fun standaloneClient(): io.nekohasekai.libbox.CommandClient = synchronized(access) {
-        val server = activeRemoteServer ?: return Libbox.newStandaloneCommandClient()
+        val server = activeRemoteServer ?: return checkNotNull(newStandaloneCommandClient())
         sharedRemoteClient?.let { return it }
-        val client = Libbox.newStandaloneRemoteCommandClient(libboxOptions(server))
+        val client = libboxOptions(server).use { checkNotNull(newStandaloneRemoteCommandClient(it)) }
         sharedRemoteClient = client
         client
     }
@@ -52,7 +54,7 @@ object CommandTarget {
     // Returns a dedicated client owned by the caller, who is responsible for
     // disconnecting it (e.g. the SSH terminal closes its client on session end).
     fun ownedStandaloneClient(): io.nekohasekai.libbox.CommandClient {
-        val server = remoteServer ?: return Libbox.newStandaloneCommandClient()
-        return Libbox.newStandaloneRemoteCommandClient(libboxOptions(server))
+        val server = remoteServer ?: return checkNotNull(newStandaloneCommandClient())
+        return libboxOptions(server).use { checkNotNull(newStandaloneRemoteCommandClient(it)) }
     }
 }

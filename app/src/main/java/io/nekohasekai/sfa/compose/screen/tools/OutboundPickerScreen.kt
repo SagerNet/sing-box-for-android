@@ -42,7 +42,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavController
-import io.nekohasekai.libbox.Libbox
+import io.nekohasekai.libbox.proxyDisplayType
 import io.nekohasekai.sfa.R
 import io.nekohasekai.sfa.compose.model.GroupItem
 import io.nekohasekai.sfa.compose.topbar.LocalScaffoldPadding
@@ -165,7 +165,7 @@ fun OutboundPickerScreen(
             items(filteredOutbounds, key = { it.tag }) { item ->
                 OutboundPickerItem(
                     tag = item.tag,
-                    type = Libbox.proxyDisplayType(item.type),
+                    type = proxyDisplayType(item.type),
                     urlTestDelay = item.urlTestDelay,
                     isSelected = selectedOutbound == item.tag,
                     onClick = { selectOutbound(item.tag) },

@@ -74,7 +74,7 @@ import androidx.compose.ui.unit.dp
 import androidx.core.app.ActivityCompat
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavController
-import io.nekohasekai.libbox.Libbox
+import io.nekohasekai.libbox.formatFQDN
 import io.nekohasekai.sfa.R
 import io.nekohasekai.sfa.compose.LineChart
 import io.nekohasekai.sfa.compose.base.GlobalEventBus
@@ -289,7 +289,7 @@ fun TailscalePeerScreen(
             ) {
                 if (peer.dnsName.isNotEmpty()) {
                     AddressRow(
-                        address = Libbox.formatFQDN(peer.dnsName),
+                        address = formatFQDN(peer.dnsName),
                         label = stringResource(R.string.tailscale_magic_dns),
                         copied = copiedAddress,
                         onCopy = { copiedAddress = it },
