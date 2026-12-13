@@ -86,11 +86,13 @@ class RootServer : RootService() {
                 if (neighborSubscription == null) {
                     try {
                         neighborSubscription =
-                            subscribeNeighborTable(NeighborUpdateListener { entries ->
-                                val rawList = entries.map { it.address to it.macAddress }
-                                lastNeighborEntries = rawList
-                                broadcastEnrichedEntries(rawList)
-                            })
+                            subscribeNeighborTable(
+                                NeighborUpdateListener { entries ->
+                                    val rawList = entries.map { it.address to it.macAddress }
+                                    lastNeighborEntries = rawList
+                                    broadcastEnrichedEntries(rawList)
+                                },
+                            )
                     } catch (e: Exception) {
                         Log.e("RootServer", "subscribeNeighborTable failed", e)
                     }

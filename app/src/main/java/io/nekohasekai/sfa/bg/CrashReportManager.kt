@@ -1,6 +1,5 @@
 package io.nekohasekai.sfa.bg
 
-import io.nekohasekai.libbox.createZipArchive as libboxCreateZipArchive
 import io.nekohasekai.libbox.goVersion
 import io.nekohasekai.libbox.version
 import io.nekohasekai.sfa.Application
@@ -18,6 +17,7 @@ import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
 import java.util.TimeZone
+import io.nekohasekai.libbox.createZipArchive as libboxCreateZipArchive
 
 data class CrashReport(
     val id: String,

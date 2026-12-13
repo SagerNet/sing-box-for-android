@@ -45,6 +45,7 @@ data class NetworkQualityState(
 class NetworkQualityViewModel : BaseViewModel<NetworkQualityState, Nothing>() {
     @Volatile
     private var standaloneTest: io.nekohasekai.libbox.NetworkQualityTest? = null
+
     @Volatile
     private var nqSession: NetworkQualityTestSession? = null
 
