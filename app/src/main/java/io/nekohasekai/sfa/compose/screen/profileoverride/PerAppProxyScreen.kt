@@ -1245,6 +1245,7 @@ object PerAppProxyScanner {
             "com.apple",
             "com.zhiliaoapp.musically", // Banned by China
             "com.android.providers.downloads",
+            "app.revanced.android.gms",
         )
 
     private val chinaAppPrefixList =
