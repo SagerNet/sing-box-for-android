@@ -84,9 +84,9 @@ fun USBIPServerScreen(
     val state by viewModel.uiState.collectAsState()
     val providerState by USBIPManager.state.collectAsState()
     val server = state.servers.firstOrNull { it.serverTag == serverTag }
-    val provided = providerState.devices.filter { it.serverTag == serverTag }
+    val attach = if (server?.readOnly == false) rememberUsbAttacher(serverTag) else null
+    val provided = if (attach != null) providerState.devices.filter { it.serverTag == serverTag } else emptyList()
     val endError = providerState.endErrors[serverTag]
-    val attach = rememberUsbAttacher(serverTag)
 
     OverrideTopBar {
         TopAppBar(
@@ -105,7 +105,7 @@ fun USBIPServerScreen(
                 }
             },
             actions = {
-                if (server != null) {
+                if (attach != null) {
                     AddDeviceMenu(provided = provided, onPick = attach)
                 }
             },
@@ -132,7 +132,7 @@ fun USBIPServerScreen(
             return@Column
         }
 
-        if (endError != null) {
+        if (!server.readOnly && endError != null) {
             Text(
                 text = endError,
                 style = MaterialTheme.typography.bodySmall,

@@ -43,6 +43,7 @@ data class UsbSharedDeviceData(
 
 data class UsbipServerData(
     val serverTag: String,
+    val readOnly: Boolean,
     val devices: List<UsbSharedDeviceData>,
 )
 
@@ -130,10 +131,12 @@ class USBIPStatusViewModel : BaseViewModel<USBIPStatusState, Nothing>() {
 
     private fun convertUpdate(status: USBIPServerStatusUpdate): List<UsbipServerData> = status.servers.map(::convertServer)
 
-    private fun convertServer(server: USBIPServerStatus): UsbipServerData = UsbipServerData(
-        serverTag = server.serverTag,
-        devices = server.devices.map(::convertDevice),
-    )
+    private fun convertServer(server: USBIPServerStatus): UsbipServerData =
+        UsbipServerData(
+            serverTag = server.serverTag,
+            readOnly = server.readOnly,
+            devices = server.devices.map(::convertDevice),
+        )
 
     private fun convertDevice(device: USBSharedDevice): UsbSharedDeviceData = UsbSharedDeviceData(
         busId = device.busID,
