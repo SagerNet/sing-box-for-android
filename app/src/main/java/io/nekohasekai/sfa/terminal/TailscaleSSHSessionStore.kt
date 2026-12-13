@@ -2,11 +2,10 @@ package io.nekohasekai.sfa.terminal
 
 import io.github.sagernet.libghostty.GhosttyTerminalSession
 import io.nekohasekai.libbox.TailscaleSSHHandler
-import io.nekohasekai.libbox.TailscaleSSHOptions
 import io.nekohasekai.libbox.TailscaleSSHSession
+import io.nekohasekai.libbox.newTailscaleSSHOptions
 import io.nekohasekai.sfa.Application
 import io.nekohasekai.sfa.R
-import io.nekohasekai.sfa.ktx.toStringIterator
 import io.nekohasekai.sfa.utils.AppLifecycleObserver
 import io.nekohasekai.sfa.utils.CommandTarget
 import kotlinx.coroutines.CoroutineScope
@@ -103,49 +102,50 @@ object TailscaleSSHSessionStore : GhosttyTerminalSession.EventListener {
     private fun startSSHConnection(managed: ManagedSession) {
         scope.launch {
             try {
-                val options = TailscaleSSHOptions().apply {
-                    endpointTag = managed.presentedSession.endpointTag
-                    peerAddress = managed.presentedSession.peerAddress
-                    username = managed.presentedSession.username
-                    terminalType = managed.presentedSession.terminalType
-                    columns = 80
-                    rows = 24
-                    widthPixels = 0
-                    heightPixels = 0
-                    hostKeys = managed.presentedSession.hostKeys.toStringIterator()
-                    forwardAgent = false
-                }
-
                 val commandClient = CommandTarget.ownedStandaloneClient()
                 managed.commandClient = commandClient
                 val sshSession = withContext(Dispatchers.IO) {
-                    commandClient.startTailscaleSSHSession(
-                        options,
-                        object : TailscaleSSHHandler {
-                            override fun onReady() {
-                                managed.phase.value = TerminalSessionPhase.RUNNING
-                            }
+                    newTailscaleSSHOptions().use { options ->
+                        options.endpointTag = managed.presentedSession.endpointTag
+                        options.peerAddress = managed.presentedSession.peerAddress
+                        options.username = managed.presentedSession.username
+                        options.terminalType = managed.presentedSession.terminalType
+                        options.columns = 80
+                        options.rows = 24
+                        options.widthPixels = 0
+                        options.heightPixels = 0
+                        options.hostKeys = managed.presentedSession.hostKeys
+                        options.forwardAgent = false
+                        checkNotNull(
+                            commandClient.startTailscaleSSHSession(
+                                options,
+                                object : TailscaleSSHHandler {
+                                    override fun onReady() {
+                                        managed.phase.value = TerminalSessionPhase.RUNNING
+                                    }
 
-                            override fun onOutput(data: ByteArray) {
-                                managed.terminalSession.feedOutput(data)
-                            }
+                                    override fun onOutput(data: ByteArray) {
+                                        managed.terminalSession.feedOutput(data)
+                                    }
 
-                            override fun onAuthBanner(message: String) {
-                                managed.banner.value = message
-                            }
+                                    override fun onAuthBanner(message: String) {
+                                        managed.banner.value = message
+                                    }
 
-                            override fun onExit(exitCode: Int, signal: String, errorMessage: String) {
-                                finishSession(managed, exitCode, signal.takeIf { it.isNotEmpty() }, errorMessage.takeIf { it.isNotEmpty() })
-                            }
+                                    override fun onExit(exitCode: Int, signal: String, errorMessage: String) {
+                                        finishSession(managed, exitCode, signal.takeIf { it.isNotEmpty() }, errorMessage.takeIf { it.isNotEmpty() })
+                                    }
 
-                            override fun onError(message: String) {
-                                finishSession(managed, -1, null, message)
-                            }
-                        },
-                    )
+                                    override fun onError(message: String) {
+                                        finishSession(managed, -1, null, message)
+                                    }
+                                },
+                            ),
+                        )
+                    }
                 }
                 if (managed.terminalSession.isFinished || _state.value.sessions.none { it === managed }) {
-                    withContext(Dispatchers.IO) { sshSession.close() }
+                    withContext(Dispatchers.IO) { sshSession.use { it.goClose() } }
                     return@launch
                 }
                 managed.terminalSession.transport = TailscaleSSHTransport(sshSession) { exception ->
@@ -204,8 +204,10 @@ object TailscaleSSHSessionStore : GhosttyTerminalSession.EventListener {
         val commandClient = session.commandClient ?: return
         session.commandClient = null
         scope.launch(Dispatchers.IO) {
-            runCatching {
-                commandClient.disconnect()
+            commandClient.use {
+                runCatching {
+                    it.disconnect()
+                }
             }
         }
     }
@@ -256,7 +258,7 @@ private class TailscaleSSHTransport(
         resize.cancel()
         scope.launch {
             try {
-                runCatching { session.close() }
+                runCatching { session.use { it.goClose() } }
             } finally {
                 scope.cancel()
             }

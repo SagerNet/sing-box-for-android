@@ -21,3 +21,5 @@
 #-renamesourcefileattribute SourceFile
 
 -keep class com.itsaky.androidide.treesitter.** { *; }
+-keep class io.nekohasekai.sfa.xposed.XposedInit* { *; }
+-keep class io.nekohasekai.sfa.vendor.ShizukuPrivilegedService { public <init>(); }

@@ -1,7 +1,7 @@
 package io.nekohasekai.sfa.utils
 
-import io.nekohasekai.libbox.Libbox
-import io.nekohasekai.sfa.ktx.unwrap
+import io.nekohasekai.libbox.newHTTPClient
+import io.nekohasekai.libbox.version
 import java.io.Closeable
 import java.util.Locale
 
@@ -9,7 +9,7 @@ class HTTPClient : Closeable {
     companion object {
         val userAgent by lazy {
             var userAgent = "SFA (sing-box "
-            userAgent += Libbox.version()
+            userAgent += version()
             userAgent += "; language "
             userAgent += Locale.getDefault().toLanguageTag().replace("-", "_")
             userAgent += ")"
@@ -17,21 +17,21 @@ class HTTPClient : Closeable {
         }
     }
 
-    private val client = Libbox.newHTTPClient()
+    private val client = checkNotNull(newHTTPClient())
 
     init {
         client.modernTLS()
     }
 
     fun getString(url: String): String {
-        val request = client.newRequest()
-        request.setUserAgent(userAgent)
-        request.setURL(url)
-        val response = request.execute()
-        return response.content.unwrap
+        return checkNotNull(client.newRequest()).use { request ->
+            request.setUserAgent(userAgent)
+            request.setURL(url)
+            checkNotNull(request.execute()).use { it.getContent() }
+        }
     }
 
     override fun close() {
-        client.close()
+        client.use { it.goClose() }
     }
 }

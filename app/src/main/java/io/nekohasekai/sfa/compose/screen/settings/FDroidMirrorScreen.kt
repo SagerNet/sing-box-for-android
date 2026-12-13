@@ -51,7 +51,8 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
-import io.nekohasekai.libbox.Libbox
+import io.nekohasekai.libbox.getFDroidMirrors
+import io.nekohasekai.libbox.pingFDroidMirror
 import io.nekohasekai.sfa.R
 import io.nekohasekai.sfa.compose.topbar.LocalScaffoldPadding
 import io.nekohasekai.sfa.compose.topbar.OverrideTopBar
@@ -99,13 +100,9 @@ fun FDroidMirrorScreen(navController: NavController) {
     var customMirrors by remember { mutableStateOf(Settings.fdroidCustomMirrors) }
 
     val builtinMirrors = remember {
-        val mirrors = mutableListOf<MirrorEntry>()
-        val iter = Libbox.getFDroidMirrors()
-        while (iter.hasNext()) {
-            val m = iter.next()
-            mirrors.add(MirrorEntry(url = m.url, name = m.name, country = m.country))
+        getFDroidMirrors().map { mirror ->
+            MirrorEntry(url = mirror.url, name = mirror.name, country = mirror.country)
         }
-        mirrors
     }
 
     val parsedCustomMirrors = remember(customMirrors) {
@@ -133,7 +130,7 @@ fun FDroidMirrorScreen(navController: NavController) {
         scope.launch {
             allMirrors.map { mirror ->
                 async(Dispatchers.IO) {
-                    val r = Libbox.pingFDroidMirror(mirror.url)
+                    val r = pingFDroidMirror(mirror.url)
                     withContext(Dispatchers.Main) {
                         if (r.latencyMs < 0) {
                             latencyErrors[r.url] = true

@@ -93,7 +93,7 @@ import androidx.core.os.LocaleListCompat
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LifecycleEventEffect
 import androidx.navigation.NavController
-import io.nekohasekai.libbox.Libbox
+import io.nekohasekai.libbox.getFDroidMirrors
 import io.nekohasekai.sfa.Application
 import io.nekohasekai.sfa.BuildConfig
 import io.nekohasekai.sfa.R
@@ -960,15 +960,7 @@ fun AppSettingsScreen(
                         supportingContent = {
                             val mirrorUrl = Settings.fdroidMirrorUrl
                             val mirrorName = remember(mirrorUrl) {
-                                val iter = Libbox.getFDroidMirrors()
-                                var name: String? = null
-                                while (iter.hasNext()) {
-                                    val m = iter.next()
-                                    if (m.url == mirrorUrl) {
-                                        name = m.name
-                                        break
-                                    }
-                                }
+                                var name = getFDroidMirrors().firstOrNull { it.url == mirrorUrl }?.name
                                 if (name == null) {
                                     val customMirrors = Settings.fdroidCustomMirrors
                                     for (entry in customMirrors) {

@@ -1,10 +1,9 @@
 package io.nekohasekai.sfa.compose.model
 
 import androidx.compose.runtime.Immutable
-import io.nekohasekai.libbox.Libbox
 import io.nekohasekai.libbox.OutboundGroup
 import io.nekohasekai.libbox.OutboundGroupItem
-import io.nekohasekai.libbox.OutboundGroupItemIterator
+import io.nekohasekai.libbox.proxyDisplayType
 
 @Immutable
 data class Group(
@@ -19,11 +18,11 @@ data class Group(
     constructor(item: OutboundGroup) : this(
         item.tag,
         item.type,
-        Libbox.proxyDisplayType(item.type),
+        proxyDisplayType(item.type),
         item.selectable,
         item.selected,
         item.isExpand,
-        item.items.toList().map { GroupItem(it) },
+        item.items.map(::GroupItem),
     )
 }
 
@@ -38,16 +37,8 @@ data class GroupItem(
     constructor(item: OutboundGroupItem) : this(
         item.tag,
         item.type,
-        Libbox.proxyDisplayType(item.type),
+        proxyDisplayType(item.type),
         item.urlTestTime,
         item.urlTestDelay,
     )
-}
-
-internal fun OutboundGroupItemIterator.toList(): List<OutboundGroupItem> {
-    val list = mutableListOf<OutboundGroupItem>()
-    while (hasNext()) {
-        list.add(next())
-    }
-    return list
 }

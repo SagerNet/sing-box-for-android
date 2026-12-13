@@ -1,7 +1,6 @@
 package io.nekohasekai.sfa.compat
 
-import io.nekohasekai.libbox.Libbox
-import io.nekohasekai.sfa.ktx.unwrap
+import io.nekohasekai.libbox.generateConfigSchema
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -61,7 +60,7 @@ class ConfigSchema(private val root: JsonObject) {
                     if (!loadAttempted) {
                         loadedSchema =
                             runCatching {
-                                ConfigSchema(Json.parseToJsonElement(Libbox.generateConfigSchema().unwrap).jsonObject)
+                                ConfigSchema(Json.parseToJsonElement(generateConfigSchema()).jsonObject)
                             }.getOrNull()
                         loadAttempted = true
                     }

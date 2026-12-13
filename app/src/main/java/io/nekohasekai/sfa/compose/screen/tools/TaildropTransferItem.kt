@@ -19,7 +19,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import io.nekohasekai.libbox.Libbox
+import io.nekohasekai.libbox.formatBytes
 import io.nekohasekai.sfa.R
 
 @Composable
@@ -102,9 +102,9 @@ private fun transferSubtitle(
     finished: Boolean,
 ): String {
     val progress = when {
-        totalBytes < 0 -> Libbox.formatBytes(transferredBytes)
-        finished && transferredBytes >= totalBytes -> Libbox.formatBytes(totalBytes)
-        else -> "${Libbox.formatBytes(transferredBytes)} / ${Libbox.formatBytes(totalBytes)}"
+        totalBytes < 0 -> formatBytes(transferredBytes)
+        finished && transferredBytes >= totalBytes -> formatBytes(totalBytes)
+        else -> "${formatBytes(transferredBytes)} / ${formatBytes(totalBytes)}"
     }
     if (peerLabel.isEmpty()) {
         return progress

@@ -60,7 +60,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.core.content.FileProvider
 import androidx.navigation.NavController
-import io.nekohasekai.libbox.Libbox
+import io.nekohasekai.libbox.formatBytes
 import io.nekohasekai.sfa.R
 import io.nekohasekai.sfa.compose.base.SelectableMessageDialog
 import io.nekohasekai.sfa.compose.base.UiEvent
@@ -268,7 +268,7 @@ fun PrivilegeSettingsScreen(navController: NavController, serviceStatus: Status 
             text = {
                 val file = exportedFile
                 if (file != null) {
-                    Text(stringResource(R.string.privilege_settings_export_debug_message, Libbox.formatBytes(file.length())))
+                    Text(stringResource(R.string.privilege_settings_export_debug_message, formatBytes(file.length())))
                 }
             },
             confirmButton = {

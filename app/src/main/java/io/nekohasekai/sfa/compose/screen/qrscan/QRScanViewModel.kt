@@ -13,7 +13,8 @@ import androidx.camera.view.PreviewView
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.LifecycleOwner
-import io.nekohasekai.libbox.Libbox
+import io.nekohasekai.libbox.decodeProfileContent
+import io.nekohasekai.libbox.parseRemoteProfileImportLink
 import io.nekohasekai.sfa.R
 import io.nekohasekai.sfa.qrs.QRSDecoder
 import io.nekohasekai.sfa.qrs.readIntLE
@@ -369,7 +370,7 @@ class QRScanViewModel(application: Application) : AndroidViewModel(application) 
                 data
             }
             Log.d(TAG, "Decoding profile content, size: ${actualData.size}")
-            Libbox.decodeProfileContent(actualData)
+            checkNotNull(decodeProfileContent(actualData)).close()
             _uiState.update { it.copy(result = QRScanResult.QRSData(actualData)) }
         } catch (e: Exception) {
             _uiState.update { it.copy(errorMessage = e.message) }
@@ -388,7 +389,7 @@ class QRScanViewModel(application: Application) : AndroidViewModel(application) 
                 imageAnalysis?.setAnalyzer(analysisExecutor, imageAnalyzer!!)
                 return false
             }
-            Libbox.parseRemoteProfileImportLink(uri.toString())
+            checkNotNull(parseRemoteProfileImportLink(uri.toString())).close()
             _uiState.update { it.copy(result = QRScanResult.RemoteProfile(uri)) }
             return true
         } catch (e: Exception) {

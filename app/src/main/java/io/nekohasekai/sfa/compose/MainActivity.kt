@@ -95,7 +95,9 @@ import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import dev.jeziellago.compose.markdowntext.MarkdownText
-import io.nekohasekai.libbox.Libbox
+import io.nekohasekai.libbox.newStandaloneCommandClient
+import io.nekohasekai.libbox.parseRemoteProfileImportLink
+import io.nekohasekai.libbox.setLocale
 import io.nekohasekai.sfa.Application
 import io.nekohasekai.sfa.BuildConfig
 import io.nekohasekai.sfa.R
@@ -220,7 +222,7 @@ class MainActivity :
         super.onCreate(savedInstanceState)
         ConfigurationCompat.getLocales(resources.configuration)[0]?.let { locale ->
             runCatching {
-                Libbox.setLocale(locale.toLanguageTag())
+                setLocale(locale.toLanguageTag())
             }.onFailure {
                 Log.d("MainActivity", "set locale: ${it.message}")
             }
@@ -294,8 +296,9 @@ class MainActivity :
         }
         if (uri.scheme == "sing-box" && uri.host == "import-remote-profile") {
             try {
-                val profile = Libbox.parseRemoteProfileImportLink(uri.toString())
-                pendingImportProfile = Triple(profile.name, profile.host, profile.url)
+                checkNotNull(parseRemoteProfileImportLink(uri.toString())).use { profile ->
+                    pendingImportProfile = Triple(profile.name, profile.host, profile.url)
+                }
                 showImportProfileDialog = true
             } catch (e: Exception) {
                 pendingIntentErrorMessage = e.message ?: getString(R.string.error_parse_profile_link)
@@ -462,7 +465,7 @@ class MainActivity :
                                 when (modeToShow) {
                                     UiEvent.ApplyServiceChange.Mode.Reload -> {
                                         withContext(Dispatchers.IO) {
-                                            Libbox.newStandaloneCommandClient().serviceReload()
+                                            checkNotNull(newStandaloneCommandClient()).use { it.serviceReload() }
                                         }
                                     }
 

@@ -51,7 +51,8 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
-import io.nekohasekai.libbox.Libbox
+import io.nekohasekai.libbox.formatMemoryBytes
+import io.nekohasekai.libbox.newStandaloneCommandClient
 import io.nekohasekai.sfa.Application
 import io.nekohasekai.sfa.R
 import io.nekohasekai.sfa.bg.OOMReportManager
@@ -129,7 +130,7 @@ fun OOMReportListScreen(
                                     val failure =
                                         withContext(Dispatchers.IO) {
                                             runCatching {
-                                                Libbox.newStandaloneCommandClient().triggerOOMReport()
+                                                checkNotNull(newStandaloneCommandClient()).use { it.triggerOOMReport() }
                                             }.exceptionOrNull()
                                         }
                                     if (failure != null) {
@@ -326,7 +327,7 @@ fun OOMReportListScreen(
                                         )
                                     },
                                     supportingContent = {
-                                        Text(Libbox.formatMemoryBytes(oomMemoryLimitMB.toLong() * 1024L * 1024L))
+                                        Text(formatMemoryBytes(oomMemoryLimitMB.toLong() * 1024L * 1024L))
                                     },
                                     modifier = Modifier.clickable { showMemoryLimitDialog = true },
                                     colors = ListItemDefaults.colors(containerColor = Color.Transparent),
@@ -387,7 +388,7 @@ fun OOMReportListScreen(
                     memoryLimitOptions.forEach { value ->
                         ListItem(
                             headlineContent = {
-                                Text(Libbox.formatMemoryBytes(value.toLong() * 1024L * 1024L))
+                                Text(formatMemoryBytes(value.toLong() * 1024L * 1024L))
                             },
                             leadingContent = {
                                 RadioButton(

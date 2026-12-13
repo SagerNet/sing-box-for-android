@@ -11,16 +11,18 @@ import android.os.RemoteException
 import android.util.Log
 import com.topjohnwu.superuser.ipc.RootService
 import io.nekohasekai.libbox.AutoRedirectHandler
-import io.nekohasekai.libbox.AutoRedirectSession
-import io.nekohasekai.libbox.BridgeOptions
-import io.nekohasekai.libbox.BridgeSession
-import io.nekohasekai.libbox.Libbox
-import io.nekohasekai.libbox.NeighborEntryIterator
+import io.nekohasekai.libbox.AutoRedirectSessionRef
+import io.nekohasekai.libbox.BridgeSessionRef
 import io.nekohasekai.libbox.NeighborSubscription
 import io.nekohasekai.libbox.NeighborUpdateListener
-import io.nekohasekai.libbox.ShellSession
+import io.nekohasekai.libbox.ShellSessionRef
+import io.nekohasekai.libbox.newAutoRedirectService
+import io.nekohasekai.libbox.newBridgeOptions
+import io.nekohasekai.libbox.newBridgeService
+import io.nekohasekai.libbox.openNativePipeSession
+import io.nekohasekai.libbox.openNativeShellSession
+import io.nekohasekai.libbox.subscribeNeighborTable
 import io.nekohasekai.sfa.BuildConfig
-import io.nekohasekai.sfa.ktx.toStringIterator
 import io.nekohasekai.sfa.vendor.PrivilegedServiceUtils
 import java.io.File
 import java.io.IOException
@@ -79,17 +81,10 @@ class RootServer : RootService() {
                 if (neighborSubscription == null) {
                     try {
                         neighborSubscription =
-                            Libbox.subscribeNeighborTable(object : NeighborUpdateListener {
-                                override fun updateNeighborTable(entries: NeighborEntryIterator?) {
-                                    if (entries == null) return
-                                    val rawList = mutableListOf<Pair<String, String>>()
-                                    while (entries.hasNext()) {
-                                        val entry = entries.next()
-                                        rawList.add(entry.address to entry.macAddress)
-                                    }
-                                    lastNeighborEntries = rawList
-                                    broadcastEnrichedEntries(rawList)
-                                }
+                            subscribeNeighborTable(NeighborUpdateListener { entries ->
+                                val rawList = entries.map { it.address to it.macAddress }
+                                lastNeighborEntries = rawList
+                                broadcastEnrichedEntries(rawList)
                             })
                     } catch (e: Exception) {
                         Log.e("RootServer", "subscribeNeighborTable failed", e)
@@ -102,13 +97,15 @@ class RootServer : RootService() {
         override fun unregisterNeighborTableCallback(callback: INeighborTableCallback?) {
             if (callback == null) return
             neighborCallbacks.unregister(callback)
-            synchronized(neighborCallbacks) {
+            val subscription = synchronized(neighborCallbacks) {
                 if (neighborCallbacks.registeredCallbackCount == 0) {
-                    neighborSubscription?.close()
-                    neighborSubscription = null
                     stopTetheringMonitor()
+                    neighborSubscription.also { neighborSubscription = null }
+                } else {
+                    null
                 }
             }
+            subscription?.use { it.goClose() }
         }
 
         override fun openShellSession(
@@ -169,27 +166,36 @@ class RootServer : RootService() {
             } else {
                 packageManager.getPackageGids(resolved.packageName)
             }
-            val argsIter = args.asIterable().toStringIterator()
-            val envIter = shellEnv.asIterable().toStringIterator()
-            val groupsIter = IntArrayIterator(supplementaryGids)
+            val argsList = args.toList()
+            val envList = shellEnv.toList()
+            val groupsList = supplementaryGids.toList()
             val isPipe = term.isNullOrEmpty()
-            val session = if (isPipe) {
-                Libbox.openNativePipeSession(
-                    shell,
-                    cwd,
-                    argsIter,
-                    envIter,
-                    resolved.uid,
-                    resolved.gid,
-                    groupsIter,
-                )
-            } else {
-                Libbox.openNativeShellSession(
-                    shell, cwd, argsIter, envIter,
-                    term, rows, cols,
-                    resolved.uid, resolved.gid, groupsIter,
-                )
-            }
+            val session = checkNotNull(
+                if (isPipe) {
+                    openNativePipeSession(
+                        shell,
+                        cwd,
+                        argsList,
+                        envList,
+                        resolved.uid,
+                        resolved.gid,
+                        groupsList,
+                    )
+                } else {
+                    openNativeShellSession(
+                        shell,
+                        cwd,
+                        argsList,
+                        envList,
+                        term,
+                        rows,
+                        cols,
+                        resolved.uid,
+                        resolved.gid,
+                        groupsList,
+                    )
+                },
+            )
             return RootShellSession(session)
         }
 
@@ -201,14 +207,17 @@ class RootServer : RootService() {
             ruleIndex: Int,
             routeTable: Int,
         ): IBridgeSession {
-            val options = BridgeOptions()
-            options.bridgeName = bridgeName ?: ""
-            options.mtu = mtu
-            options.inet4Port = inet4Port ?: ""
-            options.inet6Port = inet6Port ?: ""
-            options.ruleIndex = ruleIndex
-            options.routeTable = routeTable
-            val session = Libbox.newBridgeService(options)
+            val session = checkNotNull(
+                newBridgeOptions().use { options ->
+                    options.bridgeName = bridgeName ?: ""
+                    options.mtu = mtu
+                    options.inet4Port = inet4Port ?: ""
+                    options.inet6Port = inet6Port ?: ""
+                    options.ruleIndex = ruleIndex
+                    options.routeTable = routeTable
+                    newBridgeService(options)
+                },
+            )
             val binder = BridgeSessionBinder(session)
             synchronized(bridgeSessions) {
                 bridgeSessions.add(binder)
@@ -231,40 +240,42 @@ class RootServer : RootService() {
         }
 
         private fun startAutoRedirectLocked(options: ByteArray, handler: IAutoRedirectHandler): IAutoRedirectSession {
-            val session = Libbox.newAutoRedirectService(
-                options,
-                object : AutoRedirectHandler {
-                    override fun writeLog(level: Int, message: String?) {
-                        try {
-                            handler.writeLog(level, message)
-                        } catch (_: RemoteException) {
+            val session = checkNotNull(
+                newAutoRedirectService(
+                    options,
+                    object : AutoRedirectHandler {
+                        override fun writeLog(level: Int, message: String) {
+                            try {
+                                handler.writeLog(level, message)
+                            } catch (_: RemoteException) {
+                            }
                         }
-                    }
 
-                    override fun judgeFlowFileDescriptor(): Int = try {
-                        val judgeFlow = handler.judgeFlow
-                            ?: throw IOException("no judge flow socket")
-                        judgeFlow.detachFd()
-                    } catch (e: RemoteException) {
-                        throw IOException(e)
-                    }
+                        override fun judgeFlowFileDescriptor(): Int = try {
+                            val judgeFlow = handler.judgeFlow
+                                ?: throw IOException("no judge flow socket")
+                            judgeFlow.detachFd()
+                        } catch (e: RemoteException) {
+                            throw IOException(e)
+                        }
 
-                    override fun redirectListenerFileDescriptor(): Int = try {
-                        val listener = handler.redirectListener
-                            ?: throw IOException("no redirect listener")
-                        listener.detachFd()
-                    } catch (e: RemoteException) {
-                        throw IOException(e)
-                    }
+                        override fun redirectListenerFileDescriptor(): Int = try {
+                            val listener = handler.redirectListener
+                                ?: throw IOException("no redirect listener")
+                            listener.detachFd()
+                        } catch (e: RemoteException) {
+                            throw IOException(e)
+                        }
 
-                    override fun routeAddressSetFileDescriptor(): Int = try {
-                        val addressSet = handler.routeAddressSet
-                            ?: throw IOException("no route address set")
-                        addressSet.detachFd()
-                    } catch (e: RemoteException) {
-                        throw IOException(e)
-                    }
-                },
+                        override fun routeAddressSetFileDescriptor(): Int = try {
+                            val addressSet = handler.routeAddressSet
+                                ?: throw IOException("no route address set")
+                            addressSet.detachFd()
+                        } catch (e: RemoteException) {
+                            throw IOException(e)
+                        }
+                    },
+                ),
             )
             val binder = AutoRedirectSessionBinder(session, handler.asBinder())
             synchronized(autoRedirectSessions) {
@@ -321,7 +332,7 @@ class RootServer : RootService() {
     }
 
     private inner class BridgeSessionBinder(
-        private val session: BridgeSession,
+        private val session: BridgeSessionRef,
     ) : IBridgeSession.Stub() {
 
         override fun getFileDescriptor(): ParcelFileDescriptor = ParcelFileDescriptor.fromFd(session.fileDescriptor())
@@ -334,16 +345,22 @@ class RootServer : RootService() {
             session.setEgress(interfaceName ?: "")
         }
 
+        private var closed = false
+
         override fun close() {
+            synchronized(this) {
+                if (closed) return
+                closed = true
+            }
             synchronized(bridgeSessions) {
                 bridgeSessions.remove(this)
             }
-            session.close()
+            session.use { it.goClose() }
         }
     }
 
     private inner class AutoRedirectSessionBinder(
-        private val session: AutoRedirectSession,
+        private val session: AutoRedirectSessionRef,
         private val handlerBinder: IBinder,
     ) : IAutoRedirectSession.Stub(),
         IBinder.DeathRecipient {
@@ -380,7 +397,7 @@ class RootServer : RootService() {
                 if (closed) return
                 closed = true
                 try {
-                    session.close()
+                    session.use { it.goClose() }
                 } finally {
                     synchronized(autoRedirectSessions) {
                         autoRedirectSessions.remove(this)
@@ -391,7 +408,7 @@ class RootServer : RootService() {
     }
 
     private class RootShellSession(
-        private val session: ShellSession,
+        private val session: ShellSessionRef,
     ) : IRootShellSession.Stub() {
 
         override fun getMasterFD(): ParcelFileDescriptor = ParcelFileDescriptor.fromFd(session.masterFD())
@@ -407,7 +424,7 @@ class RootServer : RootService() {
         override fun waitFor(): Int = session.waitExit()
 
         override fun close() {
-            session.close()
+            session.use { it.goClose() }
         }
     }
 
@@ -557,9 +574,11 @@ class RootServer : RootService() {
             } catch (_: Exception) {
             }
         }
-        stopTetheringMonitor()
-        neighborSubscription?.close()
-        neighborSubscription = null
+        val subscription = synchronized(neighborCallbacks) {
+            stopTetheringMonitor()
+            neighborSubscription.also { neighborSubscription = null }
+        }
+        subscription?.use { it.goClose() }
         neighborCallbacks.kill()
         super.onDestroy()
     }

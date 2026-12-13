@@ -1,7 +1,6 @@
 package io.nekohasekai.sfa.vendor
 
-import io.nekohasekai.libbox.HTTPResponseWriteToProgressHandler
-import io.nekohasekai.libbox.Libbox
+import io.nekohasekai.libbox.newHTTPClient
 import io.nekohasekai.sfa.Application
 import io.nekohasekai.sfa.update.UpdateState
 import io.nekohasekai.sfa.utils.HTTPClient
@@ -11,7 +10,7 @@ import java.io.Closeable
 import java.io.File
 
 class ApkDownloader : Closeable {
-    private val client = Libbox.newHTTPClient().apply {
+    private val client = checkNotNull(newHTTPClient()).apply {
         modernTLS()
         keepAlive()
     }
@@ -23,20 +22,16 @@ class ApkDownloader : Closeable {
 
         if (apkFile.exists()) apkFile.delete()
 
-        val request = client.newRequest()
-        request.setUserAgent(HTTPClient.userAgent)
-        request.setURL(url)
-
-        val response = request.execute()
-        response.writeToWithProgress(
-            apkFile.absolutePath,
-            object : HTTPResponseWriteToProgressHandler {
-                override fun update(progress: Long, total: Long) {
+        checkNotNull(client.newRequest()).use { request ->
+            request.setUserAgent(HTTPClient.userAgent)
+            request.setURL(url)
+            checkNotNull(request.execute()).use { response ->
+                response.writeToWithProgress(apkFile.absolutePath) { progress, total ->
                     UpdateState.downloadProgress.value =
                         if (total > 0) progress.toFloat() / total.toFloat() else null
                 }
-            },
-        )
+            }
+        }
 
         if (!apkFile.exists() || apkFile.length() == 0L) {
             throw Exception("Download failed: empty file")
@@ -47,6 +42,6 @@ class ApkDownloader : Closeable {
     }
 
     override fun close() {
-        client.close()
+        client.use { it.goClose() }
     }
 }
