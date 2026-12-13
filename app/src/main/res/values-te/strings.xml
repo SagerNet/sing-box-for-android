@@ -1,0 +1,738 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- App -->
+    <string name="app_version_title">యాప్ వెర్షన్</string>
+    <string name="badge_new">కొత్తది</string>
+    <string name="language">భాష</string>
+    <string name="system_default">సిస్టమ్ డిఫాల్ట్</string>
+
+    <!-- Common Actions -->
+    <string name="ok">సరే</string>
+    <string name="cancel">రద్దు</string>
+    <string name="save">సేవ్</string>
+    <string name="discard">విస్మరించండి</string>
+    <string name="edit">ఎడిట్ చేయండి</string>
+    <string name="close">మూసివేయండి</string>
+    <string name="dismiss">తీసివేయండి</string>
+    <string name="stop">ఆపండి</string>
+    <string name="reset">రీసెట్ చేయండి</string>
+    <string name="destroy">నాశనం చేయండి</string>
+    <string name="clear">క్లియర్ చేయండి</string>
+    <string name="browse">బ్రౌజ్ చేయండి</string>
+    <string name="search">సెర్చ్ చేయండి</string>
+    <string name="action">చర్య</string>
+    <string name="action_start">ప్రారంభించండి</string>
+    <string name="action_deselect">ఎంపికను తీసివేయండి</string>
+    <string name="action_reload">రీలోడ్ చేయండి</string>
+    <string name="action_restart">రీస్టార్ట్ చేయండి</string>
+    <string name="action_toggle">టోగుల్ చేయండి</string>
+    <string name="expand">విస్తరించండి</string>
+    <string name="collapse">కుదించండి</string>
+    <string name="expand_all">అన్నీ విస్తరించండి</string>
+    <string name="collapse_all">అన్నీ కుదించండి</string>
+    <string name="previous">మునుపటి</string>
+    <string name="next">తర్వాత</string>
+    <string name="update">అప్‌డేట్ చేయండి</string>
+    <string name="read_more">మరింత చదవండి</string>
+    <string name="no_thanks">వద్దు, ధన్యవాదాలు</string>
+    <string name="more_options">మరిన్ని ఆప్షన్‌లు</string>
+
+    <!-- Common States -->
+    <string name="enabled">ఆన్</string>
+    <string name="disabled">ఆఫ్</string>
+    <string name="loading">లోడ్ అవుతోంది…</string>
+    <string name="calculating">లెక్కించబడుతోంది...</string>
+    <string name="auto">ఆటో</string>
+    <string name="success">విజయవంతం</string>
+    <string name="default_text">డిఫాల్ట్</string>
+
+    <!-- Navigation Titles -->
+    <string name="title_dashboard">డాష్‌బోర్డ్</string>
+    <string name="title_configuration">ప్రొఫైల్‌లు</string>
+    <string name="title_log">లాగ్‌లు</string>
+    <string name="title_settings">సెట్టింగ్స్</string>
+    <string name="title_app_settings">యాప్</string>
+    <string name="title_new_profile">కొత్త ప్రొఫైల్</string>
+    <string name="title_edit_profile">ప్రొఫైల్‌ను ఎడిట్ చేయండి</string>
+    <string name="title_edit_configuration">కాన్ఫిగరేషన్‌ను ఎడిట్ చేయండి</string>
+    <string name="title_groups">గ్రూప్‌లు</string>
+    <string name="title_debug">డీబగ్</string>
+    <string name="title_connections">కనెక్షన్‌లు</string>
+    <string name="title_others">ఇతరాలు</string>
+    <string name="title_scan_result">స్కాన్ ఫలితం</string>
+
+    <!-- Status -->
+    <string name="status_default">సర్వీస్ ప్రారంభించబడలేదు</string>
+    <string name="status_starting">ప్రారంభమవుతోంది</string>
+    <string name="status_stopping">ఆగుతోంది</string>
+    <string name="status_started">ప్రారంభించబడింది</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_items">డాష్‌బోర్డ్ ఐటెమ్‌లు</string>
+    <string name="memory">మెమరీ</string>
+    <string name="goroutines">Goroutineలు</string>
+    <string name="upload">అప్‌లోడ్</string>
+    <string name="download">డౌన్‌లోడ్</string>
+    <string name="connections_in">ఇన్‌బౌండ్</string>
+    <string name="connections_out">అవుట్‌బౌండ్</string>
+    <string name="clash_mode">Clash మోడ్</string>
+    <string name="mode">మోడ్</string>
+    <string name="system_proxy">సిస్టమ్ ప్రాక్సీ</string>
+    <string name="url_test">టెస్ట్ చేయండి</string>
+    <string name="drag_handle_to_reorder">ఐటెమ్‌ల క్రమాన్ని మార్చడానికి హ్యాండిల్‌ను లాగండి</string>
+    <string name="drag_to_reorder">క్రమం మార్చడానికి లాగండి</string>
+    <string name="reset_order">క్రమాన్ని రీసెట్ చేయండి</string>
+
+    <!-- Connections -->
+    <string name="search_connections">కనెక్షన్‌లను సెర్చ్ చేయండి…</string>
+    <string name="close_connections_confirm">అన్ని కనెక్షన్‌లను మూసివేయాలా?</string>
+    <string name="connection_state_all">అన్నీ</string>
+    <string name="connection_state_active">యాక్టివ్</string>
+    <string name="connection_state_closed">మూసివేయబడినవి</string>
+    <string name="connection_empty_all">కనెక్షన్‌లు లేవు</string>
+    <string name="connection_empty_active">యాక్టివ్ కనెక్షన్‌లు లేవు</string>
+    <string name="connection_empty_closed">మూసివేయబడిన కనెక్షన్‌లు లేవు</string>
+    <string name="connection_empty_search">సరిపోలే కనెక్షన్‌లు లేవు</string>
+    <string name="connection_sort_date">తేదీ</string>
+    <string name="connection_sort_traffic">ట్రాఫిక్</string>
+    <string name="connection_sort_traffic_total">మొత్తం ట్రాఫిక్</string>
+    <string name="connection_close">మూసివేయండి</string>
+    <string name="connection_close_all">అన్నీ మూసివేయండి</string>
+    <string name="connection_state">స్థితి</string>
+    <string name="connection_details">కనెక్షన్ వివరాలు</string>
+    <string name="connection_section_basic">ప్రాథమిక సమాచారం</string>
+    <string name="connection_section_metadata">మెటాడేటా</string>
+    <string name="connection_section_process">ప్రాసెస్ సమాచారం</string>
+    <string name="connection_created_at">సృష్టించిన సమయం</string>
+    <string name="connection_closed_at">మూసివేసిన సమయం</string>
+    <string name="connection_duration">వ్యవధి</string>
+    <string name="connection_uplink">అప్‌లింక్</string>
+    <string name="connection_downlink">డౌన్‌లింక్</string>
+    <string name="connection_inbound">ఇన్‌బౌండ్</string>
+    <string name="connection_inbound_type">ఇన్‌బౌండ్ రకం</string>
+    <string name="connection_outbound">అవుట్‌బౌండ్</string>
+    <string name="connection_outbound_type">అవుట్‌బౌండ్ రకం</string>
+    <string name="connection_ip_version">IP వెర్షన్</string>
+    <string name="connection_network">నెట్‌వర్క్</string>
+    <string name="connection_source">సోర్స్</string>
+    <string name="connection_destination">గమ్యస్థానం</string>
+    <string name="connection_domain">డొమైన్</string>
+    <string name="connection_protocol">ప్రోటోకాల్</string>
+    <string name="connection_user">యూజర్</string>
+    <string name="connection_from_outbound">మూల అవుట్‌బౌండ్</string>
+    <string name="connection_match_rule">సరిపోలిన నియమం</string>
+    <string name="connection_chain">చెయిన్</string>
+    <string name="connection_process_id">ప్రాసెస్ ID</string>
+    <string name="connection_user_id">యూజర్ ID</string>
+    <string name="connection_user_name">యూజర్ పేరు</string>
+    <string name="connection_process_path">ప్రాసెస్ పాత్</string>
+    <string name="connection_package_name">ప్యాకేజీ పేరు</string>
+
+    <!-- Profiles -->
+    <string name="no_profiles">ప్రొఫైల్‌లు ఏవీ కాన్ఫిగర్ చేయబడలేదు</string>
+    <string name="add_profile">ప్రొఫైల్‌ను జోడించండి</string>
+    <string name="update_profile">ప్రొఫైల్‌ను అప్‌డేట్ చేయండి</string>
+    <string name="import_remote_profile">రిమోట్ ప్రొఫైల్‌ను ఇంపోర్ట్ చేయండి</string>
+    <string name="import_remote_profile_message">రిమోట్ ప్రొఫైల్ %1$sను ఇంపోర్ట్ చేయాలనుకుంటున్నారా? కాన్ఫిగరేషన్‌ను డౌన్‌లోడ్ చేయడానికి మీరు %2$sకు కనెక్ట్ అవుతారు.</string>
+    <string name="import_from_file_description">లోకల్ ఫైల్ నుండి కాన్ఫిగరేషన్‌ను ఇంపోర్ట్ చేయండి</string>
+    <string name="scan_qr_code_description">కాన్ఫిగరేషన్ QR కోడ్‌ను స్కాన్ చేయండి</string>
+    <string name="create_new_profile_description">మొదటి నుండి కొత్త ప్రొఫైల్‌ను సృష్టించండి</string>
+    <string name="icloud_profile_unsupported">ప్రస్తుత ప్లాట్‌ఫామ్‌లో iCloud ప్రొఫైల్‌కు సపోర్ట్ లేదు</string>
+    <string name="profile_name">పేరు</string>
+    <string name="profile_type">రకం</string>
+    <string name="profile_source">సోర్స్</string>
+    <string name="profile_import_file">ఫైల్‌ను ఇంపోర్ట్ చేయండి</string>
+    <string name="profile_create">సృష్టించండి</string>
+    <string name="profile_share_url">URLను QR కోడ్‌గా షేర్ చేయండి</string>
+    <string name="profile_input_required">తప్పనిసరి</string>
+    <string name="profile_update">అప్‌డేట్ చేయండి</string>
+    <string name="profile_auto_update">ఆటో అప్‌డేట్</string>
+    <string name="profile_auto_update_interval">ఆటో అప్‌డేట్ వ్యవధి (నిమిషాలు)</string>
+    <string name="profile_auto_update_interval_minimum_hint">కనిష్ఠ విలువ 15</string>
+    <string name="profile_type_local">లోకల్</string>
+    <string name="profile_type_remote">రిమోట్</string>
+    <string name="profile_type_remote_updated">రిమోట్ • %s</string>
+    <string name="profile_source_create_new">కొత్తది సృష్టించండి</string>
+    <string name="profile_source_import">ఇంపోర్ట్</string>
+    <string name="profile_add_import_file">ఫైల్ నుండి ఇంపోర్ట్ చేయండి</string>
+    <string name="profile_add_scan_qr_code">QR కోడ్‌ను స్కాన్ చేయండి</string>
+    <string name="profile_add_create_manually">మాన్యువల్‌గా సృష్టించండి</string>
+    <string name="profile_override">ప్రొఫైల్ ఓవర్‌రైడ్</string>
+    <string name="basic_information">ప్రాథమిక సమాచారం</string>
+    <string name="remote_configuration">రిమోట్ కాన్ఫిగరేషన్</string>
+    <string name="last_updated_format">చివరి అప్‌డేట్: %s</string>
+    <string name="content">కంటెంట్</string>
+    <string name="json_viewer">JSON వ్యూయర్</string>
+    <string name="json_editor">JSON ఎడిటర్</string>
+    <string name="view_configuration">కాన్ఫిగరేషన్‌ను చూడండి</string>
+    <string name="save_as_file">ఫైల్‌గా సేవ్ చేయండి</string>
+    <string name="share_as_file">ఫైల్‌గా షేర్ చేయండి</string>
+    <string name="save_content_json">కంటెంట్ JSON ఫైల్‌ను సేవ్ చేయండి</string>
+    <string name="share_content_json">కంటెంట్ JSON ఫైల్‌ను షేర్ చేయండి</string>
+    <string name="unsaved_changes">సేవ్ చేయని మార్పులు</string>
+    <string name="unsaved_changes_message">మీకు సేవ్ చేయని మార్పులు ఉన్నాయి. వాటిని విస్మరించాలనుకుంటున్నారా?</string>
+    <string name="import_profile_confirm_title">ప్రొఫైల్‌ను ఇంపోర్ట్ చేయండి</string>
+    <string name="import_profile_confirm_message">ప్రొఫైల్ \"%s\"ను ఇంపోర్ట్ చేయాలా?</string>
+    <string name="import_action">ఇంపోర్ట్ చేయండి</string>
+
+    <!-- Groups -->
+    <string name="group_selected_title">ఎంచుకోబడింది</string>
+
+    <!-- Log -->
+    <string name="log_level">లాగ్ స్థాయి</string>
+    <string name="filter_label">ఫిల్టర్: %s</string>
+    <string name="clear_filter">క్లియర్ చేయండి</string>
+    <string name="clear_logs">లాగ్‌లను క్లియర్ చేయండి</string>
+    <string name="search_logs_placeholder">లాగ్‌లను సెర్చ్ చేయండి…</string>
+    <string name="logs_copied_to_clipboard">లాగ్‌లు క్లిప్‌బోర్డ్‌కు కాపీ చేయబడ్డాయి</string>
+    <string name="no_logs_to_copy">కాపీ చేయడానికి లాగ్‌లు లేవు</string>
+    <string name="no_logs_to_share">షేర్ చేయడానికి లాగ్‌లు లేవు</string>
+    <string name="intent_share_logs">లాగ్‌లను షేర్ చేయండి</string>
+    <string name="selected_count">%d ఎంచుకోబడ్డాయి</string>
+    <string name="not_selected">ఎంచుకోబడలేదు</string>
+    <string name="save_to_clipboard">క్లిప్‌బోర్డ్‌కు</string>
+    <string name="save_to_file">ఫైల్‌కు</string>
+
+    <!-- Settings -->
+    <string name="service">సర్వీస్</string>
+    <string name="core">కోర్</string>
+    <string name="core_version_title">కోర్ వెర్షన్</string>
+    <string name="core_data_size">డేటా సైజ్</string>
+    <string name="about">పరిచయం</string>
+    <string name="source_code">సోర్స్ కోడ్</string>
+    <string name="sponsor">స్పాన్సర్ చేయండి</string>
+    <string name="working_directory">వర్కింగ్ డైరెక్టరీ</string>
+    <string name="beta_settings">బీటా సెట్టింగ్స్</string>
+    <string name="disable_deprecated_warnings">డిప్రికేటెడ్ హెచ్చరికలను డిసేబుల్ చేయండి</string>
+    <string name="cache_size">కాష్ సైజ్</string>
+    <string name="clear_cache">కాష్‌ను క్లియర్ చేయండి</string>
+    <string name="notification_settings">నోటిఫికేషన్</string>
+    <string name="enable_notification">నోటిఫికేషన్‌ను ఎనేబల్ చేయండి</string>
+    <string name="dynamic_notification">నోటిఫికేషన్‌లో రియల్‌టైమ్ వేగాన్ని చూపండి</string>
+    <string name="disable_notification_description">Android పరిమితుల కారణంగా, మీరు ముందుగా నోటిఫికేషన్ అనుమతిని ఇవ్వాలి, ఆ తర్వాత నోటిఫికేషన్ కేటగిరీని డిసేబుల్ చేయడానికి సెట్టింగ్స్‌కు వెళ్లాలి.</string>
+    <string name="disable_notification_description_legacy">Android పరిమితుల కారణంగా, మీరు ముందుగా నోటిఫికేషన్ అనుమతిని ఇవ్వాలి, ఆ తర్వాత నోటిఫికేషన్‌లను డిసేబుల్ చేయడానికి యాప్ సమాచారానికి వెళ్లాలి.</string>
+    <string name="allow_bypass">బైపాస్‌ను అనుమతించండి</string>
+    <string name="allow_bypass_description">ఎనేబల్ చేస్తే, యాప్‌లు ఈ VPN కనెక్షన్‌ను బైపాస్ చేసి, నేరుగా అంతర్లీన నెట్‌వర్క్‌ను ఉపయోగించగలవు.</string>
+    <string name="android_documentation">Android డాక్యుమెంటేషన్</string>
+    <string name="auto_redirect">ఆటో రీడైరెక్ట్</string>
+    <string name="auto_redirect_description">ROOT అనుమతి అవసరం</string>
+    <string name="system_http_proxy">సిస్టమ్ HTTP ప్రాక్సీ</string>
+    <string name="update_settings">అప్‌డేట్ సెట్టింగ్స్</string>
+
+    <!-- Per-App Proxy -->
+    <string name="per_app_proxy">యాప్ వారీ ప్రాక్సీ</string>
+    <string name="per_app_proxy_mode">ప్రాక్సీ మోడ్</string>
+    <string name="per_app_proxy_mode_include">చేర్చండి</string>
+    <string name="per_app_proxy_mode_include_description">ఎంచుకున్న యాప్‌లు మాత్రమే VPN ద్వారా వెళ్లడానికి అనుమతించబడతాయి</string>
+    <string name="per_app_proxy_mode_exclude">మినహాయించండి</string>
+    <string name="per_app_proxy_mode_exclude_description">ఎంచుకున్న యాప్‌లు VPN నుండి మినహాయించబడతాయి</string>
+    <string name="per_app_proxy_action_copy">కాపీ</string>
+    <string name="per_app_proxy_action_copy_package_name">ప్యాకేజీ పేరు</string>
+    <string name="per_app_proxy_action_copy_uid">UID</string>
+    <string name="per_app_proxy_sort_mode">దీని ప్రకారం క్రమీకరించండి</string>
+    <string name="per_app_proxy_sort_mode_name">పేరు ప్రకారం</string>
+    <string name="per_app_proxy_sort_mode_package_name">ప్యాకేజీ పేరు ప్రకారం</string>
+    <string name="per_app_proxy_sort_mode_uid">UID ప్రకారం</string>
+    <string name="per_app_proxy_sort_mode_install_time">ఇన్‌స్టాల్ సమయం ప్రకారం</string>
+    <string name="per_app_proxy_sort_mode_update_time">అప్‌డేట్ సమయం ప్రకారం</string>
+    <string name="per_app_proxy_sort_mode_reverse">రివర్స్</string>
+    <string name="per_app_proxy_filter">ఫిల్టర్</string>
+    <string name="per_app_proxy_hide_system_apps">సిస్టమ్ యాప్‌లను దాచండి</string>
+    <string name="per_app_proxy_hide_offline_apps">ఆఫ్‌లైన్ యాప్‌లను దాచండి</string>
+    <string name="per_app_proxy_hide_disabled_apps">డిసేబుల్ చేయబడిన యాప్‌లను దాచండి</string>
+    <string name="per_app_proxy_select">ఎంచుకోండి</string>
+    <string name="per_app_proxy_select_all">అన్నీ ఎంచుకోండి</string>
+    <string name="per_app_proxy_select_none">అన్నింటి ఎంపికను తీసివేయండి</string>
+    <string name="per_app_proxy_backup">బ్యాకప్</string>
+    <string name="per_app_proxy_import">క్లిప్‌బోర్డ్ నుండి ఇంపోర్ట్ చేయండి</string>
+    <string name="per_app_proxy_export">క్లిప్‌బోర్డ్‌కు ఎక్స్‌పోర్ట్ చేయండి</string>
+    <string name="per_app_proxy_scan">స్కాన్ చేయండి</string>
+    <string name="per_app_proxy_scan_china_apps">చైనా యాప్‌లు</string>
+    <string name="per_app_proxy_manage">నిర్వహించండి</string>
+    <string name="content_description_app_icon">యాప్ ఐకాన్</string>
+    <string name="per_app_proxy_managed_mode">నిర్వహించబడే మోడ్</string>
+    <string name="per_app_proxy_managed_mode_description">చైనా యాప్‌లను ఆటోమేటిక్‌గా మినహాయించండి</string>
+    <string name="per_app_proxy_package_query_mode">మోడ్</string>
+    <string name="per_app_proxy_shizuku_required">Play Store నుండి ఇన్‌స్టాల్ చేసినప్పుడు, యాప్ వారీ ప్రాక్సీకి Shizuku అవసరం. యాప్‌ల జాబితాను చూపడానికి అవసరమైన QUERY_ALL_PACKAGES అనుమతిని ఉపయోగించడానికి Google Play మమ్మల్ని అనుమతించడం లేదు (ఇలాంటి ఇతర యాప్‌లను మాత్రం నిషేధించడం లేదు).</string>
+    <string name="per_app_proxy_root_required">Play Store నుండి ఇన్‌స్టాల్ చేసినప్పుడు, యాప్ వారీ ప్రాక్సీకి ROOT అవసరం. యాప్‌ల జాబితాను చూపడానికి అవసరమైన QUERY_ALL_PACKAGES అనుమతిని ఉపయోగించడానికి Google Play మమ్మల్ని అనుమతించడం లేదు (ఇలాంటి ఇతర యాప్‌లను మాత్రం నిషేధించడం లేదు).</string>
+    <string name="privileged_access_required">పూర్తి యాప్ జాబితాను పొందడానికి Root లేదా Shizuku యాక్సెస్ అవసరం</string>
+
+    <!-- Permissions -->
+    <string name="background_permission">బ్యాక్‌గ్రౌండ్ అనుమతి</string>
+    <string name="background_permission_description">VPN సరిగ్గా పనిచేయడానికి అవసరమైన అనుమతుల కోసం దరఖాస్తు చేయండి.\n\nమీరు చైనా కంపెనీ తయారుచేసిన డివైజ్‌ను ఉపయోగిస్తుంటే, అనుమతి ఇచ్చిన తర్వాత కూడా ఈ కార్డ్ కనిపించకుండా పోకపోవచ్చు.</string>
+    <string name="request_background_permission">విస్మరించండి</string>
+    <string name="location_permission_title">లొకేషన్ అనుమతి</string>
+    <string name="location_permission_description">మీ ప్రొఫైల్‌లో &lt;strong&gt;&lt;tt&gt;wifi_ssid&lt;/tt&gt; లేదా &lt;tt&gt;wifi_bssid&lt;/tt&gt; రూటింగ్ నియమాలు&lt;/strong&gt; ఉన్నాయి. అవి పనిచేయడానికి, కనెక్ట్ చేయబడిన Wi-Fi నెట్‌వర్క్ సమాచారాన్ని పొందడానికి sing-box &lt;strong&gt;బ్యాక్‌గ్రౌండ్‌లో&lt;/strong&gt; &lt;strong&gt;లొకేషన్&lt;/strong&gt; అనుమతిని ఉపయోగిస్తుంది. ఈ సమాచారం &lt;strong&gt;రూటింగ్ కోసం మాత్రమే&lt;/strong&gt; ఉపయోగించబడుతుంది.</string>
+    <string name="location_permission_background_description">Android 10, ఆపై వెర్షన్‌లలో &lt;strong&gt;బ్యాక్‌గ్రౌండ్ లొకేషన్&lt;/strong&gt; అనుమతి అవసరం. అనుమతి ఇవ్వడానికి &lt;strong&gt;ఎల్లప్పుడూ అనుమతించండి&lt;/strong&gt;ని ఎంచుకోండి.</string>
+    <string name="local_network_permission_title">లోకల్ నెట్‌వర్క్ అనుమతి</string>
+    <string name="local_network_permission_description">మీ Wi-Fi లేదా Ethernet నెట్‌వర్క్‌ను యాక్సెస్ చేయడానికి Android 17, ఆపై వెర్షన్‌లకు లోకల్ నెట్‌వర్క్ అనుమతి అవసరం. Android దీనిని సమీపంలోని డివైజ్‌ల అనుమతిగా అడుగుతుంది.</string>
+    <string name="notification_permission_title">నోటిఫికేషన్ అనుమతి</string>
+    <string name="notification_permission_required_description">నోటిఫికేషన్‌లు పంపే అనుమతి లేకుండా sing-box రియల్‌టైమ్ నెట్‌వర్క్ వేగాన్ని చూపలేదు. సర్వీస్‌ను ప్రారంభించే ముందు దయచేసి అనుమతిని ఇవ్వండి లేదా రియల్‌టైమ్ నెట్‌వర్క్ వేగం నోటిఫికేషన్‌ను డిసేబుల్ చేయండి.</string>
+    <string name="root_access_required">Root యాక్సెస్ అవసరం</string>
+    <string name="root_access_denied">Root యాక్సెస్ నిరాకరించబడింది</string>
+
+    <!-- Updates -->
+    <string name="check_update">అప్‌డేట్ కోసం చెక్ చేయండి</string>
+    <string name="check_update_automatic">ఆటోమేటిక్ అప్‌డేట్ చెక్</string>
+    <string name="check_update_prompt_play">**Play Store** నుండి ఆటోమేటిక్ అప్‌డేట్ చెకింగ్‌ను ఎనేబల్ చేయాలనుకుంటున్నారా?</string>
+    <string name="check_update_prompt_github">**GitHub** నుండి ఆటోమేటిక్ అప్‌డేట్ చెకింగ్‌ను ఎనేబల్ చేయాలనుకుంటున్నారా?</string>
+    <string name="update_source">అప్‌డేట్ సోర్స్</string>
+    <string name="update_source_github">GitHub</string>
+    <string name="update_source_fdroid">F-Droid</string>
+    <string name="github_token">GitHub టోకెన్</string>
+    <string name="github_token_description">అధిక GitHub API రేట్ పరిమితులను పొందండి</string>
+    <string name="update_track">అప్‌డేట్ ట్రాక్</string>
+    <string name="update_track_stable">స్టేబుల్</string>
+    <string name="update_track_beta">బీటా</string>
+    <string name="update_track_not_supported">ప్రస్తుత ట్రాక్ ఇంకా అప్‌డేట్ చెకింగ్‌కు సపోర్ట్ చేయదు</string>
+    <string name="view_release">రిలీజ్‌ను చూడండి</string>
+    <string name="downloading">డౌన్‌లోడ్ అవుతోంది…</string>
+    <string name="exporting">ఎక్స్‌పోర్ట్ అవుతోంది…</string>
+    <string name="no_updates_available">అప్‌డేట్‌లు ఏవీ అందుబాటులో లేవు</string>
+    <string name="new_version_available">కొత్త వెర్షన్ అందుబాటులో ఉంది: %s</string>
+    <string name="auto_update">ఆటో అప్‌డేట్</string>
+    <string name="auto_update_description">బ్యాక్‌గ్రౌండ్‌లో అప్‌డేట్‌లు ఆటోమేటిక్‌గా డౌన్‌లోడ్, ఇన్‌స్టాల్ చేయబడతాయి</string>
+    <string name="fdroid_mirror">F-Droid మిర్రర్</string>
+    <string name="fdroid_mirror_test_all">లేటెన్సీ ఆధారంగా ఆటోమేటిక్‌గా ఎంచుకోండి</string>
+    <string name="fdroid_mirror_testing">టెస్ట్ చేయబడుతోంది…</string>
+    <string name="fdroid_mirror_latency">%d ms</string>
+    <string name="fdroid_mirror_failed">విఫలమైంది</string>
+    <string name="fdroid_mirror_add">మిర్రర్‌ను జోడించండి</string>
+    <string name="fdroid_mirror_name_hint">పేరు</string>
+    <string name="fdroid_mirror_url_hint">URL</string>
+    <string name="fdroid_mirror_custom">కస్టమ్</string>
+    <string name="fdroid_mirror_invalid_url">చెల్లని URL</string>
+    <string name="fdroid_mirror_add_action">జోడించండి</string>
+    <string name="fdroid_mirror_delete">తొలగించండి</string>
+
+    <!-- Silent Install -->
+    <string name="silent_install">సైలెంట్ ఇన్‌స్టాల్</string>
+    <string name="silent_install_description">ఎలాంటి చర్య లేకుండానే అప్‌డేట్‌లు ఇన్‌స్టాల్ చేయబడతాయి</string>
+    <string name="silent_install_method">ఇన్‌స్టాల్ పద్ధతి</string>
+    <string name="silent_install_verify_failed">%s అందుబాటులో లేదు లేదా అనుమతి నిరాకరించబడింది</string>
+    <string name="install_method_package_installer">PackageInstaller</string>
+    <string name="install_method_shizuku">Shizuku</string>
+    <string name="install_method_root">ROOT</string>
+    <string name="package_installer_not_available">ఇన్‌స్టాల్ అనుమతి ఇవ్వబడలేదు</string>
+    <string name="grant_install_permission">ఇన్‌స్టాల్ అనుమతిని ఇవ్వండి</string>
+    <string name="grant_install_permission_description">ఈ సోర్స్ నుండి యాప్‌లను ఇన్‌స్టాల్ చేయడానికి అనుమతించండి</string>
+
+    <!-- Shizuku -->
+    <string name="shizuku_not_available">Shizuku ఇన్‌స్టాల్ చేయబడలేదు లేదా రన్ అవ్వడం లేదు</string>
+    <string name="shizuku_description">అధిక అధికారాలతో సిస్టమ్ APIలను నేరుగా ఉపయోగించడానికి Shizuku యాప్‌లను అనుమతిస్తుంది</string>
+    <string name="get_shizuku">Shizukuను పొందండి</string>
+    <string name="start_shizuku">Shizukuను ప్రారంభించండి</string>
+    <string name="request_shizuku">Shizuku అనుమతిని అభ్యర్థించండి</string>
+
+    <!-- Time -->
+    <string name="time_just_now">ఇప్పుడే</string>
+    <string name="time_yesterday">నిన్న</string>
+    <string name="time_now">ఇప్పుడు</string>
+    <string name="time_yesterday_short">1 రో.</string>
+    <string name="time_minutes_short">%d ని.</string>
+    <string name="time_hours_short">%d గం.</string>
+    <string name="time_days_short">%d రో.</string>
+    <plurals name="time_minutes_ago">
+        <item quantity="one">%d నిమిషం క్రితం</item>
+        <item quantity="other">%d నిమిషాల క్రితం</item>
+    </plurals>
+    <plurals name="time_hours_ago">
+        <item quantity="one">%d గంట క్రితం</item>
+        <item quantity="other">%d గంటల క్రితం</item>
+    </plurals>
+    <plurals name="time_days_ago">
+        <item quantity="one">%d రోజు క్రితం</item>
+        <item quantity="other">%d రోజుల క్రితం</item>
+    </plurals>
+
+    <!-- Menu -->
+    <string name="menu_undo">చర్యరద్దు చేయండి</string>
+    <string name="menu_redo">మళ్లీ చేయండి</string>
+    <string name="menu_format">ఫార్మాట్ చేయండి</string>
+    <string name="menu_delete">తొలగించండి</string>
+    <string name="menu_share">షేర్</string>
+
+    <!-- Errors -->
+    <string name="error_title">ఎర్రర్</string>
+    <string name="error_missing_vpn_permission">VPN అనుమతి లేదు</string>
+    <string name="error_empty_configuration">కాన్ఫిగరేషన్ ఖాళీగా ఉంది</string>
+    <string name="error_empty_file">ఫైల్ ఖాళీగా ఉంది</string>
+    <string name="error_decode_profile">ప్రొఫైల్‌ను డీకోడ్ చేయడం విఫలమైంది: %s</string>
+    <string name="error_invalid_configuration">చెల్లని sing-box కాన్ఫిగరేషన్: %s</string>
+    <string name="error_profile_not_found">ప్రొఫైల్ కనుగొనబడలేదు</string>
+    <string name="error_configuration_file_not_found">కాన్ఫిగరేషన్ ఫైల్ కనుగొనబడలేదు</string>
+    <string name="error_invalid_remote_profile_uri">చెల్లుబాటు అయ్యే sing-box రిమోట్ ప్రొఫైల్ URI కాదు</string>
+    <string name="error_parse_profile_link">ప్రొఫైల్ లింక్‌ను పార్స్ చేయడం విఫలమైంది</string>
+    <string name="error_start_command_server">కమాండ్ సర్వర్‌ను ప్రారంభించడం</string>
+    <string name="error_create_service">సర్వీస్‌ను సృష్టించడం</string>
+    <string name="error_start_service">సర్వీస్‌ను ప్రారంభించడం</string>
+    <string name="error_deprecated_warning">డిప్రికేషన్ హెచ్చరిక</string>
+    <string name="error_deprecated_documentation">డాక్యుమెంటేషన్</string>
+    <string name="file_manager_missing">మీ డివైజ్‌లో Android ప్రామాణిక ఫైల్ సెలెక్టర్ లేదు, దయచేసి Material Files వంటి దానిని ఇన్‌స్టాల్ చేయండి.</string>
+    <string name="no_file_manager">ఫైల్ మేనేజర్ కనుగొనబడలేదు</string>
+
+    <!-- Failed Operations -->
+    <string name="failed_save_profile">ప్రొఫైల్‌ను సేవ్ చేయడం విఫలమైంది: %s</string>
+    <string name="failed_save_logs">లాగ్‌లను సేవ్ చేయడం విఫలమైంది: %s</string>
+    <string name="failed_share_logs">లాగ్‌లను షేర్ చేయడం విఫలమైంది: %s</string>
+    <string name="failed_read_configuration">కాన్ఫిగరేషన్‌ను చదవడం విఫలమైంది: %s</string>
+    <string name="failed_export_configuration">కాన్ఫిగరేషన్‌ను ఎక్స్‌పోర్ట్ చేయడం విఫలమైంది: %s</string>
+    <string name="failed_update_profile">ప్రొఫైల్‌ను అప్‌డేట్ చేయడం విఫలమైంది: %s</string>
+
+    <!-- Success Messages -->
+    <string name="success_profile_saved">ప్రొఫైల్ విజయవంతంగా సేవ్ చేయబడింది</string>
+    <string name="success_logs_saved">లాగ్‌లు విజయవంతంగా సేవ్ చేయబడ్డాయి</string>
+    <string name="success_configuration_saved">కాన్ఫిగరేషన్ సేవ్ చేయబడింది</string>
+    <string name="success_configuration_exported">కాన్ఫిగరేషన్ విజయవంతంగా ఎక్స్‌పోర్ట్ చేయబడింది</string>
+    <string name="copied_to_clipboard">క్లిప్‌బోర్డ్‌కు కాపీ చేయబడింది</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_clipboard_empty">క్లిప్‌బోర్డ్ ఖాళీగా ఉంది</string>
+    <string name="toast_copied_to_clipboard">క్లిప్‌బోర్డ్‌కు ఎక్స్‌పోర్ట్ చేయబడింది</string>
+    <string name="toast_imported_from_clipboard">క్లిప్‌బోర్డ్ నుండి ఇంపోర్ట్ చేయబడింది</string>
+
+    <!-- Scanning -->
+    <string name="profile_add_scan_use_front_camera">ముందు కెమెరా</string>
+    <string name="profile_add_scan_use_vendor_analyzer">MLKit అనలైజర్</string>
+    <string name="profile_add_scan_enable_torch">టార్చ్</string>
+    <string name="message_scanning">స్కాన్ చేయబడుతోంది…</string>
+    <string name="message_scan_app_no_apps_found">సరిపోలే యాప్‌లు కనుగొనబడలేదు</string>
+    <string name="message_scan_app_found">కింది యాప్‌లు కనుగొనబడ్డాయి, దయచేసి మీరు చేయాలనుకుంటున్న చర్యను ఎంచుకోండి.</string>
+
+    <!-- Icon Selection -->
+    <string name="icon">ఐకాన్</string>
+    <plurals name="icon_count">
+        <item quantity="one">%d ఐకాన్</item>
+        <item quantity="other">%d ఐకాన్‌లు</item>
+    </plurals>
+    <string name="no_icons_found">ఐకాన్‌లు ఏవీ కనుగొనబడలేదు</string>
+    <string name="no_icons_match">\"%s\"కు సరిపోలే ఐకాన్‌లు లేవు</string>
+    <string name="profile_icon">ప్రొఫైల్ ఐకాన్</string>
+    <string name="select_icon">ఐకాన్‌ను ఎంచుకోండి</string>
+    <string name="select_profile_icon">ప్రొఫైల్ ఐకాన్‌ను ఎంచుకోండి</string>
+    <string name="search_icons_placeholder">ఐకాన్‌లను సెర్చ్ చేయండి...</string>
+    <string name="search_icons">ఐకాన్‌లను సెర్చ్ చేయండి</string>
+    <string name="close_search">సెర్చ్‌ను మూసివేయండి</string>
+    <string name="current_icon_format">ప్రస్తుతం: %s</string>
+    <string name="categories">కేటగిరీలు</string>
+    <string name="all_icons">అన్ని ఐకాన్‌లు</string>
+    <string name="back_to_categories">కేటగిరీలకు తిరిగి వెళ్లండి</string>
+
+    <!-- QR Code -->
+
+    <!-- QR Stream (QRS) -->
+    <string name="share_as_qrs">QR స్ట్రీమ్‌గా షేర్ చేయండి</string>
+    <string name="qrs_fps">FPS</string>
+    <string name="qrs_slice_size">స్లైస్ సైజ్</string>
+    <string name="qrs_what_is_qrs">QRS అంటే ఏమిటి</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">డాక్యుమెంట్‌లో కనుగొనండి</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="content_description_back">వెనుకకు</string>
+    <string name="content_description_scroll_to_bottom">కిందికి స్క్రోల్ చేయండి</string>
+    <string name="content_description_exit_selection_mode">ఎంపిక మోడ్ నుండి నిష్క్రమించండి</string>
+    <string name="content_description_copy_selected">ఎంచుకున్నవాటిని కాపీ చేయండి</string>
+    <string name="content_description_clear_search">సెర్చ్‌ను క్లియర్ చేయండి</string>
+    <string name="content_description_qr_code">QR కోడ్</string>
+    <string name="content_description_resume_logs">లాగ్‌లను కొనసాగించండి</string>
+    <string name="content_description_pause_logs">లాగ్‌లను పాజ్ చేయండి</string>
+    <string name="content_description_collapse_search">సెర్చ్‌ను కుదించండి</string>
+    <string name="content_description_search_logs">లాగ్‌లను సెర్చ్ చేయండి</string>
+    <string name="content_description_more_options">మరిన్ని ఆప్షన్‌లు</string>
+
+    <!-- Tools -->
+    <string name="title_tools">టూల్స్</string>
+    <string name="title_network">నెట్‌వర్క్</string>
+    <string name="network_quality">నెట్‌వర్క్ నాణ్యత</string>
+    <string name="network_quality_url">URL</string>
+    <string name="network_quality_serial">వరుసగా</string>
+    <string name="network_quality_http3">HTTP/3</string>
+    <string name="network_quality_max_runtime">గరిష్ఠ రన్‌టైమ్</string>
+    <string name="network_quality_max_runtime_30s">30 సె.</string>
+    <string name="network_quality_max_runtime_60s">60 సె.</string>
+    <string name="network_quality_start">టెస్ట్‌ను ప్రారంభించండి</string>
+    <string name="network_quality_cancel">టెస్ట్‌ను రద్దు చేయండి</string>
+    <string name="network_quality_idle_latency">ఐడిల్ లేటెన్సీ</string>
+    <string name="network_quality_download">డౌన్‌లోడ్</string>
+    <string name="network_quality_upload">అప్‌లోడ్</string>
+    <string name="network_quality_download_rpm">డౌన్‌లోడ్ RPM</string>
+    <string name="network_quality_upload_rpm">అప్‌లోడ్ RPM</string>
+    <string name="network_quality_confidence_high">విశ్వసనీయత ఎక్కువ</string>
+    <string name="network_quality_confidence_medium">విశ్వసనీయత మధ్యస్థం</string>
+    <string name="network_quality_confidence_low">విశ్వసనీయత తక్కువ</string>
+    <string name="network_quality_metered_title">మీటర్డ్ కనెక్షన్</string>
+    <string name="network_quality_metered_message">మీరు మీటర్డ్ కనెక్షన్‌లో ఉన్నారు. ఈ టెస్ట్ గణనీయమైన మొత్తంలో డేటాను ఉపయోగిస్తుంది.</string>
+    <string name="network_quality_metered_continue">కొనసాగించండి</string>
+    <string name="tool_configuration">కాన్ఫిగరేషన్</string>
+    <string name="tool_results">ఫలితాలు</string>
+    <string name="tool_outbound">అవుట్‌బౌండ్</string>
+    <string name="tool_default_outbound">డిఫాల్ట్</string>
+
+    <!-- Tailscale -->
+    <string name="tailscale_endpoints">ఎండ్‌పాయింట్‌లు</string>
+
+    <string name="tailscale_status">స్టేటస్</string>
+    <string name="tailscale_state">స్థితి</string>
+    <string name="tailscale_network">నెట్‌వర్క్</string>
+    <string name="tailscale_hostname">హోస్ట్‌నేమ్</string>
+    <string name="tailscale_open_auth_url">ప్రామాణీకరణ URLను తెరవండి</string>
+    <string name="tailscale_open_auth_url_qr_code">ప్రామాణీకరణ URL QR కోడ్‌ను చూపండి</string>
+    <string name="tailscale_this_device">ఈ డివైజ్</string>
+    <string name="tailscale_logout">లాగ్ అవుట్ చేయండి</string>
+    <string name="tailscale_reauthenticate">మళ్లీ ప్రామాణీకరించండి</string>
+    <string name="tailscale_connected">కనెక్ట్ అయింది</string>
+    <string name="tailscale_not_connected">కనెక్ట్ కాలేదు</string>
+    <string name="tailscale_addresses">Tailscale అడ్రస్‌లు</string>
+    <string name="tailscale_details">వివరాలు</string>
+    <string name="tailscale_key_expiry">కీ గడువు</string>
+    <string name="tailscale_exit_node">ఎగ్జిట్ నోడ్</string>
+    <string name="tailscale_active">యాక్టివ్</string>
+    <string name="tailscale_ping">పింగ్</string>
+    <string name="tailscale_ping_start">ప్రారంభించండి</string>
+    <string name="tailscale_ping_stop">ఆపండి</string>
+    <string name="tailscale_ping_direct">డైరెక్ట్ కనెక్షన్</string>
+    <string name="tailscale_ping_derp">DERP రిలే కనెక్షన్</string>
+    <string name="tailscale_ping_peer_relay">పీర్ రిలే కనెక్షన్</string>
+    <string name="tailscale_ping_endpoint">ఎండ్‌పాయింట్</string>
+    <string name="tailscale_ping_derp_region">DERP ప్రాంతం</string>
+    <string name="tailscale_ping_peer_relay_address">పీర్ రిలే</string>
+    <string name="tailscale_ping_connecting">కనెక్ట్ అవుతోంది…</string>
+    <string name="tailscale_ping_no_data">డేటా లేదు</string>
+    <string name="tailscale_shared_in">షేర్ చేయబడింది</string>
+    <string name="tailscale_expired">గడువు ముగిసింది</string>
+    <string name="tailscale_expires_relative">గడువు %1$s</string>
+    <string name="tailscale_key_expiry_disabled">కీ గడువు డిసేబుల్ చేయబడింది</string>
+    <string name="tailscale_last_seen">చివరిగా చూసినది</string>
+    <string name="tailscale_available">అందుబాటులో ఉంది</string>
+    <string name="tailscale_yes">అవును</string>
+
+    <!-- Tailscale SSH -->
+    <string name="tailscale_ssh_connect">SSH ద్వారా కనెక్ట్ చేయండి</string>
+    <string name="tailscale_ssh_options">SSH ఆప్షన్‌లు</string>
+    <string name="tailscale_ssh_username">యూజర్‌నేమ్</string>
+    <string name="tailscale_ssh_terminal_type">టెర్మినల్ రకం</string>
+    <string name="tailscale_ssh_remember_options">SSH ఆప్షన్‌లను గుర్తుంచుకోండి</string>
+    <string name="tailscale_ssh_quick_connect">క్విక్ కనెక్ట్</string>
+    <string name="tailscale_ssh_quick_connect_description">ఎనేబల్ చేస్తే, టూల్స్‌లోని Tailscale ఎంట్రీపై, పీర్ జాబితాలోని పీర్ ఎంట్రీలపై కాంటెక్స్ట్ మెనూ (ఎక్కువసేపు నొక్కడం) ద్వారా మీరు ఈ పీర్‌కు త్వరగా కనెక్ట్ కావచ్చు.\n\nఇతర పీర్‌లకు SSH ద్వారా కనెక్ట్ అయినప్పుడు ఈ పీర్ ‘కొత్త సెషన్’ మెనూలో కూడా కనిపిస్తుంది.</string>
+    <string name="tailscale_ssh_terminal_hint">మీరు సెట్టింగ్స్ → Ghostty కాన్ఫిగరేషన్‌లో టెర్మినల్ రూపాన్ని కస్టమైజ్ చేయవచ్చు.</string>
+    <string name="tailscale_ssh_connect_button">కనెక్ట్ చేయండి</string>
+    <string name="tailscale_ssh_connecting">కనెక్ట్ అవుతోంది…</string>
+    <string name="tailscale_ssh_no_sessions">యాక్టివ్ సెషన్‌లు లేవు</string>
+    <string name="terminal_session_ended">సెషన్ ముగిసింది</string>
+    <string name="terminal_press_any_key">ఏదైనా కీని నొక్కండి</string>
+    <string name="tailscale_ssh_new_session">కొత్త సెషన్</string>
+    <string name="tailscale_ssh_close_session">సెషన్‌ను మూసివేయండి</string>
+    <string name="terminal_notification_channel">టెర్మినల్ నోటిఫికేషన్‌లు</string>
+
+    <!-- Terminal Configuration -->
+    <string name="tailscale_terminal_config">Ghostty కాన్ఫిగరేషన్</string>
+    <string name="tailscale_terminal_light_theme">లైట్ థీమ్</string>
+    <string name="tailscale_terminal_dark_theme">డార్క్ థీమ్</string>
+    <string name="tailscale_terminal_font_config">ఫాంట్</string>
+    <string name="tailscale_terminal_font">ఫాంట్ ఫ్యామిలీ</string>
+    <string name="tailscale_terminal_font_size">ఫాంట్ సైజ్</string>
+    <string name="tailscale_terminal_font_system">సిస్టమ్ ఫాంట్‌లు</string>
+    <string name="tailscale_terminal_font_imported">ఇంపోర్ట్ చేసిన ఫాంట్‌లు</string>
+    <string name="tailscale_terminal_import_font">ఫైల్ నుండి ఇంపోర్ట్ చేయండి</string>
+    <string name="tailscale_terminal_manage_fonts">ఇంపోర్ట్ చేసిన ఫాంట్‌లను నిర్వహించండి</string>
+    <string name="tailscale_terminal_manage_fonts_done">పూర్తయింది</string>
+    <string name="tailscale_terminal_search_themes">థీమ్‌లను సెర్చ్ చేయండి</string>
+    <string name="tailscale_terminal_light_config">లైట్ కాన్ఫిగరేషన్</string>
+    <string name="tailscale_terminal_dark_config">డార్క్ కాన్ఫిగరేషన్</string>
+    <string name="tailscale_terminal_theme">థీమ్</string>
+    <string name="tailscale_terminal_custom_config">కస్టమ్ కాన్ఫిగరేషన్</string>
+    <string name="tailscale_terminal_edit_custom_config">కస్టమ్ కాన్ఫిగరేషన్‌ను ఎడిట్ చేయండి</string>
+    <string name="tailscale_terminal_light_custom_config">లైట్ కస్టమ్ కాన్ఫిగరేషన్</string>
+    <string name="tailscale_terminal_dark_custom_config">డార్క్ కస్టమ్ కాన్ఫిగరేషన్</string>
+    <string name="tailscale_terminal_font_follow_theme">థీమ్‌ను అనుసరించండి</string>
+    <string name="tailscale_terminal_import_config">ఫైల్ నుండి ఇంపోర్ట్ చేయండి</string>
+
+    <!-- Taildrop -->
+    <plurals name="taildrop_file_count">
+        <item quantity="one">%1$d ఫైల్</item>
+        <item quantity="other">%1$d ఫైల్‌లు</item>
+    </plurals>
+    <string name="taildrop_send">పంపండి</string>
+    <string name="taildrop_receive">స్వీకరించండి</string>
+    <string name="taildrop_files">ఫైల్‌లు</string>
+    <string name="taildrop_to">%1$sకు</string>
+    <string name="taildrop_from">%1$s నుండి</string>
+    <string name="taildrop_save">సేవ్</string>
+    <string name="taildrop_share">షేర్</string>
+    <string name="taildrop_delete">తొలగించండి</string>
+    <string name="taildrop_drop_zone">పంపడానికి ఫైల్‌లను ఇక్కడ వదలండి, లేదా ఎంచుకోవడానికి ట్యాప్ చేయండి</string>
+    <string name="taildrop_done">పూర్తయింది</string>
+    <string name="taildrop_no_targets">ఫైల్‌లను స్వీకరించగల డివైజ్‌లు ఏవీ లేవు</string>
+    <string name="taildrop_no_files_selected">ఫైల్‌లు ఏవీ ఎంచుకోబడలేదు</string>
+    <string name="taildrop_connecting">కనెక్ట్ అవుతోంది…</string>
+    <string name="taildrop_dismiss">తీసివేయండి</string>
+    <string name="taildrop_open_app">sing-boxను తెరవండి</string>
+    <string name="taildrop_notification_title">ఫైల్‌లు పంపబడుతున్నాయి</string>
+
+    <!-- STUN Test -->
+    <string name="stun_test">STUN టెస్ట్</string>
+    <string name="stun_server">సర్వర్</string>
+    <string name="stun_start">టెస్ట్‌ను ప్రారంభించండి</string>
+    <string name="stun_cancel">టెస్ట్‌ను రద్దు చేయండి</string>
+    <string name="stun_external_address">బాహ్య అడ్రస్</string>
+    <string name="stun_latency">లేటెన్సీ</string>
+    <string name="stun_nat_mapping">NAT మ్యాపింగ్</string>
+    <string name="stun_nat_filtering">NAT ఫిల్టరింగ్</string>
+    <string name="stun_nat_type_detection">NAT రకం గుర్తింపు</string>
+    <string name="stun_nat_not_supported">సర్వర్ దీనికి సపోర్ట్ చేయదు</string>
+
+    <!-- Shared Report -->
+    <string name="report_empty">ఖాళీ</string>
+    <string name="report_section_reports">రిపోర్ట్‌లు</string>
+    <string name="report_section_files">ఫైల్‌లు</string>
+    <string name="report_delete_all">అన్నీ తొలగించండి</string>
+    <string name="report_share">షేర్</string>
+    <string name="report_with_config">కాన్ఫిగరేషన్‌తో</string>
+    <string name="report_with_log">లాగ్‌తో</string>
+    <string name="report_share_privacy_warning">లాగ్‌లు, కాన్ఫిగరేషన్ ఫైల్‌లలో ప్రైవేట్ కంటెంట్ ఉండవచ్చు, కాబట్టి వాటిని పబ్లిక్‌గా షేర్ చేయకూడదు.</string>
+    <string name="report_share_privacy_warning_config">కాన్ఫిగరేషన్ ఫైల్‌లలో ప్రైవేట్ కంటెంట్ ఉండవచ్చు, కాబట్టి వాటిని పబ్లిక్‌గా షేర్ చేయకూడదు.</string>
+    <string name="report_with_age_encryption">Project S కోసం ageతో ఎన్‌క్రిప్ట్ చేయండి</string>
+    <string name="report_age_encryption_description">[age](https://github.com/filosottile/age) అనేది ఆధునిక, సురక్షితమైన అసిమెట్రిక్ ఎన్‌క్రిప్షన్ టూల్. ఎనేబల్ చేస్తే, zip ఫైల్ ఈ ప్రాజెక్ట్ పబ్లిక్ కీతో ఎన్‌క్రిప్ట్ చేయబడుతుంది, కాబట్టి దానిని పబ్లిక్‌గా పోస్ట్ చేయవచ్చు, ఉదాహరణకు GitHub issuesలో.</string>
+    <string name="report_metadata">మెటాడేటా</string>
+    <string name="report_configuration">కాన్ఫిగరేషన్</string>
+    <string name="service_not_started">సర్వీస్ ప్రారంభించబడలేదు</string>
+    <string name="service_reload_required">మార్పులను వర్తింపజేయడానికి సర్వీస్‌ను రీలోడ్ చేయండి</string>
+    <string name="service_restart_required">మార్పులను వర్తింపజేయడానికి సర్వీస్‌ను రీస్టార్ట్ చేయండి</string>
+
+    <!-- Crash Report -->
+    <string name="crash_report">క్రాష్ రిపోర్ట్</string>
+    <string name="crash_report_go_log">Go క్రాష్ లాగ్</string>
+    <string name="crash_report_jvm_log">JVM క్రాష్ లాగ్</string>
+    <string name="crash_report_description">క్రాష్ జరిగినప్పుడు మీకు రిపోర్ట్ అందుతుంది.</string>
+
+    <!-- OOM Report -->
+    <string name="oom_report">OOM రిపోర్ట్</string>
+    <string name="oom_report_description">మెమరీ పరిమితి ఎనేబల్ చేయబడినప్పుడు, సర్వీస్ మెమరీ పరిమితిని మించితే మీకు రిపోర్ట్ అందుతుంది. మీరు రిపోర్ట్ సేకరణను మాన్యువల్‌గా కూడా ట్రిగ్గర్ చేయవచ్చు.</string>
+    <string name="oom_report_fetch">మెమరీ రిపోర్ట్‌ను పొందండి</string>
+    <string name="oom_report_enable_memory_limit">మెమరీ పరిమితిని ఎనేబల్ చేయండి</string>
+    <string name="oom_report_enable_memory_limit_description">సర్వీస్‌కు సాఫ్ట్ మెమరీ పరిమితి అందించబడుతుంది. ఈ మెమరీ పరిమితిలోనే ఉండటానికి సర్వీస్ అనేక ప్రక్రియలను నిర్వహిస్తుంది.</string>
+    <string name="oom_report_memory_limit">మెమరీ పరిమితి</string>
+    <string name="oom_report_kill_connections">కనెక్షన్‌లను ముగించండి</string>
+    <string name="oom_report_kill_connections_description">సర్వీస్ మెమరీ పరిమితిని మించినప్పుడు, మెమరీని ఖాళీ చేయడానికి అన్ని కనెక్షన్‌లు ముగించబడతాయి.</string>
+
+    <!-- Power Report -->
+    <string name="power_report">పవర్ రిపోర్ట్</string>
+    <string name="power_report_enable">పవర్ రిపోర్ట్‌ను ఎనేబల్ చేయండి</string>
+    <string name="power_report_enable_description">ప్రతి సర్వీస్ రన్‌కు ఒక రిపోర్ట్ సేవ్ చేయబడుతుంది</string>
+
+    <!-- Xposed Module -->
+    <string name="xposed_description">sing-box కోసం ప్రివిలేజ్డ్ ఎన్‌హాన్స్‌మెంట్</string>
+
+    <!-- Privileged Enhancement -->
+    <string name="privilege_module_title">ప్రివిలేజ్ మాడ్యూల్‌లు</string>
+    <string name="lsposed_module_activated">LSPosed మాడ్యూల్ యాక్టివేట్ చేయబడింది</string>
+    <string name="lsposed_module_pending_update">LSPosed మాడ్యూల్ అప్‌డేట్ పెండింగ్‌లో ఉంది</string>
+    <string name="lsposed_module_pending_downgrade">LSPosed మాడ్యూల్ డౌన్‌గ్రేడ్ పెండింగ్‌లో ఉంది</string>
+    <string name="lsposed_module_not_activated">LSPosed మాడ్యూల్ యాక్టివేట్ చేయబడలేదు</string>
+    <string name="privilege_settings">ప్రివిలేజ్డ్ ఎన్‌హాన్స్‌మెంట్</string>
+    <string name="privilege_settings_hide_title">సెట్టింగ్స్‌ను దాచండి</string>
+    <string name="privilege_settings_hide_description">ఎంచుకున్న యాప్‌లకు VPN గుర్తింపును నిరోధించండి</string>
+    <string name="privilege_settings_hide_manage">నిర్వహించండి</string>
+    <string name="privilege_settings_hide_test">టెస్ట్‌ను రన్ చేయండి</string>
+    <string name="privilege_settings_hide_test_result">టెస్ట్ ఫలితం</string>
+    <string name="privilege_settings_hide_test_running">గుర్తింపు టెస్ట్‌లు రన్ అవుతున్నాయి…</string>
+    <string name="privilege_settings_hide_test_not_detected">గుర్తించబడలేదు</string>
+    <string name="privilege_settings_interface_rename_title">ఇంటర్‌ఫేస్ పేరు మార్పు</string>
+    <string name="privilege_settings_interface_prefix">ఇంటర్‌ఫేస్ ప్రిఫిక్స్</string>
+    <string name="privilege_settings_vpn_detection_title">VPN గుర్తింపు</string>
+    <string name="privilege_settings_view_logs">లాగ్‌లను చూడండి</string>
+    <string name="privilege_settings_export_debug">డీబగ్ సమాచారాన్ని ఎక్స్‌పోర్ట్ చేయండి</string>
+    <string name="privilege_settings_hook_logs_empty">లాగ్‌లు లేవు</string>
+    <string name="hook_log_error_service_unavailable">కనెక్టివిటీ సర్వీస్ అందుబాటులో లేదు. రీబూట్ చేయండి లేదా LSPosed మాడ్యూల్‌ను యాక్టివేట్ చేయండి.</string>
+    <string name="hook_log_error_transaction_failed">Hook లావాదేవీ తిరస్కరించబడింది. LSPosed మాడ్యూల్‌ను లోడ్ చేయడానికి రీబూట్ చేయండి.</string>
+    <string name="hook_log_error_remote">లాగ్‌లను చదువుతున్నప్పుడు రిమోట్ ఎర్రర్ వచ్చింది.</string>
+    <string name="hook_log_error_protocol">లాగ్ ప్రోటోకాల్ సరిపోలలేదు. LSPosed మాడ్యూల్‌ను అప్‌డేట్ చేయడానికి రీబూట్ చేయండి.</string>
+    <string name="hook_log_error_unknown">తెలియని ఎర్రర్.</string>
+    <string name="privilege_settings_export_debug_complete">ఎక్స్‌పోర్ట్ పూర్తయింది</string>
+    <string name="privilege_settings_export_debug_message">ఈ ఫైల్‌లో ప్రైవేట్ సమాచారం ఉంది, కాబట్టి దీనిని పబ్లిక్‌గా షేర్ చేయకూడదు. సైజ్: %s</string>
+    <string name="privilege_settings_export_debug_failed">డీబగ్ సమాచారాన్ని ఎక్స్‌పోర్ట్ చేయడం విఫలమైంది: %s</string>
+    <string name="privilege_settings_risky_app_title">హెచ్చరిక</string>
+    <string name="privilege_settings_risky_vpn_message_single">ఈ యాప్ ఒక VPN యాప్. VPN గుర్తింపును నిరోధించడం వల్ల సమస్యలు రావచ్చు: %1$s</string>
+    <string name="privilege_settings_risky_vpn_message_multi">ఈ యాప్‌లు VPN యాప్‌లు. VPN గుర్తింపును నిరోధించడం వల్ల సమస్యలు రావచ్చు: %1$s</string>
+    <string name="privilege_settings_risky_management_message_single">ఈ యాప్‌కు నెట్‌వర్క్ నిర్వహణ అనుమతులు ఉన్నాయి. VPN గుర్తింపును నిరోధించడం వల్ల సమస్యలు రావచ్చు: %1$s</string>
+    <string name="privilege_settings_risky_management_message_multi">ఈ యాప్‌లకు నెట్‌వర్క్ నిర్వహణ అనుమతులు ఉన్నాయి. VPN గుర్తింపును నిరోధించడం వల్ల సమస్యలు రావచ్చు: %1$s</string>
+    <string name="privilege_module_restart_action">రీస్టార్ట్ చేయండి</string>
+    <string name="privilege_module_restart_failed">రీబూట్‌ను అభ్యర్థించడం విఫలమైంది: %1$s</string>
+    <string name="privilege_module_restart_notification_title">రీబూట్ అవసరం</string>
+    <string name="privilege_module_restart_notification_message">LSPosed మాడ్యూల్ అప్‌డేట్ చేయబడింది. మార్పులను వర్తింపజేయడానికి రీబూట్ చేయండి.</string>
+    <string name="privilege_module_restart_channel">LSPosed మాడ్యూల్</string>
+
+    <!-- Remote Control -->
+    <string name="remote_control">రిమోట్ కంట్రోల్</string>
+    <string name="remote_no_servers">సర్వర్‌లు లేవు</string>
+    <string name="remote_new_server">కొత్త సర్వర్</string>
+    <string name="remote_edit_server">సర్వర్‌ను ఎడిట్ చేయండి</string>
+    <string name="remote_local_device">లోకల్ డివైజ్</string>
+    <string name="remote_manage_servers">సర్వర్‌లను నిర్వహించండి…</string>
+    <string name="remote_secret">సీక్రెట్</string>
+    <string name="remote_optional">ఐచ్ఛికం</string>
+    <string name="remote_connecting">కనెక్ట్ అవుతోంది…</string>
+    <string name="remote_disconnect">డిస్‌కనెక్ట్ చేయండి</string>
+    <string name="remote_invalid_url">చెల్లని సర్వర్ URL: %1$s, host:port, http://host:port లేదా https://host:port ఫార్మాట్ అవసరం</string>
+    <string name="remote_connect_failed">రిమోట్ సర్వర్ %1$sకు కనెక్ట్ చేయడం విఫలమైంది</string>
+    <string name="remote_disconnected_from">రిమోట్ సర్వర్ %1$s నుండి డిస్‌కనెక్ట్ అయింది</string>
+    <string name="remote_checking">చెక్ చేయబడుతోంది…</string>
+    <string name="remote_available">అందుబాటులో ఉంది</string>
+    <string name="remote_unavailable">అందుబాటులో లేదు</string>
+
+    <string name="title_services">సర్వీస్‌లు</string>
+    <string name="usbip_no_server">usbip-server కనుగొనబడలేదు</string>
+    <string name="usbip_no_devices">ఈ usbip-server ద్వారా షేర్ చేయడానికి USB డివైజ్‌ను ఎంచుకోండి.</string>
+    <string name="usbip_no_usb_devices">USB డివైజ్‌లు ఏవీ కనెక్ట్ చేయబడలేదు</string>
+    <string name="usbip_connect_device">USB డివైజ్‌ను కనెక్ట్ చేయండి</string>
+    <string name="usbip_detach">వేరు చేయండి</string>
+    <string name="usbip_state_attaching">అటాచ్ అవుతోంది…</string>
+    <string name="usbip_state_ready">సిద్ధంగా ఉంది</string>
+    <string name="usbip_state_error">ఎర్రర్</string>
+    <string name="usbip_state_idle">ఐడిల్</string>
+    <string name="usbip_state_attached">అటాచ్ అయింది</string>
+    <string name="usbip_state_unavailable">అందుబాటులో లేదు</string>
+    <string name="usbip_identity">గుర్తింపు</string>
+    <string name="usbip_connection">కనెక్షన్</string>
+    <string name="usbip_class_interfaces">క్లాస్ &amp; ఇంటర్‌ఫేస్‌లు</string>
+    <string name="usbip_product">ప్రోడక్ట్</string>
+    <string name="usbip_serial">సీరియల్ నంబర్</string>
+    <string name="usbip_version">వెర్షన్</string>
+    <string name="usbip_bus_id">బస్ ID</string>
+    <string name="usbip_backend">బ్యాకెండ్</string>
+    <string name="usbip_speed">వేగం</string>
+    <string name="usbip_bus_device">బస్ / డివైజ్</string>
+    <string name="usbip_device_class">డివైజ్ క్లాస్</string>
+    <string name="usbip_configuration">కాన్ఫిగరేషన్</string>
+    <string name="usbip_interface">ఇంటర్‌ఫేస్ %1$d</string>
+    <string name="usbip_notification_title">USB/IP షేరింగ్</string>
+    <plurals name="usbip_notification_text">
+        <item quantity="one">%1$d USB డివైజ్ షేర్ చేయబడుతోంది</item>
+        <item quantity="other">%1$d USB డివైజ్‌లు షేర్ చేయబడుతున్నాయి</item>
+    </plurals>
+
+    <string name="endpoint_status">స్టేటస్</string>
+    <string name="endpoint_state">స్థితి</string>
+    <string name="endpoint_authentication">ప్రామాణీకరణ</string>
+    <string name="endpoint_open_auth_url">ప్రామాణీకరణ URLను తెరవండి</string>
+    <string name="endpoint_open_auth_url_qr_code">ప్రామాణీకరణ URL QR కోడ్‌ను చూపండి</string>
+    <string name="endpoint_server">సర్వర్</string>
+    <string name="endpoint_network">నెట్‌వర్క్</string>
+    <string name="endpoint_cipher">సైఫర్</string>
+    <string name="endpoint_flavor">ఫ్లేవర్</string>
+    <string name="endpoint_transport">ట్రాన్స్‌పోర్ట్</string>
+    <string name="endpoint_connected">కనెక్ట్ అయింది</string>
+    <string name="endpoint_username">యూజర్‌నేమ్</string>
+    <string name="endpoint_password">పాస్‌వర్డ్</string>
+    <string name="endpoint_response">ప్రతిస్పందన</string>
+    <string name="endpoint_submit">సమర్పించండి</string>
+    <string name="endpoint_continue">కొనసాగించండి</string>
+    <string name="endpoint_verifying">ధృవీకరించబడుతోంది</string>
+    <string name="endpoint_globalprotect_sso_unsupported_android">Androidలో GlobalProtect SAML బ్రౌజర్ ప్రామాణీకరణకు సపోర్ట్ లేదు.</string>
+    <string name="endpoint_browser_cookie_missing">అవసరమైన VPN కుకీ లేకుండానే బ్రౌజర్ ప్రామాణీకరణ పూర్తయింది.</string>
+    <string name="endpoint_browser_navigation_failed">బ్రౌజర్ నావిగేషన్ విఫలమైంది: %1$s</string>
+    <string name="endpoint_browser_too_many_windows">ప్రామాణీకరణ పేజీ చాలా ఎక్కువ బ్రౌజర్ విండోలను తెరిచింది.</string>
+    <string name="endpoint_browser_profile_unavailable">ఈ డివైజ్‌లో బ్రౌజర్ ప్రామాణీకరణ అందుబాటులో లేదు.</string>
+</resources>

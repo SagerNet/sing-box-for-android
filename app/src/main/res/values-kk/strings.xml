@@ -1,0 +1,738 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- App -->
+    <string name="app_version_title">Қолданба нұсқасы</string>
+    <string name="badge_new">Жаңа</string>
+    <string name="language">Тіл</string>
+    <string name="system_default">Жүйелік әдепкі</string>
+
+    <!-- Common Actions -->
+    <string name="ok">OK</string>
+    <string name="cancel">Бас тарту</string>
+    <string name="save">Сақтау</string>
+    <string name="discard">Елемеу</string>
+    <string name="edit">Өңдеу</string>
+    <string name="close">Жабу</string>
+    <string name="dismiss">Жасыру</string>
+    <string name="stop">Тоқтату</string>
+    <string name="reset">Қалпына келтіру</string>
+    <string name="destroy">Жою</string>
+    <string name="clear">Тазалау</string>
+    <string name="browse">Шолу</string>
+    <string name="search">Іздеу</string>
+    <string name="action">Әрекет</string>
+    <string name="action_start">Іске қосу</string>
+    <string name="action_deselect">Таңдауды алу</string>
+    <string name="action_reload">Қайта жүктеу</string>
+    <string name="action_restart">Қайта іске қосу</string>
+    <string name="action_toggle">Қосу/өшіру</string>
+    <string name="expand">Жаю</string>
+    <string name="collapse">Жию</string>
+    <string name="expand_all">Барлығын жаю</string>
+    <string name="collapse_all">Барлығын жию</string>
+    <string name="previous">Алдыңғы</string>
+    <string name="next">Келесі</string>
+    <string name="update">Жаңарту</string>
+    <string name="read_more">Толығырақ</string>
+    <string name="no_thanks">Жоқ, рақмет</string>
+    <string name="more_options">Қосымша опциялар</string>
+
+    <!-- Common States -->
+    <string name="enabled">Қосулы</string>
+    <string name="disabled">Өшірулі</string>
+    <string name="loading">Жүктелуде…</string>
+    <string name="calculating">Есептелуде…</string>
+    <string name="auto">Автоматты</string>
+    <string name="success">Сәтті</string>
+    <string name="default_text">Әдепкі</string>
+
+    <!-- Navigation Titles -->
+    <string name="title_dashboard">Басқару тақтасы</string>
+    <string name="title_configuration">Профильдер</string>
+    <string name="title_log">Журналдар</string>
+    <string name="title_settings">Параметрлер</string>
+    <string name="title_app_settings">Қолданба</string>
+    <string name="title_new_profile">Жаңа профиль</string>
+    <string name="title_edit_profile">Профильді өңдеу</string>
+    <string name="title_edit_configuration">Конфигурацияны өңдеу</string>
+    <string name="title_groups">Топтар</string>
+    <string name="title_debug">Түзету</string>
+    <string name="title_connections">Қосылымдар</string>
+    <string name="title_others">Басқалар</string>
+    <string name="title_scan_result">Сканерлеу нәтижесі</string>
+
+    <!-- Status -->
+    <string name="status_default">Қызмет іске қосылмаған</string>
+    <string name="status_starting">Іске қосылуда</string>
+    <string name="status_stopping">Тоқтатылуда</string>
+    <string name="status_started">Іске қосылды</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_items">Басқару тақтасының элементтері</string>
+    <string name="memory">Жад</string>
+    <string name="goroutines">Goroutine-дер</string>
+    <string name="upload">Жүктеп салу</string>
+    <string name="download">Жүктеп алу</string>
+    <string name="connections_in">Кіріс</string>
+    <string name="connections_out">Шығыс</string>
+    <string name="clash_mode">Clash режимі</string>
+    <string name="mode">Режим</string>
+    <string name="system_proxy">Жүйелік прокси</string>
+    <string name="url_test">Тексеру</string>
+    <string name="drag_handle_to_reorder">Элементтердің ретін өзгерту үшін тұтқаны сүйреңіз</string>
+    <string name="drag_to_reorder">Ретін өзгерту үшін сүйреңіз</string>
+    <string name="reset_order">Ретті қалпына келтіру</string>
+
+    <!-- Connections -->
+    <string name="search_connections">Қосылымдарды іздеу…</string>
+    <string name="close_connections_confirm">Барлық қосылымды жабу керек пе?</string>
+    <string name="connection_state_all">Барлығы</string>
+    <string name="connection_state_active">Белсенді</string>
+    <string name="connection_state_closed">Жабық</string>
+    <string name="connection_empty_all">Қосылымдар жоқ</string>
+    <string name="connection_empty_active">Белсенді қосылымдар жоқ</string>
+    <string name="connection_empty_closed">Жабық қосылымдар жоқ</string>
+    <string name="connection_empty_search">Сәйкес қосылымдар жоқ</string>
+    <string name="connection_sort_date">Күні</string>
+    <string name="connection_sort_traffic">Трафик</string>
+    <string name="connection_sort_traffic_total">Жалпы трафик</string>
+    <string name="connection_close">Жабу</string>
+    <string name="connection_close_all">Барлығын жабу</string>
+    <string name="connection_state">Күйі</string>
+    <string name="connection_details">Қосылым мәліметтері</string>
+    <string name="connection_section_basic">Негізгі ақпарат</string>
+    <string name="connection_section_metadata">Метадеректер</string>
+    <string name="connection_section_process">Процесс туралы ақпарат</string>
+    <string name="connection_created_at">Жасалған уақыты</string>
+    <string name="connection_closed_at">Жабылған уақыты</string>
+    <string name="connection_duration">Ұзақтығы</string>
+    <string name="connection_uplink">Шығыс арна</string>
+    <string name="connection_downlink">Кіріс арна</string>
+    <string name="connection_inbound">Кіріс</string>
+    <string name="connection_inbound_type">Кіріс түрі</string>
+    <string name="connection_outbound">Шығыс</string>
+    <string name="connection_outbound_type">Шығыс түрі</string>
+    <string name="connection_ip_version">IP нұсқасы</string>
+    <string name="connection_network">Желі</string>
+    <string name="connection_source">Көзі</string>
+    <string name="connection_destination">Тағайындалған жері</string>
+    <string name="connection_domain">Домен</string>
+    <string name="connection_protocol">Протокол</string>
+    <string name="connection_user">Пайдаланушы</string>
+    <string name="connection_from_outbound">Шығыстан</string>
+    <string name="connection_match_rule">Сәйкес ереже</string>
+    <string name="connection_chain">Тізбек</string>
+    <string name="connection_process_id">Процесс ID</string>
+    <string name="connection_user_id">Пайдаланушы ID</string>
+    <string name="connection_user_name">Пайдаланушы аты</string>
+    <string name="connection_process_path">Процесс жолы</string>
+    <string name="connection_package_name">Бума атауы</string>
+
+    <!-- Profiles -->
+    <string name="no_profiles">Профильдер бапталмаған</string>
+    <string name="add_profile">Профиль қосу</string>
+    <string name="update_profile">Профильді жаңарту</string>
+    <string name="import_remote_profile">Қашықтағы профильді импорттау</string>
+    <string name="import_remote_profile_message">%1$s қашықтағы профилін импорттау керек пе? Конфигурацияны жүктеп алу үшін %2$s серверіне қосыласыз.</string>
+    <string name="import_from_file_description">Конфигурацияны жергілікті файлдан импорттау</string>
+    <string name="scan_qr_code_description">Конфигурацияның QR кодын сканерлеу</string>
+    <string name="create_new_profile_description">Жаңа профильді нөлден жасау</string>
+    <string name="icloud_profile_unsupported">iCloud профиліне бұл платформада қолдау көрсетілмейді</string>
+    <string name="profile_name">Атауы</string>
+    <string name="profile_type">Түрі</string>
+    <string name="profile_source">Көзі</string>
+    <string name="profile_import_file">Файлды импорттау</string>
+    <string name="profile_create">Жасау</string>
+    <string name="profile_share_url">URL мекенжайын QR код ретінде бөлісу</string>
+    <string name="profile_input_required">Міндетті</string>
+    <string name="profile_update">Жаңарту</string>
+    <string name="profile_auto_update">Автоматты жаңарту</string>
+    <string name="profile_auto_update_interval">Автоматты жаңарту аралығы (минут)</string>
+    <string name="profile_auto_update_interval_minimum_hint">Ең аз мәні – 15</string>
+    <string name="profile_type_local">Жергілікті</string>
+    <string name="profile_type_remote">Қашықтағы</string>
+    <string name="profile_type_remote_updated">Қашықтағы • %s</string>
+    <string name="profile_source_create_new">Жаңасын жасау</string>
+    <string name="profile_source_import">Импорттау</string>
+    <string name="profile_add_import_file">Файлдан импорттау</string>
+    <string name="profile_add_scan_qr_code">QR кодын сканерлеу</string>
+    <string name="profile_add_create_manually">Қолмен жасау</string>
+    <string name="profile_override">Профильді қайта анықтау</string>
+    <string name="basic_information">Негізгі ақпарат</string>
+    <string name="remote_configuration">Қашықтағы конфигурация</string>
+    <string name="last_updated_format">Соңғы жаңартылған уақыты: %s</string>
+    <string name="content">Мазмұны</string>
+    <string name="json_viewer">JSON қарау құралы</string>
+    <string name="json_editor">JSON өңдегіші</string>
+    <string name="view_configuration">Конфигурацияны көру</string>
+    <string name="save_as_file">Файл ретінде сақтау</string>
+    <string name="share_as_file">Файл ретінде бөлісу</string>
+    <string name="save_content_json">Мазмұнды JSON файлы ретінде сақтау</string>
+    <string name="share_content_json">Мазмұнды JSON файлы ретінде бөлісу</string>
+    <string name="unsaved_changes">Сақталмаған өзгерістер</string>
+    <string name="unsaved_changes_message">Сақталмаған өзгерістер бар. Оларды елемеу керек пе?</string>
+    <string name="import_profile_confirm_title">Профильді импорттау</string>
+    <string name="import_profile_confirm_message">«%s» профилін импорттау керек пе?</string>
+    <string name="import_action">Импорттау</string>
+
+    <!-- Groups -->
+    <string name="group_selected_title">Таңдалған</string>
+
+    <!-- Log -->
+    <string name="log_level">Журнал деңгейі</string>
+    <string name="filter_label">Сүзгі: %s</string>
+    <string name="clear_filter">Тазалау</string>
+    <string name="clear_logs">Журналдарды тазалау</string>
+    <string name="search_logs_placeholder">Журналдардан іздеу…</string>
+    <string name="logs_copied_to_clipboard">Журналдар алмасу буферіне көшірілді</string>
+    <string name="no_logs_to_copy">Көшіретін журналдар жоқ</string>
+    <string name="no_logs_to_share">Бөлісетін журналдар жоқ</string>
+    <string name="intent_share_logs">Журналдармен бөлісу</string>
+    <string name="selected_count">%d таңдалды</string>
+    <string name="not_selected">Таңдалмаған</string>
+    <string name="save_to_clipboard">Алмасу буферіне</string>
+    <string name="save_to_file">Файлға</string>
+
+    <!-- Settings -->
+    <string name="service">Қызмет</string>
+    <string name="core">Ядро</string>
+    <string name="core_version_title">Ядро нұсқасы</string>
+    <string name="core_data_size">Деректер өлшемі</string>
+    <string name="about">Қолданба туралы</string>
+    <string name="source_code">Бастапқы код</string>
+    <string name="sponsor">Демеушілік ету</string>
+    <string name="working_directory">Жұмыс каталогы</string>
+    <string name="beta_settings">Бета параметрлері</string>
+    <string name="disable_deprecated_warnings">Ескірген функциялар туралы ескертулерді өшіру</string>
+    <string name="cache_size">Кэш өлшемі</string>
+    <string name="clear_cache">Кэшті тазалау</string>
+    <string name="notification_settings">Хабарландыру</string>
+    <string name="enable_notification">Хабарландыруды қосу</string>
+    <string name="dynamic_notification">Хабарландыруда нақты уақыттағы жылдамдықты көрсету</string>
+    <string name="disable_notification_description">Android шектеулеріне байланысты алдымен хабарландыру рұқсатын беріп, содан кейін хабарландыру санатын өшіру үшін параметрлерге өтуіңіз керек.</string>
+    <string name="disable_notification_description_legacy">Android шектеулеріне байланысты алдымен хабарландыру рұқсатын беріп, содан кейін хабарландыруларды өшіру үшін қолданба ақпаратына өтуіңіз керек.</string>
+    <string name="allow_bypass">Айналып өтуге рұқсат ету</string>
+    <string name="allow_bypass_description">Қосулы болса, қолданбалар осы VPN қосылымын айналып өтіп, негізгі желіні тікелей пайдалана алады.</string>
+    <string name="android_documentation">Android құжаттамасы</string>
+    <string name="auto_redirect">Автоматты қайта бағыттау</string>
+    <string name="auto_redirect_description">ROOT рұқсаты қажет</string>
+    <string name="system_http_proxy">Жүйелік HTTP прокси</string>
+    <string name="update_settings">Жаңарту параметрлері</string>
+
+    <!-- Per-App Proxy -->
+    <string name="per_app_proxy">Қолданба бойынша прокси</string>
+    <string name="per_app_proxy_mode">Прокси режимі</string>
+    <string name="per_app_proxy_mode_include">Қосу</string>
+    <string name="per_app_proxy_mode_include_description">Тек таңдалған қолданбалар VPN арқылы өтеді</string>
+    <string name="per_app_proxy_mode_exclude">Шығарып тастау</string>
+    <string name="per_app_proxy_mode_exclude_description">Таңдалған қолданбалар VPN-нен шығарылады</string>
+    <string name="per_app_proxy_action_copy">Көшіру</string>
+    <string name="per_app_proxy_action_copy_package_name">Бума атауы</string>
+    <string name="per_app_proxy_action_copy_uid">UID</string>
+    <string name="per_app_proxy_sort_mode">Сұрыптау</string>
+    <string name="per_app_proxy_sort_mode_name">Атауы бойынша</string>
+    <string name="per_app_proxy_sort_mode_package_name">Бума атауы бойынша</string>
+    <string name="per_app_proxy_sort_mode_uid">UID бойынша</string>
+    <string name="per_app_proxy_sort_mode_install_time">Орнатылған уақыты бойынша</string>
+    <string name="per_app_proxy_sort_mode_update_time">Жаңартылған уақыты бойынша</string>
+    <string name="per_app_proxy_sort_mode_reverse">Кері ретпен</string>
+    <string name="per_app_proxy_filter">Сүзгі</string>
+    <string name="per_app_proxy_hide_system_apps">Жүйелік қолданбаларды жасыру</string>
+    <string name="per_app_proxy_hide_offline_apps">Желіден тыс қолданбаларды жасыру</string>
+    <string name="per_app_proxy_hide_disabled_apps">Өшірілген қолданбаларды жасыру</string>
+    <string name="per_app_proxy_select">Таңдау</string>
+    <string name="per_app_proxy_select_all">Барлығын таңдау</string>
+    <string name="per_app_proxy_select_none">Барлық таңдауды алу</string>
+    <string name="per_app_proxy_backup">Сақтық көшірме</string>
+    <string name="per_app_proxy_import">Алмасу буферінен импорттау</string>
+    <string name="per_app_proxy_export">Алмасу буферіне экспорттау</string>
+    <string name="per_app_proxy_scan">Сканерлеу</string>
+    <string name="per_app_proxy_scan_china_apps">Қытай қолданбалары</string>
+    <string name="per_app_proxy_manage">Басқару</string>
+    <string name="content_description_app_icon">Қолданба белгішесі</string>
+    <string name="per_app_proxy_managed_mode">Басқарылатын режим</string>
+    <string name="per_app_proxy_managed_mode_description">Қытай қолданбаларын автоматты түрде шығарып тастау</string>
+    <string name="per_app_proxy_package_query_mode">Режим</string>
+    <string name="per_app_proxy_shizuku_required">Play Store арқылы орнатылған жағдайда, қолданба бойынша проксиге Shizuku қажет. Google Play бізге қолданбалар тізімін алу үшін қажетті QUERY_ALL_PACKAGES рұқсатын пайдалануға тыйым салады (ал басқа ұқсас қолданбаларға тыйым салмайды).</string>
+    <string name="per_app_proxy_root_required">Play Store арқылы орнатылған жағдайда, қолданба бойынша проксиге ROOT қажет. Google Play бізге қолданбалар тізімін алу үшін қажетті QUERY_ALL_PACKAGES рұқсатын пайдалануға тыйым салады (ал басқа ұқсас қолданбаларға тыйым салмайды).</string>
+    <string name="privileged_access_required">Қолданбалардың толық тізімін алу үшін root немесе Shizuku рұқсаты қажет</string>
+
+    <!-- Permissions -->
+    <string name="background_permission">Фондық рұқсат</string>
+    <string name="background_permission_description">VPN дұрыс жұмыс істеуі үшін қажетті рұқсаттарды сұраңыз.\n\nҚытай компаниясы шығарған құрылғыны пайдалансаңыз, рұқсат берілгеннен кейін де карточка жоғалмауы мүмкін.</string>
+    <string name="request_background_permission">Батареяны оңтайландыруды елемеу</string>
+    <string name="location_permission_title">Орналасу рұқсаты</string>
+    <string name="location_permission_description">Профиліңізде &lt;strong&gt;&lt;tt&gt;wifi_ssid&lt;/tt&gt; немесе &lt;tt&gt;wifi_bssid&lt;/tt&gt; маршруттау ережелері&lt;/strong&gt; бар. Олар жұмыс істеуі үшін sing-box қосылған Wi-Fi желісі туралы ақпаратты алу мақсатында &lt;strong&gt;фондық режимде&lt;/strong&gt; &lt;strong&gt;орналасу&lt;/strong&gt; рұқсатын пайдаланады. Бұл ақпарат &lt;strong&gt;тек маршруттау үшін&lt;/strong&gt; пайдаланылады.</string>
+    <string name="location_permission_background_description">Android 10 және одан кейінгі нұсқаларда &lt;strong&gt;фондық орналасу&lt;/strong&gt; рұқсаты қажет. Рұқсат беру үшін &lt;strong&gt;Әрдайым рұқсат ету&lt;/strong&gt; опциясын таңдаңыз.</string>
+    <string name="local_network_permission_title">Жергілікті желі рұқсаты</string>
+    <string name="local_network_permission_description">Android 17 және одан кейінгі нұсқаларда Wi-Fi немесе Ethernet желісіне кіру үшін жергілікті желі рұқсаты қажет. Android оны маңайдағы құрылғылар рұқсаты ретінде сұрайды.</string>
+    <string name="notification_permission_title">Хабарландыру рұқсаты</string>
+    <string name="notification_permission_required_description">Хабарландыру жіберу рұқсатынсыз sing-box желінің нақты уақыттағы жылдамдығын көрсете алмайды. Қызметті іске қоспас бұрын рұқсат беріңіз немесе нақты уақыттағы жылдамдық хабарландыруын өшіріңіз.</string>
+    <string name="root_access_required">Root рұқсаты қажет</string>
+    <string name="root_access_denied">Root рұқсаты берілмеді</string>
+
+    <!-- Updates -->
+    <string name="check_update">Жаңартуды тексеру</string>
+    <string name="check_update_automatic">Жаңартуларды автоматты тексеру</string>
+    <string name="check_update_prompt_play">**Play Store** арқылы жаңартуларды автоматты тексеруді қосу керек пе?</string>
+    <string name="check_update_prompt_github">**GitHub** арқылы жаңартуларды автоматты тексеруді қосу керек пе?</string>
+    <string name="update_source">Жаңарту көзі</string>
+    <string name="update_source_github">GitHub</string>
+    <string name="update_source_fdroid">F-Droid</string>
+    <string name="github_token">GitHub токені</string>
+    <string name="github_token_description">GitHub API сұрау шектеулерін арттыру</string>
+    <string name="update_track">Жаңарту арнасы</string>
+    <string name="update_track_stable">Тұрақты</string>
+    <string name="update_track_beta">Бета</string>
+    <string name="update_track_not_supported">Ағымдағы арна әзірге жаңартуларды тексеруді қолдамайды</string>
+    <string name="view_release">Шығарылымды көру</string>
+    <string name="downloading">Жүктеп алынуда…</string>
+    <string name="exporting">Экспортталуда…</string>
+    <string name="no_updates_available">Қолжетімді жаңартулар жоқ</string>
+    <string name="new_version_available">Жаңа нұсқа қолжетімді: %s</string>
+    <string name="auto_update">Автоматты жаңарту</string>
+    <string name="auto_update_description">Жаңартуларды фондық режимде автоматты түрде жүктеп алу және орнату</string>
+    <string name="fdroid_mirror">F-Droid айнасы</string>
+    <string name="fdroid_mirror_test_all">Кідіріс бойынша автоматты таңдау</string>
+    <string name="fdroid_mirror_testing">Тексерілуде…</string>
+    <string name="fdroid_mirror_latency">%d мс</string>
+    <string name="fdroid_mirror_failed">Сәтсіз</string>
+    <string name="fdroid_mirror_add">Айна қосу</string>
+    <string name="fdroid_mirror_name_hint">Атауы</string>
+    <string name="fdroid_mirror_url_hint">URL</string>
+    <string name="fdroid_mirror_custom">Реттелетін</string>
+    <string name="fdroid_mirror_invalid_url">URL жарамсыз</string>
+    <string name="fdroid_mirror_add_action">Қосу</string>
+    <string name="fdroid_mirror_delete">Жою</string>
+
+    <!-- Silent Install -->
+    <string name="silent_install">Үнсіз орнату</string>
+    <string name="silent_install_description">Жаңартуларды әрекетсіз орнату</string>
+    <string name="silent_install_method">Орнату әдісі</string>
+    <string name="silent_install_verify_failed">%s қолжетімсіз немесе рұқсат берілмеді</string>
+    <string name="install_method_package_installer">PackageInstaller</string>
+    <string name="install_method_shizuku">Shizuku</string>
+    <string name="install_method_root">ROOT</string>
+    <string name="package_installer_not_available">Орнату рұқсаты берілмеген</string>
+    <string name="grant_install_permission">Орнату рұқсатын беру</string>
+    <string name="grant_install_permission_description">Осы көзден қолданбалар орнатуға рұқсат ету</string>
+
+    <!-- Shizuku -->
+    <string name="shizuku_not_available">Shizuku орнатылмаған немесе іске қосылмаған</string>
+    <string name="shizuku_description">Shizuku қолданбаларға жүйелік API-лерді жоғары артықшылықтармен тікелей пайдалануға мүмкіндік береді</string>
+    <string name="get_shizuku">Shizuku алу</string>
+    <string name="start_shizuku">Shizuku іске қосу</string>
+    <string name="request_shizuku">Shizuku сұрау</string>
+
+    <!-- Time -->
+    <string name="time_just_now">Жаңа ғана</string>
+    <string name="time_yesterday">Кеше</string>
+    <string name="time_now">Қазір</string>
+    <string name="time_yesterday_short">1 күн</string>
+    <string name="time_minutes_short">%d мин</string>
+    <string name="time_hours_short">%d сағ</string>
+    <string name="time_days_short">%d күн</string>
+    <plurals name="time_minutes_ago">
+        <item quantity="one">%d минут бұрын</item>
+        <item quantity="other">%d минут бұрын</item>
+    </plurals>
+    <plurals name="time_hours_ago">
+        <item quantity="one">%d сағат бұрын</item>
+        <item quantity="other">%d сағат бұрын</item>
+    </plurals>
+    <plurals name="time_days_ago">
+        <item quantity="one">%d күн бұрын</item>
+        <item quantity="other">%d күн бұрын</item>
+    </plurals>
+
+    <!-- Menu -->
+    <string name="menu_undo">Болдырмау</string>
+    <string name="menu_redo">Қайтару</string>
+    <string name="menu_format">Пішімдеу</string>
+    <string name="menu_delete">Жою</string>
+    <string name="menu_share">Бөлісу</string>
+
+    <!-- Errors -->
+    <string name="error_title">Қате</string>
+    <string name="error_missing_vpn_permission">VPN рұқсаты жоқ</string>
+    <string name="error_empty_configuration">Конфигурация бос</string>
+    <string name="error_empty_file">Файл бос</string>
+    <string name="error_decode_profile">Профильді декодтау мүмкін болмады: %s</string>
+    <string name="error_invalid_configuration">sing-box конфигурациясы жарамсыз: %s</string>
+    <string name="error_profile_not_found">Профиль табылмады</string>
+    <string name="error_configuration_file_not_found">Конфигурация файлы табылмады</string>
+    <string name="error_invalid_remote_profile_uri">Жарамды sing-box қашықтағы профиль URI мекенжайы емес</string>
+    <string name="error_parse_profile_link">Профиль сілтемесін талдау мүмкін болмады</string>
+    <string name="error_start_command_server">Командалар серверін іске қосу</string>
+    <string name="error_create_service">Қызметті жасау</string>
+    <string name="error_start_service">Қызметті іске қосу</string>
+    <string name="error_deprecated_warning">Ескірген функция туралы ескерту</string>
+    <string name="error_deprecated_documentation">Құжаттама</string>
+    <string name="file_manager_missing">Құрылғыңызда Android стандартты файл таңдау құралы жоқ. Material Files сияқты біреуін орнатыңыз.</string>
+    <string name="no_file_manager">Файл менеджері табылмады</string>
+
+    <!-- Failed Operations -->
+    <string name="failed_save_profile">Профильді сақтау мүмкін болмады: %s</string>
+    <string name="failed_save_logs">Журналдарды сақтау мүмкін болмады: %s</string>
+    <string name="failed_share_logs">Журналдармен бөлісу мүмкін болмады: %s</string>
+    <string name="failed_read_configuration">Конфигурацияны оқу мүмкін болмады: %s</string>
+    <string name="failed_export_configuration">Конфигурацияны экспорттау мүмкін болмады: %s</string>
+    <string name="failed_update_profile">Профильді жаңарту мүмкін болмады: %s</string>
+
+    <!-- Success Messages -->
+    <string name="success_profile_saved">Профиль сақталды</string>
+    <string name="success_logs_saved">Журналдар сақталды</string>
+    <string name="success_configuration_saved">Конфигурация сақталды</string>
+    <string name="success_configuration_exported">Конфигурация экспортталды</string>
+    <string name="copied_to_clipboard">Алмасу буферіне көшірілді</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_clipboard_empty">Алмасу буфері бос</string>
+    <string name="toast_copied_to_clipboard">Алмасу буферіне экспортталды</string>
+    <string name="toast_imported_from_clipboard">Алмасу буферінен импортталды</string>
+
+    <!-- Scanning -->
+    <string name="profile_add_scan_use_front_camera">Алдыңғы камера</string>
+    <string name="profile_add_scan_use_vendor_analyzer">MLKit талдағышы</string>
+    <string name="profile_add_scan_enable_torch">Шам</string>
+    <string name="message_scanning">Сканерленуде…</string>
+    <string name="message_scan_app_no_apps_found">Сәйкес қолданбалар табылмады</string>
+    <string name="message_scan_app_found">Келесі қолданбалар табылды. Қажетті әрекетті таңдаңыз.</string>
+
+    <!-- Icon Selection -->
+    <string name="icon">Белгіше</string>
+    <plurals name="icon_count">
+        <item quantity="one">%d белгіше</item>
+        <item quantity="other">%d белгіше</item>
+    </plurals>
+    <string name="no_icons_found">Белгішелер табылмады</string>
+    <string name="no_icons_match">«%s» сұрауына сәйкес белгішелер жоқ</string>
+    <string name="profile_icon">Профиль белгішесі</string>
+    <string name="select_icon">Белгіше таңдау</string>
+    <string name="select_profile_icon">Профиль белгішесін таңдау</string>
+    <string name="search_icons_placeholder">Белгішелерді іздеу…</string>
+    <string name="search_icons">Белгішелерді іздеу</string>
+    <string name="close_search">Іздеуді жабу</string>
+    <string name="current_icon_format">Ағымдағы: %s</string>
+    <string name="categories">Санаттар</string>
+    <string name="all_icons">Барлық белгішелер</string>
+    <string name="back_to_categories">Санаттарға оралу</string>
+
+    <!-- QR Code -->
+
+    <!-- QR Stream (QRS) -->
+    <string name="share_as_qrs">QR ағыны ретінде бөлісу</string>
+    <string name="qrs_fps">FPS</string>
+    <string name="qrs_slice_size">Фрагмент өлшемі</string>
+    <string name="qrs_what_is_qrs">QRS деген не</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">Құжаттан табу</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="content_description_back">Артқа</string>
+    <string name="content_description_scroll_to_bottom">Төменге айналдыру</string>
+    <string name="content_description_exit_selection_mode">Таңдау режимінен шығу</string>
+    <string name="content_description_copy_selected">Таңдалғанды көшіру</string>
+    <string name="content_description_clear_search">Іздеуді тазалау</string>
+    <string name="content_description_qr_code">QR коды</string>
+    <string name="content_description_resume_logs">Журналдарды жалғастыру</string>
+    <string name="content_description_pause_logs">Журналдарды кідірту</string>
+    <string name="content_description_collapse_search">Іздеуді жию</string>
+    <string name="content_description_search_logs">Журналдардан іздеу</string>
+    <string name="content_description_more_options">Қосымша опциялар</string>
+
+    <!-- Tools -->
+    <string name="title_tools">Құралдар</string>
+    <string name="title_network">Желі</string>
+    <string name="network_quality">Желі сапасы</string>
+    <string name="network_quality_url">URL</string>
+    <string name="network_quality_serial">Тізбекті</string>
+    <string name="network_quality_http3">HTTP/3</string>
+    <string name="network_quality_max_runtime">Ең ұзақ орындалу уақыты</string>
+    <string name="network_quality_max_runtime_30s">30 сек</string>
+    <string name="network_quality_max_runtime_60s">60 сек</string>
+    <string name="network_quality_start">Тексеруді бастау</string>
+    <string name="network_quality_cancel">Тексеруден бас тарту</string>
+    <string name="network_quality_idle_latency">Бос кездегі кідіріс</string>
+    <string name="network_quality_download">Жүктеп алу</string>
+    <string name="network_quality_upload">Жүктеп салу</string>
+    <string name="network_quality_download_rpm">Жүктеп алу RPM</string>
+    <string name="network_quality_upload_rpm">Жүктеп салу RPM</string>
+    <string name="network_quality_confidence_high">Сенімділік жоғары</string>
+    <string name="network_quality_confidence_medium">Сенімділік орташа</string>
+    <string name="network_quality_confidence_low">Сенімділік төмен</string>
+    <string name="network_quality_metered_title">Трафигі өлшенетін қосылым</string>
+    <string name="network_quality_metered_message">Трафигі өлшенетін қосылымды пайдаланып жатырсыз. Бұл тексеру деректердің едәуір көлемін жұмсайды.</string>
+    <string name="network_quality_metered_continue">Жалғастыру</string>
+    <string name="tool_configuration">Конфигурация</string>
+    <string name="tool_results">Нәтижелер</string>
+    <string name="tool_outbound">Шығыс</string>
+    <string name="tool_default_outbound">Әдепкі</string>
+
+    <!-- Tailscale -->
+    <string name="tailscale_endpoints">Соңғы нүктелер</string>
+
+    <string name="tailscale_status">Мәртебесі</string>
+    <string name="tailscale_state">Күйі</string>
+    <string name="tailscale_network">Желі</string>
+    <string name="tailscale_hostname">Хост атауы</string>
+    <string name="tailscale_open_auth_url">Аутентификация URL мекенжайын ашу</string>
+    <string name="tailscale_open_auth_url_qr_code">Аутентификация URL мекенжайының QR кодын көрсету</string>
+    <string name="tailscale_this_device">Осы құрылғы</string>
+    <string name="tailscale_logout">Шығу</string>
+    <string name="tailscale_reauthenticate">Қайта аутентификациялау</string>
+    <string name="tailscale_connected">Қосылған</string>
+    <string name="tailscale_not_connected">Қосылмаған</string>
+    <string name="tailscale_addresses">Tailscale мекенжайлары</string>
+    <string name="tailscale_details">Мәліметтер</string>
+    <string name="tailscale_key_expiry">Кілттің жарамдылық мерзімі</string>
+    <string name="tailscale_exit_node">Шығу түйіні</string>
+    <string name="tailscale_active">Белсенді</string>
+    <string name="tailscale_ping">Ping</string>
+    <string name="tailscale_ping_start">Бастау</string>
+    <string name="tailscale_ping_stop">Тоқтату</string>
+    <string name="tailscale_ping_direct">Тікелей қосылым</string>
+    <string name="tailscale_ping_derp">DERP арқылы ретрансляцияланған қосылым</string>
+    <string name="tailscale_ping_peer_relay">Peer ретрансляциясы арқылы қосылым</string>
+    <string name="tailscale_ping_endpoint">Соңғы нүкте</string>
+    <string name="tailscale_ping_derp_region">DERP аймағы</string>
+    <string name="tailscale_ping_peer_relay_address">Peer ретрансляциясы</string>
+    <string name="tailscale_ping_connecting">Қосылуда…</string>
+    <string name="tailscale_ping_no_data">Деректер жоқ</string>
+    <string name="tailscale_shared_in">Бөлісілген</string>
+    <string name="tailscale_expired">Мерзімі өткен</string>
+    <string name="tailscale_expires_relative">Мерзімі: %1$s</string>
+    <string name="tailscale_key_expiry_disabled">Кілттің жарамдылық мерзімі өшірілген</string>
+    <string name="tailscale_last_seen">Соңғы рет көрінген</string>
+    <string name="tailscale_available">Қолжетімді</string>
+    <string name="tailscale_yes">Иә</string>
+
+    <!-- Tailscale SSH -->
+    <string name="tailscale_ssh_connect">SSH арқылы қосылу</string>
+    <string name="tailscale_ssh_options">SSH опциялары</string>
+    <string name="tailscale_ssh_username">Пайдаланушы аты</string>
+    <string name="tailscale_ssh_terminal_type">Терминал түрі</string>
+    <string name="tailscale_ssh_remember_options">SSH опцияларын есте сақтау</string>
+    <string name="tailscale_ssh_quick_connect">Жылдам қосылу</string>
+    <string name="tailscale_ssh_quick_connect_description">Қосулы болса, «Құралдар» бөліміндегі Tailscale жазбасының және peer тізіміндегі peer жазбаларының контекстік мәзірі (ұзақ басу) арқылы осы peer-ге жылдам қосыла аласыз.\n\nБасқа peer-лерге SSH арқылы қосылған кезде бұл peer «Жаңа сеанс» мәзірінде де көрсетіледі.</string>
+    <string name="tailscale_ssh_terminal_hint">Терминалдың көрінісін «Параметрлер» → «Ghostty конфигурациясы» бөлімінде реттей аласыз.</string>
+    <string name="tailscale_ssh_connect_button">Қосылу</string>
+    <string name="tailscale_ssh_connecting">Қосылуда…</string>
+    <string name="tailscale_ssh_no_sessions">Белсенді сеанстар жоқ</string>
+    <string name="terminal_session_ended">Сеанс аяқталды</string>
+    <string name="terminal_press_any_key">кез келген пернені басыңыз</string>
+    <string name="tailscale_ssh_new_session">Жаңа сеанс</string>
+    <string name="tailscale_ssh_close_session">Сеансты жабу</string>
+    <string name="terminal_notification_channel">Терминал хабарландырулары</string>
+
+    <!-- Terminal Configuration -->
+    <string name="tailscale_terminal_config">Ghostty конфигурациясы</string>
+    <string name="tailscale_terminal_light_theme">Ашық тақырып</string>
+    <string name="tailscale_terminal_dark_theme">Қараңғы тақырып</string>
+    <string name="tailscale_terminal_font_config">Қаріп</string>
+    <string name="tailscale_terminal_font">Қаріп тобы</string>
+    <string name="tailscale_terminal_font_size">Қаріп өлшемі</string>
+    <string name="tailscale_terminal_font_system">Жүйелік қаріптер</string>
+    <string name="tailscale_terminal_font_imported">Импортталған қаріптер</string>
+    <string name="tailscale_terminal_import_font">Файлдан импорттау</string>
+    <string name="tailscale_terminal_manage_fonts">Импортталған қаріптерді басқару</string>
+    <string name="tailscale_terminal_manage_fonts_done">Дайын</string>
+    <string name="tailscale_terminal_search_themes">Тақырыптарды іздеу</string>
+    <string name="tailscale_terminal_light_config">Ашық конфигурация</string>
+    <string name="tailscale_terminal_dark_config">Қараңғы конфигурация</string>
+    <string name="tailscale_terminal_theme">Тақырып</string>
+    <string name="tailscale_terminal_custom_config">Реттелетін конфигурация</string>
+    <string name="tailscale_terminal_edit_custom_config">Реттелетін конфигурацияны өңдеу</string>
+    <string name="tailscale_terminal_light_custom_config">Ашық реттелетін конфигурация</string>
+    <string name="tailscale_terminal_dark_custom_config">Қараңғы реттелетін конфигурация</string>
+    <string name="tailscale_terminal_font_follow_theme">Тақырыпқа сәйкес</string>
+    <string name="tailscale_terminal_import_config">Файлдан импорттау</string>
+
+    <!-- Taildrop -->
+    <plurals name="taildrop_file_count">
+        <item quantity="one">%1$d файл</item>
+        <item quantity="other">%1$d файл</item>
+    </plurals>
+    <string name="taildrop_send">Жіберу</string>
+    <string name="taildrop_receive">Қабылдау</string>
+    <string name="taildrop_files">Файлдар</string>
+    <string name="taildrop_to">Алушы: %1$s</string>
+    <string name="taildrop_from">Жіберуші: %1$s</string>
+    <string name="taildrop_save">Сақтау</string>
+    <string name="taildrop_share">Бөлісу</string>
+    <string name="taildrop_delete">Жою</string>
+    <string name="taildrop_drop_zone">Жіберу үшін файлдарды осында тастаңыз немесе таңдау үшін түртіңіз</string>
+    <string name="taildrop_done">Дайын</string>
+    <string name="taildrop_no_targets">Файлдарды қабылдай алатын құрылғылар жоқ</string>
+    <string name="taildrop_no_files_selected">Файлдар таңдалмаған</string>
+    <string name="taildrop_connecting">Қосылуда…</string>
+    <string name="taildrop_dismiss">Жасыру</string>
+    <string name="taildrop_open_app">sing-box ашу</string>
+    <string name="taildrop_notification_title">Файлдар жіберілуде</string>
+
+    <!-- STUN Test -->
+    <string name="stun_test">STUN тексеруі</string>
+    <string name="stun_server">Сервер</string>
+    <string name="stun_start">Тексеруді бастау</string>
+    <string name="stun_cancel">Тексеруден бас тарту</string>
+    <string name="stun_external_address">Сыртқы мекенжай</string>
+    <string name="stun_latency">Кідіріс</string>
+    <string name="stun_nat_mapping">NAT сәйкестендіру</string>
+    <string name="stun_nat_filtering">NAT сүзгілеу</string>
+    <string name="stun_nat_type_detection">NAT түрін анықтау</string>
+    <string name="stun_nat_not_supported">Сервер қолдамайды</string>
+
+    <!-- Shared Report -->
+    <string name="report_empty">Бос</string>
+    <string name="report_section_reports">Есептер</string>
+    <string name="report_section_files">Файлдар</string>
+    <string name="report_delete_all">Барлығын жою</string>
+    <string name="report_share">Бөлісу</string>
+    <string name="report_with_config">Конфигурациямен</string>
+    <string name="report_with_log">Журналмен</string>
+    <string name="report_share_privacy_warning">Журналдар мен конфигурация файлдарында жеке мазмұн болуы мүмкін, оларды жария етпеу керек.</string>
+    <string name="report_share_privacy_warning_config">Конфигурация файлдарында жеке мазмұн болуы мүмкін, оларды жария етпеу керек.</string>
+    <string name="report_with_age_encryption">Project S үшін age арқылы шифрлау</string>
+    <string name="report_age_encryption_description">[age](https://github.com/filosottile/age) – заманауи әрі қауіпсіз асимметриялық шифрлау құралы. Қосулы болса, ZIP файлы осы жобаның ашық кілтімен шифрланады, сондықтан оны жария түрде, мысалы, GitHub issues ішінде жариялауға болады.</string>
+    <string name="report_metadata">Метадеректер</string>
+    <string name="report_configuration">Конфигурация</string>
+    <string name="service_not_started">Қызмет іске қосылмаған</string>
+    <string name="service_reload_required">Өзгерістерді қолдану үшін қызметті қайта жүктеңіз</string>
+    <string name="service_restart_required">Өзгерістерді қолдану үшін қызметті қайта іске қосыңыз</string>
+
+    <!-- Crash Report -->
+    <string name="crash_report">Ақау туралы есеп</string>
+    <string name="crash_report_go_log">Go ақау журналы</string>
+    <string name="crash_report_jvm_log">JVM ақау журналы</string>
+    <string name="crash_report_description">Ақау орын алғанда есеп аласыз.</string>
+
+    <!-- OOM Report -->
+    <string name="oom_report">OOM есебі</string>
+    <string name="oom_report_description">Жад шектеуі қосулы болса, қызмет жады шектеуден асқанда есеп аласыз. Есеп жинауды қолмен де іске қосуға болады.</string>
+    <string name="oom_report_fetch">Жад есебін алу</string>
+    <string name="oom_report_enable_memory_limit">Жад шектеуін қосу</string>
+    <string name="oom_report_enable_memory_limit_description">Қызмет үшін икемді жад шектеуін береді. Қызмет осы жад шектеуінен аспау үшін бірнеше процесті орындайды.</string>
+    <string name="oom_report_memory_limit">Жад шектеуі</string>
+    <string name="oom_report_kill_connections">Қосылымдарды үзу</string>
+    <string name="oom_report_kill_connections_description">Қызмет жады шектеуден асқанда жадты босату үшін барлық қосылымды үзу.</string>
+
+    <!-- Power Report -->
+    <string name="power_report">Қуат есебі</string>
+    <string name="power_report_enable">Қуат есебін қосу</string>
+    <string name="power_report_enable_description">Қызметтің әр іске қосылуы үшін есеп сақталады</string>
+
+    <!-- Xposed Module -->
+    <string name="xposed_description">sing-box үшін артықшылықты жақсарту</string>
+
+    <!-- Privileged Enhancement -->
+    <string name="privilege_module_title">Артықшылықты модульдер</string>
+    <string name="lsposed_module_activated">LSPosed модулі белсендірілген</string>
+    <string name="lsposed_module_pending_update">LSPosed модулін жаңарту күтілуде</string>
+    <string name="lsposed_module_pending_downgrade">LSPosed модулінің нұсқасын төмендету күтілуде</string>
+    <string name="lsposed_module_not_activated">LSPosed модулі белсендірілмеген</string>
+    <string name="privilege_settings">Артықшылықты жақсарту</string>
+    <string name="privilege_settings_hide_title">Жасыру параметрлері</string>
+    <string name="privilege_settings_hide_description">Таңдалған қолданбалар үшін VPN анықтауға қарсы тұру</string>
+    <string name="privilege_settings_hide_manage">Басқару</string>
+    <string name="privilege_settings_hide_test">Тексеруді іске қосу</string>
+    <string name="privilege_settings_hide_test_result">Тексеру нәтижесі</string>
+    <string name="privilege_settings_hide_test_running">Анықтау тексерулері орындалуда…</string>
+    <string name="privilege_settings_hide_test_not_detected">Анықталмады</string>
+    <string name="privilege_settings_interface_rename_title">Интерфейс атауын өзгерту</string>
+    <string name="privilege_settings_interface_prefix">Интерфейс префиксі</string>
+    <string name="privilege_settings_vpn_detection_title">VPN анықтау</string>
+    <string name="privilege_settings_view_logs">Журналдарды көру</string>
+    <string name="privilege_settings_export_debug">Түзету ақпаратын экспорттау</string>
+    <string name="privilege_settings_hook_logs_empty">Журналдар жоқ</string>
+    <string name="hook_log_error_service_unavailable">Қосылым қызметі қолжетімсіз. Құрылғыны қайта іске қосыңыз немесе LSPosed модулін белсендіріңіз.</string>
+    <string name="hook_log_error_transaction_failed">Hook транзакциясы қабылданбады. LSPosed модулін жүктеу үшін құрылғыны қайта іске қосыңыз.</string>
+    <string name="hook_log_error_remote">Журналдарды оқу кезінде қашықтағы қате орын алды.</string>
+    <string name="hook_log_error_protocol">Журнал протоколы сәйкес емес. LSPosed модулін жаңарту үшін құрылғыны қайта іске қосыңыз.</string>
+    <string name="hook_log_error_unknown">Белгісіз қате.</string>
+    <string name="privilege_settings_export_debug_complete">Экспорт аяқталды</string>
+    <string name="privilege_settings_export_debug_message">Бұл файлда жеке ақпарат бар, оны жария түрде бөліспеу керек. Өлшемі: %s</string>
+    <string name="privilege_settings_export_debug_failed">Түзету ақпаратын экспорттау мүмкін болмады: %s</string>
+    <string name="privilege_settings_risky_app_title">Ескерту</string>
+    <string name="privilege_settings_risky_vpn_message_single">Бұл қолданба – VPN қолданбасы. VPN анықтауға қарсы тұру ақаулар тудыруы мүмкін: %1$s</string>
+    <string name="privilege_settings_risky_vpn_message_multi">Бұл қолданбалар – VPN қолданбалары. VPN анықтауға қарсы тұру ақаулар тудыруы мүмкін: %1$s</string>
+    <string name="privilege_settings_risky_management_message_single">Бұл қолданбада желіні басқару рұқсаттары бар. VPN анықтауға қарсы тұру ақаулар тудыруы мүмкін: %1$s</string>
+    <string name="privilege_settings_risky_management_message_multi">Бұл қолданбаларда желіні басқару рұқсаттары бар. VPN анықтауға қарсы тұру ақаулар тудыруы мүмкін: %1$s</string>
+    <string name="privilege_module_restart_action">Қайта іске қосу</string>
+    <string name="privilege_module_restart_failed">Қайта іске қосуды сұрау мүмкін болмады: %1$s</string>
+    <string name="privilege_module_restart_notification_title">Қайта іске қосу қажет</string>
+    <string name="privilege_module_restart_notification_message">LSPosed модулі жаңартылды. Өзгерістерді қолдану үшін құрылғыны қайта іске қосыңыз.</string>
+    <string name="privilege_module_restart_channel">LSPosed модулі</string>
+
+    <!-- Remote Control -->
+    <string name="remote_control">Қашықтан басқару</string>
+    <string name="remote_no_servers">Серверлер жоқ</string>
+    <string name="remote_new_server">Жаңа сервер</string>
+    <string name="remote_edit_server">Серверді өңдеу</string>
+    <string name="remote_local_device">Жергілікті құрылғы</string>
+    <string name="remote_manage_servers">Серверлерді басқару…</string>
+    <string name="remote_secret">Құпия кілт</string>
+    <string name="remote_optional">Міндетті емес</string>
+    <string name="remote_connecting">Қосылуда…</string>
+    <string name="remote_disconnect">Ажырату</string>
+    <string name="remote_invalid_url">Сервер URL мекенжайы жарамсыз: %1$s. Күтілетін пішім: host:port, http://host:port немесе https://host:port</string>
+    <string name="remote_connect_failed">Қашықтағы серверге қосылу мүмкін болмады: %1$s</string>
+    <string name="remote_disconnected_from">Қашықтағы серверден ажыратылды: %1$s</string>
+    <string name="remote_checking">Тексерілуде…</string>
+    <string name="remote_available">Қолжетімді</string>
+    <string name="remote_unavailable">Қолжетімсіз</string>
+
+    <string name="title_services">Қызметтер</string>
+    <string name="usbip_no_server">usbip-server табылмады</string>
+    <string name="usbip_no_devices">Осы usbip-server арқылы бөлісу үшін USB құрылғысын таңдаңыз.</string>
+    <string name="usbip_no_usb_devices">USB құрылғылары жалғанбаған</string>
+    <string name="usbip_connect_device">USB құрылғысын жалғау</string>
+    <string name="usbip_detach">Ажырату</string>
+    <string name="usbip_state_attaching">Тіркелуде…</string>
+    <string name="usbip_state_ready">Дайын</string>
+    <string name="usbip_state_error">Қате</string>
+    <string name="usbip_state_idle">Бос</string>
+    <string name="usbip_state_attached">Тіркелген</string>
+    <string name="usbip_state_unavailable">Қолжетімсіз</string>
+    <string name="usbip_identity">Сәйкестендіру</string>
+    <string name="usbip_connection">Қосылым</string>
+    <string name="usbip_class_interfaces">Класс және интерфейстер</string>
+    <string name="usbip_product">Өнім</string>
+    <string name="usbip_serial">Сериялық нөмір</string>
+    <string name="usbip_version">Нұсқа</string>
+    <string name="usbip_bus_id">Шина ID</string>
+    <string name="usbip_backend">Бэкенд</string>
+    <string name="usbip_speed">Жылдамдық</string>
+    <string name="usbip_bus_device">Шина / құрылғы</string>
+    <string name="usbip_device_class">Құрылғы класы</string>
+    <string name="usbip_configuration">Конфигурация</string>
+    <string name="usbip_interface">Интерфейс %1$d</string>
+    <string name="usbip_notification_title">USB/IP бөлісу</string>
+    <plurals name="usbip_notification_text">
+        <item quantity="one">%1$d USB құрылғысы бөлісілуде</item>
+        <item quantity="other">%1$d USB құрылғысы бөлісілуде</item>
+    </plurals>
+
+    <string name="endpoint_status">Мәртебесі</string>
+    <string name="endpoint_state">Күйі</string>
+    <string name="endpoint_authentication">Аутентификация</string>
+    <string name="endpoint_open_auth_url">Аутентификация URL мекенжайын ашу</string>
+    <string name="endpoint_open_auth_url_qr_code">Аутентификация URL мекенжайының QR кодын көрсету</string>
+    <string name="endpoint_server">Сервер</string>
+    <string name="endpoint_network">Желі</string>
+    <string name="endpoint_cipher">Шифр</string>
+    <string name="endpoint_flavor">Нұсқасы</string>
+    <string name="endpoint_transport">Тасымал</string>
+    <string name="endpoint_connected">Қосылған</string>
+    <string name="endpoint_username">Пайдаланушы аты</string>
+    <string name="endpoint_password">Құпиясөз</string>
+    <string name="endpoint_response">Жауап</string>
+    <string name="endpoint_submit">Жіберу</string>
+    <string name="endpoint_continue">Жалғастыру</string>
+    <string name="endpoint_verifying">Тексерілуде</string>
+    <string name="endpoint_globalprotect_sso_unsupported_android">GlobalProtect SAML браузер аутентификациясына Android жүйесінде қолдау көрсетілмейді.</string>
+    <string name="endpoint_browser_cookie_missing">Браузер аутентификациясы қажетті VPN cookie файлынсыз аяқталды.</string>
+    <string name="endpoint_browser_navigation_failed">Браузерде өту мүмкін болмады: %1$s</string>
+    <string name="endpoint_browser_too_many_windows">Аутентификация беті браузер терезелерін тым көп ашты.</string>
+    <string name="endpoint_browser_profile_unavailable">Бұл құрылғыда браузер аутентификациясы қолжетімсіз.</string>
+</resources>

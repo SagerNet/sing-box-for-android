@@ -1,0 +1,738 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- App -->
+    <string name="app_version_title">Versió de l’app</string>
+    <string name="badge_new">Nou</string>
+    <string name="language">Idioma</string>
+    <string name="system_default">Predeterminat del sistema</string>
+
+    <!-- Common Actions -->
+    <string name="ok">D’acord</string>
+    <string name="cancel">Cancel·la</string>
+    <string name="save">Desa</string>
+    <string name="discard">Descarta</string>
+    <string name="edit">Edita</string>
+    <string name="close">Tanca</string>
+    <string name="dismiss">Ignora</string>
+    <string name="stop">Atura</string>
+    <string name="reset">Restableix</string>
+    <string name="destroy">Destrueix</string>
+    <string name="clear">Esborra</string>
+    <string name="browse">Navega</string>
+    <string name="search">Cerca</string>
+    <string name="action">Acció</string>
+    <string name="action_start">Inicia</string>
+    <string name="action_deselect">Desselecciona</string>
+    <string name="action_reload">Torna a carregar</string>
+    <string name="action_restart">Reinicia</string>
+    <string name="action_toggle">Commuta</string>
+    <string name="expand">Desplega</string>
+    <string name="collapse">Replega</string>
+    <string name="expand_all">Desplega-ho tot</string>
+    <string name="collapse_all">Replega-ho tot</string>
+    <string name="previous">Anterior</string>
+    <string name="next">Següent</string>
+    <string name="update">Actualitza</string>
+    <string name="read_more">Més informació</string>
+    <string name="no_thanks">No, gràcies</string>
+    <string name="more_options">Més opcions</string>
+
+    <!-- Common States -->
+    <string name="enabled">Activat</string>
+    <string name="disabled">Desactivat</string>
+    <string name="loading">Carregant…</string>
+    <string name="calculating">Calculant…</string>
+    <string name="auto">Automàtic</string>
+    <string name="success">Fet</string>
+    <string name="default_text">Predeterminat</string>
+
+    <!-- Navigation Titles -->
+    <string name="title_dashboard">Tauler</string>
+    <string name="title_configuration">Perfils</string>
+    <string name="title_log">Registres</string>
+    <string name="title_settings">Configuració</string>
+    <string name="title_app_settings">App</string>
+    <string name="title_new_profile">Perfil nou</string>
+    <string name="title_edit_profile">Edició del perfil</string>
+    <string name="title_edit_configuration">Edició de la configuració</string>
+    <string name="title_groups">Grups</string>
+    <string name="title_debug">Depuració</string>
+    <string name="title_connections">Connexions</string>
+    <string name="title_others">Altres</string>
+    <string name="title_scan_result">Resultat de l’escaneig</string>
+
+    <!-- Status -->
+    <string name="status_default">Servei no iniciat</string>
+    <string name="status_starting">Iniciant</string>
+    <string name="status_stopping">Aturant</string>
+    <string name="status_started">Iniciat</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_items">Elements del tauler</string>
+    <string name="memory">Memòria</string>
+    <string name="goroutines">Goroutines</string>
+    <string name="upload">Pujada</string>
+    <string name="download">Baixada</string>
+    <string name="connections_in">Entrada</string>
+    <string name="connections_out">Sortida</string>
+    <string name="clash_mode">Mode Clash</string>
+    <string name="mode">Mode</string>
+    <string name="system_proxy">Servidor intermediari del sistema</string>
+    <string name="url_test">Prova</string>
+    <string name="drag_handle_to_reorder">Arrossega la nansa per reordenar els elements</string>
+    <string name="drag_to_reorder">Arrossega per reordenar</string>
+    <string name="reset_order">Restableix l’ordre</string>
+
+    <!-- Connections -->
+    <string name="search_connections">Cerca connexions…</string>
+    <string name="close_connections_confirm">Vols tancar totes les connexions?</string>
+    <string name="connection_state_all">Totes</string>
+    <string name="connection_state_active">Actives</string>
+    <string name="connection_state_closed">Tancades</string>
+    <string name="connection_empty_all">No hi ha connexions</string>
+    <string name="connection_empty_active">No hi ha connexions actives</string>
+    <string name="connection_empty_closed">No hi ha connexions tancades</string>
+    <string name="connection_empty_search">No hi ha cap connexió coincident</string>
+    <string name="connection_sort_date">Data</string>
+    <string name="connection_sort_traffic">Trànsit</string>
+    <string name="connection_sort_traffic_total">Trànsit total</string>
+    <string name="connection_close">Tanca</string>
+    <string name="connection_close_all">Tanca-ho tot</string>
+    <string name="connection_state">Estat</string>
+    <string name="connection_details">Detalls de la connexió</string>
+    <string name="connection_section_basic">Informació bàsica</string>
+    <string name="connection_section_metadata">Metadades</string>
+    <string name="connection_section_process">Informació del procés</string>
+    <string name="connection_created_at">Creada</string>
+    <string name="connection_closed_at">Tancada</string>
+    <string name="connection_duration">Durada</string>
+    <string name="connection_uplink">Enllaç de pujada</string>
+    <string name="connection_downlink">Enllaç de baixada</string>
+    <string name="connection_inbound">Entrada</string>
+    <string name="connection_inbound_type">Tipus d’entrada</string>
+    <string name="connection_outbound">Sortida</string>
+    <string name="connection_outbound_type">Tipus de sortida</string>
+    <string name="connection_ip_version">Versió d’IP</string>
+    <string name="connection_network">Xarxa</string>
+    <string name="connection_source">Origen</string>
+    <string name="connection_destination">Destinació</string>
+    <string name="connection_domain">Domini</string>
+    <string name="connection_protocol">Protocol</string>
+    <string name="connection_user">Usuari</string>
+    <string name="connection_from_outbound">Des de la sortida</string>
+    <string name="connection_match_rule">Regla coincident</string>
+    <string name="connection_chain">Cadena</string>
+    <string name="connection_process_id">ID del procés</string>
+    <string name="connection_user_id">ID de l’usuari</string>
+    <string name="connection_user_name">Nom d’usuari</string>
+    <string name="connection_process_path">Camí del procés</string>
+    <string name="connection_package_name">Nom del paquet</string>
+
+    <!-- Profiles -->
+    <string name="no_profiles">No hi ha cap perfil configurat</string>
+    <string name="add_profile">Afegeix un perfil</string>
+    <string name="update_profile">Actualitza el perfil</string>
+    <string name="import_remote_profile">Importa un perfil remot</string>
+    <string name="import_remote_profile_message">Segur que vols importar el perfil remot %1$s? Et connectaràs a %2$s per descarregar la configuració.</string>
+    <string name="import_from_file_description">Importa la configuració d’un arxiu local</string>
+    <string name="scan_qr_code_description">Escaneja un codi QR de configuració</string>
+    <string name="create_new_profile_description">Crea un perfil nou des de zero</string>
+    <string name="icloud_profile_unsupported">Els perfils d’iCloud no són compatibles amb aquesta plataforma</string>
+    <string name="profile_name">Nom</string>
+    <string name="profile_type">Tipus</string>
+    <string name="profile_source">Origen</string>
+    <string name="profile_import_file">Importa un arxiu</string>
+    <string name="profile_create">Crea</string>
+    <string name="profile_share_url">Comparteix l’URL com a codi QR</string>
+    <string name="profile_input_required">Obligatori</string>
+    <string name="profile_update">Actualitza</string>
+    <string name="profile_auto_update">Actualització automàtica</string>
+    <string name="profile_auto_update_interval">Interval d’actualització automàtica (minuts)</string>
+    <string name="profile_auto_update_interval_minimum_hint">El valor mínim és 15</string>
+    <string name="profile_type_local">Local</string>
+    <string name="profile_type_remote">Remot</string>
+    <string name="profile_type_remote_updated">Remot • %s</string>
+    <string name="profile_source_create_new">Crea’n un de nou</string>
+    <string name="profile_source_import">Importa</string>
+    <string name="profile_add_import_file">Importa d’un arxiu</string>
+    <string name="profile_add_scan_qr_code">Escaneja un codi QR</string>
+    <string name="profile_add_create_manually">Crea manualment</string>
+    <string name="profile_override">Substitució del perfil</string>
+    <string name="basic_information">Informació bàsica</string>
+    <string name="remote_configuration">Configuració remota</string>
+    <string name="last_updated_format">Última actualització: %s</string>
+    <string name="content">Contingut</string>
+    <string name="json_viewer">Visualitzador de JSON</string>
+    <string name="json_editor">Editor de JSON</string>
+    <string name="view_configuration">Mostra la configuració</string>
+    <string name="save_as_file">Desa com a arxiu</string>
+    <string name="share_as_file">Comparteix com a arxiu</string>
+    <string name="save_content_json">Desa el contingut com a arxiu JSON</string>
+    <string name="share_content_json">Comparteix el contingut com a arxiu JSON</string>
+    <string name="unsaved_changes">Canvis sense desar</string>
+    <string name="unsaved_changes_message">Tens canvis sense desar. Els vols descartar?</string>
+    <string name="import_profile_confirm_title">Importació del perfil</string>
+    <string name="import_profile_confirm_message">Vols importar el perfil “%s”?</string>
+    <string name="import_action">Importa</string>
+
+    <!-- Groups -->
+    <string name="group_selected_title">Seleccionat</string>
+
+    <!-- Log -->
+    <string name="log_level">Nivell de registre</string>
+    <string name="filter_label">Filtre: %s</string>
+    <string name="clear_filter">Esborra</string>
+    <string name="clear_logs">Esborra els registres</string>
+    <string name="search_logs_placeholder">Cerca als registres…</string>
+    <string name="logs_copied_to_clipboard">S’han copiat els registres al porta-retalls</string>
+    <string name="no_logs_to_copy">No hi ha registres per copiar</string>
+    <string name="no_logs_to_share">No hi ha registres per compartir</string>
+    <string name="intent_share_logs">Comparteix els registres</string>
+    <string name="selected_count">Seleccionats: %d</string>
+    <string name="not_selected">No seleccionat</string>
+    <string name="save_to_clipboard">Al porta-retalls</string>
+    <string name="save_to_file">A un arxiu</string>
+
+    <!-- Settings -->
+    <string name="service">Servei</string>
+    <string name="core">Nucli</string>
+    <string name="core_version_title">Versió del nucli</string>
+    <string name="core_data_size">Mida de les dades</string>
+    <string name="about">Informació</string>
+    <string name="source_code">Codi font</string>
+    <string name="sponsor">Patrocina</string>
+    <string name="working_directory">Directori de treball</string>
+    <string name="beta_settings">Configuració beta</string>
+    <string name="disable_deprecated_warnings">Desactiva els avisos d’obsolescència</string>
+    <string name="cache_size">Mida de la memòria cau</string>
+    <string name="clear_cache">Esborra la memòria cau</string>
+    <string name="notification_settings">Notificació</string>
+    <string name="enable_notification">Activa la notificació</string>
+    <string name="dynamic_notification">Mostra la velocitat en temps real a la notificació</string>
+    <string name="disable_notification_description">A causa de les restriccions d’Android, primer has de concedir el permís de notificacions i després anar a la configuració per desactivar la categoria de notificació.</string>
+    <string name="disable_notification_description_legacy">A causa de les restriccions d’Android, primer has de concedir el permís de notificacions i després anar a la informació de l’app per desactivar les notificacions.</string>
+    <string name="allow_bypass">Permet l’omissió</string>
+    <string name="allow_bypass_description">Si s’activa, les apps poden ometre aquesta connexió VPN i utilitzar directament la xarxa subjacent.</string>
+    <string name="android_documentation">Documentació d’Android</string>
+    <string name="auto_redirect">Redirecció automàtica</string>
+    <string name="auto_redirect_description">Cal el permís ROOT</string>
+    <string name="system_http_proxy">Servidor intermediari HTTP del sistema</string>
+    <string name="update_settings">Configuració d’actualitzacions</string>
+
+    <!-- Per-App Proxy -->
+    <string name="per_app_proxy">Servidor intermediari per app</string>
+    <string name="per_app_proxy_mode">Mode del servidor intermediari</string>
+    <string name="per_app_proxy_mode_include">Inclou</string>
+    <string name="per_app_proxy_mode_include_description">Només les apps seleccionades passen per la VPN</string>
+    <string name="per_app_proxy_mode_exclude">Exclou</string>
+    <string name="per_app_proxy_mode_exclude_description">Les apps seleccionades s’exclouran de la VPN</string>
+    <string name="per_app_proxy_action_copy">Copia</string>
+    <string name="per_app_proxy_action_copy_package_name">Nom del paquet</string>
+    <string name="per_app_proxy_action_copy_uid">UID</string>
+    <string name="per_app_proxy_sort_mode">Ordena per</string>
+    <string name="per_app_proxy_sort_mode_name">Per nom</string>
+    <string name="per_app_proxy_sort_mode_package_name">Per nom del paquet</string>
+    <string name="per_app_proxy_sort_mode_uid">Per UID</string>
+    <string name="per_app_proxy_sort_mode_install_time">Per data d’instal·lació</string>
+    <string name="per_app_proxy_sort_mode_update_time">Per data d’actualització</string>
+    <string name="per_app_proxy_sort_mode_reverse">Ordre invers</string>
+    <string name="per_app_proxy_filter">Filtre</string>
+    <string name="per_app_proxy_hide_system_apps">Amaga les apps del sistema</string>
+    <string name="per_app_proxy_hide_offline_apps">Amaga les apps sense connexió</string>
+    <string name="per_app_proxy_hide_disabled_apps">Amaga les apps desactivades</string>
+    <string name="per_app_proxy_select">Selecciona</string>
+    <string name="per_app_proxy_select_all">Selecciona-ho tot</string>
+    <string name="per_app_proxy_select_none">Desselecciona-ho tot</string>
+    <string name="per_app_proxy_backup">Còpia de seguretat</string>
+    <string name="per_app_proxy_import">Importa del porta-retalls</string>
+    <string name="per_app_proxy_export">Exporta al porta-retalls</string>
+    <string name="per_app_proxy_scan">Escaneja</string>
+    <string name="per_app_proxy_scan_china_apps">Apps xineses</string>
+    <string name="per_app_proxy_manage">Gestiona</string>
+    <string name="content_description_app_icon">Icona de l’app</string>
+    <string name="per_app_proxy_managed_mode">Mode gestionat</string>
+    <string name="per_app_proxy_managed_mode_description">Exclou automàticament les apps xineses</string>
+    <string name="per_app_proxy_package_query_mode">Mode</string>
+    <string name="per_app_proxy_shizuku_required">Si s’ha instal·lat des de Play Store, el servidor intermediari per app requereix Shizuku. Google Play es nega a permetre’ns utilitzar el permís QUERY_ALL_PACKAGES (tot i que no ho prohibeix a altres apps similars), necessari per llistar les apps.</string>
+    <string name="per_app_proxy_root_required">Si s’ha instal·lat des de Play Store, el servidor intermediari per app requereix ROOT. Google Play es nega a permetre’ns utilitzar el permís QUERY_ALL_PACKAGES (tot i que no ho prohibeix a altres apps similars), necessari per llistar les apps.</string>
+    <string name="privileged_access_required">Cal accés root o Shizuku per obtenir la llista completa d’apps</string>
+
+    <!-- Permissions -->
+    <string name="background_permission">Permís en segon pla</string>
+    <string name="background_permission_description">Sol·licita els permisos necessaris perquè la VPN funcioni correctament.\n\nSi utilitzes un dispositiu d’una empresa xinesa, és possible que la targeta no desaparegui després de concedir el permís.</string>
+    <string name="request_background_permission">Ignora l’optimització de la bateria</string>
+    <string name="location_permission_title">Permís d’ubicació</string>
+    <string name="location_permission_description">El perfil conté &lt;strong&gt;regles d’encaminament &lt;tt&gt;wifi_ssid&lt;/tt&gt; o &lt;tt&gt;wifi_bssid&lt;/tt&gt;&lt;/strong&gt;. Perquè funcionin, sing-box utilitza el permís d’&lt;strong&gt;ubicació&lt;/strong&gt; &lt;strong&gt;en segon pla&lt;/strong&gt; per obtenir informació sobre la xarxa Wi-Fi connectada. La informació s’utilitzarà &lt;strong&gt;només per a l’encaminament&lt;/strong&gt;.</string>
+    <string name="location_permission_background_description">A Android 10 i versions posteriors, cal el permís d’&lt;strong&gt;ubicació en segon pla&lt;/strong&gt;. Selecciona &lt;strong&gt;Permet sempre&lt;/strong&gt; per concedir el permís.</string>
+    <string name="local_network_permission_title">Permís de xarxa local</string>
+    <string name="local_network_permission_description">Android 17 i versions posteriors requereixen el permís de xarxa local per accedir a la xarxa Wi-Fi o Ethernet. Android el sol·licita com a dispositius propers.</string>
+    <string name="notification_permission_title">Permís de notificacions</string>
+    <string name="notification_permission_required_description">sing-box no pot mostrar la velocitat de la xarxa en temps real sense permís per enviar notificacions. Concedeix el permís o desactiva la notificació de velocitat en temps real abans d’iniciar el servei.</string>
+    <string name="root_access_required">Cal accés root</string>
+    <string name="root_access_denied">S’ha denegat l’accés root</string>
+
+    <!-- Updates -->
+    <string name="check_update">Comprova si hi ha actualitzacions</string>
+    <string name="check_update_automatic">Comprovació automàtica d’actualitzacions</string>
+    <string name="check_update_prompt_play">Vols activar la comprovació automàtica d’actualitzacions des de **Play Store**?</string>
+    <string name="check_update_prompt_github">Vols activar la comprovació automàtica d’actualitzacions des de **GitHub**?</string>
+    <string name="update_source">Font d’actualitzacions</string>
+    <string name="update_source_github">GitHub</string>
+    <string name="update_source_fdroid">F-Droid</string>
+    <string name="github_token">Testimoni de GitHub</string>
+    <string name="github_token_description">Obtén límits de freqüència més alts a l’API de GitHub</string>
+    <string name="update_track">Canal d’actualitzacions</string>
+    <string name="update_track_stable">Estable</string>
+    <string name="update_track_beta">Beta</string>
+    <string name="update_track_not_supported">El canal actual encara no admet la comprovació d’actualitzacions</string>
+    <string name="view_release">Mostra la versió</string>
+    <string name="downloading">Descarregant…</string>
+    <string name="exporting">Exportant…</string>
+    <string name="no_updates_available">No hi ha actualitzacions disponibles</string>
+    <string name="new_version_available">Versió nova disponible: %s</string>
+    <string name="auto_update">Actualització automàtica</string>
+    <string name="auto_update_description">Descarrega i instal·la automàticament les actualitzacions en segon pla</string>
+    <string name="fdroid_mirror">Rèplica d’F-Droid</string>
+    <string name="fdroid_mirror_test_all">Selecciona automàticament per latència</string>
+    <string name="fdroid_mirror_testing">Provant…</string>
+    <string name="fdroid_mirror_latency">%d ms</string>
+    <string name="fdroid_mirror_failed">Error</string>
+    <string name="fdroid_mirror_add">Afegeix una rèplica</string>
+    <string name="fdroid_mirror_name_hint">Nom</string>
+    <string name="fdroid_mirror_url_hint">URL</string>
+    <string name="fdroid_mirror_custom">Personalitzada</string>
+    <string name="fdroid_mirror_invalid_url">URL no vàlid</string>
+    <string name="fdroid_mirror_add_action">Afegeix</string>
+    <string name="fdroid_mirror_delete">Elimina</string>
+
+    <!-- Silent Install -->
+    <string name="silent_install">Instal·lació silenciosa</string>
+    <string name="silent_install_description">Instal·la les actualitzacions sense interacció</string>
+    <string name="silent_install_method">Mètode d’instal·lació</string>
+    <string name="silent_install_verify_failed">%s no està disponible o s’ha denegat el permís</string>
+    <string name="install_method_package_installer">PackageInstaller</string>
+    <string name="install_method_shizuku">Shizuku</string>
+    <string name="install_method_root">ROOT</string>
+    <string name="package_installer_not_available">No s’ha concedit el permís d’instal·lació</string>
+    <string name="grant_install_permission">Concedeix el permís d’instal·lació</string>
+    <string name="grant_install_permission_description">Permet instal·lar apps d’aquesta font</string>
+
+    <!-- Shizuku -->
+    <string name="shizuku_not_available">Shizuku no està instal·lat o no s’està executant</string>
+    <string name="shizuku_description">Shizuku permet que les apps utilitzin directament les API del sistema amb privilegis més alts</string>
+    <string name="get_shizuku">Obtén Shizuku</string>
+    <string name="start_shizuku">Inicia Shizuku</string>
+    <string name="request_shizuku">Sol·licita Shizuku</string>
+
+    <!-- Time -->
+    <string name="time_just_now">Ara mateix</string>
+    <string name="time_yesterday">Ahir</string>
+    <string name="time_now">Ara</string>
+    <string name="time_yesterday_short">1 d</string>
+    <string name="time_minutes_short">%d min</string>
+    <string name="time_hours_short">%d h</string>
+    <string name="time_days_short">%d d</string>
+    <plurals name="time_minutes_ago">
+        <item quantity="one">fa %d minut</item>
+        <item quantity="other">fa %d minuts</item>
+    </plurals>
+    <plurals name="time_hours_ago">
+        <item quantity="one">fa %d hora</item>
+        <item quantity="other">fa %d hores</item>
+    </plurals>
+    <plurals name="time_days_ago">
+        <item quantity="one">fa %d dia</item>
+        <item quantity="other">fa %d dies</item>
+    </plurals>
+
+    <!-- Menu -->
+    <string name="menu_undo">Desfés</string>
+    <string name="menu_redo">Refés</string>
+    <string name="menu_format">Formata</string>
+    <string name="menu_delete">Elimina</string>
+    <string name="menu_share">Comparteix</string>
+
+    <!-- Errors -->
+    <string name="error_title">Error</string>
+    <string name="error_missing_vpn_permission">Falta el permís de VPN</string>
+    <string name="error_empty_configuration">Configuració buida</string>
+    <string name="error_empty_file">Arxiu buit</string>
+    <string name="error_decode_profile">No s’ha pogut descodificar el perfil: %s</string>
+    <string name="error_invalid_configuration">Configuració de sing-box no vàlida: %s</string>
+    <string name="error_profile_not_found">No s’ha trobat el perfil</string>
+    <string name="error_configuration_file_not_found">No s’ha trobat l’arxiu de configuració</string>
+    <string name="error_invalid_remote_profile_uri">No és un URI de perfil remot de sing-box vàlid</string>
+    <string name="error_parse_profile_link">No s’ha pogut analitzar l’enllaç del perfil</string>
+    <string name="error_start_command_server">Inici del servidor d’ordres</string>
+    <string name="error_create_service">Creació del servei</string>
+    <string name="error_start_service">Inici del servei</string>
+    <string name="error_deprecated_warning">Avís d’obsolescència</string>
+    <string name="error_deprecated_documentation">Documentació</string>
+    <string name="file_manager_missing">Al dispositiu li falta un selector d’arxius estàndard d’Android. Instal·la’n un, com ara Material Files.</string>
+    <string name="no_file_manager">No s’ha trobat cap gestor d’arxius</string>
+
+    <!-- Failed Operations -->
+    <string name="failed_save_profile">No s’ha pogut desar el perfil: %s</string>
+    <string name="failed_save_logs">No s’han pogut desar els registres: %s</string>
+    <string name="failed_share_logs">No s’han pogut compartir els registres: %s</string>
+    <string name="failed_read_configuration">No s’ha pogut llegir la configuració: %s</string>
+    <string name="failed_export_configuration">No s’ha pogut exportar la configuració: %s</string>
+    <string name="failed_update_profile">No s’ha pogut actualitzar el perfil: %s</string>
+
+    <!-- Success Messages -->
+    <string name="success_profile_saved">S’ha desat el perfil</string>
+    <string name="success_logs_saved">S’han desat els registres</string>
+    <string name="success_configuration_saved">S’ha desat la configuració</string>
+    <string name="success_configuration_exported">S’ha exportat la configuració</string>
+    <string name="copied_to_clipboard">S’ha copiat al porta-retalls</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_clipboard_empty">El porta-retalls és buit</string>
+    <string name="toast_copied_to_clipboard">S’ha exportat al porta-retalls</string>
+    <string name="toast_imported_from_clipboard">S’ha importat del porta-retalls</string>
+
+    <!-- Scanning -->
+    <string name="profile_add_scan_use_front_camera">Càmera frontal</string>
+    <string name="profile_add_scan_use_vendor_analyzer">Analitzador MLKit</string>
+    <string name="profile_add_scan_enable_torch">Llanterna</string>
+    <string name="message_scanning">Escanejant…</string>
+    <string name="message_scan_app_no_apps_found">No s’ha trobat cap app coincident</string>
+    <string name="message_scan_app_found">S’han trobat les apps següents. Tria l’acció que vulguis.</string>
+
+    <!-- Icon Selection -->
+    <string name="icon">Icona</string>
+    <plurals name="icon_count">
+        <item quantity="one">%d icona</item>
+        <item quantity="other">%d icones</item>
+    </plurals>
+    <string name="no_icons_found">No s’ha trobat cap icona</string>
+    <string name="no_icons_match">Cap icona coincideix amb “%s”</string>
+    <string name="profile_icon">Icona del perfil</string>
+    <string name="select_icon">Selecciona una icona</string>
+    <string name="select_profile_icon">Selecciona la icona del perfil</string>
+    <string name="search_icons_placeholder">Cerca icones…</string>
+    <string name="search_icons">Cerca icones</string>
+    <string name="close_search">Tanca la cerca</string>
+    <string name="current_icon_format">Actual: %s</string>
+    <string name="categories">Categories</string>
+    <string name="all_icons">Totes les icones</string>
+    <string name="back_to_categories">Torna a les categories</string>
+
+    <!-- QR Code -->
+
+    <!-- QR Stream (QRS) -->
+    <string name="share_as_qrs">Comparteix com a flux QR</string>
+    <string name="qrs_fps">FPS</string>
+    <string name="qrs_slice_size">Mida del fragment</string>
+    <string name="qrs_what_is_qrs">Què és QRS</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">Cerca al document</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="content_description_back">Enrere</string>
+    <string name="content_description_scroll_to_bottom">Desplaça’t fins al final</string>
+    <string name="content_description_exit_selection_mode">Surt del mode de selecció</string>
+    <string name="content_description_copy_selected">Copia la selecció</string>
+    <string name="content_description_clear_search">Esborra la cerca</string>
+    <string name="content_description_qr_code">Codi QR</string>
+    <string name="content_description_resume_logs">Reprèn els registres</string>
+    <string name="content_description_pause_logs">Pausa els registres</string>
+    <string name="content_description_collapse_search">Replega la cerca</string>
+    <string name="content_description_search_logs">Cerca als registres</string>
+    <string name="content_description_more_options">Més opcions</string>
+
+    <!-- Tools -->
+    <string name="title_tools">Eines</string>
+    <string name="title_network">Xarxa</string>
+    <string name="network_quality">Qualitat de la xarxa</string>
+    <string name="network_quality_url">URL</string>
+    <string name="network_quality_serial">En sèrie</string>
+    <string name="network_quality_http3">HTTP/3</string>
+    <string name="network_quality_max_runtime">Durada màxima</string>
+    <string name="network_quality_max_runtime_30s">30 s</string>
+    <string name="network_quality_max_runtime_60s">60 s</string>
+    <string name="network_quality_start">Inicia la prova</string>
+    <string name="network_quality_cancel">Cancel·la la prova</string>
+    <string name="network_quality_idle_latency">Latència en repòs</string>
+    <string name="network_quality_download">Baixada</string>
+    <string name="network_quality_upload">Pujada</string>
+    <string name="network_quality_download_rpm">RPM de baixada</string>
+    <string name="network_quality_upload_rpm">RPM de pujada</string>
+    <string name="network_quality_confidence_high">Confiança alta</string>
+    <string name="network_quality_confidence_medium">Confiança mitjana</string>
+    <string name="network_quality_confidence_low">Confiança baixa</string>
+    <string name="network_quality_metered_title">Connexió amb límit de dades</string>
+    <string name="network_quality_metered_message">Estàs en una connexió amb límit de dades. Aquesta prova consumirà una quantitat important de dades.</string>
+    <string name="network_quality_metered_continue">Continua</string>
+    <string name="tool_configuration">Configuració</string>
+    <string name="tool_results">Resultats</string>
+    <string name="tool_outbound">Sortida</string>
+    <string name="tool_default_outbound">Predeterminada</string>
+
+    <!-- Tailscale -->
+    <string name="tailscale_endpoints">Punts finals</string>
+
+    <string name="tailscale_status">Estat</string>
+    <string name="tailscale_state">Estat</string>
+    <string name="tailscale_network">Xarxa</string>
+    <string name="tailscale_hostname">Nom d’amfitrió</string>
+    <string name="tailscale_open_auth_url">Obre l’URL d’autenticació</string>
+    <string name="tailscale_open_auth_url_qr_code">Mostra el codi QR de l’URL d’autenticació</string>
+    <string name="tailscale_this_device">Aquest dispositiu</string>
+    <string name="tailscale_logout">Tanca la sessió</string>
+    <string name="tailscale_reauthenticate">Torna a autenticar</string>
+    <string name="tailscale_connected">Connectat</string>
+    <string name="tailscale_not_connected">No connectat</string>
+    <string name="tailscale_addresses">Adreces de Tailscale</string>
+    <string name="tailscale_details">Detalls</string>
+    <string name="tailscale_key_expiry">Caducitat de la clau</string>
+    <string name="tailscale_exit_node">Node de sortida</string>
+    <string name="tailscale_active">Actiu</string>
+    <string name="tailscale_ping">Ping</string>
+    <string name="tailscale_ping_start">Inicia</string>
+    <string name="tailscale_ping_stop">Atura</string>
+    <string name="tailscale_ping_direct">Connexió directa</string>
+    <string name="tailscale_ping_derp">Connexió retransmesa per DERP</string>
+    <string name="tailscale_ping_peer_relay">Connexió amb retransmissió entre iguals</string>
+    <string name="tailscale_ping_endpoint">Punt final</string>
+    <string name="tailscale_ping_derp_region">Regió DERP</string>
+    <string name="tailscale_ping_peer_relay_address">Retransmissió entre iguals</string>
+    <string name="tailscale_ping_connecting">Connectant…</string>
+    <string name="tailscale_ping_no_data">No hi ha dades</string>
+    <string name="tailscale_shared_in">Compartit</string>
+    <string name="tailscale_expired">Caducat</string>
+    <string name="tailscale_expires_relative">Caduca %1$s</string>
+    <string name="tailscale_key_expiry_disabled">Caducitat de la clau desactivada</string>
+    <string name="tailscale_last_seen">Vist per última vegada</string>
+    <string name="tailscale_available">Disponible</string>
+    <string name="tailscale_yes">Sí</string>
+
+    <!-- Tailscale SSH -->
+    <string name="tailscale_ssh_connect">Connecta per SSH</string>
+    <string name="tailscale_ssh_options">Opcions d’SSH</string>
+    <string name="tailscale_ssh_username">Nom d’usuari</string>
+    <string name="tailscale_ssh_terminal_type">Tipus de terminal</string>
+    <string name="tailscale_ssh_remember_options">Recorda les opcions d’SSH</string>
+    <string name="tailscale_ssh_quick_connect">Connexió ràpida</string>
+    <string name="tailscale_ssh_quick_connect_description">Si s’activa, pots connectar-te ràpidament a aquest igual des del menú contextual (mantenint premut) de l’entrada de Tailscale a Eines i de les entrades de la llista d’iguals.\n\nAquest igual també apareixerà al menú Sessió nova quan estiguis connectat a altres iguals per SSH.</string>
+    <string name="tailscale_ssh_terminal_hint">Pots personalitzar l’aparença del terminal a Configuració → Configuració de Ghostty.</string>
+    <string name="tailscale_ssh_connect_button">Connecta</string>
+    <string name="tailscale_ssh_connecting">Connectant…</string>
+    <string name="tailscale_ssh_no_sessions">No hi ha sessions actives</string>
+    <string name="terminal_session_ended">La sessió ha finalitzat</string>
+    <string name="terminal_press_any_key">prem qualsevol tecla</string>
+    <string name="tailscale_ssh_new_session">Sessió nova</string>
+    <string name="tailscale_ssh_close_session">Tanca la sessió</string>
+    <string name="terminal_notification_channel">Notificacions del terminal</string>
+
+    <!-- Terminal Configuration -->
+    <string name="tailscale_terminal_config">Configuració de Ghostty</string>
+    <string name="tailscale_terminal_light_theme">Tema clar</string>
+    <string name="tailscale_terminal_dark_theme">Tema fosc</string>
+    <string name="tailscale_terminal_font_config">Tipus de lletra</string>
+    <string name="tailscale_terminal_font">Família tipogràfica</string>
+    <string name="tailscale_terminal_font_size">Mida del tipus de lletra</string>
+    <string name="tailscale_terminal_font_system">Tipus de lletra del sistema</string>
+    <string name="tailscale_terminal_font_imported">Tipus de lletra importats</string>
+    <string name="tailscale_terminal_import_font">Importa d’un arxiu</string>
+    <string name="tailscale_terminal_manage_fonts">Gestiona els tipus de lletra importats</string>
+    <string name="tailscale_terminal_manage_fonts_done">Fet</string>
+    <string name="tailscale_terminal_search_themes">Cerca temes</string>
+    <string name="tailscale_terminal_light_config">Configuració clara</string>
+    <string name="tailscale_terminal_dark_config">Configuració fosca</string>
+    <string name="tailscale_terminal_theme">Tema</string>
+    <string name="tailscale_terminal_custom_config">Configuració personalitzada</string>
+    <string name="tailscale_terminal_edit_custom_config">Edita la configuració personalitzada</string>
+    <string name="tailscale_terminal_light_custom_config">Configuració personalitzada clara</string>
+    <string name="tailscale_terminal_dark_custom_config">Configuració personalitzada fosca</string>
+    <string name="tailscale_terminal_font_follow_theme">Segueix el tema</string>
+    <string name="tailscale_terminal_import_config">Importa d’un arxiu</string>
+
+    <!-- Taildrop -->
+    <plurals name="taildrop_file_count">
+        <item quantity="one">%1$d arxiu</item>
+        <item quantity="other">%1$d arxius</item>
+    </plurals>
+    <string name="taildrop_send">Envia</string>
+    <string name="taildrop_receive">Rep</string>
+    <string name="taildrop_files">Arxius</string>
+    <string name="taildrop_to">a %1$s</string>
+    <string name="taildrop_from">de %1$s</string>
+    <string name="taildrop_save">Desa</string>
+    <string name="taildrop_share">Comparteix</string>
+    <string name="taildrop_delete">Elimina</string>
+    <string name="taildrop_drop_zone">Deixa anar aquí els arxius per enviar-los, o toca per seleccionar-los</string>
+    <string name="taildrop_done">Fet</string>
+    <string name="taildrop_no_targets">Cap dispositiu pot rebre arxius</string>
+    <string name="taildrop_no_files_selected">No hi ha cap arxiu seleccionat</string>
+    <string name="taildrop_connecting">Connectant…</string>
+    <string name="taildrop_dismiss">Ignora</string>
+    <string name="taildrop_open_app">Obre sing-box</string>
+    <string name="taildrop_notification_title">Enviant arxius</string>
+
+    <!-- STUN Test -->
+    <string name="stun_test">Prova STUN</string>
+    <string name="stun_server">Servidor</string>
+    <string name="stun_start">Inicia la prova</string>
+    <string name="stun_cancel">Cancel·la la prova</string>
+    <string name="stun_external_address">Adreça externa</string>
+    <string name="stun_latency">Latència</string>
+    <string name="stun_nat_mapping">Assignació NAT</string>
+    <string name="stun_nat_filtering">Filtratge NAT</string>
+    <string name="stun_nat_type_detection">Detecció del tipus de NAT</string>
+    <string name="stun_nat_not_supported">El servidor no ho admet</string>
+
+    <!-- Shared Report -->
+    <string name="report_empty">Buit</string>
+    <string name="report_section_reports">Informes</string>
+    <string name="report_section_files">Arxius</string>
+    <string name="report_delete_all">Elimina-ho tot</string>
+    <string name="report_share">Comparteix</string>
+    <string name="report_with_config">Amb la configuració</string>
+    <string name="report_with_log">Amb el registre</string>
+    <string name="report_share_privacy_warning">Els registres i els arxius de configuració poden contenir informació privada i no s’han de fer públics.</string>
+    <string name="report_share_privacy_warning_config">Els arxius de configuració poden contenir informació privada i no s’han de fer públics.</string>
+    <string name="report_with_age_encryption">Xifra amb age per a Project S</string>
+    <string name="report_age_encryption_description">[age](https://github.com/filosottile/age) és una eina de xifratge asimètric moderna i segura. Si s’activa, l’arxiu ZIP es xifra amb la clau pública d’aquest projecte perquè es pugui publicar obertament, p. ex., en incidències de GitHub.</string>
+    <string name="report_metadata">Metadades</string>
+    <string name="report_configuration">Configuració</string>
+    <string name="service_not_started">Servei no iniciat</string>
+    <string name="service_reload_required">Torna a carregar el servei per aplicar els canvis</string>
+    <string name="service_restart_required">Reinicia el servei per aplicar els canvis</string>
+
+    <!-- Crash Report -->
+    <string name="crash_report">Informe d’errors</string>
+    <string name="crash_report_go_log">Registre d’errors de Go</string>
+    <string name="crash_report_jvm_log">Registre d’errors de la JVM</string>
+    <string name="crash_report_description">Rebràs un informe quan es produeixi un error greu.</string>
+
+    <!-- OOM Report -->
+    <string name="oom_report">Informe d’OOM</string>
+    <string name="oom_report_description">Si el límit de memòria està activat, rebràs un informe quan la memòria del servei superi el límit. També pots iniciar manualment la recollida d’informes.</string>
+    <string name="oom_report_fetch">Obtén l’informe de memòria</string>
+    <string name="oom_report_enable_memory_limit">Activa el límit de memòria</string>
+    <string name="oom_report_enable_memory_limit_description">Proporciona un límit de memòria flexible per al servei. El servei durà a terme diversos processos per intentar mantenir-se dins d’aquest límit.</string>
+    <string name="oom_report_memory_limit">Límit de memòria</string>
+    <string name="oom_report_kill_connections">Finalitza les connexions</string>
+    <string name="oom_report_kill_connections_description">Finalitza totes les connexions per alliberar memòria quan la memòria del servei superi el límit.</string>
+
+    <!-- Power Report -->
+    <string name="power_report">Informe d’energia</string>
+    <string name="power_report_enable">Activa l’informe d’energia</string>
+    <string name="power_report_enable_description">Es desa un informe per cada execució del servei</string>
+
+    <!-- Xposed Module -->
+    <string name="xposed_description">Millora amb privilegis per a sing-box</string>
+
+    <!-- Privileged Enhancement -->
+    <string name="privilege_module_title">Mòduls amb privilegis</string>
+    <string name="lsposed_module_activated">Mòdul LSPosed activat</string>
+    <string name="lsposed_module_pending_update">Actualització del mòdul LSPosed pendent</string>
+    <string name="lsposed_module_pending_downgrade">Reversió del mòdul LSPosed pendent</string>
+    <string name="lsposed_module_not_activated">Mòdul LSPosed no activat</string>
+    <string name="privilege_settings">Millora amb privilegis</string>
+    <string name="privilege_settings_hide_title">Amaga la configuració</string>
+    <string name="privilege_settings_hide_description">Evita la detecció de la VPN a les apps seleccionades</string>
+    <string name="privilege_settings_hide_manage">Gestiona</string>
+    <string name="privilege_settings_hide_test">Executa la prova</string>
+    <string name="privilege_settings_hide_test_result">Resultat de la prova</string>
+    <string name="privilege_settings_hide_test_running">Executant les proves de detecció…</string>
+    <string name="privilege_settings_hide_test_not_detected">No detectat</string>
+    <string name="privilege_settings_interface_rename_title">Canvi de nom de la interfície</string>
+    <string name="privilege_settings_interface_prefix">Prefix de la interfície</string>
+    <string name="privilege_settings_vpn_detection_title">Detecció de VPN</string>
+    <string name="privilege_settings_view_logs">Mostra els registres</string>
+    <string name="privilege_settings_export_debug">Exporta la informació de depuració</string>
+    <string name="privilege_settings_hook_logs_empty">No hi ha registres</string>
+    <string name="hook_log_error_service_unavailable">El servei de connectivitat no està disponible. Reinicia el dispositiu o activa el mòdul LSPosed.</string>
+    <string name="hook_log_error_transaction_failed">S’ha rebutjat la transacció del hook. Reinicia el dispositiu per carregar el mòdul LSPosed.</string>
+    <string name="hook_log_error_remote">Error remot en llegir els registres.</string>
+    <string name="hook_log_error_protocol">El protocol de registre no coincideix. Reinicia el dispositiu per actualitzar el mòdul LSPosed.</string>
+    <string name="hook_log_error_unknown">Error desconegut.</string>
+    <string name="privilege_settings_export_debug_complete">Exportació completada</string>
+    <string name="privilege_settings_export_debug_message">Aquest arxiu conté informació privada i no s’ha de compartir públicament. Mida: %s</string>
+    <string name="privilege_settings_export_debug_failed">No s’ha pogut exportar la informació de depuració: %s</string>
+    <string name="privilege_settings_risky_app_title">Avís</string>
+    <string name="privilege_settings_risky_vpn_message_single">Aquesta app és una app de VPN. Evitar la detecció de la VPN pot causar problemes: %1$s</string>
+    <string name="privilege_settings_risky_vpn_message_multi">Aquestes apps són apps de VPN. Evitar la detecció de la VPN pot causar problemes: %1$s</string>
+    <string name="privilege_settings_risky_management_message_single">Aquesta app té permisos de gestió de xarxa. Evitar la detecció de la VPN pot causar problemes: %1$s</string>
+    <string name="privilege_settings_risky_management_message_multi">Aquestes apps tenen permisos de gestió de xarxa. Evitar la detecció de la VPN pot causar problemes: %1$s</string>
+    <string name="privilege_module_restart_action">Reinicia</string>
+    <string name="privilege_module_restart_failed">No s’ha pogut sol·licitar el reinici: %1$s</string>
+    <string name="privilege_module_restart_notification_title">Cal reiniciar</string>
+    <string name="privilege_module_restart_notification_message">S’ha actualitzat el mòdul LSPosed. Reinicia el dispositiu per aplicar els canvis.</string>
+    <string name="privilege_module_restart_channel">Mòdul LSPosed</string>
+
+    <!-- Remote Control -->
+    <string name="remote_control">Control remot</string>
+    <string name="remote_no_servers">No hi ha servidors</string>
+    <string name="remote_new_server">Servidor nou</string>
+    <string name="remote_edit_server">Edició del servidor</string>
+    <string name="remote_local_device">Dispositiu local</string>
+    <string name="remote_manage_servers">Gestiona els servidors…</string>
+    <string name="remote_secret">Secret</string>
+    <string name="remote_optional">Opcional</string>
+    <string name="remote_connecting">Connectant…</string>
+    <string name="remote_disconnect">Desconnecta</string>
+    <string name="remote_invalid_url">URL del servidor no vàlid: %1$s. S’esperava host:port, http://host:port o https://host:port</string>
+    <string name="remote_connect_failed">No s’ha pogut connectar al servidor remot %1$s</string>
+    <string name="remote_disconnected_from">S’ha desconnectat del servidor remot %1$s</string>
+    <string name="remote_checking">Comprovant…</string>
+    <string name="remote_available">Disponible</string>
+    <string name="remote_unavailable">No disponible</string>
+
+    <string name="title_services">Serveis</string>
+    <string name="usbip_no_server">No s’ha trobat cap usbip-server</string>
+    <string name="usbip_no_devices">Tria un dispositiu USB per compartir-lo a través d’aquest usbip-server.</string>
+    <string name="usbip_no_usb_devices">No hi ha cap dispositiu USB connectat</string>
+    <string name="usbip_connect_device">Connecta un dispositiu USB</string>
+    <string name="usbip_detach">Desvincula</string>
+    <string name="usbip_state_attaching">Vinculant…</string>
+    <string name="usbip_state_ready">A punt</string>
+    <string name="usbip_state_error">Error</string>
+    <string name="usbip_state_idle">Inactiu</string>
+    <string name="usbip_state_attached">Vinculat</string>
+    <string name="usbip_state_unavailable">No disponible</string>
+    <string name="usbip_identity">Identitat</string>
+    <string name="usbip_connection">Connexió</string>
+    <string name="usbip_class_interfaces">Classe i interfícies</string>
+    <string name="usbip_product">Producte</string>
+    <string name="usbip_serial">Número de sèrie</string>
+    <string name="usbip_version">Versió</string>
+    <string name="usbip_bus_id">ID del bus</string>
+    <string name="usbip_backend">Rerefons</string>
+    <string name="usbip_speed">Velocitat</string>
+    <string name="usbip_bus_device">Bus / dispositiu</string>
+    <string name="usbip_device_class">Classe del dispositiu</string>
+    <string name="usbip_configuration">Configuració</string>
+    <string name="usbip_interface">Interfície %1$d</string>
+    <string name="usbip_notification_title">Compartició USB/IP</string>
+    <plurals name="usbip_notification_text">
+        <item quantity="one">Compartint %1$d dispositiu USB</item>
+        <item quantity="other">Compartint %1$d dispositius USB</item>
+    </plurals>
+
+    <string name="endpoint_status">Estat</string>
+    <string name="endpoint_state">Estat</string>
+    <string name="endpoint_authentication">Autenticació</string>
+    <string name="endpoint_open_auth_url">Obre l’URL d’autenticació</string>
+    <string name="endpoint_open_auth_url_qr_code">Mostra el codi QR de l’URL d’autenticació</string>
+    <string name="endpoint_server">Servidor</string>
+    <string name="endpoint_network">Xarxa</string>
+    <string name="endpoint_cipher">Xifratge</string>
+    <string name="endpoint_flavor">Variant</string>
+    <string name="endpoint_transport">Transport</string>
+    <string name="endpoint_connected">Connectat</string>
+    <string name="endpoint_username">Nom d’usuari</string>
+    <string name="endpoint_password">Contrasenya</string>
+    <string name="endpoint_response">Resposta</string>
+    <string name="endpoint_submit">Envia</string>
+    <string name="endpoint_continue">Continua</string>
+    <string name="endpoint_verifying">Verificant</string>
+    <string name="endpoint_globalprotect_sso_unsupported_android">L’autenticació SAML de GlobalProtect amb el navegador no és compatible amb Android.</string>
+    <string name="endpoint_browser_cookie_missing">L’autenticació amb el navegador ha finalitzat sense la galeta de VPN necessària.</string>
+    <string name="endpoint_browser_navigation_failed">Error de navegació del navegador: %1$s</string>
+    <string name="endpoint_browser_too_many_windows">La pàgina d’autenticació ha obert massa finestres del navegador.</string>
+    <string name="endpoint_browser_profile_unavailable">L’autenticació amb el navegador no està disponible en aquest dispositiu.</string>
+</resources>

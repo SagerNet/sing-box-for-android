@@ -64,6 +64,7 @@ import io.nekohasekai.sfa.compose.theme.Theme
 import io.nekohasekai.sfa.constant.Alert
 import io.nekohasekai.sfa.constant.Status
 import io.nekohasekai.sfa.database.Settings
+import io.nekohasekai.sfa.utils.AppLanguage
 import io.nekohasekai.sfa.utils.RemoteControlManager
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
@@ -84,6 +85,7 @@ class ShareActivity :
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        AppLanguage.applyCoreLocale(this)
         enableEdgeToEdge()
         sendID = savedInstanceState?.getLong(STATE_SEND_ID) ?: -1L
         lifecycleScope.launch {

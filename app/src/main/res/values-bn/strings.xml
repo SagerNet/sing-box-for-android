@@ -1,0 +1,738 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- App -->
+    <string name="app_version_title">অ্যাপ ভার্সন</string>
+    <string name="badge_new">নতুন</string>
+    <string name="language">ভাষা</string>
+    <string name="system_default">সিস্টেম ডিফল্ট</string>
+
+    <!-- Common Actions -->
+    <string name="ok">ঠিক আছে</string>
+    <string name="cancel">বাতিল করুন</string>
+    <string name="save">সেভ করুন</string>
+    <string name="discard">বাতিল করুন</string>
+    <string name="edit">এডিট করুন</string>
+    <string name="close">বন্ধ করুন</string>
+    <string name="dismiss">সরিয়ে দিন</string>
+    <string name="stop">থামান</string>
+    <string name="reset">রিসেট করুন</string>
+    <string name="destroy">ধ্বংস করুন</string>
+    <string name="clear">মুছে ফেলুন</string>
+    <string name="browse">ব্রাউজ করুন</string>
+    <string name="search">সার্চ করুন</string>
+    <string name="action">অ্যাকশন</string>
+    <string name="action_start">শুরু করুন</string>
+    <string name="action_deselect">বাছাই সরান</string>
+    <string name="action_reload">রিলোড করুন</string>
+    <string name="action_restart">রিস্টার্ট করুন</string>
+    <string name="action_toggle">টগল করুন</string>
+    <string name="expand">বড় করুন</string>
+    <string name="collapse">ছোট করুন</string>
+    <string name="expand_all">সব বড় করুন</string>
+    <string name="collapse_all">সব ছোট করুন</string>
+    <string name="previous">আগের</string>
+    <string name="next">পরের</string>
+    <string name="update">আপডেট করুন</string>
+    <string name="read_more">আরও পড়ুন</string>
+    <string name="no_thanks">না, ধন্যবাদ</string>
+    <string name="more_options">আরও বিকল্প</string>
+
+    <!-- Common States -->
+    <string name="enabled">চালু</string>
+    <string name="disabled">বন্ধ</string>
+    <string name="loading">লোড হচ্ছে…</string>
+    <string name="calculating">গণনা করা হচ্ছে...</string>
+    <string name="auto">অটো</string>
+    <string name="success">সফল</string>
+    <string name="default_text">ডিফল্ট</string>
+
+    <!-- Navigation Titles -->
+    <string name="title_dashboard">ড্যাশবোর্ড</string>
+    <string name="title_configuration">প্রোফাইল</string>
+    <string name="title_log">লগ</string>
+    <string name="title_settings">সেটিংস</string>
+    <string name="title_app_settings">অ্যাপ</string>
+    <string name="title_new_profile">নতুন প্রোফাইল</string>
+    <string name="title_edit_profile">প্রোফাইল এডিট করুন</string>
+    <string name="title_edit_configuration">কনফিগারেশন এডিট করুন</string>
+    <string name="title_groups">গ্রুপ</string>
+    <string name="title_debug">ডিবাগ</string>
+    <string name="title_connections">কানেকশন</string>
+    <string name="title_others">অন্যান্য</string>
+    <string name="title_scan_result">স্ক্যানের ফলাফল</string>
+
+    <!-- Status -->
+    <string name="status_default">সার্ভিস শুরু হয়নি</string>
+    <string name="status_starting">শুরু হচ্ছে</string>
+    <string name="status_stopping">বন্ধ হচ্ছে</string>
+    <string name="status_started">শুরু হয়েছে</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_items">ড্যাশবোর্ড আইটেম</string>
+    <string name="memory">মেমরি</string>
+    <string name="goroutines">Goroutine</string>
+    <string name="upload">আপলোড</string>
+    <string name="download">ডাউনলোড</string>
+    <string name="connections_in">ইনবাউন্ড</string>
+    <string name="connections_out">আউটবাউন্ড</string>
+    <string name="clash_mode">Clash মোড</string>
+    <string name="mode">মোড</string>
+    <string name="system_proxy">সিস্টেম প্রক্সি</string>
+    <string name="url_test">পরীক্ষা করুন</string>
+    <string name="drag_handle_to_reorder">আইটেমের ক্রম বদলাতে হ্যান্ডেল টেনে আনুন</string>
+    <string name="drag_to_reorder">ক্রম বদলাতে টেনে আনুন</string>
+    <string name="reset_order">ক্রম রিসেট করুন</string>
+
+    <!-- Connections -->
+    <string name="search_connections">কানেকশন সার্চ করুন…</string>
+    <string name="close_connections_confirm">সব কানেকশন বন্ধ করবেন?</string>
+    <string name="connection_state_all">সব</string>
+    <string name="connection_state_active">সক্রিয়</string>
+    <string name="connection_state_closed">বন্ধ</string>
+    <string name="connection_empty_all">কোনও কানেকশন নেই</string>
+    <string name="connection_empty_active">কোনও সক্রিয় কানেকশন নেই</string>
+    <string name="connection_empty_closed">কোনও বন্ধ কানেকশন নেই</string>
+    <string name="connection_empty_search">মিলে যাওয়া কোনও কানেকশন নেই</string>
+    <string name="connection_sort_date">তারিখ</string>
+    <string name="connection_sort_traffic">ট্রাফিক</string>
+    <string name="connection_sort_traffic_total">মোট ট্রাফিক</string>
+    <string name="connection_close">বন্ধ করুন</string>
+    <string name="connection_close_all">সব বন্ধ করুন</string>
+    <string name="connection_state">অবস্থা</string>
+    <string name="connection_details">কানেকশনের বিবরণ</string>
+    <string name="connection_section_basic">মৌলিক তথ্য</string>
+    <string name="connection_section_metadata">মেটাডেটা</string>
+    <string name="connection_section_process">প্রসেসের তথ্য</string>
+    <string name="connection_created_at">তৈরির সময়</string>
+    <string name="connection_closed_at">বন্ধের সময়</string>
+    <string name="connection_duration">সময়কাল</string>
+    <string name="connection_uplink">আপলিংক</string>
+    <string name="connection_downlink">ডাউনলিংক</string>
+    <string name="connection_inbound">ইনবাউন্ড</string>
+    <string name="connection_inbound_type">ইনবাউন্ডের ধরন</string>
+    <string name="connection_outbound">আউটবাউন্ড</string>
+    <string name="connection_outbound_type">আউটবাউন্ডের ধরন</string>
+    <string name="connection_ip_version">IP ভার্সন</string>
+    <string name="connection_network">নেটওয়ার্ক</string>
+    <string name="connection_source">সোর্স</string>
+    <string name="connection_destination">গন্তব্য</string>
+    <string name="connection_domain">ডোমেন</string>
+    <string name="connection_protocol">প্রোটোকল</string>
+    <string name="connection_user">ব্যবহারকারী</string>
+    <string name="connection_from_outbound">যে আউটবাউন্ড থেকে</string>
+    <string name="connection_match_rule">মিলে যাওয়া নিয়ম</string>
+    <string name="connection_chain">চেন</string>
+    <string name="connection_process_id">প্রসেস ID</string>
+    <string name="connection_user_id">ব্যবহারকারী ID</string>
+    <string name="connection_user_name">ব্যবহারকারীর নাম</string>
+    <string name="connection_process_path">প্রসেস পাথ</string>
+    <string name="connection_package_name">প্যাকেজের নাম</string>
+
+    <!-- Profiles -->
+    <string name="no_profiles">কোনও প্রোফাইল কনফিগার করা নেই</string>
+    <string name="add_profile">প্রোফাইল যোগ করুন</string>
+    <string name="update_profile">প্রোফাইল আপডেট করুন</string>
+    <string name="import_remote_profile">রিমোট প্রোফাইল ইমপোর্ট করুন</string>
+    <string name="import_remote_profile_message">আপনি কি নিশ্চিতভাবে রিমোট প্রোফাইল %1$s ইমপোর্ট করতে চান? কনফিগারেশন ডাউনলোড করতে আপনি %2$s-এ কানেক্ট করবেন।</string>
+    <string name="import_from_file_description">লোকাল ফাইল থেকে কনফিগারেশন ইমপোর্ট করুন</string>
+    <string name="scan_qr_code_description">কনফিগারেশন QR কোড স্ক্যান করুন</string>
+    <string name="create_new_profile_description">একেবারে শুরু থেকে নতুন প্রোফাইল তৈরি করুন</string>
+    <string name="icloud_profile_unsupported">বর্তমান প্ল্যাটফর্মে iCloud প্রোফাইল সমর্থিত নয়</string>
+    <string name="profile_name">নাম</string>
+    <string name="profile_type">ধরন</string>
+    <string name="profile_source">সোর্স</string>
+    <string name="profile_import_file">ফাইল ইমপোর্ট করুন</string>
+    <string name="profile_create">তৈরি করুন</string>
+    <string name="profile_share_url">URL QR কোড হিসেবে শেয়ার করুন</string>
+    <string name="profile_input_required">আবশ্যক</string>
+    <string name="profile_update">আপডেট করুন</string>
+    <string name="profile_auto_update">অটো আপডেট</string>
+    <string name="profile_auto_update_interval">অটো আপডেটের ব্যবধান (মিনিট)</string>
+    <string name="profile_auto_update_interval_minimum_hint">সর্বনিম্ন মান 15</string>
+    <string name="profile_type_local">লোকাল</string>
+    <string name="profile_type_remote">রিমোট</string>
+    <string name="profile_type_remote_updated">রিমোট • %s</string>
+    <string name="profile_source_create_new">নতুন তৈরি করুন</string>
+    <string name="profile_source_import">ইমপোর্ট করুন</string>
+    <string name="profile_add_import_file">ফাইল থেকে ইমপোর্ট করুন</string>
+    <string name="profile_add_scan_qr_code">QR কোড স্ক্যান করুন</string>
+    <string name="profile_add_create_manually">ম্যানুয়ালি তৈরি করুন</string>
+    <string name="profile_override">প্রোফাইল ওভাররাইড</string>
+    <string name="basic_information">মৌলিক তথ্য</string>
+    <string name="remote_configuration">রিমোট কনফিগারেশন</string>
+    <string name="last_updated_format">শেষ আপডেট: %s</string>
+    <string name="content">কনটেন্ট</string>
+    <string name="json_viewer">JSON ভিউয়ার</string>
+    <string name="json_editor">JSON এডিটর</string>
+    <string name="view_configuration">কনফিগারেশন দেখুন</string>
+    <string name="save_as_file">ফাইল হিসেবে সেভ করুন</string>
+    <string name="share_as_file">ফাইল হিসেবে শেয়ার করুন</string>
+    <string name="save_content_json">কনটেন্ট JSON ফাইল সেভ করুন</string>
+    <string name="share_content_json">কনটেন্ট JSON ফাইল শেয়ার করুন</string>
+    <string name="unsaved_changes">সেভ না করা পরিবর্তন</string>
+    <string name="unsaved_changes_message">আপনার কিছু পরিবর্তন সেভ করা হয়নি। সেগুলি বাতিল করতে চান?</string>
+    <string name="import_profile_confirm_title">প্রোফাইল ইমপোর্ট করুন</string>
+    <string name="import_profile_confirm_message">প্রোফাইল “%s” ইমপোর্ট করবেন?</string>
+    <string name="import_action">ইমপোর্ট করুন</string>
+
+    <!-- Groups -->
+    <string name="group_selected_title">বাছাই করা</string>
+
+    <!-- Log -->
+    <string name="log_level">লগ লেভেল</string>
+    <string name="filter_label">ফিল্টার: %s</string>
+    <string name="clear_filter">মুছে ফেলুন</string>
+    <string name="clear_logs">লগ মুছে ফেলুন</string>
+    <string name="search_logs_placeholder">লগ সার্চ করুন…</string>
+    <string name="logs_copied_to_clipboard">লগ ক্লিপবোর্ডে কপি করা হয়েছে</string>
+    <string name="no_logs_to_copy">কপি করার মতো কোনও লগ নেই</string>
+    <string name="no_logs_to_share">শেয়ার করার মতো কোনও লগ নেই</string>
+    <string name="intent_share_logs">লগ শেয়ার করুন</string>
+    <string name="selected_count">%dটি বাছাই করা হয়েছে</string>
+    <string name="not_selected">বাছাই করা হয়নি</string>
+    <string name="save_to_clipboard">ক্লিপবোর্ডে</string>
+    <string name="save_to_file">ফাইলে</string>
+
+    <!-- Settings -->
+    <string name="service">সার্ভিস</string>
+    <string name="core">কোর</string>
+    <string name="core_version_title">কোর ভার্সন</string>
+    <string name="core_data_size">ডেটার সাইজ</string>
+    <string name="about">সম্পর্কে</string>
+    <string name="source_code">সোর্স কোড</string>
+    <string name="sponsor">স্পনসর করুন</string>
+    <string name="working_directory">ওয়ার্কিং ডিরেক্টরি</string>
+    <string name="beta_settings">বিটা সেটিংস</string>
+    <string name="disable_deprecated_warnings">অপ্রচলিত ফিচারের সতর্কতা বন্ধ করুন</string>
+    <string name="cache_size">ক্যাশের সাইজ</string>
+    <string name="clear_cache">ক্যাশে মুছে ফেলুন</string>
+    <string name="notification_settings">বিজ্ঞপ্তি</string>
+    <string name="enable_notification">বিজ্ঞপ্তি চালু করুন</string>
+    <string name="dynamic_notification">বিজ্ঞপ্তিতে রিয়েল-টাইম স্পিড দেখান</string>
+    <string name="disable_notification_description">Android-এর বিধিনিষেধের কারণে, আপনাকে প্রথমে বিজ্ঞপ্তির অনুমতি দিতে হবে, তারপর বিজ্ঞপ্তির বিভাগ বন্ধ করতে সেটিংসে যেতে হবে।</string>
+    <string name="disable_notification_description_legacy">Android-এর বিধিনিষেধের কারণে, আপনাকে প্রথমে বিজ্ঞপ্তির অনুমতি দিতে হবে, তারপর বিজ্ঞপ্তি বন্ধ করতে অ্যাপের তথ্যে যেতে হবে।</string>
+    <string name="allow_bypass">বাইপাসের অনুমতি দিন</string>
+    <string name="allow_bypass_description">চালু থাকলে, অ্যাপ্লিকেশনগুলি এই VPN কানেকশন বাইপাস করে সরাসরি মূল নেটওয়ার্ক ব্যবহার করতে পারে।</string>
+    <string name="android_documentation">Android ডকুমেন্টেশন</string>
+    <string name="auto_redirect">অটো রিডাইরেক্ট</string>
+    <string name="auto_redirect_description">ROOT অনুমতি প্রয়োজন</string>
+    <string name="system_http_proxy">সিস্টেম HTTP প্রক্সি</string>
+    <string name="update_settings">আপডেট সেটিংস</string>
+
+    <!-- Per-App Proxy -->
+    <string name="per_app_proxy">অ্যাপ অনুযায়ী প্রক্সি</string>
+    <string name="per_app_proxy_mode">প্রক্সি মোড</string>
+    <string name="per_app_proxy_mode_include">অন্তর্ভুক্ত করুন</string>
+    <string name="per_app_proxy_mode_include_description">শুধুমাত্র বাছাই করা অ্যাপগুলিকে VPN-এর মধ্য দিয়ে যাওয়ার অনুমতি দেওয়া হয়</string>
+    <string name="per_app_proxy_mode_exclude">বাদ দিন</string>
+    <string name="per_app_proxy_mode_exclude_description">বাছাই করা অ্যাপগুলিকে VPN থেকে বাদ দেওয়া হবে</string>
+    <string name="per_app_proxy_action_copy">কপি করুন</string>
+    <string name="per_app_proxy_action_copy_package_name">প্যাকেজের নাম</string>
+    <string name="per_app_proxy_action_copy_uid">UID</string>
+    <string name="per_app_proxy_sort_mode">যে অনুযায়ী সাজাবেন</string>
+    <string name="per_app_proxy_sort_mode_name">নাম অনুযায়ী</string>
+    <string name="per_app_proxy_sort_mode_package_name">প্যাকেজের নাম অনুযায়ী</string>
+    <string name="per_app_proxy_sort_mode_uid">UID অনুযায়ী</string>
+    <string name="per_app_proxy_sort_mode_install_time">ইনস্টলের সময় অনুযায়ী</string>
+    <string name="per_app_proxy_sort_mode_update_time">আপডেটের সময় অনুযায়ী</string>
+    <string name="per_app_proxy_sort_mode_reverse">উল্টো ক্রম</string>
+    <string name="per_app_proxy_filter">ফিল্টার</string>
+    <string name="per_app_proxy_hide_system_apps">সিস্টেম অ্যাপ লুকান</string>
+    <string name="per_app_proxy_hide_offline_apps">অফলাইন অ্যাপ লুকান</string>
+    <string name="per_app_proxy_hide_disabled_apps">বন্ধ করা অ্যাপ লুকান</string>
+    <string name="per_app_proxy_select">বাছাই করুন</string>
+    <string name="per_app_proxy_select_all">সব বাছাই করুন</string>
+    <string name="per_app_proxy_select_none">সব বাছাই সরান</string>
+    <string name="per_app_proxy_backup">ব্যাকআপ</string>
+    <string name="per_app_proxy_import">ক্লিপবোর্ড থেকে ইমপোর্ট করুন</string>
+    <string name="per_app_proxy_export">ক্লিপবোর্ডে এক্সপোর্ট করুন</string>
+    <string name="per_app_proxy_scan">স্ক্যান করুন</string>
+    <string name="per_app_proxy_scan_china_apps">চীনা অ্যাপ</string>
+    <string name="per_app_proxy_manage">ম্যানেজ করুন</string>
+    <string name="content_description_app_icon">অ্যাপ আইকন</string>
+    <string name="per_app_proxy_managed_mode">ম্যানেজড মোড</string>
+    <string name="per_app_proxy_managed_mode_description">চীনা অ্যাপগুলি নিজে থেকে বাদ দিন</string>
+    <string name="per_app_proxy_package_query_mode">মোড</string>
+    <string name="per_app_proxy_shizuku_required">Play Store থেকে ইনস্টল করলে, অ্যাপ অনুযায়ী প্রক্সির জন্য Shizuku প্রয়োজন। Google Play আমাদের QUERY_ALL_PACKAGES অনুমতি ব্যবহার করতে দেয় না (যদিও একই ধরনের অন্যান্য অ্যাপকে নিষেধ করে না), যা অ্যাপের তালিকা দেখানোর জন্য প্রয়োজন।</string>
+    <string name="per_app_proxy_root_required">Play Store থেকে ইনস্টল করলে, অ্যাপ অনুযায়ী প্রক্সির জন্য ROOT প্রয়োজন। Google Play আমাদের QUERY_ALL_PACKAGES অনুমতি ব্যবহার করতে দেয় না (যদিও একই ধরনের অন্যান্য অ্যাপকে নিষেধ করে না), যা অ্যাপের তালিকা দেখানোর জন্য প্রয়োজন।</string>
+    <string name="privileged_access_required">অ্যাপের সম্পূর্ণ তালিকা পেতে Root বা Shizuku অ্যাক্সেস প্রয়োজন</string>
+
+    <!-- Permissions -->
+    <string name="background_permission">ব্যাকগ্রাউন্ড অনুমতি</string>
+    <string name="background_permission_description">VPN যাতে ঠিকমতো কাজ করে, তার জন্য প্রয়োজনীয় অনুমতিগুলির অনুরোধ করুন।\n\nআপনি যদি কোনও চীনা কোম্পানির তৈরি ডিভাইস ব্যবহার করেন, তাহলে অনুমতি দেওয়ার পরেও এই কার্ডটি হয়তো সরে যাবে না।</string>
+    <string name="request_background_permission">উপেক্ষা করুন</string>
+    <string name="location_permission_title">লোকেশনের অনুমতি</string>
+    <string name="location_permission_description">আপনার প্রোফাইলে &lt;strong&gt;&lt;tt&gt;wifi_ssid&lt;/tt&gt; বা &lt;tt&gt;wifi_bssid&lt;/tt&gt; রাউটিং নিয়ম&lt;/strong&gt; রয়েছে। সেগুলি কাজ করানোর জন্য, কানেক্ট করা Wi-Fi নেটওয়ার্কের তথ্য পেতে sing-box &lt;strong&gt;ব্যাকগ্রাউন্ডে&lt;/strong&gt; &lt;strong&gt;লোকেশন&lt;/strong&gt; অনুমতি ব্যবহার করে। এই তথ্য &lt;strong&gt;শুধুমাত্র রাউটিংয়ের জন্য&lt;/strong&gt; ব্যবহার করা হবে।</string>
+    <string name="location_permission_background_description">Android 10 এবং তার পরের ভার্সনে &lt;strong&gt;ব্যাকগ্রাউন্ড লোকেশন&lt;/strong&gt; অনুমতি প্রয়োজন। অনুমতি দিতে &lt;strong&gt;সবসময় অনুমতি দিন&lt;/strong&gt; বেছে নিন।</string>
+    <string name="local_network_permission_title">লোকাল নেটওয়ার্কের অনুমতি</string>
+    <string name="local_network_permission_description">Android 17 এবং তার পরের ভার্সনে আপনার Wi-Fi বা ইথারনেট নেটওয়ার্ক অ্যাক্সেস করতে লোকাল নেটওয়ার্কের অনুমতি প্রয়োজন। Android এটি আশেপাশের ডিভাইসের অনুমতি হিসেবে চায়।</string>
+    <string name="notification_permission_title">বিজ্ঞপ্তির অনুমতি</string>
+    <string name="notification_permission_required_description">বিজ্ঞপ্তি পাঠানোর অনুমতি ছাড়া sing-box রিয়েল-টাইম নেটওয়ার্ক স্পিড দেখাতে পারে না। সার্ভিস শুরু করার আগে অনুগ্রহ করে অনুমতি দিন অথবা রিয়েল-টাইম নেটওয়ার্ক স্পিডের বিজ্ঞপ্তি বন্ধ করুন।</string>
+    <string name="root_access_required">Root অ্যাক্সেস প্রয়োজন</string>
+    <string name="root_access_denied">Root অ্যাক্সেস প্রত্যাখ্যান করা হয়েছে</string>
+
+    <!-- Updates -->
+    <string name="check_update">আপডেট চেক করুন</string>
+    <string name="check_update_automatic">স্বয়ংক্রিয় আপডেট চেক</string>
+    <string name="check_update_prompt_play">আপনি কি **Play Store** থেকে স্বয়ংক্রিয় আপডেট চেক চালু করতে চান?</string>
+    <string name="check_update_prompt_github">আপনি কি **GitHub** থেকে স্বয়ংক্রিয় আপডেট চেক চালু করতে চান?</string>
+    <string name="update_source">আপডেটের সোর্স</string>
+    <string name="update_source_github">GitHub</string>
+    <string name="update_source_fdroid">F-Droid</string>
+    <string name="github_token">GitHub টোকেন</string>
+    <string name="github_token_description">GitHub API-এর বেশি রেট লিমিট পান</string>
+    <string name="update_track">আপডেট ট্র্যাক</string>
+    <string name="update_track_stable">স্টেবল</string>
+    <string name="update_track_beta">বিটা</string>
+    <string name="update_track_not_supported">বর্তমান ট্র্যাক এখনও আপডেট চেক সমর্থন করে না</string>
+    <string name="view_release">রিলিজ দেখুন</string>
+    <string name="downloading">ডাউনলোড হচ্ছে…</string>
+    <string name="exporting">এক্সপোর্ট হচ্ছে…</string>
+    <string name="no_updates_available">কোনও আপডেট উপলভ্য নেই</string>
+    <string name="new_version_available">নতুন ভার্সন উপলভ্য: %s</string>
+    <string name="auto_update">অটো আপডেট</string>
+    <string name="auto_update_description">ব্যাকগ্রাউন্ডে নিজে থেকে আপডেট ডাউনলোড ও ইনস্টল করুন</string>
+    <string name="fdroid_mirror">F-Droid মিরর</string>
+    <string name="fdroid_mirror_test_all">ল্যাটেন্সি অনুযায়ী নিজে থেকে বেছে নিন</string>
+    <string name="fdroid_mirror_testing">পরীক্ষা করা হচ্ছে…</string>
+    <string name="fdroid_mirror_latency">%d ms</string>
+    <string name="fdroid_mirror_failed">ব্যর্থ হয়েছে</string>
+    <string name="fdroid_mirror_add">মিরর যোগ করুন</string>
+    <string name="fdroid_mirror_name_hint">নাম</string>
+    <string name="fdroid_mirror_url_hint">URL</string>
+    <string name="fdroid_mirror_custom">কাস্টম</string>
+    <string name="fdroid_mirror_invalid_url">অবৈধ URL</string>
+    <string name="fdroid_mirror_add_action">যোগ করুন</string>
+    <string name="fdroid_mirror_delete">মুছুন</string>
+
+    <!-- Silent Install -->
+    <string name="silent_install">সাইলেন্ট ইনস্টল</string>
+    <string name="silent_install_description">কোনও ইন্টার‍্যাকশন ছাড়াই আপডেট ইনস্টল করুন</string>
+    <string name="silent_install_method">ইনস্টলের পদ্ধতি</string>
+    <string name="silent_install_verify_failed">%s উপলভ্য নেই বা অনুমতি প্রত্যাখ্যান করা হয়েছে</string>
+    <string name="install_method_package_installer">PackageInstaller</string>
+    <string name="install_method_shizuku">Shizuku</string>
+    <string name="install_method_root">ROOT</string>
+    <string name="package_installer_not_available">ইনস্টলের অনুমতি দেওয়া হয়নি</string>
+    <string name="grant_install_permission">ইনস্টলের অনুমতি দিন</string>
+    <string name="grant_install_permission_description">এই সোর্স থেকে অ্যাপ ইনস্টল করার অনুমতি দিন</string>
+
+    <!-- Shizuku -->
+    <string name="shizuku_not_available">Shizuku ইনস্টল করা নেই বা চলছে না</string>
+    <string name="shizuku_description">Shizuku অ্যাপগুলিকে উচ্চতর অধিকার নিয়ে সরাসরি সিস্টেম API ব্যবহার করতে দেয়</string>
+    <string name="get_shizuku">Shizuku নিন</string>
+    <string name="start_shizuku">Shizuku শুরু করুন</string>
+    <string name="request_shizuku">Shizuku-র অনুরোধ করুন</string>
+
+    <!-- Time -->
+    <string name="time_just_now">এইমাত্র</string>
+    <string name="time_yesterday">গতকাল</string>
+    <string name="time_now">এখন</string>
+    <string name="time_yesterday_short">1 দিন</string>
+    <string name="time_minutes_short">%d মি.</string>
+    <string name="time_hours_short">%d ঘ.</string>
+    <string name="time_days_short">%d দিন</string>
+    <plurals name="time_minutes_ago">
+        <item quantity="one">%d মিনিট আগে</item>
+        <item quantity="other">%d মিনিট আগে</item>
+    </plurals>
+    <plurals name="time_hours_ago">
+        <item quantity="one">%d ঘণ্টা আগে</item>
+        <item quantity="other">%d ঘণ্টা আগে</item>
+    </plurals>
+    <plurals name="time_days_ago">
+        <item quantity="one">%d দিন আগে</item>
+        <item quantity="other">%d দিন আগে</item>
+    </plurals>
+
+    <!-- Menu -->
+    <string name="menu_undo">আগের অবস্থায় ফিরুন</string>
+    <string name="menu_redo">আবার করুন</string>
+    <string name="menu_format">ফর্ম্যাট করুন</string>
+    <string name="menu_delete">মুছুন</string>
+    <string name="menu_share">শেয়ার করুন</string>
+
+    <!-- Errors -->
+    <string name="error_title">ত্রুটি</string>
+    <string name="error_missing_vpn_permission">VPN অনুমতি নেই</string>
+    <string name="error_empty_configuration">খালি কনফিগারেশন</string>
+    <string name="error_empty_file">খালি ফাইল</string>
+    <string name="error_decode_profile">প্রোফাইল ডিকোড করা যায়নি: %s</string>
+    <string name="error_invalid_configuration">অবৈধ sing-box কনফিগারেশন: %s</string>
+    <string name="error_profile_not_found">প্রোফাইল খুঁজে পাওয়া যায়নি</string>
+    <string name="error_configuration_file_not_found">কনফিগারেশন ফাইল খুঁজে পাওয়া যায়নি</string>
+    <string name="error_invalid_remote_profile_uri">এটি কোনও বৈধ sing-box রিমোট প্রোফাইল URI নয়</string>
+    <string name="error_parse_profile_link">প্রোফাইল লিংক পার্স করা যায়নি</string>
+    <string name="error_start_command_server">কমান্ড সার্ভার শুরু করা</string>
+    <string name="error_create_service">সার্ভিস তৈরি করা</string>
+    <string name="error_start_service">সার্ভিস শুরু করা</string>
+    <string name="error_deprecated_warning">অপ্রচলিত ফিচারের সতর্কতা</string>
+    <string name="error_deprecated_documentation">ডকুমেন্টেশন</string>
+    <string name="file_manager_missing">আপনার ডিভাইসে Android-এর স্ট্যান্ডার্ড ফাইল সিলেক্টর নেই, অনুগ্রহ করে একটি ইনস্টল করুন, যেমন Material Files।</string>
+    <string name="no_file_manager">কোনও ফাইল ম্যানেজার খুঁজে পাওয়া যায়নি</string>
+
+    <!-- Failed Operations -->
+    <string name="failed_save_profile">প্রোফাইল সেভ করা যায়নি: %s</string>
+    <string name="failed_save_logs">লগ সেভ করা যায়নি: %s</string>
+    <string name="failed_share_logs">লগ শেয়ার করা যায়নি: %s</string>
+    <string name="failed_read_configuration">কনফিগারেশন পড়া যায়নি: %s</string>
+    <string name="failed_export_configuration">কনফিগারেশন এক্সপোর্ট করা যায়নি: %s</string>
+    <string name="failed_update_profile">প্রোফাইল আপডেট করা যায়নি: %s</string>
+
+    <!-- Success Messages -->
+    <string name="success_profile_saved">প্রোফাইল সেভ করা হয়েছে</string>
+    <string name="success_logs_saved">লগ সেভ করা হয়েছে</string>
+    <string name="success_configuration_saved">কনফিগারেশন সেভ করা হয়েছে</string>
+    <string name="success_configuration_exported">কনফিগারেশন এক্সপোর্ট করা হয়েছে</string>
+    <string name="copied_to_clipboard">ক্লিপবোর্ডে কপি করা হয়েছে</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_clipboard_empty">ক্লিপবোর্ড খালি</string>
+    <string name="toast_copied_to_clipboard">ক্লিপবোর্ডে এক্সপোর্ট করা হয়েছে</string>
+    <string name="toast_imported_from_clipboard">ক্লিপবোর্ড থেকে ইমপোর্ট করা হয়েছে</string>
+
+    <!-- Scanning -->
+    <string name="profile_add_scan_use_front_camera">সামনের ক্যামেরা</string>
+    <string name="profile_add_scan_use_vendor_analyzer">MLKit অ্যানালাইজার</string>
+    <string name="profile_add_scan_enable_torch">টর্চ</string>
+    <string name="message_scanning">স্ক্যান করা হচ্ছে…</string>
+    <string name="message_scan_app_no_apps_found">মিলে যাওয়া কোনও অ্যাপ পাওয়া যায়নি</string>
+    <string name="message_scan_app_found">নিচের অ্যাপগুলি পাওয়া গেছে, অনুগ্রহ করে আপনি যে অ্যাকশন চান তা বেছে নিন।</string>
+
+    <!-- Icon Selection -->
+    <string name="icon">আইকন</string>
+    <plurals name="icon_count">
+        <item quantity="one">%dটি আইকন</item>
+        <item quantity="other">%dটি আইকন</item>
+    </plurals>
+    <string name="no_icons_found">কোনও আইকন পাওয়া যায়নি</string>
+    <string name="no_icons_match">“%s”-এর সাথে কোনও আইকন মেলেনি</string>
+    <string name="profile_icon">প্রোফাইল আইকন</string>
+    <string name="select_icon">আইকন বেছে নিন</string>
+    <string name="select_profile_icon">প্রোফাইল আইকন বেছে নিন</string>
+    <string name="search_icons_placeholder">আইকন সার্চ করুন...</string>
+    <string name="search_icons">আইকন সার্চ করুন</string>
+    <string name="close_search">সার্চ বন্ধ করুন</string>
+    <string name="current_icon_format">বর্তমান: %s</string>
+    <string name="categories">বিভাগ</string>
+    <string name="all_icons">সব আইকন</string>
+    <string name="back_to_categories">বিভাগে ফিরে যান</string>
+
+    <!-- QR Code -->
+
+    <!-- QR Stream (QRS) -->
+    <string name="share_as_qrs">QR স্ট্রিম হিসেবে শেয়ার করুন</string>
+    <string name="qrs_fps">FPS</string>
+    <string name="qrs_slice_size">স্লাইসের সাইজ</string>
+    <string name="qrs_what_is_qrs">QRS কী</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">ডকুমেন্টে খুঁজুন</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="content_description_back">ফিরে যান</string>
+    <string name="content_description_scroll_to_bottom">একদম নিচে স্ক্রোল করুন</string>
+    <string name="content_description_exit_selection_mode">বাছাই মোড থেকে বেরিয়ে আসুন</string>
+    <string name="content_description_copy_selected">বাছাই করা অংশ কপি করুন</string>
+    <string name="content_description_clear_search">সার্চ মুছে ফেলুন</string>
+    <string name="content_description_qr_code">QR কোড</string>
+    <string name="content_description_resume_logs">লগ আবার চালু করুন</string>
+    <string name="content_description_pause_logs">লগ থামান</string>
+    <string name="content_description_collapse_search">সার্চ ছোট করুন</string>
+    <string name="content_description_search_logs">লগ সার্চ করুন</string>
+    <string name="content_description_more_options">আরও বিকল্প</string>
+
+    <!-- Tools -->
+    <string name="title_tools">টুল</string>
+    <string name="title_network">নেটওয়ার্ক</string>
+    <string name="network_quality">নেটওয়ার্কের মান</string>
+    <string name="network_quality_url">URL</string>
+    <string name="network_quality_serial">ক্রমিক</string>
+    <string name="network_quality_http3">HTTP/3</string>
+    <string name="network_quality_max_runtime">সর্বোচ্চ রানটাইম</string>
+    <string name="network_quality_max_runtime_30s">30 সে.</string>
+    <string name="network_quality_max_runtime_60s">60 সে.</string>
+    <string name="network_quality_start">পরীক্ষা শুরু করুন</string>
+    <string name="network_quality_cancel">পরীক্ষা বাতিল করুন</string>
+    <string name="network_quality_idle_latency">নিষ্ক্রিয় ল্যাটেন্সি</string>
+    <string name="network_quality_download">ডাউনলোড</string>
+    <string name="network_quality_upload">আপলোড</string>
+    <string name="network_quality_download_rpm">ডাউনলোড RPM</string>
+    <string name="network_quality_upload_rpm">আপলোড RPM</string>
+    <string name="network_quality_confidence_high">নির্ভরযোগ্যতা: উচ্চ</string>
+    <string name="network_quality_confidence_medium">নির্ভরযোগ্যতা: মাঝারি</string>
+    <string name="network_quality_confidence_low">নির্ভরযোগ্যতা: নিম্ন</string>
+    <string name="network_quality_metered_title">মিটারড কানেকশন</string>
+    <string name="network_quality_metered_message">আপনি একটি মিটারড কানেকশনে আছেন। এই পরীক্ষায় অনেকটা ডেটা খরচ হবে।</string>
+    <string name="network_quality_metered_continue">চালিয়ে যান</string>
+    <string name="tool_configuration">কনফিগারেশন</string>
+    <string name="tool_results">ফলাফল</string>
+    <string name="tool_outbound">আউটবাউন্ড</string>
+    <string name="tool_default_outbound">ডিফল্ট</string>
+
+    <!-- Tailscale -->
+    <string name="tailscale_endpoints">এন্ডপয়েন্ট</string>
+
+    <string name="tailscale_status">স্ট্যাটাস</string>
+    <string name="tailscale_state">অবস্থা</string>
+    <string name="tailscale_network">নেটওয়ার্ক</string>
+    <string name="tailscale_hostname">হোস্টনেম</string>
+    <string name="tailscale_open_auth_url">অথ URL খুলুন</string>
+    <string name="tailscale_open_auth_url_qr_code">অথ URL-এর QR কোড দেখান</string>
+    <string name="tailscale_this_device">এই ডিভাইস</string>
+    <string name="tailscale_logout">লগ আউট করুন</string>
+    <string name="tailscale_reauthenticate">আবার যাচাই করুন</string>
+    <string name="tailscale_connected">কানেক্ট করা আছে</string>
+    <string name="tailscale_not_connected">কানেক্ট করা নেই</string>
+    <string name="tailscale_addresses">Tailscale ঠিকানা</string>
+    <string name="tailscale_details">বিবরণ</string>
+    <string name="tailscale_key_expiry">কী-এর মেয়াদ</string>
+    <string name="tailscale_exit_node">এক্সিট নোড</string>
+    <string name="tailscale_active">সক্রিয়</string>
+    <string name="tailscale_ping">পিং</string>
+    <string name="tailscale_ping_start">শুরু করুন</string>
+    <string name="tailscale_ping_stop">থামান</string>
+    <string name="tailscale_ping_direct">সরাসরি কানেকশন</string>
+    <string name="tailscale_ping_derp">DERP রিলে কানেকশন</string>
+    <string name="tailscale_ping_peer_relay">পিয়ার রিলে কানেকশন</string>
+    <string name="tailscale_ping_endpoint">এন্ডপয়েন্ট</string>
+    <string name="tailscale_ping_derp_region">DERP অঞ্চল</string>
+    <string name="tailscale_ping_peer_relay_address">পিয়ার রিলে</string>
+    <string name="tailscale_ping_connecting">কানেক্ট হচ্ছে…</string>
+    <string name="tailscale_ping_no_data">কোনও ডেটা নেই</string>
+    <string name="tailscale_shared_in">শেয়ার করে যোগ করা</string>
+    <string name="tailscale_expired">মেয়াদ শেষ</string>
+    <string name="tailscale_expires_relative">মেয়াদ শেষ হবে %1$s</string>
+    <string name="tailscale_key_expiry_disabled">কী-এর মেয়াদ বন্ধ করা আছে</string>
+    <string name="tailscale_last_seen">শেষ দেখা গেছে</string>
+    <string name="tailscale_available">উপলভ্য</string>
+    <string name="tailscale_yes">হ্যাঁ</string>
+
+    <!-- Tailscale SSH -->
+    <string name="tailscale_ssh_connect">SSH দিয়ে কানেক্ট করুন</string>
+    <string name="tailscale_ssh_options">SSH বিকল্প</string>
+    <string name="tailscale_ssh_username">ইউজারনেম</string>
+    <string name="tailscale_ssh_terminal_type">টার্মিনালের ধরন</string>
+    <string name="tailscale_ssh_remember_options">SSH বিকল্প মনে রাখুন</string>
+    <string name="tailscale_ssh_quick_connect">কুইক কানেক্ট</string>
+    <string name="tailscale_ssh_quick_connect_description">চালু থাকলে, টুলের Tailscale এন্ট্রি এবং পিয়ার তালিকার পিয়ার এন্ট্রিগুলিতে কনটেক্সট মেনু (দীর্ঘক্ষণ টিপে) থেকে আপনি দ্রুত এই পিয়ারে কানেক্ট করতে পারবেন।\n\nSSH দিয়ে অন্য পিয়ারে কানেক্ট থাকলে এই পিয়ারটি নতুন সেশন মেনুতেও দেখা যাবে।</string>
+    <string name="tailscale_ssh_terminal_hint">আপনি সেটিংস → Ghostty কনফিগারেশনে টার্মিনালের চেহারা কাস্টমাইজ করতে পারেন।</string>
+    <string name="tailscale_ssh_connect_button">কানেক্ট করুন</string>
+    <string name="tailscale_ssh_connecting">কানেক্ট হচ্ছে…</string>
+    <string name="tailscale_ssh_no_sessions">কোনও সক্রিয় সেশন নেই</string>
+    <string name="terminal_session_ended">সেশন শেষ হয়েছে</string>
+    <string name="terminal_press_any_key">যেকোনও কী টিপুন</string>
+    <string name="tailscale_ssh_new_session">নতুন সেশন</string>
+    <string name="tailscale_ssh_close_session">সেশন বন্ধ করুন</string>
+    <string name="terminal_notification_channel">টার্মিনালের বিজ্ঞপ্তি</string>
+
+    <!-- Terminal Configuration -->
+    <string name="tailscale_terminal_config">Ghostty কনফিগারেশন</string>
+    <string name="tailscale_terminal_light_theme">লাইট থিম</string>
+    <string name="tailscale_terminal_dark_theme">ডার্ক থিম</string>
+    <string name="tailscale_terminal_font_config">ফন্ট</string>
+    <string name="tailscale_terminal_font">ফন্ট ফ্যামিলি</string>
+    <string name="tailscale_terminal_font_size">ফন্টের সাইজ</string>
+    <string name="tailscale_terminal_font_system">সিস্টেম ফন্ট</string>
+    <string name="tailscale_terminal_font_imported">ইমপোর্ট করা ফন্ট</string>
+    <string name="tailscale_terminal_import_font">ফাইল থেকে ইমপোর্ট করুন</string>
+    <string name="tailscale_terminal_manage_fonts">ইমপোর্ট করা ফন্ট ম্যানেজ করুন</string>
+    <string name="tailscale_terminal_manage_fonts_done">হয়ে গেছে</string>
+    <string name="tailscale_terminal_search_themes">থিম সার্চ করুন</string>
+    <string name="tailscale_terminal_light_config">লাইট কনফিগারেশন</string>
+    <string name="tailscale_terminal_dark_config">ডার্ক কনফিগারেশন</string>
+    <string name="tailscale_terminal_theme">থিম</string>
+    <string name="tailscale_terminal_custom_config">কাস্টম কনফিগারেশন</string>
+    <string name="tailscale_terminal_edit_custom_config">কাস্টম কনফিগারেশন এডিট করুন</string>
+    <string name="tailscale_terminal_light_custom_config">লাইট কাস্টম কনফিগারেশন</string>
+    <string name="tailscale_terminal_dark_custom_config">ডার্ক কাস্টম কনফিগারেশন</string>
+    <string name="tailscale_terminal_font_follow_theme">থিম অনুযায়ী</string>
+    <string name="tailscale_terminal_import_config">ফাইল থেকে ইমপোর্ট করুন</string>
+
+    <!-- Taildrop -->
+    <plurals name="taildrop_file_count">
+        <item quantity="one">%1$dটি ফাইল</item>
+        <item quantity="other">%1$dটি ফাইল</item>
+    </plurals>
+    <string name="taildrop_send">পাঠান</string>
+    <string name="taildrop_receive">গ্রহণ করুন</string>
+    <string name="taildrop_files">ফাইল</string>
+    <string name="taildrop_to">%1$s-কে</string>
+    <string name="taildrop_from">%1$s থেকে</string>
+    <string name="taildrop_save">সেভ করুন</string>
+    <string name="taildrop_share">শেয়ার করুন</string>
+    <string name="taildrop_delete">মুছুন</string>
+    <string name="taildrop_drop_zone">পাঠাতে ফাইল এখানে ছাড়ুন, অথবা বাছাই করতে ট্যাপ করুন</string>
+    <string name="taildrop_done">হয়ে গেছে</string>
+    <string name="taildrop_no_targets">কোনও ডিভাইস ফাইল গ্রহণ করতে পারে না</string>
+    <string name="taildrop_no_files_selected">কোনও ফাইল বাছাই করা হয়নি</string>
+    <string name="taildrop_connecting">কানেক্ট হচ্ছে…</string>
+    <string name="taildrop_dismiss">সরিয়ে দিন</string>
+    <string name="taildrop_open_app">sing-box খুলুন</string>
+    <string name="taildrop_notification_title">ফাইল পাঠানো হচ্ছে</string>
+
+    <!-- STUN Test -->
+    <string name="stun_test">STUN পরীক্ষা</string>
+    <string name="stun_server">সার্ভার</string>
+    <string name="stun_start">পরীক্ষা শুরু করুন</string>
+    <string name="stun_cancel">পরীক্ষা বাতিল করুন</string>
+    <string name="stun_external_address">বাইরের ঠিকানা</string>
+    <string name="stun_latency">ল্যাটেন্সি</string>
+    <string name="stun_nat_mapping">NAT ম্যাপিং</string>
+    <string name="stun_nat_filtering">NAT ফিল্টারিং</string>
+    <string name="stun_nat_type_detection">NAT-এর ধরন শনাক্তকরণ</string>
+    <string name="stun_nat_not_supported">সার্ভার সমর্থন করে না</string>
+
+    <!-- Shared Report -->
+    <string name="report_empty">খালি</string>
+    <string name="report_section_reports">রিপোর্ট</string>
+    <string name="report_section_files">ফাইল</string>
+    <string name="report_delete_all">সব মুছুন</string>
+    <string name="report_share">শেয়ার করুন</string>
+    <string name="report_with_config">কনফিগারেশন সহ</string>
+    <string name="report_with_log">লগ সহ</string>
+    <string name="report_share_privacy_warning">লগ ও কনফিগারেশন ফাইলে ব্যক্তিগত তথ্য থাকতে পারে, তাই সেগুলি সর্বজনীন করা উচিত নয়।</string>
+    <string name="report_share_privacy_warning_config">কনফিগারেশন ফাইলে ব্যক্তিগত তথ্য থাকতে পারে, তাই সেগুলি সর্বজনীন করা উচিত নয়।</string>
+    <string name="report_with_age_encryption">Project S-এর জন্য age দিয়ে এনক্রিপ্ট করুন</string>
+    <string name="report_age_encryption_description">[age](https://github.com/filosottile/age) একটি আধুনিক ও সুরক্ষিত অ্যাসিমেট্রিক এনক্রিপশন টুল। চালু থাকলে, zip ফাইলটি এই প্রোজেক্টের পাবলিক কী দিয়ে এনক্রিপ্ট করা হয়, যাতে সেটি সর্বজনীনভাবে পোস্ট করা যায়, যেমন GitHub issues-এ।</string>
+    <string name="report_metadata">মেটাডেটা</string>
+    <string name="report_configuration">কনফিগারেশন</string>
+    <string name="service_not_started">সার্ভিস শুরু হয়নি</string>
+    <string name="service_reload_required">পরিবর্তন প্রয়োগ করতে সার্ভিস রিলোড করুন</string>
+    <string name="service_restart_required">পরিবর্তন প্রয়োগ করতে সার্ভিস রিস্টার্ট করুন</string>
+
+    <!-- Crash Report -->
+    <string name="crash_report">ক্র্যাশ রিপোর্ট</string>
+    <string name="crash_report_go_log">Go ক্র্যাশ লগ</string>
+    <string name="crash_report_jvm_log">JVM ক্র্যাশ লগ</string>
+    <string name="crash_report_description">ক্র্যাশ হলে আপনি একটি রিপোর্ট পাবেন।</string>
+
+    <!-- OOM Report -->
+    <string name="oom_report">OOM রিপোর্ট</string>
+    <string name="oom_report_description">মেমরি লিমিট চালু থাকলে, সার্ভিসের মেমরি লিমিট ছাড়িয়ে গেলে আপনি একটি রিপোর্ট পাবেন। আপনি ম্যানুয়ালিও রিপোর্ট সংগ্রহ শুরু করতে পারেন।</string>
+    <string name="oom_report_fetch">মেমরি রিপোর্ট আনুন</string>
+    <string name="oom_report_enable_memory_limit">মেমরি লিমিট চালু করুন</string>
+    <string name="oom_report_enable_memory_limit_description">সার্ভিসের জন্য একটি সফট মেমরি লিমিট সেট করুন। এই মেমরি লিমিটের মধ্যে থাকতে সার্ভিস একাধিক প্রক্রিয়া চালাবে।</string>
+    <string name="oom_report_memory_limit">মেমরি লিমিট</string>
+    <string name="oom_report_kill_connections">কানেকশন বন্ধ করুন</string>
+    <string name="oom_report_kill_connections_description">সার্ভিসের মেমরি লিমিট ছাড়িয়ে গেলে মেমরি খালি করতে সব কানেকশন বন্ধ করুন।</string>
+
+    <!-- Power Report -->
+    <string name="power_report">পাওয়ার রিপোর্ট</string>
+    <string name="power_report_enable">পাওয়ার রিপোর্ট চালু করুন</string>
+    <string name="power_report_enable_description">সার্ভিসের প্রতিটি রানের জন্য একটি রিপোর্ট সেভ করা হয়</string>
+
+    <!-- Xposed Module -->
+    <string name="xposed_description">sing-box-এর জন্য প্রিভিলেজড এনহ্যান্সমেন্ট</string>
+
+    <!-- Privileged Enhancement -->
+    <string name="privilege_module_title">প্রিভিলেজ মডিউল</string>
+    <string name="lsposed_module_activated">LSPosed মডিউল সক্রিয়</string>
+    <string name="lsposed_module_pending_update">LSPosed মডিউল আপডেট বাকি</string>
+    <string name="lsposed_module_pending_downgrade">LSPosed মডিউল ডাউনগ্রেড বাকি</string>
+    <string name="lsposed_module_not_activated">LSPosed মডিউল সক্রিয় নয়</string>
+    <string name="privilege_settings">প্রিভিলেজড এনহ্যান্সমেন্ট</string>
+    <string name="privilege_settings_hide_title">লুকানোর সেটিংস</string>
+    <string name="privilege_settings_hide_description">বাছাই করা অ্যাপগুলির জন্য VPN শনাক্তকরণ প্রতিরোধ করুন</string>
+    <string name="privilege_settings_hide_manage">ম্যানেজ করুন</string>
+    <string name="privilege_settings_hide_test">পরীক্ষা চালান</string>
+    <string name="privilege_settings_hide_test_result">পরীক্ষার ফলাফল</string>
+    <string name="privilege_settings_hide_test_running">শনাক্তকরণ পরীক্ষা চলছে…</string>
+    <string name="privilege_settings_hide_test_not_detected">শনাক্ত হয়নি</string>
+    <string name="privilege_settings_interface_rename_title">ইন্টারফেসের নাম পরিবর্তন</string>
+    <string name="privilege_settings_interface_prefix">ইন্টারফেস প্রিফিক্স</string>
+    <string name="privilege_settings_vpn_detection_title">VPN শনাক্তকরণ</string>
+    <string name="privilege_settings_view_logs">লগ দেখুন</string>
+    <string name="privilege_settings_export_debug">ডিবাগ তথ্য এক্সপোর্ট করুন</string>
+    <string name="privilege_settings_hook_logs_empty">কোনও লগ নেই</string>
+    <string name="hook_log_error_service_unavailable">কানেক্টিভিটি সার্ভিস উপলভ্য নয়। রিবুট করুন বা LSPosed মডিউল সক্রিয় করুন।</string>
+    <string name="hook_log_error_transaction_failed">Hook ট্রানজ্যাকশন প্রত্যাখ্যান করা হয়েছে। LSPosed মডিউল লোড করতে রিবুট করুন।</string>
+    <string name="hook_log_error_remote">লগ পড়ার সময় রিমোট ত্রুটি।</string>
+    <string name="hook_log_error_protocol">লগ প্রোটোকল মিলছে না। LSPosed মডিউল আপডেট করতে রিবুট করুন।</string>
+    <string name="hook_log_error_unknown">অজানা ত্রুটি।</string>
+    <string name="privilege_settings_export_debug_complete">এক্সপোর্ট সম্পূর্ণ হয়েছে</string>
+    <string name="privilege_settings_export_debug_message">এই ফাইলে ব্যক্তিগত তথ্য রয়েছে, তাই এটি সর্বজনীনভাবে শেয়ার করা উচিত নয়। সাইজ: %s</string>
+    <string name="privilege_settings_export_debug_failed">ডিবাগ তথ্য এক্সপোর্ট করা যায়নি: %s</string>
+    <string name="privilege_settings_risky_app_title">সতর্কতা</string>
+    <string name="privilege_settings_risky_vpn_message_single">এটি একটি VPN অ্যাপ। VPN শনাক্তকরণ প্রতিরোধ করলে সমস্যা হতে পারে: %1$s</string>
+    <string name="privilege_settings_risky_vpn_message_multi">এগুলি VPN অ্যাপ। VPN শনাক্তকরণ প্রতিরোধ করলে সমস্যা হতে পারে: %1$s</string>
+    <string name="privilege_settings_risky_management_message_single">এই অ্যাপের নেটওয়ার্ক ম্যানেজমেন্টের অনুমতি আছে। VPN শনাক্তকরণ প্রতিরোধ করলে সমস্যা হতে পারে: %1$s</string>
+    <string name="privilege_settings_risky_management_message_multi">এই অ্যাপগুলির নেটওয়ার্ক ম্যানেজমেন্টের অনুমতি আছে। VPN শনাক্তকরণ প্রতিরোধ করলে সমস্যা হতে পারে: %1$s</string>
+    <string name="privilege_module_restart_action">রিস্টার্ট করুন</string>
+    <string name="privilege_module_restart_failed">রিবুটের অনুরোধ করা যায়নি: %1$s</string>
+    <string name="privilege_module_restart_notification_title">রিবুট প্রয়োজন</string>
+    <string name="privilege_module_restart_notification_message">LSPosed মডিউল আপডেট হয়েছে। পরিবর্তন প্রয়োগ করতে রিবুট করুন।</string>
+    <string name="privilege_module_restart_channel">LSPosed মডিউল</string>
+
+    <!-- Remote Control -->
+    <string name="remote_control">রিমোট কন্ট্রোল</string>
+    <string name="remote_no_servers">কোনও সার্ভার নেই</string>
+    <string name="remote_new_server">নতুন সার্ভার</string>
+    <string name="remote_edit_server">সার্ভার এডিট করুন</string>
+    <string name="remote_local_device">লোকাল ডিভাইস</string>
+    <string name="remote_manage_servers">সার্ভার ম্যানেজ করুন…</string>
+    <string name="remote_secret">সিক্রেট</string>
+    <string name="remote_optional">ঐচ্ছিক</string>
+    <string name="remote_connecting">কানেক্ট হচ্ছে…</string>
+    <string name="remote_disconnect">ডিসকানেক্ট করুন</string>
+    <string name="remote_invalid_url">অবৈধ সার্ভার URL: %1$s, host:port, http://host:port বা https://host:port হওয়া উচিত</string>
+    <string name="remote_connect_failed">রিমোট সার্ভার %1$s-এ কানেক্ট করা যায়নি</string>
+    <string name="remote_disconnected_from">রিমোট সার্ভার %1$s থেকে ডিসকানেক্ট হয়েছে</string>
+    <string name="remote_checking">চেক করা হচ্ছে…</string>
+    <string name="remote_available">উপলভ্য</string>
+    <string name="remote_unavailable">উপলভ্য নয়</string>
+
+    <string name="title_services">সার্ভিস</string>
+    <string name="usbip_no_server">কোনও usbip-server পাওয়া যায়নি</string>
+    <string name="usbip_no_devices">এই usbip-server-এর মাধ্যমে শেয়ার করতে একটি USB ডিভাইস বেছে নিন।</string>
+    <string name="usbip_no_usb_devices">কোনও USB ডিভাইস কানেক্ট করা নেই</string>
+    <string name="usbip_connect_device">USB ডিভাইস কানেক্ট করুন</string>
+    <string name="usbip_detach">বিচ্ছিন্ন করুন</string>
+    <string name="usbip_state_attaching">যুক্ত করা হচ্ছে…</string>
+    <string name="usbip_state_ready">প্রস্তুত</string>
+    <string name="usbip_state_error">ত্রুটি</string>
+    <string name="usbip_state_idle">নিষ্ক্রিয়</string>
+    <string name="usbip_state_attached">যুক্ত</string>
+    <string name="usbip_state_unavailable">উপলভ্য নয়</string>
+    <string name="usbip_identity">পরিচয়</string>
+    <string name="usbip_connection">কানেকশন</string>
+    <string name="usbip_class_interfaces">ক্লাস ও ইন্টারফেস</string>
+    <string name="usbip_product">প্রোডাক্ট</string>
+    <string name="usbip_serial">সিরিয়াল নম্বর</string>
+    <string name="usbip_version">ভার্সন</string>
+    <string name="usbip_bus_id">বাস ID</string>
+    <string name="usbip_backend">ব্যাকএন্ড</string>
+    <string name="usbip_speed">স্পিড</string>
+    <string name="usbip_bus_device">বাস / ডিভাইস</string>
+    <string name="usbip_device_class">ডিভাইস ক্লাস</string>
+    <string name="usbip_configuration">কনফিগারেশন</string>
+    <string name="usbip_interface">ইন্টারফেস %1$d</string>
+    <string name="usbip_notification_title">USB/IP শেয়ারিং</string>
+    <plurals name="usbip_notification_text">
+        <item quantity="one">%1$dটি USB ডিভাইস শেয়ার করা হচ্ছে</item>
+        <item quantity="other">%1$dটি USB ডিভাইস শেয়ার করা হচ্ছে</item>
+    </plurals>
+
+    <string name="endpoint_status">স্ট্যাটাস</string>
+    <string name="endpoint_state">অবস্থা</string>
+    <string name="endpoint_authentication">যাচাইকরণ</string>
+    <string name="endpoint_open_auth_url">অথ URL খুলুন</string>
+    <string name="endpoint_open_auth_url_qr_code">অথ URL-এর QR কোড দেখান</string>
+    <string name="endpoint_server">সার্ভার</string>
+    <string name="endpoint_network">নেটওয়ার্ক</string>
+    <string name="endpoint_cipher">সাইফার</string>
+    <string name="endpoint_flavor">ফ্লেভার</string>
+    <string name="endpoint_transport">ট্রান্সপোর্ট</string>
+    <string name="endpoint_connected">কানেক্ট করা আছে</string>
+    <string name="endpoint_username">ইউজারনেম</string>
+    <string name="endpoint_password">পাসওয়ার্ড</string>
+    <string name="endpoint_response">প্রতিক্রিয়া</string>
+    <string name="endpoint_submit">জমা দিন</string>
+    <string name="endpoint_continue">চালিয়ে যান</string>
+    <string name="endpoint_verifying">যাচাই করা হচ্ছে</string>
+    <string name="endpoint_globalprotect_sso_unsupported_android">Android-এ GlobalProtect SAML ব্রাউজার যাচাইকরণ সমর্থিত নয়।</string>
+    <string name="endpoint_browser_cookie_missing">প্রয়োজনীয় VPN কুকি ছাড়াই ব্রাউজার যাচাইকরণ সম্পূর্ণ হয়েছে।</string>
+    <string name="endpoint_browser_navigation_failed">ব্রাউজার নেভিগেশন ব্যর্থ হয়েছে: %1$s</string>
+    <string name="endpoint_browser_too_many_windows">যাচাইকরণ পেজটি অনেক বেশি ব্রাউজার উইন্ডো খুলেছে।</string>
+    <string name="endpoint_browser_profile_unavailable">এই ডিভাইসে ব্রাউজার যাচাইকরণ উপলভ্য নয়।</string>
+</resources>

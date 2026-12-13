@@ -1,0 +1,762 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- App -->
+    <string name="app_version_title">إصدار التطبيق</string>
+    <string name="badge_new">جديد</string>
+    <string name="language">اللغة</string>
+    <string name="system_default">افتراضي النظام</string>
+
+    <!-- Common Actions -->
+    <string name="ok">حسنًا</string>
+    <string name="cancel">إلغاء</string>
+    <string name="save">حفظ</string>
+    <string name="discard">تجاهل</string>
+    <string name="edit">تعديل</string>
+    <string name="close">إغلاق</string>
+    <string name="dismiss">إخفاء</string>
+    <string name="stop">إيقاف</string>
+    <string name="reset">إعادة تعيين</string>
+    <string name="destroy">تدمير</string>
+    <string name="clear">مسح</string>
+    <string name="browse">استعراض</string>
+    <string name="search">بحث</string>
+    <string name="action">إجراء</string>
+    <string name="action_start">بدء</string>
+    <string name="action_deselect">إلغاء التحديد</string>
+    <string name="action_reload">إعادة التحميل</string>
+    <string name="action_restart">إعادة التشغيل</string>
+    <string name="action_toggle">تبديل</string>
+    <string name="expand">توسيع</string>
+    <string name="collapse">طي</string>
+    <string name="expand_all">توسيع الكل</string>
+    <string name="collapse_all">طي الكل</string>
+    <string name="previous">السابق</string>
+    <string name="next">التالي</string>
+    <string name="update">تحديث</string>
+    <string name="read_more">قراءة المزيد</string>
+    <string name="no_thanks">لا، شكرًا</string>
+    <string name="more_options">خيارات إضافية</string>
+
+    <!-- Common States -->
+    <string name="enabled">مُفعَّل</string>
+    <string name="disabled">معطَّل</string>
+    <string name="loading">جارٍ التحميل…</string>
+    <string name="calculating">يجري الحساب…</string>
+    <string name="auto">تلقائي</string>
+    <string name="success">تم بنجاح</string>
+    <string name="default_text">افتراضي</string>
+
+    <!-- Navigation Titles -->
+    <string name="title_dashboard">لوحة المعلومات</string>
+    <string name="title_configuration">ملفات التعريف</string>
+    <string name="title_log">السجلات</string>
+    <string name="title_settings">الإعدادات</string>
+    <string name="title_app_settings">التطبيق</string>
+    <string name="title_new_profile">ملف تعريف جديد</string>
+    <string name="title_edit_profile">تعديل ملف التعريف</string>
+    <string name="title_edit_configuration">تعديل التكوين</string>
+    <string name="title_groups">المجموعات</string>
+    <string name="title_debug">تصحيح الأخطاء</string>
+    <string name="title_connections">الاتصالات</string>
+    <string name="title_others">أخرى</string>
+    <string name="title_scan_result">نتيجة المسح</string>
+
+    <!-- Status -->
+    <string name="status_default">الخدمة غير مشغَّلة</string>
+    <string name="status_starting">يجري البدء</string>
+    <string name="status_stopping">يجري الإيقاف</string>
+    <string name="status_started">قيد التشغيل</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_items">عناصر لوحة المعلومات</string>
+    <string name="memory">الذاكرة</string>
+    <string name="goroutines">Goroutines</string>
+    <string name="upload">الرفع</string>
+    <string name="download">التنزيل</string>
+    <string name="connections_in">الوارد</string>
+    <string name="connections_out">الصادر</string>
+    <string name="clash_mode">وضع Clash</string>
+    <string name="mode">الوضع</string>
+    <string name="system_proxy">وكيل النظام</string>
+    <string name="url_test">اختبار</string>
+    <string name="drag_handle_to_reorder">اسحب المقبض لإعادة ترتيب العناصر</string>
+    <string name="drag_to_reorder">اسحب لإعادة الترتيب</string>
+    <string name="reset_order">إعادة تعيين الترتيب</string>
+
+    <!-- Connections -->
+    <string name="search_connections">البحث في الاتصالات…</string>
+    <string name="close_connections_confirm">هل تريد إغلاق جميع الاتصالات؟</string>
+    <string name="connection_state_all">الكل</string>
+    <string name="connection_state_active">نشط</string>
+    <string name="connection_state_closed">مغلق</string>
+    <string name="connection_empty_all">لا توجد اتصالات</string>
+    <string name="connection_empty_active">لا توجد اتصالات نشطة</string>
+    <string name="connection_empty_closed">لا توجد اتصالات مغلقة</string>
+    <string name="connection_empty_search">لا توجد اتصالات مطابقة</string>
+    <string name="connection_sort_date">التاريخ</string>
+    <string name="connection_sort_traffic">حركة البيانات</string>
+    <string name="connection_sort_traffic_total">إجمالي حركة البيانات</string>
+    <string name="connection_close">إغلاق</string>
+    <string name="connection_close_all">إغلاق الكل</string>
+    <string name="connection_state">الحالة</string>
+    <string name="connection_details">تفاصيل الاتصال</string>
+    <string name="connection_section_basic">المعلومات الأساسية</string>
+    <string name="connection_section_metadata">البيانات الوصفية</string>
+    <string name="connection_section_process">معلومات العملية</string>
+    <string name="connection_created_at">وقت الإنشاء</string>
+    <string name="connection_closed_at">وقت الإغلاق</string>
+    <string name="connection_duration">المدة</string>
+    <string name="connection_uplink">الرفع</string>
+    <string name="connection_downlink">التنزيل</string>
+    <string name="connection_inbound">الوارد</string>
+    <string name="connection_inbound_type">نوع الوارد</string>
+    <string name="connection_outbound">الصادر</string>
+    <string name="connection_outbound_type">نوع الصادر</string>
+    <string name="connection_ip_version">إصدار IP</string>
+    <string name="connection_network">الشبكة</string>
+    <string name="connection_source">المصدر</string>
+    <string name="connection_destination">الوجهة</string>
+    <string name="connection_domain">النطاق</string>
+    <string name="connection_protocol">البروتوكول</string>
+    <string name="connection_user">المستخدم</string>
+    <string name="connection_from_outbound">من الصادر</string>
+    <string name="connection_match_rule">القاعدة المطابقة</string>
+    <string name="connection_chain">السلسلة</string>
+    <string name="connection_process_id">معرّف العملية</string>
+    <string name="connection_user_id">معرّف المستخدم</string>
+    <string name="connection_user_name">اسم المستخدم</string>
+    <string name="connection_process_path">مسار العملية</string>
+    <string name="connection_package_name">اسم الحزمة</string>
+
+    <!-- Profiles -->
+    <string name="no_profiles">لا توجد ملفات تعريف مكوَّنة</string>
+    <string name="add_profile">إضافة ملف تعريف</string>
+    <string name="update_profile">تحديث ملف التعريف</string>
+    <string name="import_remote_profile">استيراد ملف تعريف بعيد</string>
+    <string name="import_remote_profile_message">هل تريد بالتأكيد استيراد ملف التعريف البعيد %1$s؟ سيتم الاتصال بـ %2$s لتنزيل التكوين.</string>
+    <string name="import_from_file_description">استيراد التكوين من ملف محلي</string>
+    <string name="scan_qr_code_description">مسح رمز QR لتكوين</string>
+    <string name="create_new_profile_description">إنشاء ملف تعريف جديد من البداية</string>
+    <string name="icloud_profile_unsupported">ملف تعريف iCloud غير مدعوم على هذا النظام الأساسي</string>
+    <string name="profile_name">الاسم</string>
+    <string name="profile_type">النوع</string>
+    <string name="profile_source">المصدر</string>
+    <string name="profile_import_file">استيراد ملف</string>
+    <string name="profile_create">إنشاء</string>
+    <string name="profile_share_url">مشاركة URL كرمز QR</string>
+    <string name="profile_input_required">مطلوب</string>
+    <string name="profile_update">تحديث</string>
+    <string name="profile_auto_update">التحديث التلقائي</string>
+    <string name="profile_auto_update_interval">فاصل التحديث التلقائي (بالدقائق)</string>
+    <string name="profile_auto_update_interval_minimum_hint">الحد الأدنى للقيمة هو ١٥</string>
+    <string name="profile_type_local">محلي</string>
+    <string name="profile_type_remote">بعيد</string>
+    <string name="profile_type_remote_updated">بعيد • %s</string>
+    <string name="profile_source_create_new">إنشاء جديد</string>
+    <string name="profile_source_import">استيراد</string>
+    <string name="profile_add_import_file">استيراد من ملف</string>
+    <string name="profile_add_scan_qr_code">مسح رمز QR</string>
+    <string name="profile_add_create_manually">إنشاء يدويًا</string>
+    <string name="profile_override">تجاوز ملف التعريف</string>
+    <string name="basic_information">المعلومات الأساسية</string>
+    <string name="remote_configuration">التكوين البعيد</string>
+    <string name="last_updated_format">آخر تحديث: %s</string>
+    <string name="content">المحتوى</string>
+    <string name="json_viewer">عارض JSON</string>
+    <string name="json_editor">محرر JSON</string>
+    <string name="view_configuration">عرض التكوين</string>
+    <string name="save_as_file">حفظ كملف</string>
+    <string name="share_as_file">مشاركة كملف</string>
+    <string name="save_content_json">حفظ ملف JSON للمحتوى</string>
+    <string name="share_content_json">مشاركة ملف JSON للمحتوى</string>
+    <string name="unsaved_changes">تغييرات غير محفوظة</string>
+    <string name="unsaved_changes_message">لديك تغييرات غير محفوظة. هل تريد تجاهلها؟</string>
+    <string name="import_profile_confirm_title">استيراد ملف التعريف</string>
+    <string name="import_profile_confirm_message">هل تريد استيراد ملف التعريف \"%s\"؟</string>
+    <string name="import_action">استيراد</string>
+
+    <!-- Groups -->
+    <string name="group_selected_title">المحدد</string>
+
+    <!-- Log -->
+    <string name="log_level">مستوى السجل</string>
+    <string name="filter_label">عامل التصفية: %s</string>
+    <string name="clear_filter">مسح</string>
+    <string name="clear_logs">مسح السجلات</string>
+    <string name="search_logs_placeholder">البحث في السجلات…</string>
+    <string name="logs_copied_to_clipboard">تم نسخ السجلات إلى الحافظة</string>
+    <string name="no_logs_to_copy">لا توجد سجلات لنسخها</string>
+    <string name="no_logs_to_share">لا توجد سجلات لمشاركتها</string>
+    <string name="intent_share_logs">مشاركة السجلات</string>
+    <string name="selected_count">تم تحديد %d</string>
+    <string name="not_selected">غير محدد</string>
+    <string name="save_to_clipboard">إلى الحافظة</string>
+    <string name="save_to_file">إلى ملف</string>
+
+    <!-- Settings -->
+    <string name="service">الخدمة</string>
+    <string name="core">النواة</string>
+    <string name="core_version_title">إصدار النواة</string>
+    <string name="core_data_size">حجم البيانات</string>
+    <string name="about">حول</string>
+    <string name="source_code">الشيفرة المصدرية</string>
+    <string name="sponsor">الرعاية</string>
+    <string name="working_directory">مجلد العمل</string>
+    <string name="beta_settings">إعدادات تجريبية</string>
+    <string name="disable_deprecated_warnings">تعطيل تحذيرات الميزات المهملة</string>
+    <string name="cache_size">حجم ذاكرة التخزين المؤقت</string>
+    <string name="clear_cache">مسح ذاكرة التخزين المؤقت</string>
+    <string name="notification_settings">الإشعارات</string>
+    <string name="enable_notification">تفعيل الإشعار</string>
+    <string name="dynamic_notification">عرض السرعة الفورية في الإشعار</string>
+    <string name="disable_notification_description">بسبب قيود Android، يجب أولًا منح إذن الإشعارات، ثم الانتقال إلى الإعدادات لتعطيل فئة الإشعارات.</string>
+    <string name="disable_notification_description_legacy">بسبب قيود Android، يجب أولًا منح إذن الإشعارات، ثم الانتقال إلى معلومات التطبيق لتعطيل الإشعارات.</string>
+    <string name="allow_bypass">السماح بالتجاوز</string>
+    <string name="allow_bypass_description">عند التفعيل، يمكن للتطبيقات تجاوز اتصال VPN هذا واستخدام الشبكة الأساسية مباشرة.</string>
+    <string name="android_documentation">وثائق Android</string>
+    <string name="auto_redirect">إعادة التوجيه التلقائية</string>
+    <string name="auto_redirect_description">يلزم إذن ROOT</string>
+    <string name="system_http_proxy">وكيل HTTP للنظام</string>
+    <string name="update_settings">إعدادات التحديث</string>
+
+    <!-- Per-App Proxy -->
+    <string name="per_app_proxy">وكيل لكل تطبيق</string>
+    <string name="per_app_proxy_mode">وضع الوكيل</string>
+    <string name="per_app_proxy_mode_include">تضمين</string>
+    <string name="per_app_proxy_mode_include_description">يُسمح للتطبيقات المحددة فقط بالمرور عبر VPN</string>
+    <string name="per_app_proxy_mode_exclude">استثناء</string>
+    <string name="per_app_proxy_mode_exclude_description">سيتم استثناء التطبيقات المحددة من VPN</string>
+    <string name="per_app_proxy_action_copy">نسخ</string>
+    <string name="per_app_proxy_action_copy_package_name">اسم الحزمة</string>
+    <string name="per_app_proxy_action_copy_uid">UID</string>
+    <string name="per_app_proxy_sort_mode">الفرز حسب</string>
+    <string name="per_app_proxy_sort_mode_name">حسب الاسم</string>
+    <string name="per_app_proxy_sort_mode_package_name">حسب اسم الحزمة</string>
+    <string name="per_app_proxy_sort_mode_uid">حسب UID</string>
+    <string name="per_app_proxy_sort_mode_install_time">حسب وقت التثبيت</string>
+    <string name="per_app_proxy_sort_mode_update_time">حسب وقت التحديث</string>
+    <string name="per_app_proxy_sort_mode_reverse">عكسي</string>
+    <string name="per_app_proxy_filter">التصفية</string>
+    <string name="per_app_proxy_hide_system_apps">إخفاء تطبيقات النظام</string>
+    <string name="per_app_proxy_hide_offline_apps">إخفاء التطبيقات غير المتصلة</string>
+    <string name="per_app_proxy_hide_disabled_apps">إخفاء التطبيقات المعطَّلة</string>
+    <string name="per_app_proxy_select">تحديد</string>
+    <string name="per_app_proxy_select_all">تحديد الكل</string>
+    <string name="per_app_proxy_select_none">إلغاء تحديد الكل</string>
+    <string name="per_app_proxy_backup">النسخ الاحتياطي</string>
+    <string name="per_app_proxy_import">استيراد من الحافظة</string>
+    <string name="per_app_proxy_export">تصدير إلى الحافظة</string>
+    <string name="per_app_proxy_scan">مسح</string>
+    <string name="per_app_proxy_scan_china_apps">التطبيقات الصينية</string>
+    <string name="per_app_proxy_manage">إدارة</string>
+    <string name="content_description_app_icon">أيقونة التطبيق</string>
+    <string name="per_app_proxy_managed_mode">الوضع المُدار</string>
+    <string name="per_app_proxy_managed_mode_description">استثناء التطبيقات الصينية تلقائيًا</string>
+    <string name="per_app_proxy_package_query_mode">الوضع</string>
+    <string name="per_app_proxy_shizuku_required">عند التثبيت من Play Store، يتطلب الوكيل لكل تطبيق Shizuku. يرفض Google Play السماح لنا باستخدام إذن QUERY_ALL_PACKAGES (مع أنه لا يمنع تطبيقات مشابهة أخرى من ذلك)، وهو مطلوب لعرض قائمة التطبيقات.</string>
+    <string name="per_app_proxy_root_required">عند التثبيت من Play Store، يتطلب الوكيل لكل تطبيق صلاحيات ROOT. يرفض Google Play السماح لنا باستخدام إذن QUERY_ALL_PACKAGES (مع أنه لا يمنع تطبيقات مشابهة أخرى من ذلك)، وهو مطلوب لعرض قائمة التطبيقات.</string>
+    <string name="privileged_access_required">يلزم الوصول عبر Root أو Shizuku للحصول على قائمة التطبيقات الكاملة</string>
+
+    <!-- Permissions -->
+    <string name="background_permission">إذن العمل في الخلفية</string>
+    <string name="background_permission_description">يرجى منح الأذونات اللازمة لكي تعمل VPN بشكل صحيح.\n\nإذا كنت تستخدم جهازًا من صنع شركة صينية، فقد لا تختفي البطاقة بعد منح الإذن.</string>
+    <string name="request_background_permission">تجاهل</string>
+    <string name="location_permission_title">إذن الموقع</string>
+    <string name="location_permission_description">يحتوي ملف التعريف على &lt;strong&gt;قواعد توجيه &lt;tt&gt;wifi_ssid&lt;/tt&gt; أو &lt;tt&gt;wifi_bssid&lt;/tt&gt;&lt;/strong&gt;. لكي تعمل، يستخدم sing-box إذن &lt;strong&gt;الموقع&lt;/strong&gt; &lt;strong&gt;في الخلفية&lt;/strong&gt; للحصول على معلومات حول شبكة Wi-Fi المتصلة. ستُستخدم هذه المعلومات &lt;strong&gt;لأغراض التوجيه فقط&lt;/strong&gt;.</string>
+    <string name="location_permission_background_description">في Android 10 والإصدارات الأحدث، يلزم إذن &lt;strong&gt;الموقع في الخلفية&lt;/strong&gt;. يرجى تحديد &lt;strong&gt;السماح طوال الوقت&lt;/strong&gt; لمنح الإذن.</string>
+    <string name="local_network_permission_title">إذن الشبكة المحلية</string>
+    <string name="local_network_permission_description">يتطلب Android 17 والإصدارات الأحدث إذن الشبكة المحلية للوصول إلى شبكة Wi-Fi أو Ethernet. يطلبه Android على أنه إذن الأجهزة المجاورة.</string>
+    <string name="notification_permission_title">إذن الإشعارات</string>
+    <string name="notification_permission_required_description">لا يمكن لـ sing-box عرض سرعات الشبكة الفورية بدون إذن إرسال الإشعارات. يرجى منح الإذن أو تعطيل إشعار سرعة الشبكة الفورية قبل بدء الخدمة.</string>
+    <string name="root_access_required">يلزم الوصول عبر Root</string>
+    <string name="root_access_denied">تم رفض الوصول عبر Root</string>
+
+    <!-- Updates -->
+    <string name="check_update">التحقق من وجود تحديث</string>
+    <string name="check_update_automatic">التحقق التلقائي من التحديثات</string>
+    <string name="check_update_prompt_play">هل تريد تفعيل التحقق التلقائي من التحديثات من **Play Store**؟</string>
+    <string name="check_update_prompt_github">هل تريد تفعيل التحقق التلقائي من التحديثات من **GitHub**؟</string>
+    <string name="update_source">مصدر التحديث</string>
+    <string name="update_source_github">GitHub</string>
+    <string name="update_source_fdroid">F-Droid</string>
+    <string name="github_token">رمز GitHub المميز</string>
+    <string name="github_token_description">الحصول على حدود أعلى لمعدل طلبات GitHub API</string>
+    <string name="update_track">مسار التحديث</string>
+    <string name="update_track_stable">مستقر</string>
+    <string name="update_track_beta">تجريبي</string>
+    <string name="update_track_not_supported">المسار الحالي لا يدعم التحقق من التحديثات بعد</string>
+    <string name="view_release">عرض الإصدار</string>
+    <string name="downloading">يجري التنزيل…</string>
+    <string name="exporting">يجري التصدير…</string>
+    <string name="no_updates_available">لا توجد تحديثات متاحة</string>
+    <string name="new_version_available">يتوفر إصدار جديد: %s</string>
+    <string name="auto_update">التحديث التلقائي</string>
+    <string name="auto_update_description">تنزيل التحديثات وتثبيتها تلقائيًا في الخلفية</string>
+    <string name="fdroid_mirror">مرآة F-Droid</string>
+    <string name="fdroid_mirror_test_all">الاختيار التلقائي حسب زمن الاستجابة</string>
+    <string name="fdroid_mirror_testing">يجري الاختبار…</string>
+    <string name="fdroid_mirror_latency">%d مللي ثانية</string>
+    <string name="fdroid_mirror_failed">فشل</string>
+    <string name="fdroid_mirror_add">إضافة مرآة</string>
+    <string name="fdroid_mirror_name_hint">الاسم</string>
+    <string name="fdroid_mirror_url_hint">URL</string>
+    <string name="fdroid_mirror_custom">مخصص</string>
+    <string name="fdroid_mirror_invalid_url">URL غير صالح</string>
+    <string name="fdroid_mirror_add_action">إضافة</string>
+    <string name="fdroid_mirror_delete">حذف</string>
+
+    <!-- Silent Install -->
+    <string name="silent_install">التثبيت الصامت</string>
+    <string name="silent_install_description">تثبيت التحديثات بدون تدخل</string>
+    <string name="silent_install_method">طريقة التثبيت</string>
+    <string name="silent_install_verify_failed">%s غير متاح أو تم رفض الإذن</string>
+    <string name="install_method_package_installer">PackageInstaller</string>
+    <string name="install_method_shizuku">Shizuku</string>
+    <string name="install_method_root">ROOT</string>
+    <string name="package_installer_not_available">لم يتم منح إذن التثبيت</string>
+    <string name="grant_install_permission">منح إذن التثبيت</string>
+    <string name="grant_install_permission_description">السماح بتثبيت التطبيقات من هذا المصدر</string>
+
+    <!-- Shizuku -->
+    <string name="shizuku_not_available">Shizuku غير مثبَّت أو غير قيد التشغيل</string>
+    <string name="shizuku_description">يتيح Shizuku للتطبيقات استخدام واجهات برمجة النظام مباشرة بصلاحيات أعلى</string>
+    <string name="get_shizuku">الحصول على Shizuku</string>
+    <string name="start_shizuku">تشغيل Shizuku</string>
+    <string name="request_shizuku">طلب Shizuku</string>
+
+    <!-- Time -->
+    <string name="time_just_now">الآن</string>
+    <string name="time_yesterday">أمس</string>
+    <string name="time_now">الآن</string>
+    <string name="time_yesterday_short">١ ي</string>
+    <string name="time_minutes_short">%d د</string>
+    <string name="time_hours_short">%d س</string>
+    <string name="time_days_short">%d ي</string>
+    <plurals name="time_minutes_ago">
+        <item quantity="zero">منذ %d دقيقة</item>
+        <item quantity="one">منذ %d دقيقة</item>
+        <item quantity="two">منذ %d دقيقتين</item>
+        <item quantity="few">منذ %d دقائق</item>
+        <item quantity="many">منذ %d دقيقة</item>
+        <item quantity="other">منذ %d دقيقة</item>
+    </plurals>
+    <plurals name="time_hours_ago">
+        <item quantity="zero">منذ %d ساعة</item>
+        <item quantity="one">منذ %d ساعة</item>
+        <item quantity="two">منذ %d ساعتين</item>
+        <item quantity="few">منذ %d ساعات</item>
+        <item quantity="many">منذ %d ساعة</item>
+        <item quantity="other">منذ %d ساعة</item>
+    </plurals>
+    <plurals name="time_days_ago">
+        <item quantity="zero">منذ %d يوم</item>
+        <item quantity="one">منذ %d يوم</item>
+        <item quantity="two">منذ %d يومين</item>
+        <item quantity="few">منذ %d أيام</item>
+        <item quantity="many">منذ %d يومًا</item>
+        <item quantity="other">منذ %d يوم</item>
+    </plurals>
+
+    <!-- Menu -->
+    <string name="menu_undo">تراجع</string>
+    <string name="menu_redo">إعادة</string>
+    <string name="menu_format">تنسيق</string>
+    <string name="menu_delete">حذف</string>
+    <string name="menu_share">مشاركة</string>
+
+    <!-- Errors -->
+    <string name="error_title">خطأ</string>
+    <string name="error_missing_vpn_permission">إذن VPN مفقود</string>
+    <string name="error_empty_configuration">التكوين فارغ</string>
+    <string name="error_empty_file">الملف فارغ</string>
+    <string name="error_decode_profile">فشل فك ترميز ملف التعريف: %s</string>
+    <string name="error_invalid_configuration">تكوين sing-box غير صالح: %s</string>
+    <string name="error_profile_not_found">لم يتم العثور على ملف التعريف</string>
+    <string name="error_configuration_file_not_found">لم يتم العثور على ملف التكوين</string>
+    <string name="error_invalid_remote_profile_uri">ليس URI صالحًا لملف تعريف sing-box بعيد</string>
+    <string name="error_parse_profile_link">فشل تحليل رابط ملف التعريف</string>
+    <string name="error_start_command_server">بدء خادم الأوامر</string>
+    <string name="error_create_service">إنشاء الخدمة</string>
+    <string name="error_start_service">بدء الخدمة</string>
+    <string name="error_deprecated_warning">تحذير ميزة مهملة</string>
+    <string name="error_deprecated_documentation">الوثائق</string>
+    <string name="file_manager_missing">يفتقر جهازك إلى منتقي ملفات Android القياسي، يرجى تثبيت واحد، مثل Material Files.</string>
+    <string name="no_file_manager">لم يتم العثور على مدير ملفات</string>
+
+    <!-- Failed Operations -->
+    <string name="failed_save_profile">فشل حفظ ملف التعريف: %s</string>
+    <string name="failed_save_logs">فشل حفظ السجلات: %s</string>
+    <string name="failed_share_logs">فشلت مشاركة السجلات: %s</string>
+    <string name="failed_read_configuration">فشلت قراءة التكوين: %s</string>
+    <string name="failed_export_configuration">فشل تصدير التكوين: %s</string>
+    <string name="failed_update_profile">فشل تحديث ملف التعريف: %s</string>
+
+    <!-- Success Messages -->
+    <string name="success_profile_saved">تم حفظ ملف التعريف بنجاح</string>
+    <string name="success_logs_saved">تم حفظ السجلات بنجاح</string>
+    <string name="success_configuration_saved">تم حفظ التكوين</string>
+    <string name="success_configuration_exported">تم تصدير التكوين بنجاح</string>
+    <string name="copied_to_clipboard">تم النسخ إلى الحافظة</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_clipboard_empty">الحافظة فارغة</string>
+    <string name="toast_copied_to_clipboard">تم التصدير إلى الحافظة</string>
+    <string name="toast_imported_from_clipboard">تم الاستيراد من الحافظة</string>
+
+    <!-- Scanning -->
+    <string name="profile_add_scan_use_front_camera">الكاميرا الأمامية</string>
+    <string name="profile_add_scan_use_vendor_analyzer">محلل MLKit</string>
+    <string name="profile_add_scan_enable_torch">المصباح</string>
+    <string name="message_scanning">يجري المسح…</string>
+    <string name="message_scan_app_no_apps_found">لم يتم العثور على تطبيقات مطابقة</string>
+    <string name="message_scan_app_found">تم العثور على التطبيقات التالية، يرجى اختيار الإجراء المطلوب.</string>
+
+    <!-- Icon Selection -->
+    <string name="icon">الأيقونة</string>
+    <plurals name="icon_count">
+        <item quantity="zero">%d أيقونة</item>
+        <item quantity="one">%d أيقونة</item>
+        <item quantity="two">%d أيقونتان</item>
+        <item quantity="few">%d أيقونات</item>
+        <item quantity="many">%d أيقونة</item>
+        <item quantity="other">%d أيقونة</item>
+    </plurals>
+    <string name="no_icons_found">لم يتم العثور على أيقونات</string>
+    <string name="no_icons_match">لا توجد أيقونات تطابق \"%s\"</string>
+    <string name="profile_icon">أيقونة ملف التعريف</string>
+    <string name="select_icon">اختيار أيقونة</string>
+    <string name="select_profile_icon">اختيار أيقونة ملف التعريف</string>
+    <string name="search_icons_placeholder">البحث في الأيقونات…</string>
+    <string name="search_icons">البحث في الأيقونات</string>
+    <string name="close_search">إغلاق البحث</string>
+    <string name="current_icon_format">الحالية: %s</string>
+    <string name="categories">الفئات</string>
+    <string name="all_icons">جميع الأيقونات</string>
+    <string name="back_to_categories">العودة إلى الفئات</string>
+
+    <!-- QR Code -->
+
+    <!-- QR Stream (QRS) -->
+    <string name="share_as_qrs">مشاركة كتدفق QR</string>
+    <string name="qrs_fps">FPS</string>
+    <string name="qrs_slice_size">حجم الشريحة</string>
+    <string name="qrs_what_is_qrs">ما هو QRS</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">البحث في المستند</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="content_description_back">رجوع</string>
+    <string name="content_description_scroll_to_bottom">التمرير إلى الأسفل</string>
+    <string name="content_description_exit_selection_mode">الخروج من وضع التحديد</string>
+    <string name="content_description_copy_selected">نسخ المحدد</string>
+    <string name="content_description_clear_search">مسح البحث</string>
+    <string name="content_description_qr_code">رمز QR</string>
+    <string name="content_description_resume_logs">استئناف السجلات</string>
+    <string name="content_description_pause_logs">إيقاف السجلات مؤقتًا</string>
+    <string name="content_description_collapse_search">طي البحث</string>
+    <string name="content_description_search_logs">البحث في السجلات</string>
+    <string name="content_description_more_options">خيارات إضافية</string>
+
+    <!-- Tools -->
+    <string name="title_tools">الأدوات</string>
+    <string name="title_network">الشبكة</string>
+    <string name="network_quality">جودة الشبكة</string>
+    <string name="network_quality_url">URL</string>
+    <string name="network_quality_serial">تسلسلي</string>
+    <string name="network_quality_http3">HTTP/3</string>
+    <string name="network_quality_max_runtime">الحد الأقصى لمدة التشغيل</string>
+    <string name="network_quality_max_runtime_30s">٣٠ ث</string>
+    <string name="network_quality_max_runtime_60s">٦٠ ث</string>
+    <string name="network_quality_start">بدء الاختبار</string>
+    <string name="network_quality_cancel">إلغاء الاختبار</string>
+    <string name="network_quality_idle_latency">زمن الاستجابة في وضع الخمول</string>
+    <string name="network_quality_download">التنزيل</string>
+    <string name="network_quality_upload">الرفع</string>
+    <string name="network_quality_download_rpm">RPM التنزيل</string>
+    <string name="network_quality_upload_rpm">RPM الرفع</string>
+    <string name="network_quality_confidence_high">ثقة عالية</string>
+    <string name="network_quality_confidence_medium">ثقة متوسطة</string>
+    <string name="network_quality_confidence_low">ثقة منخفضة</string>
+    <string name="network_quality_metered_title">اتصال محدود</string>
+    <string name="network_quality_metered_message">أنت متصل باتصال محدود. سيستهلك هذا الاختبار كمية كبيرة من البيانات.</string>
+    <string name="network_quality_metered_continue">متابعة</string>
+    <string name="tool_configuration">التكوين</string>
+    <string name="tool_results">النتائج</string>
+    <string name="tool_outbound">الصادر</string>
+    <string name="tool_default_outbound">افتراضي</string>
+
+    <!-- Tailscale -->
+    <string name="tailscale_endpoints">نقاط النهاية</string>
+
+    <string name="tailscale_status">الحالة</string>
+    <string name="tailscale_state">الحالة</string>
+    <string name="tailscale_network">الشبكة</string>
+    <string name="tailscale_hostname">اسم المضيف</string>
+    <string name="tailscale_open_auth_url">فتح URL المصادقة</string>
+    <string name="tailscale_open_auth_url_qr_code">عرض رمز QR لـ URL المصادقة</string>
+    <string name="tailscale_this_device">هذا الجهاز</string>
+    <string name="tailscale_logout">تسجيل الخروج</string>
+    <string name="tailscale_reauthenticate">إعادة المصادقة</string>
+    <string name="tailscale_connected">متصل</string>
+    <string name="tailscale_not_connected">غير متصل</string>
+    <string name="tailscale_addresses">عناوين Tailscale</string>
+    <string name="tailscale_details">التفاصيل</string>
+    <string name="tailscale_key_expiry">انتهاء صلاحية المفتاح</string>
+    <string name="tailscale_exit_node">عقدة الخروج</string>
+    <string name="tailscale_active">نشطة</string>
+    <string name="tailscale_ping">Ping</string>
+    <string name="tailscale_ping_start">بدء</string>
+    <string name="tailscale_ping_stop">إيقاف</string>
+    <string name="tailscale_ping_direct">اتصال مباشر</string>
+    <string name="tailscale_ping_derp">اتصال عبر ترحيل DERP</string>
+    <string name="tailscale_ping_peer_relay">اتصال عبر ترحيل الأقران</string>
+    <string name="tailscale_ping_endpoint">نقطة النهاية</string>
+    <string name="tailscale_ping_derp_region">منطقة DERP</string>
+    <string name="tailscale_ping_peer_relay_address">ترحيل الأقران</string>
+    <string name="tailscale_ping_connecting">يجري الاتصال…</string>
+    <string name="tailscale_ping_no_data">لا توجد بيانات</string>
+    <string name="tailscale_shared_in">مشترَك في</string>
+    <string name="tailscale_expired">منتهي الصلاحية</string>
+    <string name="tailscale_expires_relative">تنتهي الصلاحية %1$s</string>
+    <string name="tailscale_key_expiry_disabled">انتهاء صلاحية المفتاح معطَّل</string>
+    <string name="tailscale_last_seen">آخر ظهور</string>
+    <string name="tailscale_available">متاح</string>
+    <string name="tailscale_yes">نعم</string>
+
+    <!-- Tailscale SSH -->
+    <string name="tailscale_ssh_connect">الاتصال عبر SSH</string>
+    <string name="tailscale_ssh_options">خيارات SSH</string>
+    <string name="tailscale_ssh_username">اسم المستخدم</string>
+    <string name="tailscale_ssh_terminal_type">نوع الطرفية</string>
+    <string name="tailscale_ssh_remember_options">تذكر خيارات SSH</string>
+    <string name="tailscale_ssh_quick_connect">الاتصال السريع</string>
+    <string name="tailscale_ssh_quick_connect_description">عند التفعيل، يمكنك الاتصال بهذا القرين بسرعة عبر قائمة السياق (الضغط المطوَّل) على عنصر Tailscale في الأدوات وعلى عناصر الأقران في قائمة الأقران.\n\nسيظهر هذا القرين أيضًا في قائمة الجلسة الجديدة عند الاتصال بأقران آخرين عبر SSH.</string>
+    <string name="tailscale_ssh_terminal_hint">يمكنك تخصيص مظهر الطرفية في الإعدادات ← تكوين Ghostty.</string>
+    <string name="tailscale_ssh_connect_button">اتصال</string>
+    <string name="tailscale_ssh_connecting">يجري الاتصال…</string>
+    <string name="tailscale_ssh_no_sessions">لا توجد جلسات نشطة</string>
+    <string name="terminal_session_ended">انتهت الجلسة</string>
+    <string name="terminal_press_any_key">اضغط على أي مفتاح</string>
+    <string name="tailscale_ssh_new_session">جلسة جديدة</string>
+    <string name="tailscale_ssh_close_session">إغلاق الجلسة</string>
+    <string name="terminal_notification_channel">إشعارات الطرفية</string>
+
+    <!-- Terminal Configuration -->
+    <string name="tailscale_terminal_config">تكوين Ghostty</string>
+    <string name="tailscale_terminal_light_theme">السمة الفاتحة</string>
+    <string name="tailscale_terminal_dark_theme">السمة الداكنة</string>
+    <string name="tailscale_terminal_font_config">الخط</string>
+    <string name="tailscale_terminal_font">عائلة الخط</string>
+    <string name="tailscale_terminal_font_size">حجم الخط</string>
+    <string name="tailscale_terminal_font_system">خطوط النظام</string>
+    <string name="tailscale_terminal_font_imported">الخطوط المستوردة</string>
+    <string name="tailscale_terminal_import_font">استيراد من ملف</string>
+    <string name="tailscale_terminal_manage_fonts">إدارة الخطوط المستوردة</string>
+    <string name="tailscale_terminal_manage_fonts_done">تم</string>
+    <string name="tailscale_terminal_search_themes">البحث في السمات</string>
+    <string name="tailscale_terminal_light_config">التكوين الفاتح</string>
+    <string name="tailscale_terminal_dark_config">التكوين الداكن</string>
+    <string name="tailscale_terminal_theme">السمة</string>
+    <string name="tailscale_terminal_custom_config">تكوين مخصص</string>
+    <string name="tailscale_terminal_edit_custom_config">تعديل التكوين المخصص</string>
+    <string name="tailscale_terminal_light_custom_config">التكوين المخصص الفاتح</string>
+    <string name="tailscale_terminal_dark_custom_config">التكوين المخصص الداكن</string>
+    <string name="tailscale_terminal_font_follow_theme">اتباع السمة</string>
+    <string name="tailscale_terminal_import_config">استيراد من ملف</string>
+
+    <!-- Taildrop -->
+    <plurals name="taildrop_file_count">
+        <item quantity="zero">%1$d ملف</item>
+        <item quantity="one">%1$d ملف</item>
+        <item quantity="two">%1$d ملفان</item>
+        <item quantity="few">%1$d ملفات</item>
+        <item quantity="many">%1$d ملفًا</item>
+        <item quantity="other">%1$d ملف</item>
+    </plurals>
+    <string name="taildrop_send">إرسال</string>
+    <string name="taildrop_receive">استلام</string>
+    <string name="taildrop_files">الملفات</string>
+    <string name="taildrop_to">إلى %1$s</string>
+    <string name="taildrop_from">من %1$s</string>
+    <string name="taildrop_save">حفظ</string>
+    <string name="taildrop_share">مشاركة</string>
+    <string name="taildrop_delete">حذف</string>
+    <string name="taildrop_drop_zone">أفلت الملفات هنا لإرسالها، أو اضغط للاختيار</string>
+    <string name="taildrop_done">تم</string>
+    <string name="taildrop_no_targets">لا توجد أجهزة يمكنها استلام الملفات</string>
+    <string name="taildrop_no_files_selected">لم يتم تحديد ملفات</string>
+    <string name="taildrop_connecting">يجري الاتصال…</string>
+    <string name="taildrop_dismiss">إخفاء</string>
+    <string name="taildrop_open_app">فتح sing-box</string>
+    <string name="taildrop_notification_title">يجري إرسال الملفات</string>
+
+    <!-- STUN Test -->
+    <string name="stun_test">اختبار STUN</string>
+    <string name="stun_server">الخادم</string>
+    <string name="stun_start">بدء الاختبار</string>
+    <string name="stun_cancel">إلغاء الاختبار</string>
+    <string name="stun_external_address">العنوان الخارجي</string>
+    <string name="stun_latency">زمن الاستجابة</string>
+    <string name="stun_nat_mapping">تعيين NAT</string>
+    <string name="stun_nat_filtering">تصفية NAT</string>
+    <string name="stun_nat_type_detection">اكتشاف نوع NAT</string>
+    <string name="stun_nat_not_supported">غير مدعوم من الخادم</string>
+
+    <!-- Shared Report -->
+    <string name="report_empty">فارغ</string>
+    <string name="report_section_reports">التقارير</string>
+    <string name="report_section_files">الملفات</string>
+    <string name="report_delete_all">حذف الكل</string>
+    <string name="report_share">مشاركة</string>
+    <string name="report_with_config">مع التكوين</string>
+    <string name="report_with_log">مع السجل</string>
+    <string name="report_share_privacy_warning">قد تحتوي السجلات وملفات التكوين على محتوى خاص ويجب عدم نشرها للعامة.</string>
+    <string name="report_share_privacy_warning_config">قد تحتوي ملفات التكوين على محتوى خاص ويجب عدم نشرها للعامة.</string>
+    <string name="report_with_age_encryption">التشفير باستخدام age لـ Project S</string>
+    <string name="report_age_encryption_description">[age](https://github.com/filosottile/age) هي أداة تشفير غير متماثل حديثة وآمنة. عند التفعيل، يُشفَّر ملف zip بالمفتاح العام لهذا المشروع بحيث يمكن نشره للعامة، مثلًا في مشكلات GitHub.</string>
+    <string name="report_metadata">البيانات الوصفية</string>
+    <string name="report_configuration">التكوين</string>
+    <string name="service_not_started">الخدمة غير مشغَّلة</string>
+    <string name="service_reload_required">يرجى إعادة تحميل الخدمة لتطبيق التغييرات</string>
+    <string name="service_restart_required">يرجى إعادة تشغيل الخدمة لتطبيق التغييرات</string>
+
+    <!-- Crash Report -->
+    <string name="crash_report">تقرير الأعطال</string>
+    <string name="crash_report_go_log">سجل أعطال Go</string>
+    <string name="crash_report_jvm_log">سجل أعطال JVM</string>
+    <string name="crash_report_description">ستتلقى تقريرًا عند حدوث عطل.</string>
+
+    <!-- OOM Report -->
+    <string name="oom_report">تقرير OOM</string>
+    <string name="oom_report_description">عند تفعيل حد الذاكرة، ستتلقى تقريرًا إذا تجاوزت ذاكرة الخدمة الحد. يمكنك أيضًا بدء جمع التقرير يدويًا.</string>
+    <string name="oom_report_fetch">جلب تقرير الذاكرة</string>
+    <string name="oom_report_enable_memory_limit">تفعيل حد الذاكرة</string>
+    <string name="oom_report_enable_memory_limit_description">توفير حد ذاكرة مرن للخدمة. ستنفذ الخدمة عدة عمليات لمحاولة البقاء ضمن هذا الحد.</string>
+    <string name="oom_report_memory_limit">حد الذاكرة</string>
+    <string name="oom_report_kill_connections">إنهاء الاتصالات</string>
+    <string name="oom_report_kill_connections_description">إنهاء جميع الاتصالات لتحرير الذاكرة عندما تتجاوز ذاكرة الخدمة الحد.</string>
+
+    <!-- Power Report -->
+    <string name="power_report">تقرير الطاقة</string>
+    <string name="power_report_enable">تفعيل تقرير الطاقة</string>
+    <string name="power_report_enable_description">يُحفظ تقرير لكل تشغيل للخدمة</string>
+
+    <!-- Xposed Module -->
+    <string name="xposed_description">التحسين المميَّز لـ sing-box</string>
+
+    <!-- Privileged Enhancement -->
+    <string name="privilege_module_title">وحدات الصلاحيات</string>
+    <string name="lsposed_module_activated">وحدة LSPosed مفعَّلة</string>
+    <string name="lsposed_module_pending_update">تحديث وحدة LSPosed معلَّق</string>
+    <string name="lsposed_module_pending_downgrade">الرجوع إلى إصدار أقدم من وحدة LSPosed معلَّق</string>
+    <string name="lsposed_module_not_activated">وحدة LSPosed غير مفعَّلة</string>
+    <string name="privilege_settings">التحسين المميَّز</string>
+    <string name="privilege_settings_hide_title">إعدادات الإخفاء</string>
+    <string name="privilege_settings_hide_description">مقاومة اكتشاف VPN للتطبيقات المحددة</string>
+    <string name="privilege_settings_hide_manage">إدارة</string>
+    <string name="privilege_settings_hide_test">تشغيل الاختبار</string>
+    <string name="privilege_settings_hide_test_result">نتيجة الاختبار</string>
+    <string name="privilege_settings_hide_test_running">يجري تشغيل اختبارات الاكتشاف…</string>
+    <string name="privilege_settings_hide_test_not_detected">لم يتم الاكتشاف</string>
+    <string name="privilege_settings_interface_rename_title">إعادة تسمية الواجهة</string>
+    <string name="privilege_settings_interface_prefix">بادئة الواجهة</string>
+    <string name="privilege_settings_vpn_detection_title">اكتشاف VPN</string>
+    <string name="privilege_settings_view_logs">عرض السجلات</string>
+    <string name="privilege_settings_export_debug">تصدير معلومات التصحيح</string>
+    <string name="privilege_settings_hook_logs_empty">لا توجد سجلات</string>
+    <string name="hook_log_error_service_unavailable">خدمة الاتصال غير متاحة. يرجى إعادة التشغيل أو تفعيل وحدة LSPosed.</string>
+    <string name="hook_log_error_transaction_failed">تم رفض معاملة الربط. يرجى إعادة التشغيل لتحميل وحدة LSPosed.</string>
+    <string name="hook_log_error_remote">حدث خطأ عن بُعد أثناء قراءة السجلات.</string>
+    <string name="hook_log_error_protocol">عدم تطابق بروتوكول السجل. يرجى إعادة التشغيل لتحديث وحدة LSPosed.</string>
+    <string name="hook_log_error_unknown">خطأ غير معروف.</string>
+    <string name="privilege_settings_export_debug_complete">اكتمل التصدير</string>
+    <string name="privilege_settings_export_debug_message">يحتوي هذا الملف على معلومات خاصة ويجب عدم مشاركته للعامة. الحجم: %s</string>
+    <string name="privilege_settings_export_debug_failed">فشل تصدير معلومات التصحيح: %s</string>
+    <string name="privilege_settings_risky_app_title">تحذير</string>
+    <string name="privilege_settings_risky_vpn_message_single">هذا التطبيق هو تطبيق VPN. قد تسبب مقاومة اكتشاف VPN مشكلات: %1$s</string>
+    <string name="privilege_settings_risky_vpn_message_multi">هذه التطبيقات هي تطبيقات VPN. قد تسبب مقاومة اكتشاف VPN مشكلات: %1$s</string>
+    <string name="privilege_settings_risky_management_message_single">يمتلك هذا التطبيق أذونات إدارة الشبكة. قد تسبب مقاومة اكتشاف VPN مشكلات: %1$s</string>
+    <string name="privilege_settings_risky_management_message_multi">تمتلك هذه التطبيقات أذونات إدارة الشبكة. قد تسبب مقاومة اكتشاف VPN مشكلات: %1$s</string>
+    <string name="privilege_module_restart_action">إعادة التشغيل</string>
+    <string name="privilege_module_restart_failed">فشل طلب إعادة التشغيل: %1$s</string>
+    <string name="privilege_module_restart_notification_title">يلزم إعادة التشغيل</string>
+    <string name="privilege_module_restart_notification_message">تم تحديث وحدة LSPosed. يرجى إعادة التشغيل لتطبيق التغييرات.</string>
+    <string name="privilege_module_restart_channel">وحدة LSPosed</string>
+
+    <!-- Remote Control -->
+    <string name="remote_control">التحكم عن بُعد</string>
+    <string name="remote_no_servers">لا توجد خوادم</string>
+    <string name="remote_new_server">خادم جديد</string>
+    <string name="remote_edit_server">تعديل الخادم</string>
+    <string name="remote_local_device">الجهاز المحلي</string>
+    <string name="remote_manage_servers">إدارة الخوادم…</string>
+    <string name="remote_secret">السر</string>
+    <string name="remote_optional">اختياري</string>
+    <string name="remote_connecting">يجري الاتصال…</string>
+    <string name="remote_disconnect">قطع الاتصال</string>
+    <string name="remote_invalid_url">URL الخادم غير صالح: %1$s، المتوقع host:port أو http://host:port أو https://host:port</string>
+    <string name="remote_connect_failed">فشل الاتصال بالخادم البعيد %1$s</string>
+    <string name="remote_disconnected_from">تم قطع الاتصال بالخادم البعيد %1$s</string>
+    <string name="remote_checking">يجري التحقق…</string>
+    <string name="remote_available">متاح</string>
+    <string name="remote_unavailable">غير متاح</string>
+
+    <string name="title_services">الخدمات</string>
+    <string name="usbip_no_server">لم يتم العثور على usbip-server</string>
+    <string name="usbip_no_devices">يرجى اختيار جهاز USB لمشاركته عبر usbip-server هذا.</string>
+    <string name="usbip_no_usb_devices">لا توجد أجهزة USB متصلة</string>
+    <string name="usbip_connect_device">توصيل جهاز USB</string>
+    <string name="usbip_detach">فصل</string>
+    <string name="usbip_state_attaching">يجري الإرفاق…</string>
+    <string name="usbip_state_ready">جاهز</string>
+    <string name="usbip_state_error">خطأ</string>
+    <string name="usbip_state_idle">خامل</string>
+    <string name="usbip_state_attached">مُرفَق</string>
+    <string name="usbip_state_unavailable">غير متاح</string>
+    <string name="usbip_identity">الهوية</string>
+    <string name="usbip_connection">الاتصال</string>
+    <string name="usbip_class_interfaces">الفئة والواجهات</string>
+    <string name="usbip_product">المنتج</string>
+    <string name="usbip_serial">الرقم التسلسلي</string>
+    <string name="usbip_version">الإصدار</string>
+    <string name="usbip_bus_id">معرّف الناقل</string>
+    <string name="usbip_backend">الواجهة الخلفية</string>
+    <string name="usbip_speed">السرعة</string>
+    <string name="usbip_bus_device">الناقل / الجهاز</string>
+    <string name="usbip_device_class">فئة الجهاز</string>
+    <string name="usbip_configuration">التكوين</string>
+    <string name="usbip_interface">الواجهة %1$d</string>
+    <string name="usbip_notification_title">مشاركة USB/IP</string>
+    <plurals name="usbip_notification_text">
+        <item quantity="zero">تجري مشاركة %1$d جهاز USB</item>
+        <item quantity="one">تجري مشاركة %1$d جهاز USB</item>
+        <item quantity="two">تجري مشاركة %1$d جهازَي USB</item>
+        <item quantity="few">تجري مشاركة %1$d أجهزة USB</item>
+        <item quantity="many">تجري مشاركة %1$d جهازًا USB</item>
+        <item quantity="other">تجري مشاركة %1$d جهاز USB</item>
+    </plurals>
+
+    <string name="endpoint_status">الحالة</string>
+    <string name="endpoint_state">الحالة</string>
+    <string name="endpoint_authentication">المصادقة</string>
+    <string name="endpoint_open_auth_url">فتح URL المصادقة</string>
+    <string name="endpoint_open_auth_url_qr_code">عرض رمز QR لـ URL المصادقة</string>
+    <string name="endpoint_server">الخادم</string>
+    <string name="endpoint_network">الشبكة</string>
+    <string name="endpoint_cipher">التشفير</string>
+    <string name="endpoint_flavor">النوع</string>
+    <string name="endpoint_transport">النقل</string>
+    <string name="endpoint_connected">متصل</string>
+    <string name="endpoint_username">اسم المستخدم</string>
+    <string name="endpoint_password">كلمة السر</string>
+    <string name="endpoint_response">الاستجابة</string>
+    <string name="endpoint_submit">إرسال</string>
+    <string name="endpoint_continue">متابعة</string>
+    <string name="endpoint_verifying">يجري التحقق</string>
+    <string name="endpoint_globalprotect_sso_unsupported_android">مصادقة GlobalProtect SAML عبر المتصفح غير مدعومة على Android.</string>
+    <string name="endpoint_browser_cookie_missing">اكتملت المصادقة عبر المتصفح بدون ملف تعريف ارتباط VPN المطلوب.</string>
+    <string name="endpoint_browser_navigation_failed">فشل التنقل في المتصفح: %1$s</string>
+    <string name="endpoint_browser_too_many_windows">فتحت صفحة المصادقة عددًا كبيرًا جدًا من نوافذ المتصفح.</string>
+    <string name="endpoint_browser_profile_unavailable">المصادقة عبر المتصفح غير متاحة على هذا الجهاز.</string>
+</resources>

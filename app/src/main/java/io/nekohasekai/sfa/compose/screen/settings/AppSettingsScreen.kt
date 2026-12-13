@@ -1,16 +1,13 @@
 package io.nekohasekai.sfa.compose.screen.settings
 
-import android.app.LocaleConfig
 import android.app.NotificationChannel
 import android.app.NotificationManager
-import android.content.Context
 import android.content.Intent
 import android.net.Uri
 import android.os.Build
 import android.text.format.Formatter
 import android.util.Log
 import android.widget.Toast
-import androidx.appcompat.app.AppCompatDelegate
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -25,7 +22,11 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
@@ -82,14 +83,15 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.text.input.VisualTransformation
 import androidx.compose.ui.unit.dp
 import androidx.core.app.NotificationManagerCompat
-import androidx.core.os.LocaleListCompat
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LifecycleEventEffect
 import androidx.navigation.NavController
@@ -108,6 +110,7 @@ import io.nekohasekai.sfa.update.UpdateCheckException
 import io.nekohasekai.sfa.update.UpdateSource
 import io.nekohasekai.sfa.update.UpdateState
 import io.nekohasekai.sfa.update.UpdateTrack
+import io.nekohasekai.sfa.utils.AppLanguage
 import io.nekohasekai.sfa.utils.HookStatusClient
 import io.nekohasekai.sfa.vendor.Vendor
 import io.nekohasekai.sfa.xposed.XposedActivation
@@ -115,9 +118,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import org.xmlpull.v1.XmlPullParser
 import java.io.File
-import java.util.Locale
 import android.provider.Settings as AndroidSettings
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalFoundationApi::class)
@@ -175,11 +176,11 @@ fun AppSettingsScreen(
     var showDisableNotificationDialog by remember { mutableStateOf(false) }
     val notifyApplyChange = rememberApplyServiceChangeNotifier(serviceStatus)
 
+    val configuration = LocalConfiguration.current
     var showLanguageDialog by remember { mutableStateOf(false) }
-    val availableLocales = remember { getSupportedLocales(context) }
-    var currentLocaleTag by remember {
-        val appLocales = AppCompatDelegate.getApplicationLocales()
-        mutableStateOf(if (appLocales.isEmpty) "" else appLocales.toLanguageTags())
+    val availableLocales = remember(configuration) { AppLanguage.available(context) }
+    var currentLocaleTag by remember(configuration) {
+        mutableStateOf(AppLanguage.selected(context))
     }
 
     var cacheSize by remember { mutableStateOf(0L) }
@@ -203,6 +204,7 @@ fun AppSettingsScreen(
     // Re-check states when returning from background (e.g., after granting permission)
     LifecycleEventEffect(Lifecycle.Event.ON_RESUME) {
         HookStatusClient.refresh()
+        currentLocaleTag = AppLanguage.selected(context)
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             Application.notification.createNotificationChannel(
                 NotificationChannel(
@@ -443,14 +445,11 @@ fun AppSettingsScreen(
             currentTag = currentLocaleTag,
             availableLocales = availableLocales,
             onLocaleSelected = { tag ->
-                currentLocaleTag = tag
-                val localeList = if (tag.isEmpty()) {
-                    LocaleListCompat.getEmptyLocaleList()
-                } else {
-                    LocaleListCompat.forLanguageTags(tag)
-                }
-                AppCompatDelegate.setApplicationLocales(localeList)
                 showLanguageDialog = false
+                if (tag != currentLocaleTag) {
+                    currentLocaleTag = tag
+                    AppLanguage.select(context, tag)
+                }
             },
             onDismiss = { showLanguageDialog = false },
         )
@@ -554,12 +553,8 @@ fun AppSettingsScreen(
                         )
                     },
                     supportingContent = {
-                        val displayName = if (currentLocaleTag.isEmpty()) {
-                            stringResource(R.string.system_default)
-                        } else {
-                            val locale = Locale.forLanguageTag(currentLocaleTag)
-                            locale.getDisplayName(locale).replaceFirstChar { it.uppercase(locale) }
-                        }
+                        val displayName = currentLocaleTag?.let { AppLanguage.name(it) }
+                            ?: stringResource(R.string.system_default)
                         Text(displayName, style = MaterialTheme.typography.bodyMedium)
                     },
                     leadingContent = {
@@ -1494,54 +1489,43 @@ private fun GitHubTokenDialog(
 
 @Composable
 private fun LanguageDialog(
-    currentTag: String,
-    availableLocales: List<Locale>,
-    onLocaleSelected: (String) -> Unit,
+    currentTag: String?,
+    availableLocales: List<String>,
+    onLocaleSelected: (String?) -> Unit,
     onDismiss: () -> Unit,
 ) {
+    val systemDefaultLabel = stringResource(R.string.system_default)
+    val choices = remember(availableLocales, systemDefaultLabel) {
+        listOf<Pair<String?, String>>(null to systemDefaultLabel) +
+            availableLocales.map { it to AppLanguage.name(it) }
+    }
     AlertDialog(
         onDismissRequest = onDismiss,
         title = { Text(stringResource(R.string.language)) },
         text = {
-            Column {
-                Row(
-                    modifier =
-                    Modifier
-                        .fillMaxWidth()
-                        .clip(RoundedCornerShape(8.dp))
-                        .clickable { onLocaleSelected("") }
-                        .padding(vertical = 8.dp),
-                    verticalAlignment = Alignment.CenterVertically,
-                ) {
-                    RadioButton(
-                        selected = currentTag.isEmpty(),
-                        onClick = { onLocaleSelected("") },
-                    )
-                    Text(
-                        text = stringResource(R.string.system_default),
-                        style = MaterialTheme.typography.bodyLarge,
-                        modifier = Modifier.padding(start = 8.dp),
-                    )
-                }
-                availableLocales.forEach { locale ->
-                    val tag = locale.toLanguageTag()
+            LazyColumn(modifier = Modifier.selectableGroup()) {
+                items(choices, key = { it.first ?: "" }) { (tag, label) ->
                     Row(
                         modifier =
                         Modifier
                             .fillMaxWidth()
                             .clip(RoundedCornerShape(8.dp))
-                            .clickable { onLocaleSelected(tag) }
-                            .padding(vertical = 8.dp),
+                            .selectable(
+                                selected = currentTag == tag,
+                                role = Role.RadioButton,
+                                onClick = { onLocaleSelected(tag) },
+                            )
+                            .padding(horizontal = 4.dp, vertical = 12.dp),
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
                         RadioButton(
                             selected = currentTag == tag,
-                            onClick = { onLocaleSelected(tag) },
+                            onClick = null,
                         )
                         Text(
-                            text = locale.getDisplayName(locale).replaceFirstChar { it.uppercase(locale) },
+                            text = label,
                             style = MaterialTheme.typography.bodyLarge,
-                            modifier = Modifier.padding(start = 8.dp),
+                            modifier = Modifier.padding(start = 12.dp),
                         )
                     }
                 }
@@ -1562,41 +1546,6 @@ private fun calculateDirSize(dir: File?): Long {
         size += if (file.isDirectory) calculateDirSize(file) else file.length()
     }
     return size
-}
-
-private fun getSupportedLocales(context: Context): List<Locale> {
-    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
-        val localeConfig = LocaleConfig(context)
-        val localeList = localeConfig.supportedLocales ?: return emptyList()
-        return (0 until localeList.size()).map { localeList.get(it) }
-    }
-    return parseLocalesConfig(context)
-}
-
-private fun parseLocalesConfig(context: Context): List<Locale> {
-    val locales = mutableListOf<Locale>()
-    try {
-        val resId = context.resources.getIdentifier(
-            "_generated_res_locale_config",
-            "xml",
-            context.packageName,
-        )
-        if (resId == 0) return emptyList()
-        val parser = context.resources.getXml(resId)
-        while (parser.next() != XmlPullParser.END_DOCUMENT) {
-            if (parser.eventType == XmlPullParser.START_TAG && parser.name == "locale") {
-                val name = parser.getAttributeValue(
-                    "http://schemas.android.com/apk/res/android",
-                    "name",
-                )
-                if (name != null) {
-                    locales.add(Locale.forLanguageTag(name))
-                }
-            }
-        }
-    } catch (_: Exception) {
-    }
-    return locales
 }
 
 @Composable

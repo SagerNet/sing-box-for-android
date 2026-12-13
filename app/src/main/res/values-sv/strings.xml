@@ -1,0 +1,738 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- App -->
+    <string name="app_version_title">Appversion</string>
+    <string name="badge_new">Ny</string>
+    <string name="language">Språk</string>
+    <string name="system_default">Systemstandard</string>
+
+    <!-- Common Actions -->
+    <string name="ok">OK</string>
+    <string name="cancel">Avbryt</string>
+    <string name="save">Spara</string>
+    <string name="discard">Förkasta</string>
+    <string name="edit">Redigera</string>
+    <string name="close">Stäng</string>
+    <string name="dismiss">Ignorera</string>
+    <string name="stop">Stoppa</string>
+    <string name="reset">Återställ</string>
+    <string name="destroy">Förstör</string>
+    <string name="clear">Rensa</string>
+    <string name="browse">Bläddra</string>
+    <string name="search">Sök</string>
+    <string name="action">Åtgärd</string>
+    <string name="action_start">Starta</string>
+    <string name="action_deselect">Avmarkera</string>
+    <string name="action_reload">Läs in igen</string>
+    <string name="action_restart">Starta om</string>
+    <string name="action_toggle">Växla</string>
+    <string name="expand">Visa mer</string>
+    <string name="collapse">Visa mindre</string>
+    <string name="expand_all">Expandera alla</string>
+    <string name="collapse_all">Komprimera alla</string>
+    <string name="previous">Föregående</string>
+    <string name="next">Nästa</string>
+    <string name="update">Uppdatering</string>
+    <string name="read_more">Läs mer</string>
+    <string name="no_thanks">Nej tack</string>
+    <string name="more_options">Fler alternativ</string>
+
+    <!-- Common States -->
+    <string name="enabled">Aktiverad</string>
+    <string name="disabled">Inaktiverad</string>
+    <string name="loading">Läser in…</string>
+    <string name="calculating">Beräknar…</string>
+    <string name="auto">Auto</string>
+    <string name="success">Klart</string>
+    <string name="default_text">Standard</string>
+
+    <!-- Navigation Titles -->
+    <string name="title_dashboard">Översikt</string>
+    <string name="title_configuration">Profiler</string>
+    <string name="title_log">Loggar</string>
+    <string name="title_settings">Inställningar</string>
+    <string name="title_app_settings">App</string>
+    <string name="title_new_profile">Ny profil</string>
+    <string name="title_edit_profile">Redigera profil</string>
+    <string name="title_edit_configuration">Redigera konfiguration</string>
+    <string name="title_groups">Grupper</string>
+    <string name="title_debug">Felsökning</string>
+    <string name="title_connections">Anslutningar</string>
+    <string name="title_others">Övrigt</string>
+    <string name="title_scan_result">Skanningsresultat</string>
+
+    <!-- Status -->
+    <string name="status_default">Tjänsten har inte startats</string>
+    <string name="status_starting">Startar</string>
+    <string name="status_stopping">Stoppar</string>
+    <string name="status_started">Startad</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_items">Objekt i översikten</string>
+    <string name="memory">Minne</string>
+    <string name="goroutines">Goroutines</string>
+    <string name="upload">Uppladdning</string>
+    <string name="download">Nedladdning</string>
+    <string name="connections_in">Inkommande</string>
+    <string name="connections_out">Utgående</string>
+    <string name="clash_mode">Clash-läge</string>
+    <string name="mode">Läge</string>
+    <string name="system_proxy">Systemproxy</string>
+    <string name="url_test">Testa</string>
+    <string name="drag_handle_to_reorder">Dra i handtaget för att ändra ordning</string>
+    <string name="drag_to_reorder">Dra för att ändra ordning</string>
+    <string name="reset_order">Återställ ordning</string>
+
+    <!-- Connections -->
+    <string name="search_connections">Sök anslutningar…</string>
+    <string name="close_connections_confirm">Vill du stänga alla anslutningar?</string>
+    <string name="connection_state_all">Alla</string>
+    <string name="connection_state_active">Aktiva</string>
+    <string name="connection_state_closed">Stängda</string>
+    <string name="connection_empty_all">Inga anslutningar</string>
+    <string name="connection_empty_active">Inga aktiva anslutningar</string>
+    <string name="connection_empty_closed">Inga stängda anslutningar</string>
+    <string name="connection_empty_search">Inga matchande anslutningar</string>
+    <string name="connection_sort_date">Datum</string>
+    <string name="connection_sort_traffic">Trafik</string>
+    <string name="connection_sort_traffic_total">Total trafik</string>
+    <string name="connection_close">Stäng</string>
+    <string name="connection_close_all">Stäng alla</string>
+    <string name="connection_state">Status</string>
+    <string name="connection_details">Anslutningsinformation</string>
+    <string name="connection_section_basic">Grundläggande information</string>
+    <string name="connection_section_metadata">Metadata</string>
+    <string name="connection_section_process">Processinformation</string>
+    <string name="connection_created_at">Skapad</string>
+    <string name="connection_closed_at">Stängd</string>
+    <string name="connection_duration">Varaktighet</string>
+    <string name="connection_uplink">Upplänk</string>
+    <string name="connection_downlink">Nedlänk</string>
+    <string name="connection_inbound">Inkommande</string>
+    <string name="connection_inbound_type">Inkommande typ</string>
+    <string name="connection_outbound">Utgående</string>
+    <string name="connection_outbound_type">Utgående typ</string>
+    <string name="connection_ip_version">IP-version</string>
+    <string name="connection_network">Nätverk</string>
+    <string name="connection_source">Källa</string>
+    <string name="connection_destination">Mål</string>
+    <string name="connection_domain">Domän</string>
+    <string name="connection_protocol">Protokoll</string>
+    <string name="connection_user">Användare</string>
+    <string name="connection_from_outbound">Från utgående</string>
+    <string name="connection_match_rule">Matchande regel</string>
+    <string name="connection_chain">Kedja</string>
+    <string name="connection_process_id">Process-ID</string>
+    <string name="connection_user_id">Användar-ID</string>
+    <string name="connection_user_name">Användarnamn</string>
+    <string name="connection_process_path">Processökväg</string>
+    <string name="connection_package_name">Paketnamn</string>
+
+    <!-- Profiles -->
+    <string name="no_profiles">Inga profiler har konfigurerats</string>
+    <string name="add_profile">Lägg till profil</string>
+    <string name="update_profile">Uppdatera profil</string>
+    <string name="import_remote_profile">Importera fjärrprofil</string>
+    <string name="import_remote_profile_message">Vill du importera fjärrprofilen %1$s? Du ansluter till %2$s för att hämta konfigurationen.</string>
+    <string name="import_from_file_description">Importera konfiguration från en lokal fil</string>
+    <string name="scan_qr_code_description">Skanna en QR-kod med konfiguration</string>
+    <string name="create_new_profile_description">Skapa en ny profil från grunden</string>
+    <string name="icloud_profile_unsupported">iCloud-profiler stöds inte på den här plattformen</string>
+    <string name="profile_name">Namn</string>
+    <string name="profile_type">Typ</string>
+    <string name="profile_source">Källa</string>
+    <string name="profile_import_file">Importera fil</string>
+    <string name="profile_create">Skapa</string>
+    <string name="profile_share_url">Dela URL som QR-kod</string>
+    <string name="profile_input_required">Obligatoriskt</string>
+    <string name="profile_update">Uppdatera</string>
+    <string name="profile_auto_update">Automatisk uppdatering</string>
+    <string name="profile_auto_update_interval">Intervall för automatisk uppdatering (minuter)</string>
+    <string name="profile_auto_update_interval_minimum_hint">Minsta värde är 15</string>
+    <string name="profile_type_local">Lokal</string>
+    <string name="profile_type_remote">Fjärr</string>
+    <string name="profile_type_remote_updated">Fjärr • %s</string>
+    <string name="profile_source_create_new">Skapa ny</string>
+    <string name="profile_source_import">Importera</string>
+    <string name="profile_add_import_file">Importera från fil</string>
+    <string name="profile_add_scan_qr_code">Skanna QR-kod</string>
+    <string name="profile_add_create_manually">Skapa manuellt</string>
+    <string name="profile_override">Profilåsidosättning</string>
+    <string name="basic_information">Grundläggande information</string>
+    <string name="remote_configuration">Fjärrkonfiguration</string>
+    <string name="last_updated_format">Senast uppdaterad: %s</string>
+    <string name="content">Innehåll</string>
+    <string name="json_viewer">JSON-visare</string>
+    <string name="json_editor">JSON-redigerare</string>
+    <string name="view_configuration">Visa konfiguration</string>
+    <string name="save_as_file">Spara som fil</string>
+    <string name="share_as_file">Dela som fil</string>
+    <string name="save_content_json">Spara innehållet som JSON-fil</string>
+    <string name="share_content_json">Dela innehållet som JSON-fil</string>
+    <string name="unsaved_changes">Osparade ändringar</string>
+    <string name="unsaved_changes_message">Du har osparade ändringar. Vill du förkasta dem?</string>
+    <string name="import_profile_confirm_title">Importera profil</string>
+    <string name="import_profile_confirm_message">Vill du importera profilen “%s”?</string>
+    <string name="import_action">Importera</string>
+
+    <!-- Groups -->
+    <string name="group_selected_title">Vald</string>
+
+    <!-- Log -->
+    <string name="log_level">Loggnivå</string>
+    <string name="filter_label">Filter: %s</string>
+    <string name="clear_filter">Rensa</string>
+    <string name="clear_logs">Rensa loggar</string>
+    <string name="search_logs_placeholder">Sök i loggar…</string>
+    <string name="logs_copied_to_clipboard">Loggarna har kopierats till urklipp</string>
+    <string name="no_logs_to_copy">Inga loggar att kopiera</string>
+    <string name="no_logs_to_share">Inga loggar att dela</string>
+    <string name="intent_share_logs">Dela loggar</string>
+    <string name="selected_count">%d valda</string>
+    <string name="not_selected">Inte vald</string>
+    <string name="save_to_clipboard">Till urklipp</string>
+    <string name="save_to_file">Till fil</string>
+
+    <!-- Settings -->
+    <string name="service">Tjänst</string>
+    <string name="core">Kärna</string>
+    <string name="core_version_title">Kärnversion</string>
+    <string name="core_data_size">Datastorlek</string>
+    <string name="about">Om</string>
+    <string name="source_code">Källkod</string>
+    <string name="sponsor">Sponsra</string>
+    <string name="working_directory">Arbetskatalog</string>
+    <string name="beta_settings">Betainställningar</string>
+    <string name="disable_deprecated_warnings">Inaktivera varningar om föråldrade funktioner</string>
+    <string name="cache_size">Cachestorlek</string>
+    <string name="clear_cache">Rensa cache</string>
+    <string name="notification_settings">Avisering</string>
+    <string name="enable_notification">Aktivera avisering</string>
+    <string name="dynamic_notification">Visa hastighet i realtid i aviseringen</string>
+    <string name="disable_notification_description">På grund av begränsningar i Android måste du först ge behörighet för aviseringar och sedan gå till Inställningar för att inaktivera aviseringskategorin.</string>
+    <string name="disable_notification_description_legacy">På grund av begränsningar i Android måste du först ge behörighet för aviseringar och sedan gå till Appinfo för att inaktivera aviseringar.</string>
+    <string name="allow_bypass">Tillåt förbikoppling</string>
+    <string name="allow_bypass_description">Om det här är aktiverat kan appar kringgå VPN-anslutningen och använda det underliggande nätverket direkt.</string>
+    <string name="android_documentation">Android-dokumentation</string>
+    <string name="auto_redirect">Automatisk omdirigering</string>
+    <string name="auto_redirect_description">Kräver ROOT-behörighet</string>
+    <string name="system_http_proxy">System-HTTP-proxy</string>
+    <string name="update_settings">Uppdateringsinställningar</string>
+
+    <!-- Per-App Proxy -->
+    <string name="per_app_proxy">Proxy per app</string>
+    <string name="per_app_proxy_mode">Proxyläge</string>
+    <string name="per_app_proxy_mode_include">Inkludera</string>
+    <string name="per_app_proxy_mode_include_description">Endast valda appar går via VPN</string>
+    <string name="per_app_proxy_mode_exclude">Exkludera</string>
+    <string name="per_app_proxy_mode_exclude_description">Valda appar exkluderas från VPN</string>
+    <string name="per_app_proxy_action_copy">Kopiera</string>
+    <string name="per_app_proxy_action_copy_package_name">Paketnamn</string>
+    <string name="per_app_proxy_action_copy_uid">UID</string>
+    <string name="per_app_proxy_sort_mode">Sortera efter</string>
+    <string name="per_app_proxy_sort_mode_name">Efter namn</string>
+    <string name="per_app_proxy_sort_mode_package_name">Efter paketnamn</string>
+    <string name="per_app_proxy_sort_mode_uid">Efter UID</string>
+    <string name="per_app_proxy_sort_mode_install_time">Efter installationstid</string>
+    <string name="per_app_proxy_sort_mode_update_time">Efter uppdateringstid</string>
+    <string name="per_app_proxy_sort_mode_reverse">Omvänd ordning</string>
+    <string name="per_app_proxy_filter">Filter</string>
+    <string name="per_app_proxy_hide_system_apps">Dölj systemappar</string>
+    <string name="per_app_proxy_hide_offline_apps">Dölj appar utan nätverksåtkomst</string>
+    <string name="per_app_proxy_hide_disabled_apps">Dölj inaktiverade appar</string>
+    <string name="per_app_proxy_select">Välj</string>
+    <string name="per_app_proxy_select_all">Markera alla</string>
+    <string name="per_app_proxy_select_none">Avmarkera alla</string>
+    <string name="per_app_proxy_backup">Säkerhetskopia</string>
+    <string name="per_app_proxy_import">Importera från urklipp</string>
+    <string name="per_app_proxy_export">Exportera till urklipp</string>
+    <string name="per_app_proxy_scan">Skanna</string>
+    <string name="per_app_proxy_scan_china_apps">Kinesiska appar</string>
+    <string name="per_app_proxy_manage">Hantera</string>
+    <string name="content_description_app_icon">Appsymbol</string>
+    <string name="per_app_proxy_managed_mode">Hanterat läge</string>
+    <string name="per_app_proxy_managed_mode_description">Exkludera kinesiska appar automatiskt</string>
+    <string name="per_app_proxy_package_query_mode">Läge</string>
+    <string name="per_app_proxy_shizuku_required">Vid installation från Play Butik kräver proxy per app Shizuku. Google Play vägrar låta oss använda behörigheten QUERY_ALL_PACKAGES, som krävs för att lista appar. Andra liknande appar förbjuds dock inte att använda den.</string>
+    <string name="per_app_proxy_root_required">Vid installation från Play Butik kräver proxy per app ROOT. Google Play vägrar låta oss använda behörigheten QUERY_ALL_PACKAGES, som krävs för att lista appar. Andra liknande appar förbjuds dock inte att använda den.</string>
+    <string name="privileged_access_required">Root- eller Shizuku-åtkomst krävs för att hämta den fullständiga applistan</string>
+
+    <!-- Permissions -->
+    <string name="background_permission">Bakgrundsbehörighet</string>
+    <string name="background_permission_description">Begär de behörigheter som krävs för att VPN ska fungera korrekt.\n\nOm du använder en enhet från en kinesisk tillverkare kanske kortet inte försvinner efter att behörigheten har getts.</string>
+    <string name="request_background_permission">Ignorera batterioptimering</string>
+    <string name="location_permission_title">Platsbehörighet</string>
+    <string name="location_permission_description">Din profil innehåller &lt;strong&gt;routningsregler med &lt;tt&gt;wifi_ssid&lt;/tt&gt; eller &lt;tt&gt;wifi_bssid&lt;/tt&gt;&lt;/strong&gt;. För att de ska fungera använder sing-box &lt;strong&gt;platsbehörigheten&lt;/strong&gt; &lt;strong&gt;i bakgrunden&lt;/strong&gt; för att hämta information om det anslutna Wi-Fi-nätverket. Informationen används &lt;strong&gt;endast för routning&lt;/strong&gt;.</string>
+    <string name="location_permission_background_description">På Android 10 och senare krävs behörigheten &lt;strong&gt;platsåtkomst i bakgrunden&lt;/strong&gt;. Välj &lt;strong&gt;Tillåt alltid&lt;/strong&gt; för att ge behörigheten.</string>
+    <string name="local_network_permission_title">Behörighet för lokalt nätverk</string>
+    <string name="local_network_permission_description">Android 17 och senare kräver behörighet för lokalt nätverk för att komma åt ditt Wi-Fi- eller Ethernet-nätverk. Android begär den som enheter i närheten.</string>
+    <string name="notification_permission_title">Aviseringsbehörighet</string>
+    <string name="notification_permission_required_description">sing-box kan inte visa nätverkshastighet i realtid utan behörighet att skicka aviseringar. Ge behörigheten eller inaktivera aviseringen om nätverkshastighet i realtid innan du startar tjänsten.</string>
+    <string name="root_access_required">Root-åtkomst krävs</string>
+    <string name="root_access_denied">Root-åtkomst nekades</string>
+
+    <!-- Updates -->
+    <string name="check_update">Sök efter uppdateringar</string>
+    <string name="check_update_automatic">Automatisk uppdateringskontroll</string>
+    <string name="check_update_prompt_play">Vill du aktivera automatisk sökning efter uppdateringar från **Play Butik**?</string>
+    <string name="check_update_prompt_github">Vill du aktivera automatisk sökning efter uppdateringar från **GitHub**?</string>
+    <string name="update_source">Uppdateringskälla</string>
+    <string name="update_source_github">GitHub</string>
+    <string name="update_source_fdroid">F-Droid</string>
+    <string name="github_token">GitHub-token</string>
+    <string name="github_token_description">Få högre gränser för GitHub API-anrop</string>
+    <string name="update_track">Uppdateringskanal</string>
+    <string name="update_track_stable">Stabil</string>
+    <string name="update_track_beta">Beta</string>
+    <string name="update_track_not_supported">Den aktuella kanalen har ännu inte stöd för uppdateringskontroll</string>
+    <string name="view_release">Visa version</string>
+    <string name="downloading">Hämtar…</string>
+    <string name="exporting">Exporterar…</string>
+    <string name="no_updates_available">Inga uppdateringar tillgängliga</string>
+    <string name="new_version_available">Ny version tillgänglig: %s</string>
+    <string name="auto_update">Automatisk uppdatering</string>
+    <string name="auto_update_description">Hämta och installera uppdateringar automatiskt i bakgrunden</string>
+    <string name="fdroid_mirror">F-Droid-spegel</string>
+    <string name="fdroid_mirror_test_all">Välj automatiskt efter latens</string>
+    <string name="fdroid_mirror_testing">Testar…</string>
+    <string name="fdroid_mirror_latency">%d ms</string>
+    <string name="fdroid_mirror_failed">Misslyckades</string>
+    <string name="fdroid_mirror_add">Lägg till spegel</string>
+    <string name="fdroid_mirror_name_hint">Namn</string>
+    <string name="fdroid_mirror_url_hint">URL</string>
+    <string name="fdroid_mirror_custom">Anpassad</string>
+    <string name="fdroid_mirror_invalid_url">Ogiltig URL</string>
+    <string name="fdroid_mirror_add_action">Lägg till</string>
+    <string name="fdroid_mirror_delete">Radera</string>
+
+    <!-- Silent Install -->
+    <string name="silent_install">Tyst installation</string>
+    <string name="silent_install_description">Installera uppdateringar utan interaktion</string>
+    <string name="silent_install_method">Installationsmetod</string>
+    <string name="silent_install_verify_failed">%s är inte tillgänglig eller behörighet nekades</string>
+    <string name="install_method_package_installer">PackageInstaller</string>
+    <string name="install_method_shizuku">Shizuku</string>
+    <string name="install_method_root">ROOT</string>
+    <string name="package_installer_not_available">Installationsbehörighet har inte getts</string>
+    <string name="grant_install_permission">Ge installationsbehörighet</string>
+    <string name="grant_install_permission_description">Tillåt installation av appar från den här källan</string>
+
+    <!-- Shizuku -->
+    <string name="shizuku_not_available">Shizuku är inte installerat eller körs inte</string>
+    <string name="shizuku_description">Med Shizuku kan appar använda system-API:er direkt med högre behörighet</string>
+    <string name="get_shizuku">Skaffa Shizuku</string>
+    <string name="start_shizuku">Starta Shizuku</string>
+    <string name="request_shizuku">Begär Shizuku</string>
+
+    <!-- Time -->
+    <string name="time_just_now">Just nu</string>
+    <string name="time_yesterday">I går</string>
+    <string name="time_now">Nu</string>
+    <string name="time_yesterday_short">1 d</string>
+    <string name="time_minutes_short">%d min</string>
+    <string name="time_hours_short">%d tim</string>
+    <string name="time_days_short">%d d</string>
+    <plurals name="time_minutes_ago">
+        <item quantity="one">för %d minut sedan</item>
+        <item quantity="other">för %d minuter sedan</item>
+    </plurals>
+    <plurals name="time_hours_ago">
+        <item quantity="one">för %d timme sedan</item>
+        <item quantity="other">för %d timmar sedan</item>
+    </plurals>
+    <plurals name="time_days_ago">
+        <item quantity="one">för %d dag sedan</item>
+        <item quantity="other">för %d dagar sedan</item>
+    </plurals>
+
+    <!-- Menu -->
+    <string name="menu_undo">Ångra</string>
+    <string name="menu_redo">Gör om</string>
+    <string name="menu_format">Formatera</string>
+    <string name="menu_delete">Radera</string>
+    <string name="menu_share">Dela</string>
+
+    <!-- Errors -->
+    <string name="error_title">Fel</string>
+    <string name="error_missing_vpn_permission">VPN-behörighet saknas</string>
+    <string name="error_empty_configuration">Tom konfiguration</string>
+    <string name="error_empty_file">Tom fil</string>
+    <string name="error_decode_profile">Det gick inte att avkoda profilen: %s</string>
+    <string name="error_invalid_configuration">Ogiltig sing-box-konfiguration: %s</string>
+    <string name="error_profile_not_found">Profilen hittades inte</string>
+    <string name="error_configuration_file_not_found">Konfigurationsfilen hittades inte</string>
+    <string name="error_invalid_remote_profile_uri">Inte en giltig URI för en sing-box-fjärrprofil</string>
+    <string name="error_parse_profile_link">Det gick inte att tolka profillänken</string>
+    <string name="error_start_command_server">Starta kommandoserver</string>
+    <string name="error_create_service">Skapa tjänst</string>
+    <string name="error_start_service">Starta tjänst</string>
+    <string name="error_deprecated_warning">Varning om föråldrad funktion</string>
+    <string name="error_deprecated_documentation">Dokumentation</string>
+    <string name="file_manager_missing">Enheten saknar en standardfilväljare för Android. Installera en, t.ex. Material Files.</string>
+    <string name="no_file_manager">Ingen filhanterare hittades</string>
+
+    <!-- Failed Operations -->
+    <string name="failed_save_profile">Det gick inte att spara profilen: %s</string>
+    <string name="failed_save_logs">Det gick inte att spara loggarna: %s</string>
+    <string name="failed_share_logs">Det gick inte att dela loggarna: %s</string>
+    <string name="failed_read_configuration">Det gick inte att läsa konfigurationen: %s</string>
+    <string name="failed_export_configuration">Det gick inte att exportera konfigurationen: %s</string>
+    <string name="failed_update_profile">Det gick inte att uppdatera profilen: %s</string>
+
+    <!-- Success Messages -->
+    <string name="success_profile_saved">Profilen har sparats</string>
+    <string name="success_logs_saved">Loggarna har sparats</string>
+    <string name="success_configuration_saved">Konfigurationen har sparats</string>
+    <string name="success_configuration_exported">Konfigurationen har exporterats</string>
+    <string name="copied_to_clipboard">Kopierat till urklipp</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_clipboard_empty">Urklipp är tomt</string>
+    <string name="toast_copied_to_clipboard">Exporterat till urklipp</string>
+    <string name="toast_imported_from_clipboard">Importerat från urklipp</string>
+
+    <!-- Scanning -->
+    <string name="profile_add_scan_use_front_camera">Frontkamera</string>
+    <string name="profile_add_scan_use_vendor_analyzer">MLKit-analys</string>
+    <string name="profile_add_scan_enable_torch">Ficklampa</string>
+    <string name="message_scanning">Skannar…</string>
+    <string name="message_scan_app_no_apps_found">Inga matchande appar hittades</string>
+    <string name="message_scan_app_found">Följande appar hittades. Välj vad du vill göra.</string>
+
+    <!-- Icon Selection -->
+    <string name="icon">Symbol</string>
+    <plurals name="icon_count">
+        <item quantity="one">%d symbol</item>
+        <item quantity="other">%d symboler</item>
+    </plurals>
+    <string name="no_icons_found">Inga symboler hittades</string>
+    <string name="no_icons_match">Inga symboler matchar “%s”</string>
+    <string name="profile_icon">Profilsymbol</string>
+    <string name="select_icon">Välj symbol</string>
+    <string name="select_profile_icon">Välj profilsymbol</string>
+    <string name="search_icons_placeholder">Sök symboler…</string>
+    <string name="search_icons">Sök symboler</string>
+    <string name="close_search">Stäng sökning</string>
+    <string name="current_icon_format">Aktuell: %s</string>
+    <string name="categories">Kategorier</string>
+    <string name="all_icons">Alla symboler</string>
+    <string name="back_to_categories">Tillbaka till kategorier</string>
+
+    <!-- QR Code -->
+
+    <!-- QR Stream (QRS) -->
+    <string name="share_as_qrs">Dela som QR-ström</string>
+    <string name="qrs_fps">FPS</string>
+    <string name="qrs_slice_size">Segmentstorlek</string>
+    <string name="qrs_what_is_qrs">Vad är QRS?</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">Sök i dokument</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="content_description_back">Tillbaka</string>
+    <string name="content_description_scroll_to_bottom">Rulla längst ned</string>
+    <string name="content_description_exit_selection_mode">Avsluta markeringsläget</string>
+    <string name="content_description_copy_selected">Kopiera markerade</string>
+    <string name="content_description_clear_search">Rensa sökning</string>
+    <string name="content_description_qr_code">QR-kod</string>
+    <string name="content_description_resume_logs">Återuppta loggar</string>
+    <string name="content_description_pause_logs">Pausa loggar</string>
+    <string name="content_description_collapse_search">Dölj sökning</string>
+    <string name="content_description_search_logs">Sök i loggar</string>
+    <string name="content_description_more_options">Fler alternativ</string>
+
+    <!-- Tools -->
+    <string name="title_tools">Verktyg</string>
+    <string name="title_network">Nätverk</string>
+    <string name="network_quality">Nätverkskvalitet</string>
+    <string name="network_quality_url">URL</string>
+    <string name="network_quality_serial">Seriellt</string>
+    <string name="network_quality_http3">HTTP/3</string>
+    <string name="network_quality_max_runtime">Maximal körtid</string>
+    <string name="network_quality_max_runtime_30s">30 s</string>
+    <string name="network_quality_max_runtime_60s">60 s</string>
+    <string name="network_quality_start">Starta test</string>
+    <string name="network_quality_cancel">Avbryt test</string>
+    <string name="network_quality_idle_latency">Latens i viloläge</string>
+    <string name="network_quality_download">Nedladdning</string>
+    <string name="network_quality_upload">Uppladdning</string>
+    <string name="network_quality_download_rpm">RPM för nedladdning</string>
+    <string name="network_quality_upload_rpm">RPM för uppladdning</string>
+    <string name="network_quality_confidence_high">Hög tillförlitlighet</string>
+    <string name="network_quality_confidence_medium">Medelhög tillförlitlighet</string>
+    <string name="network_quality_confidence_low">Låg tillförlitlighet</string>
+    <string name="network_quality_metered_title">Anslutning med datapriser</string>
+    <string name="network_quality_metered_message">Du använder en anslutning med datapriser. Det här testet förbrukar en betydande mängd data.</string>
+    <string name="network_quality_metered_continue">Fortsätt</string>
+    <string name="tool_configuration">Konfiguration</string>
+    <string name="tool_results">Resultat</string>
+    <string name="tool_outbound">Utgående</string>
+    <string name="tool_default_outbound">Standard</string>
+
+    <!-- Tailscale -->
+    <string name="tailscale_endpoints">Slutpunkter</string>
+
+    <string name="tailscale_status">Status</string>
+    <string name="tailscale_state">Tillstånd</string>
+    <string name="tailscale_network">Nätverk</string>
+    <string name="tailscale_hostname">Värdnamn</string>
+    <string name="tailscale_open_auth_url">Öppna autentiserings-URL</string>
+    <string name="tailscale_open_auth_url_qr_code">Visa QR-kod för autentiserings-URL</string>
+    <string name="tailscale_this_device">Den här enheten</string>
+    <string name="tailscale_logout">Logga ut</string>
+    <string name="tailscale_reauthenticate">Autentisera igen</string>
+    <string name="tailscale_connected">Ansluten</string>
+    <string name="tailscale_not_connected">Inte ansluten</string>
+    <string name="tailscale_addresses">Tailscale-adresser</string>
+    <string name="tailscale_details">Information</string>
+    <string name="tailscale_key_expiry">Nyckelns utgångsdatum</string>
+    <string name="tailscale_exit_node">Utgångsnod</string>
+    <string name="tailscale_active">Aktiv</string>
+    <string name="tailscale_ping">Ping</string>
+    <string name="tailscale_ping_start">Starta</string>
+    <string name="tailscale_ping_stop">Stoppa</string>
+    <string name="tailscale_ping_direct">Direktanslutning</string>
+    <string name="tailscale_ping_derp">Anslutning via DERP-relä</string>
+    <string name="tailscale_ping_peer_relay">Anslutning via peer-relä</string>
+    <string name="tailscale_ping_endpoint">Slutpunkt</string>
+    <string name="tailscale_ping_derp_region">DERP-region</string>
+    <string name="tailscale_ping_peer_relay_address">Peer-relä</string>
+    <string name="tailscale_ping_connecting">Ansluter…</string>
+    <string name="tailscale_ping_no_data">Inga data</string>
+    <string name="tailscale_shared_in">Delad</string>
+    <string name="tailscale_expired">Har gått ut</string>
+    <string name="tailscale_expires_relative">Går ut %1$s</string>
+    <string name="tailscale_key_expiry_disabled">Nyckelns utgång är inaktiverad</string>
+    <string name="tailscale_last_seen">Senast sedd</string>
+    <string name="tailscale_available">Tillgänglig</string>
+    <string name="tailscale_yes">Ja</string>
+
+    <!-- Tailscale SSH -->
+    <string name="tailscale_ssh_connect">Anslut via SSH</string>
+    <string name="tailscale_ssh_options">SSH-alternativ</string>
+    <string name="tailscale_ssh_username">Användarnamn</string>
+    <string name="tailscale_ssh_terminal_type">Terminaltyp</string>
+    <string name="tailscale_ssh_remember_options">Kom ihåg SSH-alternativ</string>
+    <string name="tailscale_ssh_quick_connect">Snabbanslutning</string>
+    <string name="tailscale_ssh_quick_connect_description">Om det här är aktiverat kan du snabbt ansluta till den här enheten via snabbmenyn (långt tryck) på Tailscale-posten i Verktyg och på enhetsposterna i enhetslistan.\n\nEnheten visas också i menyn Ny session när du är ansluten till andra enheter via SSH.</string>
+    <string name="tailscale_ssh_terminal_hint">Du kan anpassa terminalens utseende i Inställningar → Ghostty-konfiguration.</string>
+    <string name="tailscale_ssh_connect_button">Anslut</string>
+    <string name="tailscale_ssh_connecting">Ansluter…</string>
+    <string name="tailscale_ssh_no_sessions">Inga aktiva sessioner</string>
+    <string name="terminal_session_ended">Sessionen har avslutats</string>
+    <string name="terminal_press_any_key">tryck på valfri tangent</string>
+    <string name="tailscale_ssh_new_session">Ny session</string>
+    <string name="tailscale_ssh_close_session">Stäng session</string>
+    <string name="terminal_notification_channel">Terminalaviseringar</string>
+
+    <!-- Terminal Configuration -->
+    <string name="tailscale_terminal_config">Ghostty-konfiguration</string>
+    <string name="tailscale_terminal_light_theme">Ljust tema</string>
+    <string name="tailscale_terminal_dark_theme">Mörkt tema</string>
+    <string name="tailscale_terminal_font_config">Typsnitt</string>
+    <string name="tailscale_terminal_font">Typsnittsfamilj</string>
+    <string name="tailscale_terminal_font_size">Teckenstorlek</string>
+    <string name="tailscale_terminal_font_system">Systemtypsnitt</string>
+    <string name="tailscale_terminal_font_imported">Importerade typsnitt</string>
+    <string name="tailscale_terminal_import_font">Importera från fil</string>
+    <string name="tailscale_terminal_manage_fonts">Hantera importerade typsnitt</string>
+    <string name="tailscale_terminal_manage_fonts_done">Klar</string>
+    <string name="tailscale_terminal_search_themes">Sök teman</string>
+    <string name="tailscale_terminal_light_config">Ljus konfiguration</string>
+    <string name="tailscale_terminal_dark_config">Mörk konfiguration</string>
+    <string name="tailscale_terminal_theme">Tema</string>
+    <string name="tailscale_terminal_custom_config">Anpassad konfiguration</string>
+    <string name="tailscale_terminal_edit_custom_config">Redigera anpassad konfiguration</string>
+    <string name="tailscale_terminal_light_custom_config">Ljus anpassad konfiguration</string>
+    <string name="tailscale_terminal_dark_custom_config">Mörk anpassad konfiguration</string>
+    <string name="tailscale_terminal_font_follow_theme">Följ tema</string>
+    <string name="tailscale_terminal_import_config">Importera från fil</string>
+
+    <!-- Taildrop -->
+    <plurals name="taildrop_file_count">
+        <item quantity="one">%1$d fil</item>
+        <item quantity="other">%1$d filer</item>
+    </plurals>
+    <string name="taildrop_send">Skicka</string>
+    <string name="taildrop_receive">Ta emot</string>
+    <string name="taildrop_files">Filer</string>
+    <string name="taildrop_to">till %1$s</string>
+    <string name="taildrop_from">från %1$s</string>
+    <string name="taildrop_save">Spara</string>
+    <string name="taildrop_share">Dela</string>
+    <string name="taildrop_delete">Radera</string>
+    <string name="taildrop_drop_zone">Släpp filer här för att skicka dem, eller tryck för att välja</string>
+    <string name="taildrop_done">Klar</string>
+    <string name="taildrop_no_targets">Inga enheter kan ta emot filer</string>
+    <string name="taildrop_no_files_selected">Inga filer har valts</string>
+    <string name="taildrop_connecting">Ansluter…</string>
+    <string name="taildrop_dismiss">Stäng</string>
+    <string name="taildrop_open_app">Öppna sing-box</string>
+    <string name="taildrop_notification_title">Skickar filer</string>
+
+    <!-- STUN Test -->
+    <string name="stun_test">STUN-test</string>
+    <string name="stun_server">Server</string>
+    <string name="stun_start">Starta test</string>
+    <string name="stun_cancel">Avbryt test</string>
+    <string name="stun_external_address">Extern adress</string>
+    <string name="stun_latency">Latens</string>
+    <string name="stun_nat_mapping">NAT-mappning</string>
+    <string name="stun_nat_filtering">NAT-filtrering</string>
+    <string name="stun_nat_type_detection">Identifiering av NAT-typ</string>
+    <string name="stun_nat_not_supported">Stöds inte av servern</string>
+
+    <!-- Shared Report -->
+    <string name="report_empty">Tom</string>
+    <string name="report_section_reports">Rapporter</string>
+    <string name="report_section_files">Filer</string>
+    <string name="report_delete_all">Radera alla</string>
+    <string name="report_share">Dela</string>
+    <string name="report_with_config">Med konfiguration</string>
+    <string name="report_with_log">Med logg</string>
+    <string name="report_share_privacy_warning">Loggar och konfigurationsfiler kan innehålla privat innehåll och bör inte göras offentliga.</string>
+    <string name="report_share_privacy_warning_config">Konfigurationsfiler kan innehålla privat innehåll och bör inte göras offentliga.</string>
+    <string name="report_with_age_encryption">Kryptera med age för Project S</string>
+    <string name="report_age_encryption_description">[age](https://github.com/filosottile/age) är ett modernt och säkert verktyg för asymmetrisk kryptering. När det är aktiverat krypteras zip-filen med projektets offentliga nyckel. Då kan den publiceras offentligt, t.ex. i GitHub-ärenden.</string>
+    <string name="report_metadata">Metadata</string>
+    <string name="report_configuration">Konfiguration</string>
+    <string name="service_not_started">Tjänsten har inte startats</string>
+    <string name="service_reload_required">Läs in tjänsten igen för att tillämpa ändringarna</string>
+    <string name="service_restart_required">Starta om tjänsten för att tillämpa ändringarna</string>
+
+    <!-- Crash Report -->
+    <string name="crash_report">Kraschrapport</string>
+    <string name="crash_report_go_log">Go-kraschlogg</string>
+    <string name="crash_report_jvm_log">JVM-kraschlogg</string>
+    <string name="crash_report_description">Du får en rapport när en krasch inträffar.</string>
+
+    <!-- OOM Report -->
+    <string name="oom_report">OOM-rapport</string>
+    <string name="oom_report_description">När minnesgränsen är aktiverad får du en rapport om tjänstens minnesanvändning överskrider gränsen. Du kan också hämta en rapport manuellt.</string>
+    <string name="oom_report_fetch">Hämta minnesrapport</string>
+    <string name="oom_report_enable_memory_limit">Aktivera minnesgräns</string>
+    <string name="oom_report_enable_memory_limit_description">Ange en mjuk minnesgräns för tjänsten. Tjänsten vidtar flera åtgärder för att försöka hålla sig inom gränsen.</string>
+    <string name="oom_report_memory_limit">Minnesgräns</string>
+    <string name="oom_report_kill_connections">Avsluta anslutningar</string>
+    <string name="oom_report_kill_connections_description">Avsluta alla anslutningar för att frigöra minne när tjänstens minnesanvändning överskrider gränsen.</string>
+
+    <!-- Power Report -->
+    <string name="power_report">Energirapport</string>
+    <string name="power_report_enable">Aktivera energirapport</string>
+    <string name="power_report_enable_description">En rapport sparas för varje körning av tjänsten</string>
+
+    <!-- Xposed Module -->
+    <string name="xposed_description">Privilegierad förbättring för sing-box</string>
+
+    <!-- Privileged Enhancement -->
+    <string name="privilege_module_title">Privilegierade moduler</string>
+    <string name="lsposed_module_activated">LSPosed-modulen är aktiverad</string>
+    <string name="lsposed_module_pending_update">Uppdatering av LSPosed-modulen väntar</string>
+    <string name="lsposed_module_pending_downgrade">Nedgradering av LSPosed-modulen väntar</string>
+    <string name="lsposed_module_not_activated">LSPosed-modulen är inte aktiverad</string>
+    <string name="privilege_settings">Privilegierad förbättring</string>
+    <string name="privilege_settings_hide_title">Dölj inställningar</string>
+    <string name="privilege_settings_hide_description">Motverka VPN-identifiering för valda appar</string>
+    <string name="privilege_settings_hide_manage">Hantera</string>
+    <string name="privilege_settings_hide_test">Kör test</string>
+    <string name="privilege_settings_hide_test_result">Testresultat</string>
+    <string name="privilege_settings_hide_test_running">Kör identifieringstester…</string>
+    <string name="privilege_settings_hide_test_not_detected">Inte identifierad</string>
+    <string name="privilege_settings_interface_rename_title">Byt namn på gränssnitt</string>
+    <string name="privilege_settings_interface_prefix">Gränssnittsprefix</string>
+    <string name="privilege_settings_vpn_detection_title">VPN-identifiering</string>
+    <string name="privilege_settings_view_logs">Visa loggar</string>
+    <string name="privilege_settings_export_debug">Exportera felsökningsinformation</string>
+    <string name="privilege_settings_hook_logs_empty">Inga loggar</string>
+    <string name="hook_log_error_service_unavailable">Anslutningstjänsten är inte tillgänglig. Starta om enheten eller aktivera LSPosed-modulen.</string>
+    <string name="hook_log_error_transaction_failed">Hook-transaktionen avvisades. Starta om enheten för att läsa in LSPosed-modulen.</string>
+    <string name="hook_log_error_remote">Fjärrfel vid läsning av loggar.</string>
+    <string name="hook_log_error_protocol">Loggprotokollet matchar inte. Starta om enheten för att uppdatera LSPosed-modulen.</string>
+    <string name="hook_log_error_unknown">Okänt fel.</string>
+    <string name="privilege_settings_export_debug_complete">Exporten är klar</string>
+    <string name="privilege_settings_export_debug_message">Filen innehåller privat information och bör inte delas offentligt. Storlek: %s</string>
+    <string name="privilege_settings_export_debug_failed">Det gick inte att exportera felsökningsinformation: %s</string>
+    <string name="privilege_settings_risky_app_title">Varning</string>
+    <string name="privilege_settings_risky_vpn_message_single">Den här appen är en VPN-app. Att motverka VPN-identifiering kan orsaka problem: %1$s</string>
+    <string name="privilege_settings_risky_vpn_message_multi">De här apparna är VPN-appar. Att motverka VPN-identifiering kan orsaka problem: %1$s</string>
+    <string name="privilege_settings_risky_management_message_single">Den här appen har behörighet för nätverkshantering. Att motverka VPN-identifiering kan orsaka problem: %1$s</string>
+    <string name="privilege_settings_risky_management_message_multi">De här apparna har behörighet för nätverkshantering. Att motverka VPN-identifiering kan orsaka problem: %1$s</string>
+    <string name="privilege_module_restart_action">Starta om</string>
+    <string name="privilege_module_restart_failed">Det gick inte att begära omstart: %1$s</string>
+    <string name="privilege_module_restart_notification_title">Omstart krävs</string>
+    <string name="privilege_module_restart_notification_message">LSPosed-modulen har uppdaterats. Starta om enheten för att tillämpa ändringarna.</string>
+    <string name="privilege_module_restart_channel">LSPosed-modul</string>
+
+    <!-- Remote Control -->
+    <string name="remote_control">Fjärrstyrning</string>
+    <string name="remote_no_servers">Inga servrar</string>
+    <string name="remote_new_server">Ny server</string>
+    <string name="remote_edit_server">Redigera server</string>
+    <string name="remote_local_device">Lokal enhet</string>
+    <string name="remote_manage_servers">Hantera servrar…</string>
+    <string name="remote_secret">Hemlighet</string>
+    <string name="remote_optional">Valfritt</string>
+    <string name="remote_connecting">Ansluter…</string>
+    <string name="remote_disconnect">Koppla från</string>
+    <string name="remote_invalid_url">Ogiltig server-URL: %1$s. Förväntat format: host:port, http://host:port eller https://host:port</string>
+    <string name="remote_connect_failed">Det gick inte att ansluta till fjärrservern %1$s</string>
+    <string name="remote_disconnected_from">Frånkopplad från fjärrservern %1$s</string>
+    <string name="remote_checking">Kontrollerar…</string>
+    <string name="remote_available">Tillgänglig</string>
+    <string name="remote_unavailable">Inte tillgänglig</string>
+
+    <string name="title_services">Tjänster</string>
+    <string name="usbip_no_server">Ingen usbip-server hittades</string>
+    <string name="usbip_no_devices">Välj en USB-enhet för att dela den via den här usbip-servern.</string>
+    <string name="usbip_no_usb_devices">Inga USB-enheter är anslutna</string>
+    <string name="usbip_connect_device">Anslut USB-enhet</string>
+    <string name="usbip_detach">Koppla loss</string>
+    <string name="usbip_state_attaching">Kopplar…</string>
+    <string name="usbip_state_ready">Redo</string>
+    <string name="usbip_state_error">Fel</string>
+    <string name="usbip_state_idle">Inaktiv</string>
+    <string name="usbip_state_attached">Kopplad</string>
+    <string name="usbip_state_unavailable">Inte tillgänglig</string>
+    <string name="usbip_identity">Identitet</string>
+    <string name="usbip_connection">Anslutning</string>
+    <string name="usbip_class_interfaces">Klass och gränssnitt</string>
+    <string name="usbip_product">Produkt</string>
+    <string name="usbip_serial">Serienummer</string>
+    <string name="usbip_version">Version</string>
+    <string name="usbip_bus_id">Buss-ID</string>
+    <string name="usbip_backend">Backend</string>
+    <string name="usbip_speed">Hastighet</string>
+    <string name="usbip_bus_device">Buss/enhet</string>
+    <string name="usbip_device_class">Enhetsklass</string>
+    <string name="usbip_configuration">Konfiguration</string>
+    <string name="usbip_interface">Gränssnitt %1$d</string>
+    <string name="usbip_notification_title">USB/IP-delning</string>
+    <plurals name="usbip_notification_text">
+        <item quantity="one">Delar %1$d USB-enhet</item>
+        <item quantity="other">Delar %1$d USB-enheter</item>
+    </plurals>
+
+    <string name="endpoint_status">Status</string>
+    <string name="endpoint_state">Tillstånd</string>
+    <string name="endpoint_authentication">Autentisering</string>
+    <string name="endpoint_open_auth_url">Öppna autentiserings-URL</string>
+    <string name="endpoint_open_auth_url_qr_code">Visa QR-kod för autentiserings-URL</string>
+    <string name="endpoint_server">Server</string>
+    <string name="endpoint_network">Nätverk</string>
+    <string name="endpoint_cipher">Chiffer</string>
+    <string name="endpoint_flavor">Variant</string>
+    <string name="endpoint_transport">Transport</string>
+    <string name="endpoint_connected">Ansluten</string>
+    <string name="endpoint_username">Användarnamn</string>
+    <string name="endpoint_password">Lösenord</string>
+    <string name="endpoint_response">Svar</string>
+    <string name="endpoint_submit">Skicka</string>
+    <string name="endpoint_continue">Fortsätt</string>
+    <string name="endpoint_verifying">Verifierar</string>
+    <string name="endpoint_globalprotect_sso_unsupported_android">GlobalProtect SAML-autentisering via webbläsare stöds inte på Android.</string>
+    <string name="endpoint_browser_cookie_missing">Autentiseringen i webbläsaren slutfördes utan den VPN-cookie som krävs.</string>
+    <string name="endpoint_browser_navigation_failed">Navigeringen i webbläsaren misslyckades: %1$s</string>
+    <string name="endpoint_browser_too_many_windows">Autentiseringssidan öppnade för många webbläsarfönster.</string>
+    <string name="endpoint_browser_profile_unavailable">Autentisering via webbläsare är inte tillgänglig på den här enheten.</string>
+</resources>

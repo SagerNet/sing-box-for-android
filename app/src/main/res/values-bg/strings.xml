@@ -1,0 +1,738 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- App -->
+    <string name="app_version_title">Версия на приложението</string>
+    <string name="badge_new">Ново</string>
+    <string name="language">Език</string>
+    <string name="system_default">По подразбиране за системата</string>
+
+    <!-- Common Actions -->
+    <string name="ok">OK</string>
+    <string name="cancel">Отказ</string>
+    <string name="save">Запази</string>
+    <string name="discard">Отхвърли</string>
+    <string name="edit">Редактирай</string>
+    <string name="close">Затвори</string>
+    <string name="dismiss">Скрий</string>
+    <string name="stop">Спри</string>
+    <string name="reset">Нулирай</string>
+    <string name="destroy">Унищожи</string>
+    <string name="clear">Изчисти</string>
+    <string name="browse">Преглед</string>
+    <string name="search">Търсене</string>
+    <string name="action">Действие</string>
+    <string name="action_start">Стартирай</string>
+    <string name="action_deselect">Отмени избора</string>
+    <string name="action_reload">Презареди</string>
+    <string name="action_restart">Рестартирай</string>
+    <string name="action_toggle">Превключи</string>
+    <string name="expand">Разгъни</string>
+    <string name="collapse">Свий</string>
+    <string name="expand_all">Разгъни всички</string>
+    <string name="collapse_all">Свий всички</string>
+    <string name="previous">Назад</string>
+    <string name="next">Напред</string>
+    <string name="update">Обнови</string>
+    <string name="read_more">Прочетете още</string>
+    <string name="no_thanks">Не, благодаря</string>
+    <string name="more_options">Още опции</string>
+
+    <!-- Common States -->
+    <string name="enabled">Включено</string>
+    <string name="disabled">Изключено</string>
+    <string name="loading">Зареждане…</string>
+    <string name="calculating">Изчисляване…</string>
+    <string name="auto">Автоматично</string>
+    <string name="success">Успешно</string>
+    <string name="default_text">По подразбиране</string>
+
+    <!-- Navigation Titles -->
+    <string name="title_dashboard">Табло</string>
+    <string name="title_configuration">Профили</string>
+    <string name="title_log">Журнали</string>
+    <string name="title_settings">Настройки</string>
+    <string name="title_app_settings">Приложение</string>
+    <string name="title_new_profile">Нов профил</string>
+    <string name="title_edit_profile">Редактиране на профил</string>
+    <string name="title_edit_configuration">Редактиране на конфигурация</string>
+    <string name="title_groups">Групи</string>
+    <string name="title_debug">Отстраняване на грешки</string>
+    <string name="title_connections">Връзки</string>
+    <string name="title_others">Други</string>
+    <string name="title_scan_result">Резултат от сканирането</string>
+
+    <!-- Status -->
+    <string name="status_default">Услугата не е стартирана</string>
+    <string name="status_starting">Стартиране</string>
+    <string name="status_stopping">Спиране</string>
+    <string name="status_started">Стартирана</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_items">Елементи на таблото</string>
+    <string name="memory">Памет</string>
+    <string name="goroutines">Горутини</string>
+    <string name="upload">Качване</string>
+    <string name="download">Изтегляне</string>
+    <string name="connections_in">Входящи</string>
+    <string name="connections_out">Изходящи</string>
+    <string name="clash_mode">Режим на Clash</string>
+    <string name="mode">Режим</string>
+    <string name="system_proxy">Системен прокси сървър</string>
+    <string name="url_test">Тест</string>
+    <string name="drag_handle_to_reorder">Плъзнете манипулатора, за да пренаредите елементите</string>
+    <string name="drag_to_reorder">Плъзнете за пренареждане</string>
+    <string name="reset_order">Нулирай подредбата</string>
+
+    <!-- Connections -->
+    <string name="search_connections">Търсене на връзки…</string>
+    <string name="close_connections_confirm">Да се затворят ли всички връзки?</string>
+    <string name="connection_state_all">Всички</string>
+    <string name="connection_state_active">Активни</string>
+    <string name="connection_state_closed">Затворени</string>
+    <string name="connection_empty_all">Няма връзки</string>
+    <string name="connection_empty_active">Няма активни връзки</string>
+    <string name="connection_empty_closed">Няма затворени връзки</string>
+    <string name="connection_empty_search">Няма съвпадащи връзки</string>
+    <string name="connection_sort_date">Дата</string>
+    <string name="connection_sort_traffic">Трафик</string>
+    <string name="connection_sort_traffic_total">Общ трафик</string>
+    <string name="connection_close">Затвори</string>
+    <string name="connection_close_all">Затвори всички</string>
+    <string name="connection_state">Състояние</string>
+    <string name="connection_details">Подробности за връзката</string>
+    <string name="connection_section_basic">Основна информация</string>
+    <string name="connection_section_metadata">Метаданни</string>
+    <string name="connection_section_process">Информация за процеса</string>
+    <string name="connection_created_at">Създадена на</string>
+    <string name="connection_closed_at">Затворена на</string>
+    <string name="connection_duration">Продължителност</string>
+    <string name="connection_uplink">Качване</string>
+    <string name="connection_downlink">Изтегляне</string>
+    <string name="connection_inbound">Входящ</string>
+    <string name="connection_inbound_type">Тип на входящия</string>
+    <string name="connection_outbound">Изходящ</string>
+    <string name="connection_outbound_type">Тип на изходящия</string>
+    <string name="connection_ip_version">Версия на IP</string>
+    <string name="connection_network">Мрежа</string>
+    <string name="connection_source">Източник</string>
+    <string name="connection_destination">Местоназначение</string>
+    <string name="connection_domain">Домейн</string>
+    <string name="connection_protocol">Протокол</string>
+    <string name="connection_user">Потребител</string>
+    <string name="connection_from_outbound">От изходящ</string>
+    <string name="connection_match_rule">Съвпаднало правило</string>
+    <string name="connection_chain">Верига</string>
+    <string name="connection_process_id">ID на процеса</string>
+    <string name="connection_user_id">ID на потребителя</string>
+    <string name="connection_user_name">Потребителско име</string>
+    <string name="connection_process_path">Път на процеса</string>
+    <string name="connection_package_name">Име на пакета</string>
+
+    <!-- Profiles -->
+    <string name="no_profiles">Няма конфигурирани профили</string>
+    <string name="add_profile">Добави профил</string>
+    <string name="update_profile">Обнови профила</string>
+    <string name="import_remote_profile">Импортиране на отдалечен профил</string>
+    <string name="import_remote_profile_message">Наистина ли искате да импортирате отдалечения профил %1$s? Ще се свържете с %2$s, за да изтеглите конфигурацията.</string>
+    <string name="import_from_file_description">Импортирайте конфигурация от локален файл</string>
+    <string name="scan_qr_code_description">Сканирайте QR код на конфигурация</string>
+    <string name="create_new_profile_description">Създайте нов профил от нулата</string>
+    <string name="icloud_profile_unsupported">Профилите в iCloud не се поддържат на тази платформа</string>
+    <string name="profile_name">Име</string>
+    <string name="profile_type">Тип</string>
+    <string name="profile_source">Източник</string>
+    <string name="profile_import_file">Импортирай файл</string>
+    <string name="profile_create">Създай</string>
+    <string name="profile_share_url">Сподели URL като QR код</string>
+    <string name="profile_input_required">Задължително</string>
+    <string name="profile_update">Обнови</string>
+    <string name="profile_auto_update">Автоматично обновяване</string>
+    <string name="profile_auto_update_interval">Интервал на автоматично обновяване (минути)</string>
+    <string name="profile_auto_update_interval_minimum_hint">Минималната стойност е 15</string>
+    <string name="profile_type_local">Локален</string>
+    <string name="profile_type_remote">Отдалечен</string>
+    <string name="profile_type_remote_updated">Отдалечен • %s</string>
+    <string name="profile_source_create_new">Създаване на нов</string>
+    <string name="profile_source_import">Импортиране</string>
+    <string name="profile_add_import_file">Импортиране от файл</string>
+    <string name="profile_add_scan_qr_code">Сканиране на QR код</string>
+    <string name="profile_add_create_manually">Ръчно създаване</string>
+    <string name="profile_override">Замяна на профила</string>
+    <string name="basic_information">Основна информация</string>
+    <string name="remote_configuration">Отдалечена конфигурация</string>
+    <string name="last_updated_format">Последно обновяване: %s</string>
+    <string name="content">Съдържание</string>
+    <string name="json_viewer">Визуализатор на JSON</string>
+    <string name="json_editor">Редактор на JSON</string>
+    <string name="view_configuration">Преглед на конфигурацията</string>
+    <string name="save_as_file">Запази като файл</string>
+    <string name="share_as_file">Сподели като файл</string>
+    <string name="save_content_json">Запази JSON файла със съдържанието</string>
+    <string name="share_content_json">Сподели JSON файла със съдържанието</string>
+    <string name="unsaved_changes">Незапазени промени</string>
+    <string name="unsaved_changes_message">Имате незапазени промени. Искате ли да ги отхвърлите?</string>
+    <string name="import_profile_confirm_title">Импортиране на профил</string>
+    <string name="import_profile_confirm_message">Да се импортира ли профилът „%s“?</string>
+    <string name="import_action">Импортирай</string>
+
+    <!-- Groups -->
+    <string name="group_selected_title">Избран</string>
+
+    <!-- Log -->
+    <string name="log_level">Ниво на журнала</string>
+    <string name="filter_label">Филтър: %s</string>
+    <string name="clear_filter">Изчисти</string>
+    <string name="clear_logs">Изчисти журналите</string>
+    <string name="search_logs_placeholder">Търсене в журналите…</string>
+    <string name="logs_copied_to_clipboard">Журналите са копирани в клипборда</string>
+    <string name="no_logs_to_copy">Няма журнали за копиране</string>
+    <string name="no_logs_to_share">Няма журнали за споделяне</string>
+    <string name="intent_share_logs">Споделяне на журнали</string>
+    <string name="selected_count">Избрани: %d</string>
+    <string name="not_selected">Не е избрано</string>
+    <string name="save_to_clipboard">В клипборда</string>
+    <string name="save_to_file">Във файл</string>
+
+    <!-- Settings -->
+    <string name="service">Услуга</string>
+    <string name="core">Ядро</string>
+    <string name="core_version_title">Версия на ядрото</string>
+    <string name="core_data_size">Размер на данните</string>
+    <string name="about">Информация</string>
+    <string name="source_code">Изходен код</string>
+    <string name="sponsor">Спонсориране</string>
+    <string name="working_directory">Работна директория</string>
+    <string name="beta_settings">Бета настройки</string>
+    <string name="disable_deprecated_warnings">Изключи предупрежденията за остарели функции</string>
+    <string name="cache_size">Размер на кеша</string>
+    <string name="clear_cache">Изчисти кеша</string>
+    <string name="notification_settings">Известия</string>
+    <string name="enable_notification">Включи известието</string>
+    <string name="dynamic_notification">Показвай скоростта в реално време в известието</string>
+    <string name="disable_notification_description">Поради ограничения на Android първо трябва да предоставите разрешение за известия, след което да отидете в Настройки, за да изключите категорията известия.</string>
+    <string name="disable_notification_description_legacy">Поради ограничения на Android първо трябва да предоставите разрешение за известия, след което да отидете в Информация за приложението, за да изключите известията.</string>
+    <string name="allow_bypass">Разрешаване на заобикаляне</string>
+    <string name="allow_bypass_description">Ако е включено, приложенията могат да заобикалят тази VPN връзка и вместо това да използват директно основната мрежа.</string>
+    <string name="android_documentation">Документация за Android</string>
+    <string name="auto_redirect">Автоматично пренасочване</string>
+    <string name="auto_redirect_description">Изисква се ROOT разрешение</string>
+    <string name="system_http_proxy">Системен HTTP прокси сървър</string>
+    <string name="update_settings">Настройки за обновяване</string>
+
+    <!-- Per-App Proxy -->
+    <string name="per_app_proxy">Прокси сървър за отделни приложения</string>
+    <string name="per_app_proxy_mode">Режим на прокси сървъра</string>
+    <string name="per_app_proxy_mode_include">Включване</string>
+    <string name="per_app_proxy_mode_include_description">Само избраните приложения минават през VPN</string>
+    <string name="per_app_proxy_mode_exclude">Изключване</string>
+    <string name="per_app_proxy_mode_exclude_description">Избраните приложения ще бъдат изключени от VPN</string>
+    <string name="per_app_proxy_action_copy">Копирай</string>
+    <string name="per_app_proxy_action_copy_package_name">Име на пакета</string>
+    <string name="per_app_proxy_action_copy_uid">UID</string>
+    <string name="per_app_proxy_sort_mode">Сортиране по</string>
+    <string name="per_app_proxy_sort_mode_name">По име</string>
+    <string name="per_app_proxy_sort_mode_package_name">По име на пакета</string>
+    <string name="per_app_proxy_sort_mode_uid">По UID</string>
+    <string name="per_app_proxy_sort_mode_install_time">По време на инсталиране</string>
+    <string name="per_app_proxy_sort_mode_update_time">По време на обновяване</string>
+    <string name="per_app_proxy_sort_mode_reverse">Обратен ред</string>
+    <string name="per_app_proxy_filter">Филтър</string>
+    <string name="per_app_proxy_hide_system_apps">Скриване на системните приложения</string>
+    <string name="per_app_proxy_hide_offline_apps">Скриване на приложенията без мрежа</string>
+    <string name="per_app_proxy_hide_disabled_apps">Скриване на деактивираните приложения</string>
+    <string name="per_app_proxy_select">Избери</string>
+    <string name="per_app_proxy_select_all">Избери всички</string>
+    <string name="per_app_proxy_select_none">Отмени избора на всички</string>
+    <string name="per_app_proxy_backup">Резервно копие</string>
+    <string name="per_app_proxy_import">Импортирай от клипборда</string>
+    <string name="per_app_proxy_export">Експортирай в клипборда</string>
+    <string name="per_app_proxy_scan">Сканирай</string>
+    <string name="per_app_proxy_scan_china_apps">Китайски приложения</string>
+    <string name="per_app_proxy_manage">Управление</string>
+    <string name="content_description_app_icon">Икона на приложението</string>
+    <string name="per_app_proxy_managed_mode">Управляван режим</string>
+    <string name="per_app_proxy_managed_mode_description">Автоматично изключване на китайските приложения</string>
+    <string name="per_app_proxy_package_query_mode">Режим</string>
+    <string name="per_app_proxy_shizuku_required">При инсталиране от Play Store прокси сървърът за отделни приложения изисква Shizuku. Google Play отказва да ни позволи да използваме разрешението QUERY_ALL_PACKAGES (без да забранява това на други подобни приложения), което е необходимо за извеждане на списъка с приложения.</string>
+    <string name="per_app_proxy_root_required">При инсталиране от Play Store прокси сървърът за отделни приложения изисква ROOT. Google Play отказва да ни позволи да използваме разрешението QUERY_ALL_PACKAGES (без да забранява това на други подобни приложения), което е необходимо за извеждане на списъка с приложения.</string>
+    <string name="privileged_access_required">За получаване на пълния списък с приложения е необходим достъп чрез Root или Shizuku</string>
+
+    <!-- Permissions -->
+    <string name="background_permission">Разрешение за работа във фонов режим</string>
+    <string name="background_permission_description">Предоставете необходимите разрешения, за да работи VPN правилно.\n\nАко използвате устройство на китайска компания, картата може да не изчезне след предоставяне на разрешението.</string>
+    <string name="request_background_permission">Игнорирай</string>
+    <string name="location_permission_title">Разрешение за местоположение</string>
+    <string name="location_permission_description">Профилът Ви съдържа &lt;strong&gt;правила за маршрутизиране &lt;tt&gt;wifi_ssid&lt;/tt&gt; или &lt;tt&gt;wifi_bssid&lt;/tt&gt;&lt;/strong&gt;. За да работят, sing-box използва разрешението за &lt;strong&gt;местоположение&lt;/strong&gt; &lt;strong&gt;във фонов режим&lt;/strong&gt;, за да получава информация за свързаната Wi-Fi мрежа. Информацията ще се използва &lt;strong&gt;само за целите на маршрутизирането&lt;/strong&gt;.</string>
+    <string name="location_permission_background_description">В Android 10 и по-нови версии се изисква разрешение за &lt;strong&gt;достъп до местоположението във фонов режим&lt;/strong&gt;. Изберете &lt;strong&gt;Разрешаване през цялото време&lt;/strong&gt;, за да предоставите разрешението.</string>
+    <string name="local_network_permission_title">Разрешение за локалната мрежа</string>
+    <string name="local_network_permission_description">Android 17 и по-новите версии изискват разрешение за локалната мрежа за достъп до Вашата Wi-Fi или Ethernet мрежа. Android го иска като разрешение за устройства в близост.</string>
+    <string name="notification_permission_title">Разрешение за известия</string>
+    <string name="notification_permission_required_description">sing-box не може да показва скоростта на мрежата в реално време без разрешение за изпращане на известия. Предоставете разрешението или изключете известието за скоростта на мрежата в реално време, преди да стартирате услугата.</string>
+    <string name="root_access_required">Изисква се Root достъп</string>
+    <string name="root_access_denied">Root достъпът е отказан</string>
+
+    <!-- Updates -->
+    <string name="check_update">Провери за актуализация</string>
+    <string name="check_update_automatic">Автоматична проверка за актуализации</string>
+    <string name="check_update_prompt_play">Искате ли да включите автоматичната проверка за актуализации от **Play Store**?</string>
+    <string name="check_update_prompt_github">Искате ли да включите автоматичната проверка за актуализации от **GitHub**?</string>
+    <string name="update_source">Източник на актуализации</string>
+    <string name="update_source_github">GitHub</string>
+    <string name="update_source_fdroid">F-Droid</string>
+    <string name="github_token">Токен за GitHub</string>
+    <string name="github_token_description">Получете по-високи лимити на заявките към GitHub API</string>
+    <string name="update_track">Канал за актуализации</string>
+    <string name="update_track_stable">Стабилен</string>
+    <string name="update_track_beta">Бета</string>
+    <string name="update_track_not_supported">Текущият канал все още не поддържа проверка за актуализации</string>
+    <string name="view_release">Преглед на версията</string>
+    <string name="downloading">Изтегляне…</string>
+    <string name="exporting">Експортиране…</string>
+    <string name="no_updates_available">Няма налични актуализации</string>
+    <string name="new_version_available">Налична е нова версия: %s</string>
+    <string name="auto_update">Автоматична актуализация</string>
+    <string name="auto_update_description">Автоматично изтегляне и инсталиране на актуализации във фонов режим</string>
+    <string name="fdroid_mirror">Огледален сървър на F-Droid</string>
+    <string name="fdroid_mirror_test_all">Автоматичен избор по забавяне</string>
+    <string name="fdroid_mirror_testing">Тестване…</string>
+    <string name="fdroid_mirror_latency">%d ms</string>
+    <string name="fdroid_mirror_failed">Неуспешно</string>
+    <string name="fdroid_mirror_add">Добави огледален сървър</string>
+    <string name="fdroid_mirror_name_hint">Име</string>
+    <string name="fdroid_mirror_url_hint">URL</string>
+    <string name="fdroid_mirror_custom">Персонализиран</string>
+    <string name="fdroid_mirror_invalid_url">Невалиден URL</string>
+    <string name="fdroid_mirror_add_action">Добави</string>
+    <string name="fdroid_mirror_delete">Изтрий</string>
+
+    <!-- Silent Install -->
+    <string name="silent_install">Тихо инсталиране</string>
+    <string name="silent_install_description">Инсталиране на актуализации без намеса</string>
+    <string name="silent_install_method">Метод на инсталиране</string>
+    <string name="silent_install_verify_failed">%s не е наличен или разрешението е отказано</string>
+    <string name="install_method_package_installer">PackageInstaller</string>
+    <string name="install_method_shizuku">Shizuku</string>
+    <string name="install_method_root">ROOT</string>
+    <string name="package_installer_not_available">Разрешението за инсталиране не е предоставено</string>
+    <string name="grant_install_permission">Предостави разрешение за инсталиране</string>
+    <string name="grant_install_permission_description">Разрешаване на инсталирането на приложения от този източник</string>
+
+    <!-- Shizuku -->
+    <string name="shizuku_not_available">Shizuku не е инсталиран или не работи</string>
+    <string name="shizuku_description">Shizuku позволява на приложенията да използват системните API директно с по-високи привилегии</string>
+    <string name="get_shizuku">Изтегли Shizuku</string>
+    <string name="start_shizuku">Стартирай Shizuku</string>
+    <string name="request_shizuku">Поискай Shizuku</string>
+
+    <!-- Time -->
+    <string name="time_just_now">Току-що</string>
+    <string name="time_yesterday">Вчера</string>
+    <string name="time_now">Сега</string>
+    <string name="time_yesterday_short">1 д</string>
+    <string name="time_minutes_short">%d мин</string>
+    <string name="time_hours_short">%d ч</string>
+    <string name="time_days_short">%d д</string>
+    <plurals name="time_minutes_ago">
+        <item quantity="one">преди %d минута</item>
+        <item quantity="other">преди %d минути</item>
+    </plurals>
+    <plurals name="time_hours_ago">
+        <item quantity="one">преди %d час</item>
+        <item quantity="other">преди %d часа</item>
+    </plurals>
+    <plurals name="time_days_ago">
+        <item quantity="one">преди %d ден</item>
+        <item quantity="other">преди %d дни</item>
+    </plurals>
+
+    <!-- Menu -->
+    <string name="menu_undo">Отмени</string>
+    <string name="menu_redo">Отново</string>
+    <string name="menu_format">Форматирай</string>
+    <string name="menu_delete">Изтрий</string>
+    <string name="menu_share">Сподели</string>
+
+    <!-- Errors -->
+    <string name="error_title">Грешка</string>
+    <string name="error_missing_vpn_permission">Липсва разрешение за VPN</string>
+    <string name="error_empty_configuration">Празна конфигурация</string>
+    <string name="error_empty_file">Празен файл</string>
+    <string name="error_decode_profile">Неуспешно декодиране на профила: %s</string>
+    <string name="error_invalid_configuration">Невалидна конфигурация на sing-box: %s</string>
+    <string name="error_profile_not_found">Профилът не е намерен</string>
+    <string name="error_configuration_file_not_found">Конфигурационният файл не е намерен</string>
+    <string name="error_invalid_remote_profile_uri">Невалиден URI на отдалечен профил на sing-box</string>
+    <string name="error_parse_profile_link">Неуспешен анализ на връзката към профила</string>
+    <string name="error_start_command_server">Стартиране на командния сървър</string>
+    <string name="error_create_service">Създаване на услугата</string>
+    <string name="error_start_service">Стартиране на услугата</string>
+    <string name="error_deprecated_warning">Предупреждение за остаряла функция</string>
+    <string name="error_deprecated_documentation">Документация</string>
+    <string name="file_manager_missing">На устройството Ви липсва стандартен инструмент за избор на файлове на Android. Инсталирайте такъв, например Material Files.</string>
+    <string name="no_file_manager">Не е намерен файлов мениджър</string>
+
+    <!-- Failed Operations -->
+    <string name="failed_save_profile">Неуспешно запазване на профила: %s</string>
+    <string name="failed_save_logs">Неуспешно запазване на журналите: %s</string>
+    <string name="failed_share_logs">Неуспешно споделяне на журналите: %s</string>
+    <string name="failed_read_configuration">Неуспешно прочитане на конфигурацията: %s</string>
+    <string name="failed_export_configuration">Неуспешно експортиране на конфигурацията: %s</string>
+    <string name="failed_update_profile">Неуспешно обновяване на профила: %s</string>
+
+    <!-- Success Messages -->
+    <string name="success_profile_saved">Профилът е запазен успешно</string>
+    <string name="success_logs_saved">Журналите са запазени успешно</string>
+    <string name="success_configuration_saved">Конфигурацията е запазена</string>
+    <string name="success_configuration_exported">Конфигурацията е експортирана успешно</string>
+    <string name="copied_to_clipboard">Копирано в клипборда</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_clipboard_empty">Клипбордът е празен</string>
+    <string name="toast_copied_to_clipboard">Експортирано в клипборда</string>
+    <string name="toast_imported_from_clipboard">Импортирано от клипборда</string>
+
+    <!-- Scanning -->
+    <string name="profile_add_scan_use_front_camera">Предна камера</string>
+    <string name="profile_add_scan_use_vendor_analyzer">Анализатор MLKit</string>
+    <string name="profile_add_scan_enable_torch">Фенерче</string>
+    <string name="message_scanning">Сканиране…</string>
+    <string name="message_scan_app_no_apps_found">Не са намерени съвпадащи приложения</string>
+    <string name="message_scan_app_found">Намерени са следните приложения. Изберете желаното действие.</string>
+
+    <!-- Icon Selection -->
+    <string name="icon">Икона</string>
+    <plurals name="icon_count">
+        <item quantity="one">%d икона</item>
+        <item quantity="other">%d икони</item>
+    </plurals>
+    <string name="no_icons_found">Не са намерени икони</string>
+    <string name="no_icons_match">Няма икони, съвпадащи с „%s“</string>
+    <string name="profile_icon">Икона на профила</string>
+    <string name="select_icon">Избор на икона</string>
+    <string name="select_profile_icon">Избор на икона на профила</string>
+    <string name="search_icons_placeholder">Търсене на икони…</string>
+    <string name="search_icons">Търсене на икони</string>
+    <string name="close_search">Затвори търсенето</string>
+    <string name="current_icon_format">Текуща: %s</string>
+    <string name="categories">Категории</string>
+    <string name="all_icons">Всички икони</string>
+    <string name="back_to_categories">Обратно към категориите</string>
+
+    <!-- QR Code -->
+
+    <!-- QR Stream (QRS) -->
+    <string name="share_as_qrs">Сподели като QR поток</string>
+    <string name="qrs_fps">FPS</string>
+    <string name="qrs_slice_size">Размер на частта</string>
+    <string name="qrs_what_is_qrs">Какво е QRS</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">Търсене в документа</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="content_description_back">Назад</string>
+    <string name="content_description_scroll_to_bottom">Превърти до края</string>
+    <string name="content_description_exit_selection_mode">Изход от режима на избор</string>
+    <string name="content_description_copy_selected">Копирай избраното</string>
+    <string name="content_description_clear_search">Изчисти търсенето</string>
+    <string name="content_description_qr_code">QR код</string>
+    <string name="content_description_resume_logs">Възобнови журналите</string>
+    <string name="content_description_pause_logs">Постави журналите на пауза</string>
+    <string name="content_description_collapse_search">Свий търсенето</string>
+    <string name="content_description_search_logs">Търсене в журналите</string>
+    <string name="content_description_more_options">Още опции</string>
+
+    <!-- Tools -->
+    <string name="title_tools">Инструменти</string>
+    <string name="title_network">Мрежа</string>
+    <string name="network_quality">Качество на мрежата</string>
+    <string name="network_quality_url">URL</string>
+    <string name="network_quality_serial">Последователно</string>
+    <string name="network_quality_http3">HTTP/3</string>
+    <string name="network_quality_max_runtime">Максимално времетраене</string>
+    <string name="network_quality_max_runtime_30s">30 s</string>
+    <string name="network_quality_max_runtime_60s">60 s</string>
+    <string name="network_quality_start">Започни теста</string>
+    <string name="network_quality_cancel">Отмени теста</string>
+    <string name="network_quality_idle_latency">Забавяне в покой</string>
+    <string name="network_quality_download">Изтегляне</string>
+    <string name="network_quality_upload">Качване</string>
+    <string name="network_quality_download_rpm">RPM при изтегляне</string>
+    <string name="network_quality_upload_rpm">RPM при качване</string>
+    <string name="network_quality_confidence_high">Висока достоверност</string>
+    <string name="network_quality_confidence_medium">Средна достоверност</string>
+    <string name="network_quality_confidence_low">Ниска достоверност</string>
+    <string name="network_quality_metered_title">Връзка с отчитане</string>
+    <string name="network_quality_metered_message">Използвате връзка с отчитане на данните. Този тест ще използва значително количество данни.</string>
+    <string name="network_quality_metered_continue">Продължи</string>
+    <string name="tool_configuration">Конфигурация</string>
+    <string name="tool_results">Резултати</string>
+    <string name="tool_outbound">Изходящ</string>
+    <string name="tool_default_outbound">По подразбиране</string>
+
+    <!-- Tailscale -->
+    <string name="tailscale_endpoints">Крайни точки</string>
+
+    <string name="tailscale_status">Статус</string>
+    <string name="tailscale_state">Състояние</string>
+    <string name="tailscale_network">Мрежа</string>
+    <string name="tailscale_hostname">Име на хоста</string>
+    <string name="tailscale_open_auth_url">Отвори URL за удостоверяване</string>
+    <string name="tailscale_open_auth_url_qr_code">Покажи QR код на URL за удостоверяване</string>
+    <string name="tailscale_this_device">Това устройство</string>
+    <string name="tailscale_logout">Изход</string>
+    <string name="tailscale_reauthenticate">Удостовери отново</string>
+    <string name="tailscale_connected">Свързано</string>
+    <string name="tailscale_not_connected">Няма връзка</string>
+    <string name="tailscale_addresses">Адреси в Tailscale</string>
+    <string name="tailscale_details">Подробности</string>
+    <string name="tailscale_key_expiry">Изтичане на ключа</string>
+    <string name="tailscale_exit_node">Изходен възел</string>
+    <string name="tailscale_active">Активен</string>
+    <string name="tailscale_ping">Ping</string>
+    <string name="tailscale_ping_start">Стартирай</string>
+    <string name="tailscale_ping_stop">Спри</string>
+    <string name="tailscale_ping_direct">Директна връзка</string>
+    <string name="tailscale_ping_derp">Връзка през DERP релей</string>
+    <string name="tailscale_ping_peer_relay">Връзка през релей на партньор</string>
+    <string name="tailscale_ping_endpoint">Крайна точка</string>
+    <string name="tailscale_ping_derp_region">DERP регион</string>
+    <string name="tailscale_ping_peer_relay_address">Релей на партньор</string>
+    <string name="tailscale_ping_connecting">Свързване…</string>
+    <string name="tailscale_ping_no_data">Няма данни</string>
+    <string name="tailscale_shared_in">Споделено в</string>
+    <string name="tailscale_expired">Изтекъл</string>
+    <string name="tailscale_expires_relative">Изтича %1$s</string>
+    <string name="tailscale_key_expiry_disabled">Изтичането на ключа е изключено</string>
+    <string name="tailscale_last_seen">Последна активност</string>
+    <string name="tailscale_available">Наличен</string>
+    <string name="tailscale_yes">Да</string>
+
+    <!-- Tailscale SSH -->
+    <string name="tailscale_ssh_connect">Свържи се чрез SSH</string>
+    <string name="tailscale_ssh_options">Опции на SSH</string>
+    <string name="tailscale_ssh_username">Потребителско име</string>
+    <string name="tailscale_ssh_terminal_type">Тип терминал</string>
+    <string name="tailscale_ssh_remember_options">Запомняне на опциите на SSH</string>
+    <string name="tailscale_ssh_quick_connect">Бързо свързване</string>
+    <string name="tailscale_ssh_quick_connect_description">Ако е включено, можете бързо да се свързвате с този партньор чрез контекстното меню (продължително натискане) на елемента Tailscale в Инструменти и на елементите в списъка с партньори.\n\nТози партньор ще се показва и в менюто Нова сесия, когато сте свързани с други партньори чрез SSH.</string>
+    <string name="tailscale_ssh_terminal_hint">Можете да персонализирате външния вид на терминала в Настройки → Конфигурация на Ghostty.</string>
+    <string name="tailscale_ssh_connect_button">Свържи</string>
+    <string name="tailscale_ssh_connecting">Свързване…</string>
+    <string name="tailscale_ssh_no_sessions">Няма активни сесии</string>
+    <string name="terminal_session_ended">Сесията приключи</string>
+    <string name="terminal_press_any_key">натиснете произволен клавиш</string>
+    <string name="tailscale_ssh_new_session">Нова сесия</string>
+    <string name="tailscale_ssh_close_session">Затвори сесията</string>
+    <string name="terminal_notification_channel">Известия от терминала</string>
+
+    <!-- Terminal Configuration -->
+    <string name="tailscale_terminal_config">Конфигурация на Ghostty</string>
+    <string name="tailscale_terminal_light_theme">Светла тема</string>
+    <string name="tailscale_terminal_dark_theme">Тъмна тема</string>
+    <string name="tailscale_terminal_font_config">Шрифт</string>
+    <string name="tailscale_terminal_font">Семейство шрифтове</string>
+    <string name="tailscale_terminal_font_size">Размер на шрифта</string>
+    <string name="tailscale_terminal_font_system">Системни шрифтове</string>
+    <string name="tailscale_terminal_font_imported">Импортирани шрифтове</string>
+    <string name="tailscale_terminal_import_font">Импортирай от файл</string>
+    <string name="tailscale_terminal_manage_fonts">Управление на импортираните шрифтове</string>
+    <string name="tailscale_terminal_manage_fonts_done">Готово</string>
+    <string name="tailscale_terminal_search_themes">Търсене на теми</string>
+    <string name="tailscale_terminal_light_config">Светла конфигурация</string>
+    <string name="tailscale_terminal_dark_config">Тъмна конфигурация</string>
+    <string name="tailscale_terminal_theme">Тема</string>
+    <string name="tailscale_terminal_custom_config">Персонализирана конфигурация</string>
+    <string name="tailscale_terminal_edit_custom_config">Редактиране на персонализираната конфигурация</string>
+    <string name="tailscale_terminal_light_custom_config">Светла персонализирана конфигурация</string>
+    <string name="tailscale_terminal_dark_custom_config">Тъмна персонализирана конфигурация</string>
+    <string name="tailscale_terminal_font_follow_theme">Според темата</string>
+    <string name="tailscale_terminal_import_config">Импортирай от файл</string>
+
+    <!-- Taildrop -->
+    <plurals name="taildrop_file_count">
+        <item quantity="one">%1$d файл</item>
+        <item quantity="other">%1$d файла</item>
+    </plurals>
+    <string name="taildrop_send">Изпращане</string>
+    <string name="taildrop_receive">Получаване</string>
+    <string name="taildrop_files">Файлове</string>
+    <string name="taildrop_to">до %1$s</string>
+    <string name="taildrop_from">от %1$s</string>
+    <string name="taildrop_save">Запази</string>
+    <string name="taildrop_share">Сподели</string>
+    <string name="taildrop_delete">Изтрий</string>
+    <string name="taildrop_drop_zone">Пуснете файлове тук, за да ги изпратите, или докоснете, за да изберете</string>
+    <string name="taildrop_done">Готово</string>
+    <string name="taildrop_no_targets">Няма устройства, които могат да получават файлове</string>
+    <string name="taildrop_no_files_selected">Няма избрани файлове</string>
+    <string name="taildrop_connecting">Свързване…</string>
+    <string name="taildrop_dismiss">Скрий</string>
+    <string name="taildrop_open_app">Отвори sing-box</string>
+    <string name="taildrop_notification_title">Изпращане на файлове</string>
+
+    <!-- STUN Test -->
+    <string name="stun_test">STUN тест</string>
+    <string name="stun_server">Сървър</string>
+    <string name="stun_start">Започни теста</string>
+    <string name="stun_cancel">Отмени теста</string>
+    <string name="stun_external_address">Външен адрес</string>
+    <string name="stun_latency">Забавяне</string>
+    <string name="stun_nat_mapping">NAT съпоставяне</string>
+    <string name="stun_nat_filtering">NAT филтриране</string>
+    <string name="stun_nat_type_detection">Откриване на типа NAT</string>
+    <string name="stun_nat_not_supported">Не се поддържа от сървъра</string>
+
+    <!-- Shared Report -->
+    <string name="report_empty">Празно</string>
+    <string name="report_section_reports">Отчети</string>
+    <string name="report_section_files">Файлове</string>
+    <string name="report_delete_all">Изтрий всички</string>
+    <string name="report_share">Сподели</string>
+    <string name="report_with_config">С конфигурация</string>
+    <string name="report_with_log">С журнал</string>
+    <string name="report_share_privacy_warning">Журналите и конфигурационните файлове може да съдържат лична информация и не бива да се публикуват.</string>
+    <string name="report_share_privacy_warning_config">Конфигурационните файлове може да съдържат лична информация и не бива да се публикуват.</string>
+    <string name="report_with_age_encryption">Шифроване с age за Project S</string>
+    <string name="report_age_encryption_description">[age](https://github.com/filosottile/age) е модерен и сигурен инструмент за асиметрично шифроване. Ако е включено, zip файлът се шифрова с публичния ключ на този проект, така че да може да бъде публикуван, например в GitHub issues.</string>
+    <string name="report_metadata">Метаданни</string>
+    <string name="report_configuration">Конфигурация</string>
+    <string name="service_not_started">Услугата не е стартирана</string>
+    <string name="service_reload_required">Презаредете услугата, за да приложите промените</string>
+    <string name="service_restart_required">Рестартирайте услугата, за да приложите промените</string>
+
+    <!-- Crash Report -->
+    <string name="crash_report">Отчет за срив</string>
+    <string name="crash_report_go_log">Журнал на сривовете на Go</string>
+    <string name="crash_report_jvm_log">Журнал на сривовете на JVM</string>
+    <string name="crash_report_description">Ще получите отчет, когато възникне срив.</string>
+
+    <!-- OOM Report -->
+    <string name="oom_report">OOM отчет</string>
+    <string name="oom_report_description">Когато ограничението на паметта е включено, ще получите отчет, ако паметта на услугата надвиши ограничението. Можете също да стартирате събирането на отчет ръчно.</string>
+    <string name="oom_report_fetch">Извличане на отчет за паметта</string>
+    <string name="oom_report_enable_memory_limit">Включи ограничение на паметта</string>
+    <string name="oom_report_enable_memory_limit_description">Задава меко ограничение на паметта за услугата. Услугата ще предприема различни мерки, за да се опита да остане в рамките на това ограничение.</string>
+    <string name="oom_report_memory_limit">Ограничение на паметта</string>
+    <string name="oom_report_kill_connections">Прекратяване на връзките</string>
+    <string name="oom_report_kill_connections_description">Прекратява всички връзки, за да освободи памет, когато паметта на услугата надвиши ограничението.</string>
+
+    <!-- Power Report -->
+    <string name="power_report">Отчет за енергията</string>
+    <string name="power_report_enable">Включи отчета за енергията</string>
+    <string name="power_report_enable_description">За всяко изпълнение на услугата се запазва отчет</string>
+
+    <!-- Xposed Module -->
+    <string name="xposed_description">Привилегировано подобрение за sing-box</string>
+
+    <!-- Privileged Enhancement -->
+    <string name="privilege_module_title">Привилегировани модули</string>
+    <string name="lsposed_module_activated">Модулът LSPosed е активиран</string>
+    <string name="lsposed_module_pending_update">Предстои актуализация на модула LSPosed</string>
+    <string name="lsposed_module_pending_downgrade">Предстои връщане към по-стара версия на модула LSPosed</string>
+    <string name="lsposed_module_not_activated">Модулът LSPosed не е активиран</string>
+    <string name="privilege_settings">Привилегировано подобрение</string>
+    <string name="privilege_settings_hide_title">Настройки за скриване</string>
+    <string name="privilege_settings_hide_description">Противодействие на откриването на VPN за избраните приложения</string>
+    <string name="privilege_settings_hide_manage">Управление</string>
+    <string name="privilege_settings_hide_test">Изпълни тест</string>
+    <string name="privilege_settings_hide_test_result">Резултат от теста</string>
+    <string name="privilege_settings_hide_test_running">Изпълняване на тестове за откриване…</string>
+    <string name="privilege_settings_hide_test_not_detected">Не е открито</string>
+    <string name="privilege_settings_interface_rename_title">Преименуване на интерфейса</string>
+    <string name="privilege_settings_interface_prefix">Префикс на интерфейса</string>
+    <string name="privilege_settings_vpn_detection_title">Откриване на VPN</string>
+    <string name="privilege_settings_view_logs">Преглед на журналите</string>
+    <string name="privilege_settings_export_debug">Експортирай информация за отстраняване на грешки</string>
+    <string name="privilege_settings_hook_logs_empty">Няма журнали</string>
+    <string name="hook_log_error_service_unavailable">Услугата за свързаност не е налична. Рестартирайте устройството или активирайте модула LSPosed.</string>
+    <string name="hook_log_error_transaction_failed">Транзакцията на куката е отхвърлена. Рестартирайте устройството, за да се зареди модулът LSPosed.</string>
+    <string name="hook_log_error_remote">Отдалечена грешка при четене на журналите.</string>
+    <string name="hook_log_error_protocol">Несъответствие в протокола на журнала. Рестартирайте устройството, за да се актуализира модулът LSPosed.</string>
+    <string name="hook_log_error_unknown">Неизвестна грешка.</string>
+    <string name="privilege_settings_export_debug_complete">Експортирането е завършено</string>
+    <string name="privilege_settings_export_debug_message">Този файл съдържа лична информация и не бива да се споделя публично. Размер: %s</string>
+    <string name="privilege_settings_export_debug_failed">Неуспешно експортиране на информацията за отстраняване на грешки: %s</string>
+    <string name="privilege_settings_risky_app_title">Предупреждение</string>
+    <string name="privilege_settings_risky_vpn_message_single">Това приложение е VPN приложение. Противодействието на откриването на VPN може да причини проблеми: %1$s</string>
+    <string name="privilege_settings_risky_vpn_message_multi">Тези приложения са VPN приложения. Противодействието на откриването на VPN може да причини проблеми: %1$s</string>
+    <string name="privilege_settings_risky_management_message_single">Това приложение има разрешения за управление на мрежата. Противодействието на откриването на VPN може да причини проблеми: %1$s</string>
+    <string name="privilege_settings_risky_management_message_multi">Тези приложения имат разрешения за управление на мрежата. Противодействието на откриването на VPN може да причини проблеми: %1$s</string>
+    <string name="privilege_module_restart_action">Рестартирай</string>
+    <string name="privilege_module_restart_failed">Неуспешна заявка за рестартиране: %1$s</string>
+    <string name="privilege_module_restart_notification_title">Необходимо е рестартиране</string>
+    <string name="privilege_module_restart_notification_message">Модулът LSPosed е актуализиран. Рестартирайте устройството, за да приложите промените.</string>
+    <string name="privilege_module_restart_channel">Модул LSPosed</string>
+
+    <!-- Remote Control -->
+    <string name="remote_control">Дистанционно управление</string>
+    <string name="remote_no_servers">Няма сървъри</string>
+    <string name="remote_new_server">Нов сървър</string>
+    <string name="remote_edit_server">Редактиране на сървър</string>
+    <string name="remote_local_device">Локално устройство</string>
+    <string name="remote_manage_servers">Управление на сървъри…</string>
+    <string name="remote_secret">Тайна</string>
+    <string name="remote_optional">По избор</string>
+    <string name="remote_connecting">Свързване…</string>
+    <string name="remote_disconnect">Прекъсни връзката</string>
+    <string name="remote_invalid_url">Невалиден URL на сървъра: %1$s, очаква се host:port, http://host:port или https://host:port</string>
+    <string name="remote_connect_failed">Неуспешно свързване с отдалечения сървър %1$s</string>
+    <string name="remote_disconnected_from">Връзката с отдалечения сървър %1$s е прекъсната</string>
+    <string name="remote_checking">Проверка…</string>
+    <string name="remote_available">Наличен</string>
+    <string name="remote_unavailable">Недостъпен</string>
+
+    <string name="title_services">Услуги</string>
+    <string name="usbip_no_server">Не е намерен usbip-server</string>
+    <string name="usbip_no_devices">Изберете USB устройство, за да го споделите чрез този usbip-server.</string>
+    <string name="usbip_no_usb_devices">Няма свързани USB устройства</string>
+    <string name="usbip_connect_device">Свържи USB устройство</string>
+    <string name="usbip_detach">Откачи</string>
+    <string name="usbip_state_attaching">Прикачване…</string>
+    <string name="usbip_state_ready">Готово</string>
+    <string name="usbip_state_error">Грешка</string>
+    <string name="usbip_state_idle">Неактивно</string>
+    <string name="usbip_state_attached">Прикачено</string>
+    <string name="usbip_state_unavailable">Недостъпно</string>
+    <string name="usbip_identity">Идентичност</string>
+    <string name="usbip_connection">Връзка</string>
+    <string name="usbip_class_interfaces">Клас и интерфейси</string>
+    <string name="usbip_product">Продукт</string>
+    <string name="usbip_serial">Сериен номер</string>
+    <string name="usbip_version">Версия</string>
+    <string name="usbip_bus_id">ID на шината</string>
+    <string name="usbip_backend">Бекенд</string>
+    <string name="usbip_speed">Скорост</string>
+    <string name="usbip_bus_device">Шина / устройство</string>
+    <string name="usbip_device_class">Клас на устройството</string>
+    <string name="usbip_configuration">Конфигурация</string>
+    <string name="usbip_interface">Интерфейс %1$d</string>
+    <string name="usbip_notification_title">Споделяне чрез USB/IP</string>
+    <plurals name="usbip_notification_text">
+        <item quantity="one">Споделяне на %1$d USB устройство</item>
+        <item quantity="other">Споделяне на %1$d USB устройства</item>
+    </plurals>
+
+    <string name="endpoint_status">Статус</string>
+    <string name="endpoint_state">Състояние</string>
+    <string name="endpoint_authentication">Удостоверяване</string>
+    <string name="endpoint_open_auth_url">Отвори URL за удостоверяване</string>
+    <string name="endpoint_open_auth_url_qr_code">Покажи QR код на URL за удостоверяване</string>
+    <string name="endpoint_server">Сървър</string>
+    <string name="endpoint_network">Мрежа</string>
+    <string name="endpoint_cipher">Шифър</string>
+    <string name="endpoint_flavor">Вариант</string>
+    <string name="endpoint_transport">Транспорт</string>
+    <string name="endpoint_connected">Свързано</string>
+    <string name="endpoint_username">Потребителско име</string>
+    <string name="endpoint_password">Парола</string>
+    <string name="endpoint_response">Отговор</string>
+    <string name="endpoint_submit">Изпрати</string>
+    <string name="endpoint_continue">Продължи</string>
+    <string name="endpoint_verifying">Проверка</string>
+    <string name="endpoint_globalprotect_sso_unsupported_android">Удостоверяването чрез браузър с GlobalProtect SAML не се поддържа на Android.</string>
+    <string name="endpoint_browser_cookie_missing">Удостоверяването чрез браузър завърши без необходимата бисквитка за VPN.</string>
+    <string name="endpoint_browser_navigation_failed">Неуспешна навигация в браузъра: %1$s</string>
+    <string name="endpoint_browser_too_many_windows">Страницата за удостоверяване отвори твърде много прозорци на браузъра.</string>
+    <string name="endpoint_browser_profile_unavailable">Удостоверяването чрез браузър не е налично на това устройство.</string>
+</resources>

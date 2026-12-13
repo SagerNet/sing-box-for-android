@@ -1,0 +1,732 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- App -->
+    <string name="app_version_title">เวอร์ชันแอป</string>
+    <string name="badge_new">ใหม่</string>
+    <string name="language">ภาษา</string>
+    <string name="system_default">ค่าเริ่มต้นของระบบ</string>
+
+    <!-- Common Actions -->
+    <string name="ok">ตกลง</string>
+    <string name="cancel">ยกเลิก</string>
+    <string name="save">บันทึก</string>
+    <string name="discard">ละทิ้ง</string>
+    <string name="edit">แก้ไข</string>
+    <string name="close">ปิด</string>
+    <string name="dismiss">ปิด</string>
+    <string name="stop">หยุด</string>
+    <string name="reset">รีเซ็ต</string>
+    <string name="destroy">ทำลาย</string>
+    <string name="clear">ล้าง</string>
+    <string name="browse">เรียกดู</string>
+    <string name="search">ค้นหา</string>
+    <string name="action">การดำเนินการ</string>
+    <string name="action_start">เริ่ม</string>
+    <string name="action_deselect">เลิกเลือก</string>
+    <string name="action_reload">โหลดซ้ำ</string>
+    <string name="action_restart">รีสตาร์ท</string>
+    <string name="action_toggle">สลับ</string>
+    <string name="expand">ขยาย</string>
+    <string name="collapse">ยุบ</string>
+    <string name="expand_all">ขยายทั้งหมด</string>
+    <string name="collapse_all">ยุบทั้งหมด</string>
+    <string name="previous">ก่อนหน้า</string>
+    <string name="next">ถัดไป</string>
+    <string name="update">อัปเดต</string>
+    <string name="read_more">อ่านเพิ่มเติม</string>
+    <string name="no_thanks">ไม่ ขอบคุณ</string>
+    <string name="more_options">ตัวเลือกเพิ่มเติม</string>
+
+    <!-- Common States -->
+    <string name="enabled">เปิดใช้งาน</string>
+    <string name="disabled">ปิดใช้งาน</string>
+    <string name="loading">กำลังโหลด…</string>
+    <string name="calculating">กำลังคำนวณ…</string>
+    <string name="auto">อัตโนมัติ</string>
+    <string name="success">สำเร็จ</string>
+    <string name="default_text">ค่าเริ่มต้น</string>
+
+    <!-- Navigation Titles -->
+    <string name="title_dashboard">แดชบอร์ด</string>
+    <string name="title_configuration">โปรไฟล์</string>
+    <string name="title_log">ล็อก</string>
+    <string name="title_settings">การตั้งค่า</string>
+    <string name="title_app_settings">แอป</string>
+    <string name="title_new_profile">โปรไฟล์ใหม่</string>
+    <string name="title_edit_profile">แก้ไขโปรไฟล์</string>
+    <string name="title_edit_configuration">แก้ไขการกำหนดค่า</string>
+    <string name="title_groups">กลุ่ม</string>
+    <string name="title_debug">ดีบัก</string>
+    <string name="title_connections">การเชื่อมต่อ</string>
+    <string name="title_others">อื่นๆ</string>
+    <string name="title_scan_result">ผลการสแกน</string>
+
+    <!-- Status -->
+    <string name="status_default">ยังไม่ได้เริ่มบริการ</string>
+    <string name="status_starting">กำลังเริ่ม</string>
+    <string name="status_stopping">กำลังหยุด</string>
+    <string name="status_started">เริ่มแล้ว</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_items">รายการในแดชบอร์ด</string>
+    <string name="memory">หน่วยความจำ</string>
+    <string name="goroutines">Goroutine</string>
+    <string name="upload">อัปโหลด</string>
+    <string name="download">ดาวน์โหลด</string>
+    <string name="connections_in">ขาเข้า</string>
+    <string name="connections_out">ขาออก</string>
+    <string name="clash_mode">โหมด Clash</string>
+    <string name="mode">โหมด</string>
+    <string name="system_proxy">พร็อกซีระบบ</string>
+    <string name="url_test">ทดสอบ</string>
+    <string name="drag_handle_to_reorder">ลากที่จับเพื่อจัดลำดับรายการใหม่</string>
+    <string name="drag_to_reorder">ลากเพื่อจัดลำดับใหม่</string>
+    <string name="reset_order">รีเซ็ตลำดับ</string>
+
+    <!-- Connections -->
+    <string name="search_connections">ค้นหาการเชื่อมต่อ…</string>
+    <string name="close_connections_confirm">ปิดการเชื่อมต่อทั้งหมดหรือไม่</string>
+    <string name="connection_state_all">ทั้งหมด</string>
+    <string name="connection_state_active">ใช้งานอยู่</string>
+    <string name="connection_state_closed">ปิดแล้ว</string>
+    <string name="connection_empty_all">ไม่มีการเชื่อมต่อ</string>
+    <string name="connection_empty_active">ไม่มีการเชื่อมต่อที่ใช้งานอยู่</string>
+    <string name="connection_empty_closed">ไม่มีการเชื่อมต่อที่ปิดแล้ว</string>
+    <string name="connection_empty_search">ไม่มีการเชื่อมต่อที่ตรงกัน</string>
+    <string name="connection_sort_date">วันที่</string>
+    <string name="connection_sort_traffic">ปริมาณข้อมูล</string>
+    <string name="connection_sort_traffic_total">ปริมาณข้อมูลรวม</string>
+    <string name="connection_close">ปิด</string>
+    <string name="connection_close_all">ปิดทั้งหมด</string>
+    <string name="connection_state">สถานะ</string>
+    <string name="connection_details">รายละเอียดการเชื่อมต่อ</string>
+    <string name="connection_section_basic">ข้อมูลพื้นฐาน</string>
+    <string name="connection_section_metadata">เมตาดาตา</string>
+    <string name="connection_section_process">ข้อมูลโปรเซส</string>
+    <string name="connection_created_at">สร้างเมื่อ</string>
+    <string name="connection_closed_at">ปิดเมื่อ</string>
+    <string name="connection_duration">ระยะเวลา</string>
+    <string name="connection_uplink">อัปลิงก์</string>
+    <string name="connection_downlink">ดาวน์ลิงก์</string>
+    <string name="connection_inbound">ขาเข้า</string>
+    <string name="connection_inbound_type">ประเภทขาเข้า</string>
+    <string name="connection_outbound">ขาออก</string>
+    <string name="connection_outbound_type">ประเภทขาออก</string>
+    <string name="connection_ip_version">เวอร์ชัน IP</string>
+    <string name="connection_network">เครือข่าย</string>
+    <string name="connection_source">ต้นทาง</string>
+    <string name="connection_destination">ปลายทาง</string>
+    <string name="connection_domain">โดเมน</string>
+    <string name="connection_protocol">โปรโตคอล</string>
+    <string name="connection_user">ผู้ใช้</string>
+    <string name="connection_from_outbound">จากขาออก</string>
+    <string name="connection_match_rule">กฎที่ตรงกัน</string>
+    <string name="connection_chain">เชน</string>
+    <string name="connection_process_id">ID โปรเซส</string>
+    <string name="connection_user_id">ID ผู้ใช้</string>
+    <string name="connection_user_name">ชื่อผู้ใช้</string>
+    <string name="connection_process_path">พาธโปรเซส</string>
+    <string name="connection_package_name">ชื่อแพ็กเกจ</string>
+
+    <!-- Profiles -->
+    <string name="no_profiles">ยังไม่มีโปรไฟล์ที่กำหนดค่าไว้</string>
+    <string name="add_profile">เพิ่มโปรไฟล์</string>
+    <string name="update_profile">อัปเดตโปรไฟล์</string>
+    <string name="import_remote_profile">นำเข้าโปรไฟล์ระยะไกล</string>
+    <string name="import_remote_profile_message">คุณแน่ใจหรือไม่ว่าต้องการนำเข้าโปรไฟล์ระยะไกล %1$s ระบบจะเชื่อมต่อกับ %2$s เพื่อดาวน์โหลดการกำหนดค่า</string>
+    <string name="import_from_file_description">นำเข้าการกำหนดค่าจากไฟล์ในเครื่อง</string>
+    <string name="scan_qr_code_description">สแกน QR code ของการกำหนดค่า</string>
+    <string name="create_new_profile_description">สร้างโปรไฟล์ใหม่ตั้งแต่ต้น</string>
+    <string name="icloud_profile_unsupported">แพลตฟอร์มปัจจุบันไม่รองรับโปรไฟล์ iCloud</string>
+    <string name="profile_name">ชื่อ</string>
+    <string name="profile_type">ประเภท</string>
+    <string name="profile_source">แหล่งที่มา</string>
+    <string name="profile_import_file">นำเข้าไฟล์</string>
+    <string name="profile_create">สร้าง</string>
+    <string name="profile_share_url">แชร์ URL เป็น QR code</string>
+    <string name="profile_input_required">จำเป็น</string>
+    <string name="profile_update">อัปเดต</string>
+    <string name="profile_auto_update">อัปเดตอัตโนมัติ</string>
+    <string name="profile_auto_update_interval">ช่วงเวลาอัปเดตอัตโนมัติ (นาที)</string>
+    <string name="profile_auto_update_interval_minimum_hint">ค่าต่ำสุดคือ 15</string>
+    <string name="profile_type_local">ในเครื่อง</string>
+    <string name="profile_type_remote">ระยะไกล</string>
+    <string name="profile_type_remote_updated">ระยะไกล • %s</string>
+    <string name="profile_source_create_new">สร้างใหม่</string>
+    <string name="profile_source_import">นำเข้า</string>
+    <string name="profile_add_import_file">นำเข้าจากไฟล์</string>
+    <string name="profile_add_scan_qr_code">สแกน QR code</string>
+    <string name="profile_add_create_manually">สร้างด้วยตนเอง</string>
+    <string name="profile_override">การแทนที่โปรไฟล์</string>
+    <string name="basic_information">ข้อมูลพื้นฐาน</string>
+    <string name="remote_configuration">การกำหนดค่าระยะไกล</string>
+    <string name="last_updated_format">อัปเดตล่าสุด: %s</string>
+    <string name="content">เนื้อหา</string>
+    <string name="json_viewer">ตัวดู JSON</string>
+    <string name="json_editor">ตัวแก้ไข JSON</string>
+    <string name="view_configuration">ดูการกำหนดค่า</string>
+    <string name="save_as_file">บันทึกเป็นไฟล์</string>
+    <string name="share_as_file">แชร์เป็นไฟล์</string>
+    <string name="save_content_json">บันทึกเนื้อหาเป็นไฟล์ JSON</string>
+    <string name="share_content_json">แชร์เนื้อหาเป็นไฟล์ JSON</string>
+    <string name="unsaved_changes">การเปลี่ยนแปลงที่ยังไม่ได้บันทึก</string>
+    <string name="unsaved_changes_message">มีการเปลี่ยนแปลงที่ยังไม่ได้บันทึก คุณต้องการละทิ้งการเปลี่ยนแปลงหรือไม่</string>
+    <string name="import_profile_confirm_title">นำเข้าโปรไฟล์</string>
+    <string name="import_profile_confirm_message">นำเข้าโปรไฟล์ “%s” หรือไม่</string>
+    <string name="import_action">นำเข้า</string>
+
+    <!-- Groups -->
+    <string name="group_selected_title">ที่เลือก</string>
+
+    <!-- Log -->
+    <string name="log_level">ระดับล็อก</string>
+    <string name="filter_label">ตัวกรอง: %s</string>
+    <string name="clear_filter">ล้าง</string>
+    <string name="clear_logs">ล้างล็อก</string>
+    <string name="search_logs_placeholder">ค้นหาล็อก…</string>
+    <string name="logs_copied_to_clipboard">คัดลอกล็อกไปยังคลิปบอร์ดแล้ว</string>
+    <string name="no_logs_to_copy">ไม่มีล็อกให้คัดลอก</string>
+    <string name="no_logs_to_share">ไม่มีล็อกให้แชร์</string>
+    <string name="intent_share_logs">แชร์ล็อก</string>
+    <string name="selected_count">เลือกไว้ %d รายการ</string>
+    <string name="not_selected">ไม่ได้เลือก</string>
+    <string name="save_to_clipboard">ไปยังคลิปบอร์ด</string>
+    <string name="save_to_file">ไปยังไฟล์</string>
+
+    <!-- Settings -->
+    <string name="service">บริการ</string>
+    <string name="core">คอร์</string>
+    <string name="core_version_title">เวอร์ชันคอร์</string>
+    <string name="core_data_size">ขนาดข้อมูล</string>
+    <string name="about">เกี่ยวกับ</string>
+    <string name="source_code">ซอร์สโค้ด</string>
+    <string name="sponsor">สนับสนุน</string>
+    <string name="working_directory">ไดเรกทอรีทำงาน</string>
+    <string name="beta_settings">การตั้งค่าเบต้า</string>
+    <string name="disable_deprecated_warnings">ปิดคำเตือนการเลิกใช้</string>
+    <string name="cache_size">ขนาดแคช</string>
+    <string name="clear_cache">ล้างแคช</string>
+    <string name="notification_settings">การแจ้งเตือน</string>
+    <string name="enable_notification">เปิดใช้การแจ้งเตือน</string>
+    <string name="dynamic_notification">แสดงความเร็วแบบเรียลไทม์ในการแจ้งเตือน</string>
+    <string name="disable_notification_description">เนื่องจากข้อจำกัดของ Android คุณต้องให้สิทธิ์การแจ้งเตือนก่อน แล้วจึงไปที่การตั้งค่าเพื่อปิดหมวดหมู่การแจ้งเตือน</string>
+    <string name="disable_notification_description_legacy">เนื่องจากข้อจำกัดของ Android คุณต้องให้สิทธิ์การแจ้งเตือนก่อน แล้วจึงไปที่ “ข้อมูลแอป” เพื่อปิดการแจ้งเตือน</string>
+    <string name="allow_bypass">อนุญาตให้ข้าม</string>
+    <string name="allow_bypass_description">หากเปิดใช้ แอปพลิเคชันจะสามารถข้ามการเชื่อมต่อ VPN นี้และใช้เครือข่ายพื้นฐานโดยตรงแทนได้</string>
+    <string name="android_documentation">เอกสาร Android</string>
+    <string name="auto_redirect">เปลี่ยนเส้นทางอัตโนมัติ</string>
+    <string name="auto_redirect_description">ต้องใช้สิทธิ์ ROOT</string>
+    <string name="system_http_proxy">พร็อกซี HTTP ของระบบ</string>
+    <string name="update_settings">การตั้งค่าการอัปเดต</string>
+
+    <!-- Per-App Proxy -->
+    <string name="per_app_proxy">พร็อกซีรายแอป</string>
+    <string name="per_app_proxy_mode">โหมดพร็อกซี</string>
+    <string name="per_app_proxy_mode_include">รวม</string>
+    <string name="per_app_proxy_mode_include_description">อนุญาตเฉพาะแอปที่เลือกให้ผ่าน VPN</string>
+    <string name="per_app_proxy_mode_exclude">ยกเว้น</string>
+    <string name="per_app_proxy_mode_exclude_description">แอปที่เลือกจะถูกยกเว้นจาก VPN</string>
+    <string name="per_app_proxy_action_copy">คัดลอก</string>
+    <string name="per_app_proxy_action_copy_package_name">ชื่อแพ็กเกจ</string>
+    <string name="per_app_proxy_action_copy_uid">UID</string>
+    <string name="per_app_proxy_sort_mode">เรียงตาม</string>
+    <string name="per_app_proxy_sort_mode_name">ตามชื่อ</string>
+    <string name="per_app_proxy_sort_mode_package_name">ตามชื่อแพ็กเกจ</string>
+    <string name="per_app_proxy_sort_mode_uid">ตาม UID</string>
+    <string name="per_app_proxy_sort_mode_install_time">ตามเวลาติดตั้ง</string>
+    <string name="per_app_proxy_sort_mode_update_time">ตามเวลาอัปเดต</string>
+    <string name="per_app_proxy_sort_mode_reverse">เรียงย้อนกลับ</string>
+    <string name="per_app_proxy_filter">ตัวกรอง</string>
+    <string name="per_app_proxy_hide_system_apps">ซ่อนแอประบบ</string>
+    <string name="per_app_proxy_hide_offline_apps">ซ่อนแอปออฟไลน์</string>
+    <string name="per_app_proxy_hide_disabled_apps">ซ่อนแอปที่ปิดใช้งาน</string>
+    <string name="per_app_proxy_select">เลือก</string>
+    <string name="per_app_proxy_select_all">เลือกทั้งหมด</string>
+    <string name="per_app_proxy_select_none">เลิกเลือกทั้งหมด</string>
+    <string name="per_app_proxy_backup">สำรองข้อมูล</string>
+    <string name="per_app_proxy_import">นำเข้าจากคลิปบอร์ด</string>
+    <string name="per_app_proxy_export">ส่งออกไปยังคลิปบอร์ด</string>
+    <string name="per_app_proxy_scan">สแกน</string>
+    <string name="per_app_proxy_scan_china_apps">แอปจีน</string>
+    <string name="per_app_proxy_manage">จัดการ</string>
+    <string name="content_description_app_icon">ไอคอนแอป</string>
+    <string name="per_app_proxy_managed_mode">โหมดจัดการ</string>
+    <string name="per_app_proxy_managed_mode_description">ยกเว้นแอปจีนโดยอัตโนมัติ</string>
+    <string name="per_app_proxy_package_query_mode">โหมด</string>
+    <string name="per_app_proxy_shizuku_required">เมื่อติดตั้งจาก Play Store พร็อกซีรายแอปจำเป็นต้องใช้ Shizuku เนื่องจาก Google Play ไม่อนุญาตให้เราใช้สิทธิ์ QUERY_ALL_PACKAGES ซึ่งจำเป็นสำหรับการแสดงรายการแอป (ในขณะที่ไม่ได้ห้ามแอปอื่นที่คล้ายกันใช้สิทธิ์นี้)</string>
+    <string name="per_app_proxy_root_required">เมื่อติดตั้งจาก Play Store พร็อกซีรายแอปจำเป็นต้องใช้ ROOT เนื่องจาก Google Play ไม่อนุญาตให้เราใช้สิทธิ์ QUERY_ALL_PACKAGES ซึ่งจำเป็นสำหรับการแสดงรายการแอป (ในขณะที่ไม่ได้ห้ามแอปอื่นที่คล้ายกันใช้สิทธิ์นี้)</string>
+    <string name="privileged_access_required">ต้องใช้สิทธิ์ Root หรือ Shizuku เพื่อดูรายการแอปทั้งหมด</string>
+
+    <!-- Permissions -->
+    <string name="background_permission">สิทธิ์การทำงานเบื้องหลัง</string>
+    <string name="background_permission_description">ขอสิทธิ์ที่จำเป็นเพื่อให้ VPN ทำงานได้อย่างถูกต้อง\n\nหากคุณใช้อุปกรณ์ที่ผลิตโดยบริษัทจีน การ์ดนี้อาจไม่หายไปแม้จะให้สิทธิ์แล้ว</string>
+    <string name="request_background_permission">ละเว้น</string>
+    <string name="location_permission_title">สิทธิ์ตำแหน่ง</string>
+    <string name="location_permission_description">โปรไฟล์ของคุณมี&lt;strong&gt;กฎการกำหนดเส้นทาง &lt;tt&gt;wifi_ssid&lt;/tt&gt; หรือ &lt;tt&gt;wifi_bssid&lt;/tt&gt;&lt;/strong&gt; เพื่อให้กฎเหล่านี้ทำงานได้ sing-box จะใช้สิทธิ์&lt;strong&gt;ตำแหน่ง&lt;/strong&gt;&lt;strong&gt;ในเบื้องหลัง&lt;/strong&gt;เพื่อรับข้อมูลเกี่ยวกับเครือข่าย Wi-Fi ที่เชื่อมต่ออยู่ ข้อมูลนี้จะถูกใช้&lt;strong&gt;เพื่อการกำหนดเส้นทางเท่านั้น&lt;/strong&gt;</string>
+    <string name="location_permission_background_description">ใน Android 10 ขึ้นไป ต้องใช้สิทธิ์&lt;strong&gt;ตำแหน่งในเบื้องหลัง&lt;/strong&gt; เลือก&lt;strong&gt;อนุญาตตลอดเวลา&lt;/strong&gt;เพื่อให้สิทธิ์</string>
+    <string name="local_network_permission_title">สิทธิ์เครือข่ายท้องถิ่น</string>
+    <string name="local_network_permission_description">Android 17 ขึ้นไปต้องใช้สิทธิ์เครือข่ายท้องถิ่นเพื่อเข้าถึงเครือข่าย Wi-Fi หรืออีเทอร์เน็ตของคุณ โดย Android จะขอสิทธิ์นี้ในชื่อ “อุปกรณ์ที่อยู่ใกล้เคียง”</string>
+    <string name="notification_permission_title">สิทธิ์การแจ้งเตือน</string>
+    <string name="notification_permission_required_description">sing-box ไม่สามารถแสดงความเร็วเครือข่ายแบบเรียลไทม์ได้หากไม่มีสิทธิ์ส่งการแจ้งเตือน โปรดให้สิทธิ์หรือปิดการแจ้งเตือนความเร็วเครือข่ายแบบเรียลไทม์ก่อนเริ่มบริการ</string>
+    <string name="root_access_required">ต้องใช้สิทธิ์ Root</string>
+    <string name="root_access_denied">สิทธิ์ Root ถูกปฏิเสธ</string>
+
+    <!-- Updates -->
+    <string name="check_update">ตรวจหาอัปเดต</string>
+    <string name="check_update_automatic">ตรวจหาอัปเดตอัตโนมัติ</string>
+    <string name="check_update_prompt_play">คุณต้องการเปิดใช้การตรวจหาอัปเดตอัตโนมัติจาก **Play Store** หรือไม่</string>
+    <string name="check_update_prompt_github">คุณต้องการเปิดใช้การตรวจหาอัปเดตอัตโนมัติจาก **GitHub** หรือไม่</string>
+    <string name="update_source">แหล่งอัปเดต</string>
+    <string name="update_source_github">GitHub</string>
+    <string name="update_source_fdroid">F-Droid</string>
+    <string name="github_token">โทเค็น GitHub</string>
+    <string name="github_token_description">รับขีดจำกัดอัตราการเรียก GitHub API ที่สูงขึ้น</string>
+    <string name="update_track">ช่องทางการอัปเดต</string>
+    <string name="update_track_stable">เสถียร</string>
+    <string name="update_track_beta">เบต้า</string>
+    <string name="update_track_not_supported">ช่องทางปัจจุบันยังไม่รองรับการตรวจหาอัปเดต</string>
+    <string name="view_release">ดูรุ่นที่เผยแพร่</string>
+    <string name="downloading">กำลังดาวน์โหลด…</string>
+    <string name="exporting">กำลังส่งออก…</string>
+    <string name="no_updates_available">ไม่มีอัปเดต</string>
+    <string name="new_version_available">มีเวอร์ชันใหม่: %s</string>
+    <string name="auto_update">อัปเดตอัตโนมัติ</string>
+    <string name="auto_update_description">ดาวน์โหลดและติดตั้งอัปเดตในเบื้องหลังโดยอัตโนมัติ</string>
+    <string name="fdroid_mirror">มิเรอร์ F-Droid</string>
+    <string name="fdroid_mirror_test_all">เลือกอัตโนมัติตามเวลาแฝง</string>
+    <string name="fdroid_mirror_testing">กำลังทดสอบ…</string>
+    <string name="fdroid_mirror_latency">%d ms</string>
+    <string name="fdroid_mirror_failed">ล้มเหลว</string>
+    <string name="fdroid_mirror_add">เพิ่มมิเรอร์</string>
+    <string name="fdroid_mirror_name_hint">ชื่อ</string>
+    <string name="fdroid_mirror_url_hint">URL</string>
+    <string name="fdroid_mirror_custom">กำหนดเอง</string>
+    <string name="fdroid_mirror_invalid_url">URL ไม่ถูกต้อง</string>
+    <string name="fdroid_mirror_add_action">เพิ่ม</string>
+    <string name="fdroid_mirror_delete">ลบ</string>
+
+    <!-- Silent Install -->
+    <string name="silent_install">ติดตั้งแบบเงียบ</string>
+    <string name="silent_install_description">ติดตั้งอัปเดตโดยไม่ต้องโต้ตอบ</string>
+    <string name="silent_install_method">วิธีการติดตั้ง</string>
+    <string name="silent_install_verify_failed">%s ไม่พร้อมใช้งานหรือสิทธิ์ถูกปฏิเสธ</string>
+    <string name="install_method_package_installer">PackageInstaller</string>
+    <string name="install_method_shizuku">Shizuku</string>
+    <string name="install_method_root">ROOT</string>
+    <string name="package_installer_not_available">ยังไม่ได้ให้สิทธิ์การติดตั้ง</string>
+    <string name="grant_install_permission">ให้สิทธิ์การติดตั้ง</string>
+    <string name="grant_install_permission_description">อนุญาตให้ติดตั้งแอปจากแหล่งนี้</string>
+
+    <!-- Shizuku -->
+    <string name="shizuku_not_available">ไม่ได้ติดตั้งหรือไม่ได้เรียกใช้ Shizuku</string>
+    <string name="shizuku_description">Shizuku ช่วยให้แอปใช้ API ของระบบได้โดยตรงด้วยสิทธิ์ระดับสูงขึ้น</string>
+    <string name="get_shizuku">รับ Shizuku</string>
+    <string name="start_shizuku">เริ่ม Shizuku</string>
+    <string name="request_shizuku">ขอสิทธิ์ Shizuku</string>
+
+    <!-- Time -->
+    <string name="time_just_now">เมื่อสักครู่</string>
+    <string name="time_yesterday">เมื่อวาน</string>
+    <string name="time_now">ตอนนี้</string>
+    <string name="time_yesterday_short">1 วัน</string>
+    <string name="time_minutes_short">%d นาที</string>
+    <string name="time_hours_short">%d ชม.</string>
+    <string name="time_days_short">%d วัน</string>
+    <plurals name="time_minutes_ago">
+        <item quantity="other">%d นาทีที่แล้ว</item>
+    </plurals>
+    <plurals name="time_hours_ago">
+        <item quantity="other">%d ชั่วโมงที่แล้ว</item>
+    </plurals>
+    <plurals name="time_days_ago">
+        <item quantity="other">%d วันที่แล้ว</item>
+    </plurals>
+
+    <!-- Menu -->
+    <string name="menu_undo">เลิกทำ</string>
+    <string name="menu_redo">ทำซ้ำ</string>
+    <string name="menu_format">จัดรูปแบบ</string>
+    <string name="menu_delete">ลบ</string>
+    <string name="menu_share">แชร์</string>
+
+    <!-- Errors -->
+    <string name="error_title">ข้อผิดพลาด</string>
+    <string name="error_missing_vpn_permission">ไม่มีสิทธิ์ VPN</string>
+    <string name="error_empty_configuration">การกำหนดค่าว่างเปล่า</string>
+    <string name="error_empty_file">ไฟล์ว่างเปล่า</string>
+    <string name="error_decode_profile">ถอดรหัสโปรไฟล์ไม่สำเร็จ: %s</string>
+    <string name="error_invalid_configuration">การกำหนดค่า sing-box ไม่ถูกต้อง: %s</string>
+    <string name="error_profile_not_found">ไม่พบโปรไฟล์</string>
+    <string name="error_configuration_file_not_found">ไม่พบไฟล์การกำหนดค่า</string>
+    <string name="error_invalid_remote_profile_uri">ไม่ใช่ URI โปรไฟล์ระยะไกลของ sing-box ที่ถูกต้อง</string>
+    <string name="error_parse_profile_link">แยกวิเคราะห์ลิงก์โปรไฟล์ไม่สำเร็จ</string>
+    <string name="error_start_command_server">เริ่มเซิร์ฟเวอร์คำสั่ง</string>
+    <string name="error_create_service">สร้างบริการ</string>
+    <string name="error_start_service">เริ่มบริการ</string>
+    <string name="error_deprecated_warning">คำเตือนการเลิกใช้</string>
+    <string name="error_deprecated_documentation">เอกสาร</string>
+    <string name="file_manager_missing">อุปกรณ์ของคุณไม่มีตัวเลือกไฟล์มาตรฐานของ Android โปรดติดตั้งแอปจัดการไฟล์ เช่น Material Files</string>
+    <string name="no_file_manager">ไม่พบตัวจัดการไฟล์</string>
+
+    <!-- Failed Operations -->
+    <string name="failed_save_profile">บันทึกโปรไฟล์ไม่สำเร็จ: %s</string>
+    <string name="failed_save_logs">บันทึกล็อกไม่สำเร็จ: %s</string>
+    <string name="failed_share_logs">แชร์ล็อกไม่สำเร็จ: %s</string>
+    <string name="failed_read_configuration">อ่านการกำหนดค่าไม่สำเร็จ: %s</string>
+    <string name="failed_export_configuration">ส่งออกการกำหนดค่าไม่สำเร็จ: %s</string>
+    <string name="failed_update_profile">อัปเดตโปรไฟล์ไม่สำเร็จ: %s</string>
+
+    <!-- Success Messages -->
+    <string name="success_profile_saved">บันทึกโปรไฟล์สำเร็จ</string>
+    <string name="success_logs_saved">บันทึกล็อกสำเร็จ</string>
+    <string name="success_configuration_saved">บันทึกการกำหนดค่าแล้ว</string>
+    <string name="success_configuration_exported">ส่งออกการกำหนดค่าสำเร็จ</string>
+    <string name="copied_to_clipboard">คัดลอกไปยังคลิปบอร์ดแล้ว</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_clipboard_empty">คลิปบอร์ดว่างเปล่า</string>
+    <string name="toast_copied_to_clipboard">ส่งออกไปยังคลิปบอร์ดแล้ว</string>
+    <string name="toast_imported_from_clipboard">นำเข้าจากคลิปบอร์ดแล้ว</string>
+
+    <!-- Scanning -->
+    <string name="profile_add_scan_use_front_camera">กล้องหน้า</string>
+    <string name="profile_add_scan_use_vendor_analyzer">ตัววิเคราะห์ MLKit</string>
+    <string name="profile_add_scan_enable_torch">ไฟฉาย</string>
+    <string name="message_scanning">กำลังสแกน…</string>
+    <string name="message_scan_app_no_apps_found">ไม่พบแอปที่ตรงกัน</string>
+    <string name="message_scan_app_found">พบแอปต่อไปนี้ โปรดเลือกการดำเนินการที่ต้องการ</string>
+
+    <!-- Icon Selection -->
+    <string name="icon">ไอคอน</string>
+    <plurals name="icon_count">
+        <item quantity="other">%d ไอคอน</item>
+    </plurals>
+    <string name="no_icons_found">ไม่พบไอคอน</string>
+    <string name="no_icons_match">ไม่มีไอคอนที่ตรงกับ “%s”</string>
+    <string name="profile_icon">ไอคอนโปรไฟล์</string>
+    <string name="select_icon">เลือกไอคอน</string>
+    <string name="select_profile_icon">เลือกไอคอนโปรไฟล์</string>
+    <string name="search_icons_placeholder">ค้นหาไอคอน…</string>
+    <string name="search_icons">ค้นหาไอคอน</string>
+    <string name="close_search">ปิดการค้นหา</string>
+    <string name="current_icon_format">ปัจจุบัน: %s</string>
+    <string name="categories">หมวดหมู่</string>
+    <string name="all_icons">ไอคอนทั้งหมด</string>
+    <string name="back_to_categories">กลับไปที่หมวดหมู่</string>
+
+    <!-- QR Code -->
+
+    <!-- QR Stream (QRS) -->
+    <string name="share_as_qrs">แชร์เป็น QR Stream</string>
+    <string name="qrs_fps">FPS</string>
+    <string name="qrs_slice_size">ขนาดส่วนย่อย</string>
+    <string name="qrs_what_is_qrs">QRS คืออะไร</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">ค้นหาในเอกสาร</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="content_description_back">ย้อนกลับ</string>
+    <string name="content_description_scroll_to_bottom">เลื่อนไปด้านล่างสุด</string>
+    <string name="content_description_exit_selection_mode">ออกจากโหมดการเลือก</string>
+    <string name="content_description_copy_selected">คัดลอกรายการที่เลือก</string>
+    <string name="content_description_clear_search">ล้างการค้นหา</string>
+    <string name="content_description_qr_code">QR code</string>
+    <string name="content_description_resume_logs">แสดงล็อกต่อ</string>
+    <string name="content_description_pause_logs">หยุดล็อกชั่วคราว</string>
+    <string name="content_description_collapse_search">ยุบการค้นหา</string>
+    <string name="content_description_search_logs">ค้นหาล็อก</string>
+    <string name="content_description_more_options">ตัวเลือกเพิ่มเติม</string>
+
+    <!-- Tools -->
+    <string name="title_tools">เครื่องมือ</string>
+    <string name="title_network">เครือข่าย</string>
+    <string name="network_quality">คุณภาพเครือข่าย</string>
+    <string name="network_quality_url">URL</string>
+    <string name="network_quality_serial">ทดสอบตามลำดับ</string>
+    <string name="network_quality_http3">HTTP/3</string>
+    <string name="network_quality_max_runtime">ระยะเวลาทดสอบสูงสุด</string>
+    <string name="network_quality_max_runtime_30s">30 วินาที</string>
+    <string name="network_quality_max_runtime_60s">60 วินาที</string>
+    <string name="network_quality_start">เริ่มทดสอบ</string>
+    <string name="network_quality_cancel">ยกเลิกการทดสอบ</string>
+    <string name="network_quality_idle_latency">เวลาแฝงขณะว่าง</string>
+    <string name="network_quality_download">ดาวน์โหลด</string>
+    <string name="network_quality_upload">อัปโหลด</string>
+    <string name="network_quality_download_rpm">RPM ดาวน์โหลด</string>
+    <string name="network_quality_upload_rpm">RPM อัปโหลด</string>
+    <string name="network_quality_confidence_high">ความเชื่อมั่นสูง</string>
+    <string name="network_quality_confidence_medium">ความเชื่อมั่นปานกลาง</string>
+    <string name="network_quality_confidence_low">ความเชื่อมั่นต่ำ</string>
+    <string name="network_quality_metered_title">การเชื่อมต่อแบบจำกัดปริมาณ</string>
+    <string name="network_quality_metered_message">คุณกำลังใช้การเชื่อมต่อแบบจำกัดปริมาณ การทดสอบนี้จะใช้ข้อมูลจำนวนมาก</string>
+    <string name="network_quality_metered_continue">ดำเนินการต่อ</string>
+    <string name="tool_configuration">การกำหนดค่า</string>
+    <string name="tool_results">ผลลัพธ์</string>
+    <string name="tool_outbound">ขาออก</string>
+    <string name="tool_default_outbound">ค่าเริ่มต้น</string>
+
+    <!-- Tailscale -->
+    <string name="tailscale_endpoints">เอนด์พอยต์</string>
+
+    <string name="tailscale_status">สถานะ</string>
+    <string name="tailscale_state">สถานะ</string>
+    <string name="tailscale_network">เครือข่าย</string>
+    <string name="tailscale_hostname">ชื่อโฮสต์</string>
+    <string name="tailscale_open_auth_url">เปิด URL การยืนยันตัวตน</string>
+    <string name="tailscale_open_auth_url_qr_code">แสดง QR code ของ URL การยืนยันตัวตน</string>
+    <string name="tailscale_this_device">อุปกรณ์นี้</string>
+    <string name="tailscale_logout">ออกจากระบบ</string>
+    <string name="tailscale_reauthenticate">ยืนยันตัวตนอีกครั้ง</string>
+    <string name="tailscale_connected">เชื่อมต่อแล้ว</string>
+    <string name="tailscale_not_connected">ไม่ได้เชื่อมต่อ</string>
+    <string name="tailscale_addresses">ที่อยู่ Tailscale</string>
+    <string name="tailscale_details">รายละเอียด</string>
+    <string name="tailscale_key_expiry">วันหมดอายุของคีย์</string>
+    <string name="tailscale_exit_node">Exit Node</string>
+    <string name="tailscale_active">ใช้งานอยู่</string>
+    <string name="tailscale_ping">Ping</string>
+    <string name="tailscale_ping_start">เริ่ม</string>
+    <string name="tailscale_ping_stop">หยุด</string>
+    <string name="tailscale_ping_direct">การเชื่อมต่อโดยตรง</string>
+    <string name="tailscale_ping_derp">การเชื่อมต่อผ่านรีเลย์ DERP</string>
+    <string name="tailscale_ping_peer_relay">การเชื่อมต่อผ่านรีเลย์เพียร์</string>
+    <string name="tailscale_ping_endpoint">เอนด์พอยต์</string>
+    <string name="tailscale_ping_derp_region">ภูมิภาค DERP</string>
+    <string name="tailscale_ping_peer_relay_address">รีเลย์เพียร์</string>
+    <string name="tailscale_ping_connecting">กำลังเชื่อมต่อ…</string>
+    <string name="tailscale_ping_no_data">ไม่มีข้อมูล</string>
+    <string name="tailscale_shared_in">แชร์เข้ามา</string>
+    <string name="tailscale_expired">หมดอายุแล้ว</string>
+    <string name="tailscale_expires_relative">หมดอายุ %1$s</string>
+    <string name="tailscale_key_expiry_disabled">ปิดการหมดอายุของคีย์แล้ว</string>
+    <string name="tailscale_last_seen">เห็นล่าสุด</string>
+    <string name="tailscale_available">พร้อมใช้งาน</string>
+    <string name="tailscale_yes">ใช่</string>
+
+    <!-- Tailscale SSH -->
+    <string name="tailscale_ssh_connect">เชื่อมต่อผ่าน SSH</string>
+    <string name="tailscale_ssh_options">ตัวเลือก SSH</string>
+    <string name="tailscale_ssh_username">ชื่อผู้ใช้</string>
+    <string name="tailscale_ssh_terminal_type">ประเภทเทอร์มินัล</string>
+    <string name="tailscale_ssh_remember_options">จดจำตัวเลือก SSH</string>
+    <string name="tailscale_ssh_quick_connect">เชื่อมต่อด่วน</string>
+    <string name="tailscale_ssh_quick_connect_description">หากเปิดใช้ คุณจะเชื่อมต่อกับเพียร์นี้ได้อย่างรวดเร็วผ่านเมนูบริบท (กดค้าง) ที่รายการ Tailscale ใน “เครื่องมือ” และที่รายการเพียร์ในรายชื่อเพียร์\n\nเพียร์นี้จะปรากฏในเมนู “เซสชันใหม่” ด้วยเมื่อเชื่อมต่อกับเพียร์อื่นผ่าน SSH</string>
+    <string name="tailscale_ssh_terminal_hint">คุณสามารถปรับแต่งรูปลักษณ์ของเทอร์มินัลได้ในการตั้งค่า → การกำหนดค่า Ghostty</string>
+    <string name="tailscale_ssh_connect_button">เชื่อมต่อ</string>
+    <string name="tailscale_ssh_connecting">กำลังเชื่อมต่อ…</string>
+    <string name="tailscale_ssh_no_sessions">ไม่มีเซสชันที่ใช้งานอยู่</string>
+    <string name="terminal_session_ended">เซสชันสิ้นสุดแล้ว</string>
+    <string name="terminal_press_any_key">กดปุ่มใดก็ได้</string>
+    <string name="tailscale_ssh_new_session">เซสชันใหม่</string>
+    <string name="tailscale_ssh_close_session">ปิดเซสชัน</string>
+    <string name="terminal_notification_channel">การแจ้งเตือนเทอร์มินัล</string>
+
+    <!-- Terminal Configuration -->
+    <string name="tailscale_terminal_config">การกำหนดค่า Ghostty</string>
+    <string name="tailscale_terminal_light_theme">ธีมสว่าง</string>
+    <string name="tailscale_terminal_dark_theme">ธีมมืด</string>
+    <string name="tailscale_terminal_font_config">แบบอักษร</string>
+    <string name="tailscale_terminal_font">ตระกูลแบบอักษร</string>
+    <string name="tailscale_terminal_font_size">ขนาดแบบอักษร</string>
+    <string name="tailscale_terminal_font_system">แบบอักษรของระบบ</string>
+    <string name="tailscale_terminal_font_imported">แบบอักษรที่นำเข้า</string>
+    <string name="tailscale_terminal_import_font">นำเข้าจากไฟล์</string>
+    <string name="tailscale_terminal_manage_fonts">จัดการแบบอักษรที่นำเข้า</string>
+    <string name="tailscale_terminal_manage_fonts_done">เสร็จสิ้น</string>
+    <string name="tailscale_terminal_search_themes">ค้นหาธีม</string>
+    <string name="tailscale_terminal_light_config">การกำหนดค่าโหมดสว่าง</string>
+    <string name="tailscale_terminal_dark_config">การกำหนดค่าโหมดมืด</string>
+    <string name="tailscale_terminal_theme">ธีม</string>
+    <string name="tailscale_terminal_custom_config">การกำหนดค่าแบบกำหนดเอง</string>
+    <string name="tailscale_terminal_edit_custom_config">แก้ไขการกำหนดค่าแบบกำหนดเอง</string>
+    <string name="tailscale_terminal_light_custom_config">การกำหนดค่าแบบกำหนดเองโหมดสว่าง</string>
+    <string name="tailscale_terminal_dark_custom_config">การกำหนดค่าแบบกำหนดเองโหมดมืด</string>
+    <string name="tailscale_terminal_font_follow_theme">ตามธีม</string>
+    <string name="tailscale_terminal_import_config">นำเข้าจากไฟล์</string>
+
+    <!-- Taildrop -->
+    <plurals name="taildrop_file_count">
+        <item quantity="other">%1$d ไฟล์</item>
+    </plurals>
+    <string name="taildrop_send">ส่ง</string>
+    <string name="taildrop_receive">รับ</string>
+    <string name="taildrop_files">ไฟล์</string>
+    <string name="taildrop_to">ถึง %1$s</string>
+    <string name="taildrop_from">จาก %1$s</string>
+    <string name="taildrop_save">บันทึก</string>
+    <string name="taildrop_share">แชร์</string>
+    <string name="taildrop_delete">ลบ</string>
+    <string name="taildrop_drop_zone">วางไฟล์ที่นี่เพื่อส่ง หรือแตะเพื่อเลือก</string>
+    <string name="taildrop_done">เสร็จสิ้น</string>
+    <string name="taildrop_no_targets">ไม่มีอุปกรณ์ที่รับไฟล์ได้</string>
+    <string name="taildrop_no_files_selected">ไม่ได้เลือกไฟล์</string>
+    <string name="taildrop_connecting">กำลังเชื่อมต่อ…</string>
+    <string name="taildrop_dismiss">ปิด</string>
+    <string name="taildrop_open_app">เปิด sing-box</string>
+    <string name="taildrop_notification_title">กำลังส่งไฟล์</string>
+
+    <!-- STUN Test -->
+    <string name="stun_test">ทดสอบ STUN</string>
+    <string name="stun_server">เซิร์ฟเวอร์</string>
+    <string name="stun_start">เริ่มทดสอบ</string>
+    <string name="stun_cancel">ยกเลิกการทดสอบ</string>
+    <string name="stun_external_address">ที่อยู่ภายนอก</string>
+    <string name="stun_latency">เวลาแฝง</string>
+    <string name="stun_nat_mapping">การแมป NAT</string>
+    <string name="stun_nat_filtering">การกรอง NAT</string>
+    <string name="stun_nat_type_detection">การตรวจหาประเภท NAT</string>
+    <string name="stun_nat_not_supported">เซิร์ฟเวอร์ไม่รองรับ</string>
+
+    <!-- Shared Report -->
+    <string name="report_empty">ว่างเปล่า</string>
+    <string name="report_section_reports">รายงาน</string>
+    <string name="report_section_files">ไฟล์</string>
+    <string name="report_delete_all">ลบทั้งหมด</string>
+    <string name="report_share">แชร์</string>
+    <string name="report_with_config">รวมการกำหนดค่า</string>
+    <string name="report_with_log">รวมล็อก</string>
+    <string name="report_share_privacy_warning">ล็อกและไฟล์การกำหนดค่าอาจมีเนื้อหาส่วนตัวและไม่ควรเผยแพร่สู่สาธารณะ</string>
+    <string name="report_share_privacy_warning_config">ไฟล์การกำหนดค่าอาจมีเนื้อหาส่วนตัวและไม่ควรเผยแพร่สู่สาธารณะ</string>
+    <string name="report_with_age_encryption">เข้ารหัสด้วย age สำหรับ Project S</string>
+    <string name="report_age_encryption_description">[age](https://github.com/filosottile/age) เป็นเครื่องมือเข้ารหัสแบบอสมมาตรที่ทันสมัยและปลอดภัย เมื่อเปิดใช้ ไฟล์ zip จะถูกเข้ารหัสด้วยคีย์สาธารณะของโปรเจกต์นี้ จึงสามารถโพสต์สู่สาธารณะได้ เช่น ใน GitHub Issues</string>
+    <string name="report_metadata">เมตาดาตา</string>
+    <string name="report_configuration">การกำหนดค่า</string>
+    <string name="service_not_started">ยังไม่ได้เริ่มบริการ</string>
+    <string name="service_reload_required">โหลดบริการซ้ำเพื่อใช้การเปลี่ยนแปลง</string>
+    <string name="service_restart_required">รีสตาร์ทบริการเพื่อใช้การเปลี่ยนแปลง</string>
+
+    <!-- Crash Report -->
+    <string name="crash_report">รายงานข้อขัดข้อง</string>
+    <string name="crash_report_go_log">ล็อกข้อขัดข้องของ Go</string>
+    <string name="crash_report_jvm_log">ล็อกข้อขัดข้องของ JVM</string>
+    <string name="crash_report_description">คุณจะได้รับรายงานเมื่อเกิดข้อขัดข้อง</string>
+
+    <!-- OOM Report -->
+    <string name="oom_report">รายงาน OOM</string>
+    <string name="oom_report_description">เมื่อเปิดใช้ขีดจำกัดหน่วยความจำ คุณจะได้รับรายงานหากหน่วยความจำของบริการเกินขีดจำกัด คุณยังสามารถสั่งรวบรวมรายงานด้วยตนเองได้</string>
+    <string name="oom_report_fetch">ดึงรายงานหน่วยความจำ</string>
+    <string name="oom_report_enable_memory_limit">เปิดใช้ขีดจำกัดหน่วยความจำ</string>
+    <string name="oom_report_enable_memory_limit_description">กำหนดขีดจำกัดหน่วยความจำแบบยืดหยุ่นสำหรับบริการ บริการจะดำเนินการหลายอย่างเพื่อพยายามใช้หน่วยความจำไม่เกินขีดจำกัดนี้</string>
+    <string name="oom_report_memory_limit">ขีดจำกัดหน่วยความจำ</string>
+    <string name="oom_report_kill_connections">ยุติการเชื่อมต่อ</string>
+    <string name="oom_report_kill_connections_description">ยุติการเชื่อมต่อทั้งหมดเพื่อคืนหน่วยความจำเมื่อหน่วยความจำของบริการเกินขีดจำกัด</string>
+
+    <!-- Power Report -->
+    <string name="power_report">รายงานการใช้พลังงาน</string>
+    <string name="power_report_enable">เปิดใช้รายงานการใช้พลังงาน</string>
+    <string name="power_report_enable_description">บันทึกรายงานทุกครั้งที่บริการทำงาน</string>
+
+    <!-- Xposed Module -->
+    <string name="xposed_description">การเพิ่มประสิทธิภาพด้วยสิทธิ์พิเศษสำหรับ sing-box</string>
+
+    <!-- Privileged Enhancement -->
+    <string name="privilege_module_title">โมดูลสิทธิ์พิเศษ</string>
+    <string name="lsposed_module_activated">เปิดใช้งานโมดูล LSPosed แล้ว</string>
+    <string name="lsposed_module_pending_update">โมดูล LSPosed รอการอัปเดต</string>
+    <string name="lsposed_module_pending_downgrade">โมดูล LSPosed รอการดาวน์เกรด</string>
+    <string name="lsposed_module_not_activated">ยังไม่ได้เปิดใช้งานโมดูล LSPosed</string>
+    <string name="privilege_settings">การเพิ่มประสิทธิภาพด้วยสิทธิ์พิเศษ</string>
+    <string name="privilege_settings_hide_title">การตั้งค่าการซ่อน</string>
+    <string name="privilege_settings_hide_description">ต่อต้านการตรวจจับ VPN สำหรับแอปที่เลือก</string>
+    <string name="privilege_settings_hide_manage">จัดการ</string>
+    <string name="privilege_settings_hide_test">เรียกใช้การทดสอบ</string>
+    <string name="privilege_settings_hide_test_result">ผลการทดสอบ</string>
+    <string name="privilege_settings_hide_test_running">กำลังเรียกใช้การทดสอบการตรวจจับ…</string>
+    <string name="privilege_settings_hide_test_not_detected">ตรวจไม่พบ</string>
+    <string name="privilege_settings_interface_rename_title">เปลี่ยนชื่ออินเทอร์เฟซ</string>
+    <string name="privilege_settings_interface_prefix">คำนำหน้าอินเทอร์เฟซ</string>
+    <string name="privilege_settings_vpn_detection_title">การตรวจจับ VPN</string>
+    <string name="privilege_settings_view_logs">ดูล็อก</string>
+    <string name="privilege_settings_export_debug">ส่งออกข้อมูลดีบัก</string>
+    <string name="privilege_settings_hook_logs_empty">ไม่มีล็อก</string>
+    <string name="hook_log_error_service_unavailable">บริการการเชื่อมต่อไม่พร้อมใช้งาน โปรดรีบูตหรือเปิดใช้งานโมดูล LSPosed</string>
+    <string name="hook_log_error_transaction_failed">ธุรกรรม Hook ถูกปฏิเสธ โปรดรีบูตเพื่อโหลดโมดูล LSPosed</string>
+    <string name="hook_log_error_remote">เกิดข้อผิดพลาดระยะไกลขณะอ่านล็อก</string>
+    <string name="hook_log_error_protocol">โปรโตคอลล็อกไม่ตรงกัน โปรดรีบูตเพื่ออัปเดตโมดูล LSPosed</string>
+    <string name="hook_log_error_unknown">ข้อผิดพลาดที่ไม่รู้จัก</string>
+    <string name="privilege_settings_export_debug_complete">ส่งออกเสร็จสิ้น</string>
+    <string name="privilege_settings_export_debug_message">ไฟล์นี้มีข้อมูลส่วนตัวและไม่ควรแชร์สู่สาธารณะ ขนาด: %s</string>
+    <string name="privilege_settings_export_debug_failed">ส่งออกข้อมูลดีบักไม่สำเร็จ: %s</string>
+    <string name="privilege_settings_risky_app_title">คำเตือน</string>
+    <string name="privilege_settings_risky_vpn_message_single">แอปนี้เป็นแอป VPN การต่อต้านการตรวจจับ VPN อาจทำให้เกิดปัญหา: %1$s</string>
+    <string name="privilege_settings_risky_vpn_message_multi">แอปเหล่านี้เป็นแอป VPN การต่อต้านการตรวจจับ VPN อาจทำให้เกิดปัญหา: %1$s</string>
+    <string name="privilege_settings_risky_management_message_single">แอปนี้มีสิทธิ์จัดการเครือข่าย การต่อต้านการตรวจจับ VPN อาจทำให้เกิดปัญหา: %1$s</string>
+    <string name="privilege_settings_risky_management_message_multi">แอปเหล่านี้มีสิทธิ์จัดการเครือข่าย การต่อต้านการตรวจจับ VPN อาจทำให้เกิดปัญหา: %1$s</string>
+    <string name="privilege_module_restart_action">รีสตาร์ท</string>
+    <string name="privilege_module_restart_failed">ขอรีบูตไม่สำเร็จ: %1$s</string>
+    <string name="privilege_module_restart_notification_title">ต้องรีบูต</string>
+    <string name="privilege_module_restart_notification_message">อัปเดตโมดูล LSPosed แล้ว รีบูตเพื่อใช้การเปลี่ยนแปลง</string>
+    <string name="privilege_module_restart_channel">โมดูล LSPosed</string>
+
+    <!-- Remote Control -->
+    <string name="remote_control">การควบคุมระยะไกล</string>
+    <string name="remote_no_servers">ไม่มีเซิร์ฟเวอร์</string>
+    <string name="remote_new_server">เซิร์ฟเวอร์ใหม่</string>
+    <string name="remote_edit_server">แก้ไขเซิร์ฟเวอร์</string>
+    <string name="remote_local_device">อุปกรณ์นี้</string>
+    <string name="remote_manage_servers">จัดการเซิร์ฟเวอร์…</string>
+    <string name="remote_secret">ข้อมูลลับ</string>
+    <string name="remote_optional">ไม่บังคับ</string>
+    <string name="remote_connecting">กำลังเชื่อมต่อ…</string>
+    <string name="remote_disconnect">ตัดการเชื่อมต่อ</string>
+    <string name="remote_invalid_url">URL เซิร์ฟเวอร์ไม่ถูกต้อง: %1$s ต้องอยู่ในรูปแบบ host:port, http://host:port หรือ https://host:port</string>
+    <string name="remote_connect_failed">เชื่อมต่อกับเซิร์ฟเวอร์ระยะไกล %1$s ไม่สำเร็จ</string>
+    <string name="remote_disconnected_from">ตัดการเชื่อมต่อจากเซิร์ฟเวอร์ระยะไกล %1$s แล้ว</string>
+    <string name="remote_checking">กำลังตรวจสอบ…</string>
+    <string name="remote_available">พร้อมใช้งาน</string>
+    <string name="remote_unavailable">ไม่พร้อมใช้งาน</string>
+
+    <string name="title_services">บริการ</string>
+    <string name="usbip_no_server">ไม่พบ usbip-server</string>
+    <string name="usbip_no_devices">เลือกอุปกรณ์ USB เพื่อแชร์ผ่าน usbip-server นี้</string>
+    <string name="usbip_no_usb_devices">ไม่มีอุปกรณ์ USB ที่เชื่อมต่ออยู่</string>
+    <string name="usbip_connect_device">เชื่อมต่ออุปกรณ์ USB</string>
+    <string name="usbip_detach">ถอดออก</string>
+    <string name="usbip_state_attaching">กำลังต่อพ่วง…</string>
+    <string name="usbip_state_ready">พร้อม</string>
+    <string name="usbip_state_error">ข้อผิดพลาด</string>
+    <string name="usbip_state_idle">ว่าง</string>
+    <string name="usbip_state_attached">ต่อพ่วงแล้ว</string>
+    <string name="usbip_state_unavailable">ไม่พร้อมใช้งาน</string>
+    <string name="usbip_identity">ข้อมูลระบุตัวตน</string>
+    <string name="usbip_connection">การเชื่อมต่อ</string>
+    <string name="usbip_class_interfaces">คลาสและอินเทอร์เฟซ</string>
+    <string name="usbip_product">ผลิตภัณฑ์</string>
+    <string name="usbip_serial">หมายเลขซีเรียล</string>
+    <string name="usbip_version">เวอร์ชัน</string>
+    <string name="usbip_bus_id">Bus ID</string>
+    <string name="usbip_backend">แบ็กเอนด์</string>
+    <string name="usbip_speed">ความเร็ว</string>
+    <string name="usbip_bus_device">Bus / อุปกรณ์</string>
+    <string name="usbip_device_class">คลาสอุปกรณ์</string>
+    <string name="usbip_configuration">การกำหนดค่า</string>
+    <string name="usbip_interface">อินเทอร์เฟซ %1$d</string>
+    <string name="usbip_notification_title">การแชร์ USB/IP</string>
+    <plurals name="usbip_notification_text">
+        <item quantity="other">กำลังแชร์อุปกรณ์ USB %1$d เครื่อง</item>
+    </plurals>
+
+    <string name="endpoint_status">สถานะ</string>
+    <string name="endpoint_state">สถานะ</string>
+    <string name="endpoint_authentication">การยืนยันตัวตน</string>
+    <string name="endpoint_open_auth_url">เปิด URL การยืนยันตัวตน</string>
+    <string name="endpoint_open_auth_url_qr_code">แสดง QR code ของ URL การยืนยันตัวตน</string>
+    <string name="endpoint_server">เซิร์ฟเวอร์</string>
+    <string name="endpoint_network">เครือข่าย</string>
+    <string name="endpoint_cipher">การเข้ารหัส</string>
+    <string name="endpoint_flavor">รูปแบบ</string>
+    <string name="endpoint_transport">การขนส่ง</string>
+    <string name="endpoint_connected">เชื่อมต่อแล้ว</string>
+    <string name="endpoint_username">ชื่อผู้ใช้</string>
+    <string name="endpoint_password">รหัสผ่าน</string>
+    <string name="endpoint_response">การตอบกลับ</string>
+    <string name="endpoint_submit">ส่ง</string>
+    <string name="endpoint_continue">ดำเนินการต่อ</string>
+    <string name="endpoint_verifying">กำลังตรวจสอบ</string>
+    <string name="endpoint_globalprotect_sso_unsupported_android">Android ไม่รองรับการยืนยันตัวตน GlobalProtect SAML ผ่านเบราว์เซอร์</string>
+    <string name="endpoint_browser_cookie_missing">การยืนยันตัวตนผ่านเบราว์เซอร์เสร็จสิ้นแต่ไม่มีคุกกี้ VPN ที่จำเป็น</string>
+    <string name="endpoint_browser_navigation_failed">การนำทางในเบราว์เซอร์ล้มเหลว: %1$s</string>
+    <string name="endpoint_browser_too_many_windows">หน้าการยืนยันตัวตนเปิดหน้าต่างเบราว์เซอร์มากเกินไป</string>
+    <string name="endpoint_browser_profile_unavailable">การยืนยันตัวตนผ่านเบราว์เซอร์ไม่พร้อมใช้งานบนอุปกรณ์นี้</string>
+</resources>

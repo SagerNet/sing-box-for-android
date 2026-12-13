@@ -1,0 +1,750 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- App -->
+    <string name="app_version_title">Wersja aplikacji</string>
+    <string name="badge_new">Nowość</string>
+    <string name="language">Język</string>
+    <string name="system_default">Domyślny systemowy</string>
+
+    <!-- Common Actions -->
+    <string name="ok">OK</string>
+    <string name="cancel">Anuluj</string>
+    <string name="save">Zapisz</string>
+    <string name="discard">Odrzuć</string>
+    <string name="edit">Edytuj</string>
+    <string name="close">Zamknij</string>
+    <string name="dismiss">Odrzuć</string>
+    <string name="stop">Zatrzymaj</string>
+    <string name="reset">Resetuj</string>
+    <string name="destroy">Zniszcz</string>
+    <string name="clear">Wyczyść</string>
+    <string name="browse">Przeglądaj</string>
+    <string name="search">Szukaj</string>
+    <string name="action">Akcja</string>
+    <string name="action_start">Uruchom</string>
+    <string name="action_deselect">Odznacz</string>
+    <string name="action_reload">Wczytaj ponownie</string>
+    <string name="action_restart">Uruchom ponownie</string>
+    <string name="action_toggle">Przełącz</string>
+    <string name="expand">Rozwiń</string>
+    <string name="collapse">Zwiń</string>
+    <string name="expand_all">Rozwiń wszystko</string>
+    <string name="collapse_all">Zwiń wszystko</string>
+    <string name="previous">Poprzedni</string>
+    <string name="next">Następny</string>
+    <string name="update">Aktualizuj</string>
+    <string name="read_more">Więcej informacji</string>
+    <string name="no_thanks">Nie, dziękuję</string>
+    <string name="more_options">Więcej opcji</string>
+
+    <!-- Common States -->
+    <string name="enabled">Włączone</string>
+    <string name="disabled">Wyłączone</string>
+    <string name="loading">Wczytuję…</string>
+    <string name="calculating">Obliczam…</string>
+    <string name="auto">Automatycznie</string>
+    <string name="success">Powodzenie</string>
+    <string name="default_text">Domyślne</string>
+
+    <!-- Navigation Titles -->
+    <string name="title_dashboard">Panel</string>
+    <string name="title_configuration">Profile</string>
+    <string name="title_log">Logi</string>
+    <string name="title_settings">Ustawienia</string>
+    <string name="title_app_settings">Aplikacja</string>
+    <string name="title_new_profile">Nowy profil</string>
+    <string name="title_edit_profile">Edycja profilu</string>
+    <string name="title_edit_configuration">Edycja konfiguracji</string>
+    <string name="title_groups">Grupy</string>
+    <string name="title_debug">Debugowanie</string>
+    <string name="title_connections">Połączenia</string>
+    <string name="title_others">Inne</string>
+    <string name="title_scan_result">Wynik skanowania</string>
+
+    <!-- Status -->
+    <string name="status_default">Usługa nie jest uruchomiona</string>
+    <string name="status_starting">Uruchamianie</string>
+    <string name="status_stopping">Zatrzymywanie</string>
+    <string name="status_started">Uruchomiona</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_items">Elementy panelu</string>
+    <string name="memory">Pamięć</string>
+    <string name="goroutines">Gorutyny</string>
+    <string name="upload">Wysyłanie</string>
+    <string name="download">Pobieranie</string>
+    <string name="connections_in">Przychodzące</string>
+    <string name="connections_out">Wychodzące</string>
+    <string name="clash_mode">Tryb Clash</string>
+    <string name="mode">Tryb</string>
+    <string name="system_proxy">Proxy systemowe</string>
+    <string name="url_test">Testuj</string>
+    <string name="drag_handle_to_reorder">Przeciągnij uchwyt, aby zmienić kolejność elementów</string>
+    <string name="drag_to_reorder">Przeciągnij, aby zmienić kolejność</string>
+    <string name="reset_order">Przywróć kolejność</string>
+
+    <!-- Connections -->
+    <string name="search_connections">Szukaj</string>
+    <string name="close_connections_confirm">Zamknąć wszystkie połączenia?</string>
+    <string name="connection_state_all">Wszystkie</string>
+    <string name="connection_state_active">Aktywne</string>
+    <string name="connection_state_closed">Zamknięte</string>
+    <string name="connection_empty_all">Brak połączeń</string>
+    <string name="connection_empty_active">Brak aktywnych połączeń</string>
+    <string name="connection_empty_closed">Brak zamkniętych połączeń</string>
+    <string name="connection_empty_search">Brak pasujących połączeń</string>
+    <string name="connection_sort_date">Data</string>
+    <string name="connection_sort_traffic">Ruch</string>
+    <string name="connection_sort_traffic_total">Łączny ruch</string>
+    <string name="connection_close">Zamknij</string>
+    <string name="connection_close_all">Zamknij wszystkie</string>
+    <string name="connection_state">Stan</string>
+    <string name="connection_details">Szczegóły połączenia</string>
+    <string name="connection_section_basic">Podstawowe informacje</string>
+    <string name="connection_section_metadata">Metadane</string>
+    <string name="connection_section_process">Informacje o procesie</string>
+    <string name="connection_created_at">Utworzono</string>
+    <string name="connection_closed_at">Zamknięto</string>
+    <string name="connection_duration">Czas trwania</string>
+    <string name="connection_uplink">Wysyłanie</string>
+    <string name="connection_downlink">Pobieranie</string>
+    <string name="connection_inbound">Wejście</string>
+    <string name="connection_inbound_type">Typ wejścia</string>
+    <string name="connection_outbound">Wyjście</string>
+    <string name="connection_outbound_type">Typ wyjścia</string>
+    <string name="connection_ip_version">Wersja IP</string>
+    <string name="connection_network">Sieć</string>
+    <string name="connection_source">Źródło</string>
+    <string name="connection_destination">Cel</string>
+    <string name="connection_domain">Domena</string>
+    <string name="connection_protocol">Protokół</string>
+    <string name="connection_user">Użytkownik</string>
+    <string name="connection_from_outbound">Z wyjścia</string>
+    <string name="connection_match_rule">Dopasowana reguła</string>
+    <string name="connection_chain">Łańcuch</string>
+    <string name="connection_process_id">ID procesu</string>
+    <string name="connection_user_id">ID użytkownika</string>
+    <string name="connection_user_name">Nazwa użytkownika</string>
+    <string name="connection_process_path">Ścieżka procesu</string>
+    <string name="connection_package_name">Nazwa pakietu</string>
+
+    <!-- Profiles -->
+    <string name="no_profiles">Brak skonfigurowanych profili</string>
+    <string name="add_profile">Dodaj profil</string>
+    <string name="update_profile">Aktualizuj profil</string>
+    <string name="import_remote_profile">Importuj profil zdalny</string>
+    <string name="import_remote_profile_message">Zaimportować profil zdalny %1$s? Aplikacja połączy się z %2$s, aby pobrać konfigurację.</string>
+    <string name="import_from_file_description">Importuj konfigurację z pliku lokalnego</string>
+    <string name="scan_qr_code_description">Zeskanuj kod QR z konfiguracją</string>
+    <string name="create_new_profile_description">Utwórz nowy profil od podstaw</string>
+    <string name="icloud_profile_unsupported">Profile iCloud nie są obsługiwane na tej platformie</string>
+    <string name="profile_name">Nazwa</string>
+    <string name="profile_type">Typ</string>
+    <string name="profile_source">Źródło</string>
+    <string name="profile_import_file">Importuj plik</string>
+    <string name="profile_create">Utwórz</string>
+    <string name="profile_share_url">Udostępnij URL jako kod QR</string>
+    <string name="profile_input_required">Wymagane</string>
+    <string name="profile_update">Aktualizuj</string>
+    <string name="profile_auto_update">Automatyczna aktualizacja</string>
+    <string name="profile_auto_update_interval">Interwał automatycznej aktualizacji (minuty)</string>
+    <string name="profile_auto_update_interval_minimum_hint">Minimalna wartość to 15</string>
+    <string name="profile_type_local">Lokalny</string>
+    <string name="profile_type_remote">Zdalny</string>
+    <string name="profile_type_remote_updated">Zdalny • %s</string>
+    <string name="profile_source_create_new">Utwórz nowy</string>
+    <string name="profile_source_import">Importuj</string>
+    <string name="profile_add_import_file">Importuj z pliku</string>
+    <string name="profile_add_scan_qr_code">Zeskanuj kod QR</string>
+    <string name="profile_add_create_manually">Utwórz ręcznie</string>
+    <string name="profile_override">Nadpisywanie profilu</string>
+    <string name="basic_information">Podstawowe informacje</string>
+    <string name="remote_configuration">Konfiguracja zdalna</string>
+    <string name="last_updated_format">Ostatnia aktualizacja: %s</string>
+    <string name="content">Zawartość</string>
+    <string name="json_viewer">Przeglądarka JSON</string>
+    <string name="json_editor">Edytor JSON</string>
+    <string name="view_configuration">Wyświetl konfigurację</string>
+    <string name="save_as_file">Zapisz jako plik</string>
+    <string name="share_as_file">Udostępnij jako plik</string>
+    <string name="save_content_json">Zapisz zawartość jako plik JSON</string>
+    <string name="share_content_json">Udostępnij zawartość jako plik JSON</string>
+    <string name="unsaved_changes">Niezapisane zmiany</string>
+    <string name="unsaved_changes_message">Masz niezapisane zmiany. Czy chcesz je odrzucić?</string>
+    <string name="import_profile_confirm_title">Importowanie profilu</string>
+    <string name="import_profile_confirm_message">Zaimportować profil „%s”?</string>
+    <string name="import_action">Importuj</string>
+
+    <!-- Groups -->
+    <string name="group_selected_title">Wybrane</string>
+
+    <!-- Log -->
+    <string name="log_level">Poziom logowania</string>
+    <string name="filter_label">Filtr: %s</string>
+    <string name="clear_filter">Wyczyść</string>
+    <string name="clear_logs">Wyczyść logi</string>
+    <string name="search_logs_placeholder">Szukaj</string>
+    <string name="logs_copied_to_clipboard">Skopiowano logi do schowka</string>
+    <string name="no_logs_to_copy">Brak logów do skopiowania</string>
+    <string name="no_logs_to_share">Brak logów do udostępnienia</string>
+    <string name="intent_share_logs">Udostępnij logi</string>
+    <string name="selected_count">Wybrane: %d</string>
+    <string name="not_selected">Nie wybrano</string>
+    <string name="save_to_clipboard">Do schowka</string>
+    <string name="save_to_file">Do pliku</string>
+
+    <!-- Settings -->
+    <string name="service">Usługa</string>
+    <string name="core">Rdzeń</string>
+    <string name="core_version_title">Wersja rdzenia</string>
+    <string name="core_data_size">Rozmiar danych</string>
+    <string name="about">Informacje</string>
+    <string name="source_code">Kod źródłowy</string>
+    <string name="sponsor">Wesprzyj</string>
+    <string name="working_directory">Katalog roboczy</string>
+    <string name="beta_settings">Ustawienia beta</string>
+    <string name="disable_deprecated_warnings">Wyłącz ostrzeżenia o przestarzałych funkcjach</string>
+    <string name="cache_size">Rozmiar pamięci podręcznej</string>
+    <string name="clear_cache">Wyczyść pamięć podręczną</string>
+    <string name="notification_settings">Powiadomienia</string>
+    <string name="enable_notification">Włącz powiadomienie</string>
+    <string name="dynamic_notification">Pokazuj prędkość w czasie rzeczywistym w powiadomieniu</string>
+    <string name="disable_notification_description">Ze względu na ograniczenia Androida najpierw musisz przyznać uprawnienie do powiadomień, a następnie przejść do Ustawień, aby wyłączyć kategorię powiadomień.</string>
+    <string name="disable_notification_description_legacy">Ze względu na ograniczenia Androida najpierw musisz przyznać uprawnienie do powiadomień, a następnie przejść do Informacji o aplikacji, aby wyłączyć powiadomienia.</string>
+    <string name="allow_bypass">Zezwalaj na omijanie</string>
+    <string name="allow_bypass_description">Po włączeniu aplikacje mogą omijać to połączenie VPN i korzystać bezpośrednio z sieci bazowej.</string>
+    <string name="android_documentation">Dokumentacja Androida</string>
+    <string name="auto_redirect">Automatyczne przekierowanie</string>
+    <string name="auto_redirect_description">Wymaga uprawnień ROOT</string>
+    <string name="system_http_proxy">Systemowe proxy HTTP</string>
+    <string name="update_settings">Ustawienia aktualizacji</string>
+
+    <!-- Per-App Proxy -->
+    <string name="per_app_proxy">Proxy dla aplikacji</string>
+    <string name="per_app_proxy_mode">Tryb proxy</string>
+    <string name="per_app_proxy_mode_include">Uwzględnij</string>
+    <string name="per_app_proxy_mode_include_description">Tylko wybrane aplikacje mogą korzystać z VPN</string>
+    <string name="per_app_proxy_mode_exclude">Wyklucz</string>
+    <string name="per_app_proxy_mode_exclude_description">Wybrane aplikacje zostaną wykluczone z VPN</string>
+    <string name="per_app_proxy_action_copy">Kopiuj</string>
+    <string name="per_app_proxy_action_copy_package_name">Nazwa pakietu</string>
+    <string name="per_app_proxy_action_copy_uid">UID</string>
+    <string name="per_app_proxy_sort_mode">Sortuj</string>
+    <string name="per_app_proxy_sort_mode_name">Według nazwy</string>
+    <string name="per_app_proxy_sort_mode_package_name">Według nazwy pakietu</string>
+    <string name="per_app_proxy_sort_mode_uid">Według UID</string>
+    <string name="per_app_proxy_sort_mode_install_time">Według daty instalacji</string>
+    <string name="per_app_proxy_sort_mode_update_time">Według daty aktualizacji</string>
+    <string name="per_app_proxy_sort_mode_reverse">Odwrotnie</string>
+    <string name="per_app_proxy_filter">Filtr</string>
+    <string name="per_app_proxy_hide_system_apps">Ukryj aplikacje systemowe</string>
+    <string name="per_app_proxy_hide_offline_apps">Ukryj aplikacje bez dostępu do sieci</string>
+    <string name="per_app_proxy_hide_disabled_apps">Ukryj wyłączone aplikacje</string>
+    <string name="per_app_proxy_select">Zaznacz</string>
+    <string name="per_app_proxy_select_all">Zaznacz wszystkie</string>
+    <string name="per_app_proxy_select_none">Odznacz wszystkie</string>
+    <string name="per_app_proxy_backup">Kopia zapasowa</string>
+    <string name="per_app_proxy_import">Importuj ze schowka</string>
+    <string name="per_app_proxy_export">Eksportuj do schowka</string>
+    <string name="per_app_proxy_scan">Skanuj</string>
+    <string name="per_app_proxy_scan_china_apps">Chińskie aplikacje</string>
+    <string name="per_app_proxy_manage">Zarządzaj</string>
+    <string name="content_description_app_icon">Ikona aplikacji</string>
+    <string name="per_app_proxy_managed_mode">Tryb zarządzany</string>
+    <string name="per_app_proxy_managed_mode_description">Automatycznie wykluczaj chińskie aplikacje</string>
+    <string name="per_app_proxy_package_query_mode">Tryb</string>
+    <string name="per_app_proxy_shizuku_required">W wersji zainstalowanej ze Sklepu Play proxy dla aplikacji wymaga Shizuku. Google Play nie pozwala nam używać uprawnienia QUERY_ALL_PACKAGES (choć nie zabrania tego innym podobnym aplikacjom), które jest potrzebne do wyświetlania listy aplikacji.</string>
+    <string name="per_app_proxy_root_required">W wersji zainstalowanej ze Sklepu Play proxy dla aplikacji wymaga uprawnień ROOT. Google Play nie pozwala nam używać uprawnienia QUERY_ALL_PACKAGES (choć nie zabrania tego innym podobnym aplikacjom), które jest potrzebne do wyświetlania listy aplikacji.</string>
+    <string name="privileged_access_required">Do pobrania pełnej listy aplikacji wymagany jest dostęp root lub Shizuku</string>
+
+    <!-- Permissions -->
+    <string name="background_permission">Uprawnienie do działania w tle</string>
+    <string name="background_permission_description">Przyznaj niezbędne uprawnienia, aby VPN działał prawidłowo.\n\nJeśli używasz urządzenia chińskiego producenta, ta karta może nie zniknąć po przyznaniu uprawnienia.</string>
+    <string name="request_background_permission">Ignoruj optymalizację baterii</string>
+    <string name="location_permission_title">Uprawnienie do lokalizacji</string>
+    <string name="location_permission_description">Twój profil zawiera &lt;strong&gt;reguły routingu &lt;tt&gt;wifi_ssid&lt;/tt&gt; lub &lt;tt&gt;wifi_bssid&lt;/tt&gt;&lt;/strong&gt;. Aby działały, sing-box używa uprawnienia do &lt;strong&gt;lokalizacji&lt;/strong&gt; &lt;strong&gt;w tle&lt;/strong&gt;, by uzyskać informacje o połączonej sieci Wi‑Fi. Te informacje będą wykorzystywane &lt;strong&gt;wyłącznie do routingu&lt;/strong&gt;.</string>
+    <string name="location_permission_background_description">W Androidzie 10 i nowszych wymagane jest uprawnienie do &lt;strong&gt;lokalizacji w tle&lt;/strong&gt;. Wybierz &lt;strong&gt;Zezwalaj zawsze&lt;/strong&gt;, aby je przyznać.</string>
+    <string name="local_network_permission_title">Uprawnienie do sieci lokalnej</string>
+    <string name="local_network_permission_description">Android 17 i nowsze wersje wymagają uprawnienia do sieci lokalnej, aby uzyskać dostęp do sieci Wi‑Fi lub Ethernet. Android wyświetla je jako uprawnienie do urządzeń w pobliżu.</string>
+    <string name="notification_permission_title">Uprawnienie do powiadomień</string>
+    <string name="notification_permission_required_description">Bez uprawnienia do wysyłania powiadomień sing-box nie może wyświetlać prędkości sieci w czasie rzeczywistym. Przed uruchomieniem usługi przyznaj to uprawnienie lub wyłącz powiadomienie o prędkości sieci.</string>
+    <string name="root_access_required">Wymagany dostęp root</string>
+    <string name="root_access_denied">Odmowa dostępu root</string>
+
+    <!-- Updates -->
+    <string name="check_update">Sprawdź aktualizacje</string>
+    <string name="check_update_automatic">Automatyczne sprawdzanie aktualizacji</string>
+    <string name="check_update_prompt_play">Czy chcesz włączyć automatyczne sprawdzanie aktualizacji w **Sklepie Play**?</string>
+    <string name="check_update_prompt_github">Czy chcesz włączyć automatyczne sprawdzanie aktualizacji w serwisie **GitHub**?</string>
+    <string name="update_source">Źródło aktualizacji</string>
+    <string name="update_source_github">GitHub</string>
+    <string name="update_source_fdroid">F-Droid</string>
+    <string name="github_token">Token GitHub</string>
+    <string name="github_token_description">Uzyskaj wyższe limity zapytań do API GitHub</string>
+    <string name="update_track">Kanał aktualizacji</string>
+    <string name="update_track_stable">Stabilny</string>
+    <string name="update_track_beta">Beta</string>
+    <string name="update_track_not_supported">Bieżący kanał nie obsługuje jeszcze sprawdzania aktualizacji</string>
+    <string name="view_release">Wyświetl wydanie</string>
+    <string name="downloading">Pobieram…</string>
+    <string name="exporting">Eksportuję…</string>
+    <string name="no_updates_available">Brak dostępnych aktualizacji</string>
+    <string name="new_version_available">Dostępna nowa wersja: %s</string>
+    <string name="auto_update">Automatyczna aktualizacja</string>
+    <string name="auto_update_description">Automatycznie pobieraj i instaluj aktualizacje w tle</string>
+    <string name="fdroid_mirror">Serwer lustrzany F-Droid</string>
+    <string name="fdroid_mirror_test_all">Wybierz automatycznie według opóźnienia</string>
+    <string name="fdroid_mirror_testing">Testuję…</string>
+    <string name="fdroid_mirror_latency">%d ms</string>
+    <string name="fdroid_mirror_failed">Niepowodzenie</string>
+    <string name="fdroid_mirror_add">Dodaj serwer lustrzany</string>
+    <string name="fdroid_mirror_name_hint">Nazwa</string>
+    <string name="fdroid_mirror_url_hint">URL</string>
+    <string name="fdroid_mirror_custom">Własny</string>
+    <string name="fdroid_mirror_invalid_url">Nieprawidłowy URL</string>
+    <string name="fdroid_mirror_add_action">Dodaj</string>
+    <string name="fdroid_mirror_delete">Usuń</string>
+
+    <!-- Silent Install -->
+    <string name="silent_install">Cicha instalacja</string>
+    <string name="silent_install_description">Instaluj aktualizacje bez interakcji</string>
+    <string name="silent_install_method">Metoda instalacji</string>
+    <string name="silent_install_verify_failed">%s jest niedostępny lub odmówiono uprawnień</string>
+    <string name="install_method_package_installer">PackageInstaller</string>
+    <string name="install_method_shizuku">Shizuku</string>
+    <string name="install_method_root">ROOT</string>
+    <string name="package_installer_not_available">Nie przyznano uprawnienia do instalacji</string>
+    <string name="grant_install_permission">Przyznaj uprawnienie do instalacji</string>
+    <string name="grant_install_permission_description">Zezwalaj na instalowanie aplikacji z tego źródła</string>
+
+    <!-- Shizuku -->
+    <string name="shizuku_not_available">Shizuku nie jest zainstalowane lub nie działa</string>
+    <string name="shizuku_description">Shizuku pozwala aplikacjom korzystać bezpośrednio z systemowych API z wyższymi uprawnieniami</string>
+    <string name="get_shizuku">Pobierz Shizuku</string>
+    <string name="start_shizuku">Uruchom Shizuku</string>
+    <string name="request_shizuku">Poproś o dostęp Shizuku</string>
+
+    <!-- Time -->
+    <string name="time_just_now">Przed chwilą</string>
+    <string name="time_yesterday">Wczoraj</string>
+    <string name="time_now">Teraz</string>
+    <string name="time_yesterday_short">1 d</string>
+    <string name="time_minutes_short">%d min</string>
+    <string name="time_hours_short">%d godz.</string>
+    <string name="time_days_short">%d d</string>
+    <plurals name="time_minutes_ago">
+        <item quantity="one">%d minutę temu</item>
+        <item quantity="few">%d minuty temu</item>
+        <item quantity="many">%d minut temu</item>
+        <item quantity="other">%d minuty temu</item>
+    </plurals>
+    <plurals name="time_hours_ago">
+        <item quantity="one">%d godzinę temu</item>
+        <item quantity="few">%d godziny temu</item>
+        <item quantity="many">%d godzin temu</item>
+        <item quantity="other">%d godziny temu</item>
+    </plurals>
+    <plurals name="time_days_ago">
+        <item quantity="one">%d dzień temu</item>
+        <item quantity="few">%d dni temu</item>
+        <item quantity="many">%d dni temu</item>
+        <item quantity="other">%d dnia temu</item>
+    </plurals>
+
+    <!-- Menu -->
+    <string name="menu_undo">Cofnij</string>
+    <string name="menu_redo">Ponów</string>
+    <string name="menu_format">Formatuj</string>
+    <string name="menu_delete">Usuń</string>
+    <string name="menu_share">Udostępnij</string>
+
+    <!-- Errors -->
+    <string name="error_title">Błąd</string>
+    <string name="error_missing_vpn_permission">Brak uprawnienia VPN</string>
+    <string name="error_empty_configuration">Pusta konfiguracja</string>
+    <string name="error_empty_file">Pusty plik</string>
+    <string name="error_decode_profile">Nie udało się zdekodować profilu: %s</string>
+    <string name="error_invalid_configuration">Nieprawidłowa konfiguracja sing-box: %s</string>
+    <string name="error_profile_not_found">Nie znaleziono profilu</string>
+    <string name="error_configuration_file_not_found">Nie znaleziono pliku konfiguracji</string>
+    <string name="error_invalid_remote_profile_uri">Nieprawidłowy URI profilu zdalnego sing-box</string>
+    <string name="error_parse_profile_link">Nie udało się przetworzyć linku do profilu</string>
+    <string name="error_start_command_server">Uruchamianie serwera poleceń</string>
+    <string name="error_create_service">Tworzenie usługi</string>
+    <string name="error_start_service">Uruchamianie usługi</string>
+    <string name="error_deprecated_warning">Ostrzeżenie o przestarzałej funkcji</string>
+    <string name="error_deprecated_documentation">Dokumentacja</string>
+    <string name="file_manager_missing">Na urządzeniu brakuje standardowego selektora plików Androida. Zainstaluj go, np. Material Files.</string>
+    <string name="no_file_manager">Nie znaleziono menedżera plików</string>
+
+    <!-- Failed Operations -->
+    <string name="failed_save_profile">Nie udało się zapisać profilu: %s</string>
+    <string name="failed_save_logs">Nie udało się zapisać logów: %s</string>
+    <string name="failed_share_logs">Nie udało się udostępnić logów: %s</string>
+    <string name="failed_read_configuration">Nie udało się odczytać konfiguracji: %s</string>
+    <string name="failed_export_configuration">Nie udało się wyeksportować konfiguracji: %s</string>
+    <string name="failed_update_profile">Nie udało się zaktualizować profilu: %s</string>
+
+    <!-- Success Messages -->
+    <string name="success_profile_saved">Zapisano profil</string>
+    <string name="success_logs_saved">Zapisano logi</string>
+    <string name="success_configuration_saved">Zapisano konfigurację</string>
+    <string name="success_configuration_exported">Wyeksportowano konfigurację</string>
+    <string name="copied_to_clipboard">Skopiowano do schowka</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_clipboard_empty">Schowek jest pusty</string>
+    <string name="toast_copied_to_clipboard">Wyeksportowano do schowka</string>
+    <string name="toast_imported_from_clipboard">Zaimportowano ze schowka</string>
+
+    <!-- Scanning -->
+    <string name="profile_add_scan_use_front_camera">Przedni aparat</string>
+    <string name="profile_add_scan_use_vendor_analyzer">Analizator MLKit</string>
+    <string name="profile_add_scan_enable_torch">Latarka</string>
+    <string name="message_scanning">Skanuję…</string>
+    <string name="message_scan_app_no_apps_found">Nie znaleziono pasujących aplikacji</string>
+    <string name="message_scan_app_found">Znaleziono następujące aplikacje. Wybierz, co chcesz zrobić.</string>
+
+    <!-- Icon Selection -->
+    <string name="icon">Ikona</string>
+    <plurals name="icon_count">
+        <item quantity="one">%d ikona</item>
+        <item quantity="few">%d ikony</item>
+        <item quantity="many">%d ikon</item>
+        <item quantity="other">%d ikony</item>
+    </plurals>
+    <string name="no_icons_found">Nie znaleziono ikon</string>
+    <string name="no_icons_match">Brak ikon pasujących do „%s”</string>
+    <string name="profile_icon">Ikona profilu</string>
+    <string name="select_icon">Wybierz ikonę</string>
+    <string name="select_profile_icon">Wybierz ikonę profilu</string>
+    <string name="search_icons_placeholder">Szukaj</string>
+    <string name="search_icons">Szukaj ikon</string>
+    <string name="close_search">Zamknij wyszukiwanie</string>
+    <string name="current_icon_format">Bieżąca: %s</string>
+    <string name="categories">Kategorie</string>
+    <string name="all_icons">Wszystkie ikony</string>
+    <string name="back_to_categories">Wróć do kategorii</string>
+
+    <!-- QR Code -->
+
+    <!-- QR Stream (QRS) -->
+    <string name="share_as_qrs">Udostępnij jako strumień QR</string>
+    <string name="qrs_fps">kl./s</string>
+    <string name="qrs_slice_size">Rozmiar fragmentu</string>
+    <string name="qrs_what_is_qrs">Czym jest QRS</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">Szukaj w dokumencie</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="content_description_back">Wstecz</string>
+    <string name="content_description_scroll_to_bottom">Przewiń na dół</string>
+    <string name="content_description_exit_selection_mode">Zakończ tryb zaznaczania</string>
+    <string name="content_description_copy_selected">Kopiuj zaznaczone</string>
+    <string name="content_description_clear_search">Wyczyść wyszukiwanie</string>
+    <string name="content_description_qr_code">Kod QR</string>
+    <string name="content_description_resume_logs">Wznów logi</string>
+    <string name="content_description_pause_logs">Wstrzymaj logi</string>
+    <string name="content_description_collapse_search">Zwiń wyszukiwanie</string>
+    <string name="content_description_search_logs">Szukaj w logach</string>
+    <string name="content_description_more_options">Więcej opcji</string>
+
+    <!-- Tools -->
+    <string name="title_tools">Narzędzia</string>
+    <string name="title_network">Sieć</string>
+    <string name="network_quality">Jakość sieci</string>
+    <string name="network_quality_url">URL</string>
+    <string name="network_quality_serial">Sekwencyjnie</string>
+    <string name="network_quality_http3">HTTP/3</string>
+    <string name="network_quality_max_runtime">Maksymalny czas trwania</string>
+    <string name="network_quality_max_runtime_30s">30 s</string>
+    <string name="network_quality_max_runtime_60s">60 s</string>
+    <string name="network_quality_start">Rozpocznij test</string>
+    <string name="network_quality_cancel">Anuluj test</string>
+    <string name="network_quality_idle_latency">Opóźnienie w spoczynku</string>
+    <string name="network_quality_download">Pobieranie</string>
+    <string name="network_quality_upload">Wysyłanie</string>
+    <string name="network_quality_download_rpm">RPM pobierania</string>
+    <string name="network_quality_upload_rpm">RPM wysyłania</string>
+    <string name="network_quality_confidence_high">Wysoka wiarygodność</string>
+    <string name="network_quality_confidence_medium">Średnia wiarygodność</string>
+    <string name="network_quality_confidence_low">Niska wiarygodność</string>
+    <string name="network_quality_metered_title">Połączenie taryfowe</string>
+    <string name="network_quality_metered_message">Używasz połączenia taryfowego. Ten test zużyje znaczną ilość danych.</string>
+    <string name="network_quality_metered_continue">Dalej</string>
+    <string name="tool_configuration">Konfiguracja</string>
+    <string name="tool_results">Wyniki</string>
+    <string name="tool_outbound">Wyjście</string>
+    <string name="tool_default_outbound">Domyślne</string>
+
+    <!-- Tailscale -->
+    <string name="tailscale_endpoints">Punkty końcowe</string>
+
+    <string name="tailscale_status">Status</string>
+    <string name="tailscale_state">Stan</string>
+    <string name="tailscale_network">Sieć</string>
+    <string name="tailscale_hostname">Nazwa hosta</string>
+    <string name="tailscale_open_auth_url">Otwórz URL uwierzytelniania</string>
+    <string name="tailscale_open_auth_url_qr_code">Pokaż kod QR URL uwierzytelniania</string>
+    <string name="tailscale_this_device">To urządzenie</string>
+    <string name="tailscale_logout">Wyloguj się</string>
+    <string name="tailscale_reauthenticate">Uwierzytelnij ponownie</string>
+    <string name="tailscale_connected">Połączono</string>
+    <string name="tailscale_not_connected">Nie połączono</string>
+    <string name="tailscale_addresses">Adresy Tailscale</string>
+    <string name="tailscale_details">Szczegóły</string>
+    <string name="tailscale_key_expiry">Wygaśnięcie klucza</string>
+    <string name="tailscale_exit_node">Węzeł wyjściowy</string>
+    <string name="tailscale_active">Aktywny</string>
+    <string name="tailscale_ping">Ping</string>
+    <string name="tailscale_ping_start">Uruchom</string>
+    <string name="tailscale_ping_stop">Zatrzymaj</string>
+    <string name="tailscale_ping_direct">Połączenie bezpośrednie</string>
+    <string name="tailscale_ping_derp">Połączenie przez przekaźnik DERP</string>
+    <string name="tailscale_ping_peer_relay">Połączenie przez przekaźnik równorzędny</string>
+    <string name="tailscale_ping_endpoint">Punkt końcowy</string>
+    <string name="tailscale_ping_derp_region">Region DERP</string>
+    <string name="tailscale_ping_peer_relay_address">Przekaźnik równorzędny</string>
+    <string name="tailscale_ping_connecting">Łączę…</string>
+    <string name="tailscale_ping_no_data">Brak danych</string>
+    <string name="tailscale_shared_in">Udostępniony</string>
+    <string name="tailscale_expired">Wygasł</string>
+    <string name="tailscale_expires_relative">Wygasa %1$s</string>
+    <string name="tailscale_key_expiry_disabled">Wygasanie klucza wyłączone</string>
+    <string name="tailscale_last_seen">Ostatnio widziany</string>
+    <string name="tailscale_available">Dostępne</string>
+    <string name="tailscale_yes">Tak</string>
+
+    <!-- Tailscale SSH -->
+    <string name="tailscale_ssh_connect">Połącz przez SSH</string>
+    <string name="tailscale_ssh_options">Opcje SSH</string>
+    <string name="tailscale_ssh_username">Nazwa użytkownika</string>
+    <string name="tailscale_ssh_terminal_type">Typ terminala</string>
+    <string name="tailscale_ssh_remember_options">Zapamiętaj opcje SSH</string>
+    <string name="tailscale_ssh_quick_connect">Szybkie połączenie</string>
+    <string name="tailscale_ssh_quick_connect_description">Po włączeniu możesz szybko połączyć się z tym węzłem za pomocą menu kontekstowego (długie naciśnięcie) pozycji Tailscale w Narzędziach oraz pozycji na liście węzłów.\n\nTen węzeł pojawi się też w menu Nowa sesja podczas połączenia SSH z innymi węzłami.</string>
+    <string name="tailscale_ssh_terminal_hint">Wygląd terminala możesz dostosować w sekcji Ustawienia → Konfiguracja Ghostty.</string>
+    <string name="tailscale_ssh_connect_button">Połącz</string>
+    <string name="tailscale_ssh_connecting">Łączę…</string>
+    <string name="tailscale_ssh_no_sessions">Brak aktywnych sesji</string>
+    <string name="terminal_session_ended">Sesja zakończona</string>
+    <string name="terminal_press_any_key">naciśnij dowolny klawisz</string>
+    <string name="tailscale_ssh_new_session">Nowa sesja</string>
+    <string name="tailscale_ssh_close_session">Zamknij sesję</string>
+    <string name="terminal_notification_channel">Powiadomienia terminala</string>
+
+    <!-- Terminal Configuration -->
+    <string name="tailscale_terminal_config">Konfiguracja Ghostty</string>
+    <string name="tailscale_terminal_light_theme">Motyw jasny</string>
+    <string name="tailscale_terminal_dark_theme">Motyw ciemny</string>
+    <string name="tailscale_terminal_font_config">Czcionka</string>
+    <string name="tailscale_terminal_font">Rodzina czcionek</string>
+    <string name="tailscale_terminal_font_size">Rozmiar czcionki</string>
+    <string name="tailscale_terminal_font_system">Czcionki systemowe</string>
+    <string name="tailscale_terminal_font_imported">Zaimportowane czcionki</string>
+    <string name="tailscale_terminal_import_font">Importuj z pliku</string>
+    <string name="tailscale_terminal_manage_fonts">Zarządzaj zaimportowanymi czcionkami</string>
+    <string name="tailscale_terminal_manage_fonts_done">Gotowe</string>
+    <string name="tailscale_terminal_search_themes">Szukaj</string>
+    <string name="tailscale_terminal_light_config">Konfiguracja jasna</string>
+    <string name="tailscale_terminal_dark_config">Konfiguracja ciemna</string>
+    <string name="tailscale_terminal_theme">Motyw</string>
+    <string name="tailscale_terminal_custom_config">Konfiguracja własna</string>
+    <string name="tailscale_terminal_edit_custom_config">Edytuj konfigurację własną</string>
+    <string name="tailscale_terminal_light_custom_config">Jasna konfiguracja własna</string>
+    <string name="tailscale_terminal_dark_custom_config">Ciemna konfiguracja własna</string>
+    <string name="tailscale_terminal_font_follow_theme">Zgodnie z motywem</string>
+    <string name="tailscale_terminal_import_config">Importuj z pliku</string>
+
+    <!-- Taildrop -->
+    <plurals name="taildrop_file_count">
+        <item quantity="one">%1$d plik</item>
+        <item quantity="few">%1$d pliki</item>
+        <item quantity="many">%1$d plików</item>
+        <item quantity="other">%1$d pliku</item>
+    </plurals>
+    <string name="taildrop_send">Wyślij</string>
+    <string name="taildrop_receive">Odbierz</string>
+    <string name="taildrop_files">Pliki</string>
+    <string name="taildrop_to">do %1$s</string>
+    <string name="taildrop_from">od %1$s</string>
+    <string name="taildrop_save">Zapisz</string>
+    <string name="taildrop_share">Udostępnij</string>
+    <string name="taildrop_delete">Usuń</string>
+    <string name="taildrop_drop_zone">Upuść tutaj pliki do wysłania lub dotknij, aby je wybrać</string>
+    <string name="taildrop_done">Gotowe</string>
+    <string name="taildrop_no_targets">Brak urządzeń, które mogą odbierać pliki</string>
+    <string name="taildrop_no_files_selected">Nie wybrano plików</string>
+    <string name="taildrop_connecting">Łączę…</string>
+    <string name="taildrop_dismiss">Odrzuć</string>
+    <string name="taildrop_open_app">Otwórz sing-box</string>
+    <string name="taildrop_notification_title">Wysyłanie plików</string>
+
+    <!-- STUN Test -->
+    <string name="stun_test">Test STUN</string>
+    <string name="stun_server">Serwer</string>
+    <string name="stun_start">Rozpocznij test</string>
+    <string name="stun_cancel">Anuluj test</string>
+    <string name="stun_external_address">Adres zewnętrzny</string>
+    <string name="stun_latency">Opóźnienie</string>
+    <string name="stun_nat_mapping">Mapowanie NAT</string>
+    <string name="stun_nat_filtering">Filtrowanie NAT</string>
+    <string name="stun_nat_type_detection">Wykrywanie typu NAT</string>
+    <string name="stun_nat_not_supported">Nieobsługiwane przez serwer</string>
+
+    <!-- Shared Report -->
+    <string name="report_empty">Pusto</string>
+    <string name="report_section_reports">Raporty</string>
+    <string name="report_section_files">Pliki</string>
+    <string name="report_delete_all">Usuń wszystkie</string>
+    <string name="report_share">Udostępnij</string>
+    <string name="report_with_config">Z konfiguracją</string>
+    <string name="report_with_log">Z logiem</string>
+    <string name="report_share_privacy_warning">Logi i pliki konfiguracji mogą zawierać prywatne dane i nie powinny być publikowane.</string>
+    <string name="report_share_privacy_warning_config">Pliki konfiguracji mogą zawierać prywatne dane i nie powinny być publikowane.</string>
+    <string name="report_with_age_encryption">Zaszyfruj za pomocą age dla Project S</string>
+    <string name="report_age_encryption_description">[age](https://github.com/filosottile/age) to nowoczesne i bezpieczne narzędzie do szyfrowania asymetrycznego. Po włączeniu plik ZIP jest szyfrowany kluczem publicznym tego projektu, dzięki czemu można go opublikować, np. w zgłoszeniach na GitHubie.</string>
+    <string name="report_metadata">Metadane</string>
+    <string name="report_configuration">Konfiguracja</string>
+    <string name="service_not_started">Usługa nie jest uruchomiona</string>
+    <string name="service_reload_required">Wczytaj ponownie usługę, aby zastosować zmiany</string>
+    <string name="service_restart_required">Uruchom ponownie usługę, aby zastosować zmiany</string>
+
+    <!-- Crash Report -->
+    <string name="crash_report">Raport o awarii</string>
+    <string name="crash_report_go_log">Log awarii Go</string>
+    <string name="crash_report_jvm_log">Log awarii JVM</string>
+    <string name="crash_report_description">Gdy wystąpi awaria, otrzymasz raport.</string>
+
+    <!-- OOM Report -->
+    <string name="oom_report">Raport OOM</string>
+    <string name="oom_report_description">Gdy limit pamięci jest włączony, otrzymasz raport, jeśli pamięć usługi przekroczy limit. Możesz też ręcznie uruchomić zbieranie raportu.</string>
+    <string name="oom_report_fetch">Pobierz raport pamięci</string>
+    <string name="oom_report_enable_memory_limit">Włącz limit pamięci</string>
+    <string name="oom_report_enable_memory_limit_description">Ustaw miękki limit pamięci dla usługi. Usługa podejmie różne działania, aby nie przekroczyć tego limitu.</string>
+    <string name="oom_report_memory_limit">Limit pamięci</string>
+    <string name="oom_report_kill_connections">Przerywaj połączenia</string>
+    <string name="oom_report_kill_connections_description">Gdy pamięć usługi przekroczy limit, przerwij wszystkie połączenia, aby zwolnić pamięć.</string>
+
+    <!-- Power Report -->
+    <string name="power_report">Raport zużycia energii</string>
+    <string name="power_report_enable">Włącz raport zużycia energii</string>
+    <string name="power_report_enable_description">Raport jest zapisywany przy każdym uruchomieniu usługi</string>
+
+    <!-- Xposed Module -->
+    <string name="xposed_description">Rozszerzenie uprzywilejowane dla sing-box</string>
+
+    <!-- Privileged Enhancement -->
+    <string name="privilege_module_title">Moduły uprzywilejowane</string>
+    <string name="lsposed_module_activated">Moduł LSPosed aktywny</string>
+    <string name="lsposed_module_pending_update">Oczekuje aktualizacja modułu LSPosed</string>
+    <string name="lsposed_module_pending_downgrade">Oczekuje obniżenie wersji modułu LSPosed</string>
+    <string name="lsposed_module_not_activated">Moduł LSPosed nieaktywny</string>
+    <string name="privilege_settings">Rozszerzenie uprzywilejowane</string>
+    <string name="privilege_settings_hide_title">Ukrywanie</string>
+    <string name="privilege_settings_hide_description">Utrudniaj wykrywanie VPN wybranym aplikacjom</string>
+    <string name="privilege_settings_hide_manage">Zarządzaj</string>
+    <string name="privilege_settings_hide_test">Uruchom test</string>
+    <string name="privilege_settings_hide_test_result">Wynik testu</string>
+    <string name="privilege_settings_hide_test_running">Uruchamiam testy wykrywania…</string>
+    <string name="privilege_settings_hide_test_not_detected">Nie wykryto</string>
+    <string name="privilege_settings_interface_rename_title">Zmiana nazwy interfejsu</string>
+    <string name="privilege_settings_interface_prefix">Prefiks interfejsu</string>
+    <string name="privilege_settings_vpn_detection_title">Wykrywanie VPN</string>
+    <string name="privilege_settings_view_logs">Wyświetl logi</string>
+    <string name="privilege_settings_export_debug">Eksportuj dane debugowania</string>
+    <string name="privilege_settings_hook_logs_empty">Brak logów</string>
+    <string name="hook_log_error_service_unavailable">Usługa łączności jest niedostępna. Uruchom ponownie urządzenie lub aktywuj moduł LSPosed.</string>
+    <string name="hook_log_error_transaction_failed">Transakcja hooka została odrzucona. Uruchom ponownie urządzenie, aby wczytać moduł LSPosed.</string>
+    <string name="hook_log_error_remote">Błąd zdalny podczas odczytu logów.</string>
+    <string name="hook_log_error_protocol">Niezgodność protokołu logów. Uruchom ponownie urządzenie, aby zaktualizować moduł LSPosed.</string>
+    <string name="hook_log_error_unknown">Nieznany błąd.</string>
+    <string name="privilege_settings_export_debug_complete">Eksport zakończony</string>
+    <string name="privilege_settings_export_debug_message">Ten plik zawiera prywatne informacje i nie powinien być udostępniany publicznie. Rozmiar: %s</string>
+    <string name="privilege_settings_export_debug_failed">Nie udało się wyeksportować danych debugowania: %s</string>
+    <string name="privilege_settings_risky_app_title">Ostrzeżenie</string>
+    <string name="privilege_settings_risky_vpn_message_single">Ta aplikacja jest aplikacją VPN. Utrudnianie jej wykrywania VPN może powodować problemy: %1$s</string>
+    <string name="privilege_settings_risky_vpn_message_multi">Te aplikacje są aplikacjami VPN. Utrudnianie im wykrywania VPN może powodować problemy: %1$s</string>
+    <string name="privilege_settings_risky_management_message_single">Ta aplikacja ma uprawnienia do zarządzania siecią. Utrudnianie jej wykrywania VPN może powodować problemy: %1$s</string>
+    <string name="privilege_settings_risky_management_message_multi">Te aplikacje mają uprawnienia do zarządzania siecią. Utrudnianie im wykrywania VPN może powodować problemy: %1$s</string>
+    <string name="privilege_module_restart_action">Uruchom ponownie</string>
+    <string name="privilege_module_restart_failed">Nie udało się zażądać ponownego uruchomienia: %1$s</string>
+    <string name="privilege_module_restart_notification_title">Wymagane ponowne uruchomienie</string>
+    <string name="privilege_module_restart_notification_message">Zaktualizowano moduł LSPosed. Uruchom ponownie urządzenie, aby zastosować zmiany.</string>
+    <string name="privilege_module_restart_channel">Moduł LSPosed</string>
+
+    <!-- Remote Control -->
+    <string name="remote_control">Zdalne sterowanie</string>
+    <string name="remote_no_servers">Brak serwerów</string>
+    <string name="remote_new_server">Nowy serwer</string>
+    <string name="remote_edit_server">Edycja serwera</string>
+    <string name="remote_local_device">To urządzenie</string>
+    <string name="remote_manage_servers">Zarządzaj serwerami…</string>
+    <string name="remote_secret">Sekret</string>
+    <string name="remote_optional">Opcjonalnie</string>
+    <string name="remote_connecting">Łączę…</string>
+    <string name="remote_disconnect">Rozłącz</string>
+    <string name="remote_invalid_url">Nieprawidłowy URL serwera: %1$s. Oczekiwano host:port, http://host:port lub https://host:port</string>
+    <string name="remote_connect_failed">Nie udało się połączyć z serwerem zdalnym %1$s</string>
+    <string name="remote_disconnected_from">Rozłączono z serwerem zdalnym %1$s</string>
+    <string name="remote_checking">Sprawdzam…</string>
+    <string name="remote_available">Dostępny</string>
+    <string name="remote_unavailable">Niedostępny</string>
+
+    <string name="title_services">Usługi</string>
+    <string name="usbip_no_server">Nie znaleziono usbip-server</string>
+    <string name="usbip_no_devices">Wybierz urządzenie USB, aby udostępnić je przez ten usbip-server.</string>
+    <string name="usbip_no_usb_devices">Brak podłączonych urządzeń USB</string>
+    <string name="usbip_connect_device">Podłącz urządzenie USB</string>
+    <string name="usbip_detach">Odłącz</string>
+    <string name="usbip_state_attaching">Podłączam…</string>
+    <string name="usbip_state_ready">Gotowe</string>
+    <string name="usbip_state_error">Błąd</string>
+    <string name="usbip_state_idle">Bezczynne</string>
+    <string name="usbip_state_attached">Podłączone</string>
+    <string name="usbip_state_unavailable">Niedostępne</string>
+    <string name="usbip_identity">Identyfikacja</string>
+    <string name="usbip_connection">Połączenie</string>
+    <string name="usbip_class_interfaces">Klasa i interfejsy</string>
+    <string name="usbip_product">Produkt</string>
+    <string name="usbip_serial">Numer seryjny</string>
+    <string name="usbip_version">Wersja</string>
+    <string name="usbip_bus_id">ID magistrali</string>
+    <string name="usbip_backend">Backend</string>
+    <string name="usbip_speed">Szybkość</string>
+    <string name="usbip_bus_device">Magistrala / urządzenie</string>
+    <string name="usbip_device_class">Klasa urządzenia</string>
+    <string name="usbip_configuration">Konfiguracja</string>
+    <string name="usbip_interface">Interfejs %1$d</string>
+    <string name="usbip_notification_title">Udostępnianie USB/IP</string>
+    <plurals name="usbip_notification_text">
+        <item quantity="one">Udostępnianie %1$d urządzenia USB</item>
+        <item quantity="few">Udostępnianie %1$d urządzeń USB</item>
+        <item quantity="many">Udostępnianie %1$d urządzeń USB</item>
+        <item quantity="other">Udostępnianie %1$d urządzenia USB</item>
+    </plurals>
+
+    <string name="endpoint_status">Status</string>
+    <string name="endpoint_state">Stan</string>
+    <string name="endpoint_authentication">Uwierzytelnianie</string>
+    <string name="endpoint_open_auth_url">Otwórz URL uwierzytelniania</string>
+    <string name="endpoint_open_auth_url_qr_code">Pokaż kod QR URL uwierzytelniania</string>
+    <string name="endpoint_server">Serwer</string>
+    <string name="endpoint_network">Sieć</string>
+    <string name="endpoint_cipher">Szyfr</string>
+    <string name="endpoint_flavor">Wariant protokołu</string>
+    <string name="endpoint_transport">Transport</string>
+    <string name="endpoint_connected">Połączono</string>
+    <string name="endpoint_username">Nazwa użytkownika</string>
+    <string name="endpoint_password">Hasło</string>
+    <string name="endpoint_response">Odpowiedź</string>
+    <string name="endpoint_submit">Wyślij</string>
+    <string name="endpoint_continue">Dalej</string>
+    <string name="endpoint_verifying">Weryfikuję</string>
+    <string name="endpoint_globalprotect_sso_unsupported_android">Uwierzytelnianie SAML GlobalProtect w przeglądarce nie jest obsługiwane na Androidzie.</string>
+    <string name="endpoint_browser_cookie_missing">Uwierzytelnianie w przeglądarce zakończyło się bez wymaganego pliku cookie VPN.</string>
+    <string name="endpoint_browser_navigation_failed">Błąd nawigacji w przeglądarce: %1$s</string>
+    <string name="endpoint_browser_too_many_windows">Strona uwierzytelniania otworzyła zbyt wiele okien przeglądarki.</string>
+    <string name="endpoint_browser_profile_unavailable">Uwierzytelnianie w przeglądarce jest niedostępne na tym urządzeniu.</string>
+</resources>

@@ -1,0 +1,738 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- App -->
+    <string name="app_version_title">Appversie</string>
+    <string name="badge_new">Nieuw</string>
+    <string name="language">Taal</string>
+    <string name="system_default">Systeemstandaard</string>
+
+    <!-- Common Actions -->
+    <string name="ok">OK</string>
+    <string name="cancel">Annuleren</string>
+    <string name="save">Opslaan</string>
+    <string name="discard">Weggooien</string>
+    <string name="edit">Bewerken</string>
+    <string name="close">Sluiten</string>
+    <string name="dismiss">Negeren</string>
+    <string name="stop">Stoppen</string>
+    <string name="reset">Resetten</string>
+    <string name="destroy">Verwijderen</string>
+    <string name="clear">Wissen</string>
+    <string name="browse">Bladeren</string>
+    <string name="search">Zoeken</string>
+    <string name="action">Actie</string>
+    <string name="action_start">Starten</string>
+    <string name="action_deselect">Deselecteren</string>
+    <string name="action_reload">Opnieuw laden</string>
+    <string name="action_restart">Opnieuw starten</string>
+    <string name="action_toggle">In-/uitschakelen</string>
+    <string name="expand">Uitvouwen</string>
+    <string name="collapse">Samenvouwen</string>
+    <string name="expand_all">Alles uitvouwen</string>
+    <string name="collapse_all">Alles samenvouwen</string>
+    <string name="previous">Vorige</string>
+    <string name="next">Volgende</string>
+    <string name="update">Bijwerken</string>
+    <string name="read_more">Meer lezen</string>
+    <string name="no_thanks">Nee, bedankt</string>
+    <string name="more_options">Meer opties</string>
+
+    <!-- Common States -->
+    <string name="enabled">Ingeschakeld</string>
+    <string name="disabled">Uitgeschakeld</string>
+    <string name="loading">Laden…</string>
+    <string name="calculating">Berekenen…</string>
+    <string name="auto">Automatisch</string>
+    <string name="success">Gelukt</string>
+    <string name="default_text">Standaard</string>
+
+    <!-- Navigation Titles -->
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_configuration">Profielen</string>
+    <string name="title_log">Logboeken</string>
+    <string name="title_settings">Instellingen</string>
+    <string name="title_app_settings">App</string>
+    <string name="title_new_profile">Nieuw profiel</string>
+    <string name="title_edit_profile">Profiel bewerken</string>
+    <string name="title_edit_configuration">Configuratie bewerken</string>
+    <string name="title_groups">Groepen</string>
+    <string name="title_debug">Foutopsporing</string>
+    <string name="title_connections">Verbindingen</string>
+    <string name="title_others">Overige</string>
+    <string name="title_scan_result">Scanresultaat</string>
+
+    <!-- Status -->
+    <string name="status_default">Dienst niet gestart</string>
+    <string name="status_starting">Starten</string>
+    <string name="status_stopping">Stoppen</string>
+    <string name="status_started">Gestart</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_items">Dashboardonderdelen</string>
+    <string name="memory">Geheugen</string>
+    <string name="goroutines">Goroutines</string>
+    <string name="upload">Upload</string>
+    <string name="download">Download</string>
+    <string name="connections_in">Inkomend</string>
+    <string name="connections_out">Uitgaand</string>
+    <string name="clash_mode">Clash-modus</string>
+    <string name="mode">Modus</string>
+    <string name="system_proxy">Systeemproxy</string>
+    <string name="url_test">Testen</string>
+    <string name="drag_handle_to_reorder">Sleep de greep om de volgorde van onderdelen te wijzigen</string>
+    <string name="drag_to_reorder">Sleep om de volgorde te wijzigen</string>
+    <string name="reset_order">Volgorde resetten</string>
+
+    <!-- Connections -->
+    <string name="search_connections">Zoeken in verbindingen…</string>
+    <string name="close_connections_confirm">Alle verbindingen sluiten?</string>
+    <string name="connection_state_all">Alle</string>
+    <string name="connection_state_active">Actief</string>
+    <string name="connection_state_closed">Gesloten</string>
+    <string name="connection_empty_all">Geen verbindingen</string>
+    <string name="connection_empty_active">Geen actieve verbindingen</string>
+    <string name="connection_empty_closed">Geen gesloten verbindingen</string>
+    <string name="connection_empty_search">Geen overeenkomende verbindingen</string>
+    <string name="connection_sort_date">Datum</string>
+    <string name="connection_sort_traffic">Verkeer</string>
+    <string name="connection_sort_traffic_total">Totaal verkeer</string>
+    <string name="connection_close">Sluiten</string>
+    <string name="connection_close_all">Alles sluiten</string>
+    <string name="connection_state">Status</string>
+    <string name="connection_details">Verbindingsdetails</string>
+    <string name="connection_section_basic">Basisgegevens</string>
+    <string name="connection_section_metadata">Metadata</string>
+    <string name="connection_section_process">Procesgegevens</string>
+    <string name="connection_created_at">Aangemaakt op</string>
+    <string name="connection_closed_at">Gesloten op</string>
+    <string name="connection_duration">Duur</string>
+    <string name="connection_uplink">Uplink</string>
+    <string name="connection_downlink">Downlink</string>
+    <string name="connection_inbound">Inkomend</string>
+    <string name="connection_inbound_type">Inkomend type</string>
+    <string name="connection_outbound">Uitgaand</string>
+    <string name="connection_outbound_type">Uitgaand type</string>
+    <string name="connection_ip_version">IP-versie</string>
+    <string name="connection_network">Netwerk</string>
+    <string name="connection_source">Bron</string>
+    <string name="connection_destination">Bestemming</string>
+    <string name="connection_domain">Domein</string>
+    <string name="connection_protocol">Protocol</string>
+    <string name="connection_user">Gebruiker</string>
+    <string name="connection_from_outbound">Van uitgaand</string>
+    <string name="connection_match_rule">Overeenkomende regel</string>
+    <string name="connection_chain">Keten</string>
+    <string name="connection_process_id">Proces-ID</string>
+    <string name="connection_user_id">Gebruikers-ID</string>
+    <string name="connection_user_name">Gebruikersnaam</string>
+    <string name="connection_process_path">Procespad</string>
+    <string name="connection_package_name">Pakketnaam</string>
+
+    <!-- Profiles -->
+    <string name="no_profiles">Geen profielen geconfigureerd</string>
+    <string name="add_profile">Profiel toevoegen</string>
+    <string name="update_profile">Profiel bijwerken</string>
+    <string name="import_remote_profile">Extern profiel importeren</string>
+    <string name="import_remote_profile_message">Weet je zeker dat je het externe profiel %1$s wilt importeren? Er wordt verbinding gemaakt met %2$s om de configuratie te downloaden.</string>
+    <string name="import_from_file_description">Importeer configuratie uit een lokaal bestand</string>
+    <string name="scan_qr_code_description">Scan een QR-code met een configuratie</string>
+    <string name="create_new_profile_description">Maak een volledig nieuw profiel aan</string>
+    <string name="icloud_profile_unsupported">iCloud-profielen worden niet ondersteund op dit platform</string>
+    <string name="profile_name">Naam</string>
+    <string name="profile_type">Type</string>
+    <string name="profile_source">Bron</string>
+    <string name="profile_import_file">Bestand importeren</string>
+    <string name="profile_create">Aanmaken</string>
+    <string name="profile_share_url">URL delen als QR-code</string>
+    <string name="profile_input_required">Vereist</string>
+    <string name="profile_update">Bijwerken</string>
+    <string name="profile_auto_update">Automatisch bijwerken</string>
+    <string name="profile_auto_update_interval">Interval voor automatisch bijwerken (minuten)</string>
+    <string name="profile_auto_update_interval_minimum_hint">Minimumwaarde is 15</string>
+    <string name="profile_type_local">Lokaal</string>
+    <string name="profile_type_remote">Extern</string>
+    <string name="profile_type_remote_updated">Extern • %s</string>
+    <string name="profile_source_create_new">Nieuw aanmaken</string>
+    <string name="profile_source_import">Importeren</string>
+    <string name="profile_add_import_file">Importeren uit bestand</string>
+    <string name="profile_add_scan_qr_code">QR-code scannen</string>
+    <string name="profile_add_create_manually">Handmatig aanmaken</string>
+    <string name="profile_override">Profieloverschrijving</string>
+    <string name="basic_information">Basisgegevens</string>
+    <string name="remote_configuration">Externe configuratie</string>
+    <string name="last_updated_format">Laatst bijgewerkt: %s</string>
+    <string name="content">Inhoud</string>
+    <string name="json_viewer">JSON-weergave</string>
+    <string name="json_editor">JSON-editor</string>
+    <string name="view_configuration">Configuratie bekijken</string>
+    <string name="save_as_file">Opslaan als bestand</string>
+    <string name="share_as_file">Delen als bestand</string>
+    <string name="save_content_json">Inhoud opslaan als JSON-bestand</string>
+    <string name="share_content_json">Inhoud delen als JSON-bestand</string>
+    <string name="unsaved_changes">Niet-opgeslagen wijzigingen</string>
+    <string name="unsaved_changes_message">Je hebt niet-opgeslagen wijzigingen. Wil je ze weggooien?</string>
+    <string name="import_profile_confirm_title">Profiel importeren</string>
+    <string name="import_profile_confirm_message">Profiel \'%s\' importeren?</string>
+    <string name="import_action">Importeren</string>
+
+    <!-- Groups -->
+    <string name="group_selected_title">Geselecteerd</string>
+
+    <!-- Log -->
+    <string name="log_level">Logniveau</string>
+    <string name="filter_label">Filter: %s</string>
+    <string name="clear_filter">Wissen</string>
+    <string name="clear_logs">Logboeken wissen</string>
+    <string name="search_logs_placeholder">Zoeken in logboeken…</string>
+    <string name="logs_copied_to_clipboard">Logboeken gekopieerd naar klembord</string>
+    <string name="no_logs_to_copy">Geen logboeken om te kopiëren</string>
+    <string name="no_logs_to_share">Geen logboeken om te delen</string>
+    <string name="intent_share_logs">Logboeken delen</string>
+    <string name="selected_count">%d geselecteerd</string>
+    <string name="not_selected">Niet geselecteerd</string>
+    <string name="save_to_clipboard">Naar klembord</string>
+    <string name="save_to_file">Naar bestand</string>
+
+    <!-- Settings -->
+    <string name="service">Dienst</string>
+    <string name="core">Kern</string>
+    <string name="core_version_title">Kernversie</string>
+    <string name="core_data_size">Gegevensgrootte</string>
+    <string name="about">Over</string>
+    <string name="source_code">Broncode</string>
+    <string name="sponsor">Sponsor</string>
+    <string name="working_directory">Werkmap</string>
+    <string name="beta_settings">Bèta-instellingen</string>
+    <string name="disable_deprecated_warnings">Waarschuwingen over verouderde functies uitschakelen</string>
+    <string name="cache_size">Cachegrootte</string>
+    <string name="clear_cache">Cache wissen</string>
+    <string name="notification_settings">Melding</string>
+    <string name="enable_notification">Melding inschakelen</string>
+    <string name="dynamic_notification">Realtime snelheid tonen in melding</string>
+    <string name="disable_notification_description">Door beperkingen van Android moet je eerst toestemming voor meldingen geven en daarna in Instellingen de meldingscategorie uitschakelen.</string>
+    <string name="disable_notification_description_legacy">Door beperkingen van Android moet je eerst toestemming voor meldingen geven en daarna in App-info de meldingen uitschakelen.</string>
+    <string name="allow_bypass">Omzeilen toestaan</string>
+    <string name="allow_bypass_description">Indien ingeschakeld, kunnen apps deze VPN-verbinding omzeilen en in plaats daarvan rechtstreeks het onderliggende netwerk gebruiken.</string>
+    <string name="android_documentation">Android-documentatie</string>
+    <string name="auto_redirect">Automatisch omleiden</string>
+    <string name="auto_redirect_description">ROOT-toestemming vereist</string>
+    <string name="system_http_proxy">Systeem-HTTP-proxy</string>
+    <string name="update_settings">Update-instellingen</string>
+
+    <!-- Per-App Proxy -->
+    <string name="per_app_proxy">Proxy per app</string>
+    <string name="per_app_proxy_mode">Proxymodus</string>
+    <string name="per_app_proxy_mode_include">Opnemen</string>
+    <string name="per_app_proxy_mode_include_description">Alleen geselecteerde apps gaan via de VPN</string>
+    <string name="per_app_proxy_mode_exclude">Uitsluiten</string>
+    <string name="per_app_proxy_mode_exclude_description">Geselecteerde apps worden uitgesloten van de VPN</string>
+    <string name="per_app_proxy_action_copy">Kopiëren</string>
+    <string name="per_app_proxy_action_copy_package_name">Pakketnaam</string>
+    <string name="per_app_proxy_action_copy_uid">UID</string>
+    <string name="per_app_proxy_sort_mode">Sorteren op</string>
+    <string name="per_app_proxy_sort_mode_name">Op naam</string>
+    <string name="per_app_proxy_sort_mode_package_name">Op pakketnaam</string>
+    <string name="per_app_proxy_sort_mode_uid">Op UID</string>
+    <string name="per_app_proxy_sort_mode_install_time">Op installatietijd</string>
+    <string name="per_app_proxy_sort_mode_update_time">Op updatetijd</string>
+    <string name="per_app_proxy_sort_mode_reverse">Omgekeerd</string>
+    <string name="per_app_proxy_filter">Filter</string>
+    <string name="per_app_proxy_hide_system_apps">Systeemapps verbergen</string>
+    <string name="per_app_proxy_hide_offline_apps">Offline apps verbergen</string>
+    <string name="per_app_proxy_hide_disabled_apps">Uitgeschakelde apps verbergen</string>
+    <string name="per_app_proxy_select">Selecteren</string>
+    <string name="per_app_proxy_select_all">Alles selecteren</string>
+    <string name="per_app_proxy_select_none">Alles deselecteren</string>
+    <string name="per_app_proxy_backup">Reservekopie</string>
+    <string name="per_app_proxy_import">Importeren van klembord</string>
+    <string name="per_app_proxy_export">Exporteren naar klembord</string>
+    <string name="per_app_proxy_scan">Scannen</string>
+    <string name="per_app_proxy_scan_china_apps">Chinese apps</string>
+    <string name="per_app_proxy_manage">Beheren</string>
+    <string name="content_description_app_icon">Appsymbool</string>
+    <string name="per_app_proxy_managed_mode">Beheerde modus</string>
+    <string name="per_app_proxy_managed_mode_description">Sluit Chinese apps automatisch uit</string>
+    <string name="per_app_proxy_package_query_mode">Modus</string>
+    <string name="per_app_proxy_shizuku_required">Bij installatie via de Play Store vereist proxy per app Shizuku. Google Play staat ons niet toe de toestemming QUERY_ALL_PACKAGES te gebruiken (terwijl andere vergelijkbare apps dit wel mogen), en die is nodig om apps op te sommen.</string>
+    <string name="per_app_proxy_root_required">Bij installatie via de Play Store vereist proxy per app ROOT. Google Play staat ons niet toe de toestemming QUERY_ALL_PACKAGES te gebruiken (terwijl andere vergelijkbare apps dit wel mogen), en die is nodig om apps op te sommen.</string>
+    <string name="privileged_access_required">Root- of Shizuku-toegang vereist om de volledige applijst op te halen</string>
+
+    <!-- Permissions -->
+    <string name="background_permission">Achtergrondtoestemming</string>
+    <string name="background_permission_description">Vraag de benodigde toestemmingen aan zodat de VPN goed werkt.\n\nAls je een apparaat van een Chinese fabrikant gebruikt, verdwijnt de kaart mogelijk niet nadat de toestemming is verleend.</string>
+    <string name="request_background_permission">Batterijoptimalisatie negeren</string>
+    <string name="location_permission_title">Locatietoestemming</string>
+    <string name="location_permission_description">Je profiel bevat &lt;strong&gt;routeringsregels voor &lt;tt&gt;wifi_ssid&lt;/tt&gt; of &lt;tt&gt;wifi_bssid&lt;/tt&gt;&lt;/strong&gt;. Om ze te laten werken, gebruikt sing-box de &lt;strong&gt;locatietoestemming&lt;/strong&gt; &lt;strong&gt;op de achtergrond&lt;/strong&gt; om informatie over het verbonden wifinetwerk op te halen. Deze informatie wordt &lt;strong&gt;alleen voor routering&lt;/strong&gt; gebruikt.</string>
+    <string name="location_permission_background_description">Op Android 10 en hoger is de toestemming &lt;strong&gt;locatie op de achtergrond&lt;/strong&gt; vereist. Kies &lt;strong&gt;Altijd toestaan&lt;/strong&gt; om de toestemming te verlenen.</string>
+    <string name="local_network_permission_title">Toestemming voor lokaal netwerk</string>
+    <string name="local_network_permission_description">Android 17 en hoger vereisen de toestemming voor lokaal netwerk om toegang te krijgen tot je wifi- of ethernetnetwerk. Android vraagt deze aan als \'Apparaten in de buurt\'.</string>
+    <string name="notification_permission_title">Meldingstoestemming</string>
+    <string name="notification_permission_required_description">sing-box kan zonder toestemming voor meldingen geen realtime netwerksnelheid tonen. Verleen de toestemming of schakel de melding met realtime netwerksnelheid uit voordat je de dienst start.</string>
+    <string name="root_access_required">Roottoegang vereist</string>
+    <string name="root_access_denied">Roottoegang geweigerd</string>
+
+    <!-- Updates -->
+    <string name="check_update">Zoeken naar updates</string>
+    <string name="check_update_automatic">Automatisch zoeken naar updates</string>
+    <string name="check_update_prompt_play">Wil je automatisch zoeken naar updates via de **Play Store** inschakelen?</string>
+    <string name="check_update_prompt_github">Wil je automatisch zoeken naar updates via **GitHub** inschakelen?</string>
+    <string name="update_source">Updatebron</string>
+    <string name="update_source_github">GitHub</string>
+    <string name="update_source_fdroid">F-Droid</string>
+    <string name="github_token">GitHub-token</string>
+    <string name="github_token_description">Krijg hogere limieten voor de GitHub-API</string>
+    <string name="update_track">Updatekanaal</string>
+    <string name="update_track_stable">Stabiel</string>
+    <string name="update_track_beta">Bèta</string>
+    <string name="update_track_not_supported">Het huidige kanaal ondersteunt nog geen zoeken naar updates</string>
+    <string name="view_release">Release bekijken</string>
+    <string name="downloading">Downloaden…</string>
+    <string name="exporting">Exporteren…</string>
+    <string name="no_updates_available">Geen updates beschikbaar</string>
+    <string name="new_version_available">Nieuwe versie beschikbaar: %s</string>
+    <string name="auto_update">Automatisch bijwerken</string>
+    <string name="auto_update_description">Download en installeer updates automatisch op de achtergrond</string>
+    <string name="fdroid_mirror">F-Droid-mirror</string>
+    <string name="fdroid_mirror_test_all">Automatisch kiezen op basis van latentie</string>
+    <string name="fdroid_mirror_testing">Testen…</string>
+    <string name="fdroid_mirror_latency">%d ms</string>
+    <string name="fdroid_mirror_failed">Mislukt</string>
+    <string name="fdroid_mirror_add">Mirror toevoegen</string>
+    <string name="fdroid_mirror_name_hint">Naam</string>
+    <string name="fdroid_mirror_url_hint">URL</string>
+    <string name="fdroid_mirror_custom">Aangepast</string>
+    <string name="fdroid_mirror_invalid_url">Ongeldige URL</string>
+    <string name="fdroid_mirror_add_action">Toevoegen</string>
+    <string name="fdroid_mirror_delete">Verwijderen</string>
+
+    <!-- Silent Install -->
+    <string name="silent_install">Stille installatie</string>
+    <string name="silent_install_description">Installeer updates zonder tussenkomst</string>
+    <string name="silent_install_method">Installatiemethode</string>
+    <string name="silent_install_verify_failed">%s is niet beschikbaar of toestemming is geweigerd</string>
+    <string name="install_method_package_installer">PackageInstaller</string>
+    <string name="install_method_shizuku">Shizuku</string>
+    <string name="install_method_root">ROOT</string>
+    <string name="package_installer_not_available">Installatietoestemming niet verleend</string>
+    <string name="grant_install_permission">Installatietoestemming verlenen</string>
+    <string name="grant_install_permission_description">Sta installeren van apps uit deze bron toe</string>
+
+    <!-- Shizuku -->
+    <string name="shizuku_not_available">Shizuku is niet geïnstalleerd of niet actief</string>
+    <string name="shizuku_description">Met Shizuku kunnen apps systeem-API\'s rechtstreeks gebruiken met hogere rechten</string>
+    <string name="get_shizuku">Shizuku downloaden</string>
+    <string name="start_shizuku">Shizuku starten</string>
+    <string name="request_shizuku">Shizuku-toegang aanvragen</string>
+
+    <!-- Time -->
+    <string name="time_just_now">Zojuist</string>
+    <string name="time_yesterday">Gisteren</string>
+    <string name="time_now">Nu</string>
+    <string name="time_yesterday_short">1 d</string>
+    <string name="time_minutes_short">%d min</string>
+    <string name="time_hours_short">%d u</string>
+    <string name="time_days_short">%d d</string>
+    <plurals name="time_minutes_ago">
+        <item quantity="one">%d minuut geleden</item>
+        <item quantity="other">%d minuten geleden</item>
+    </plurals>
+    <plurals name="time_hours_ago">
+        <item quantity="one">%d uur geleden</item>
+        <item quantity="other">%d uur geleden</item>
+    </plurals>
+    <plurals name="time_days_ago">
+        <item quantity="one">%d dag geleden</item>
+        <item quantity="other">%d dagen geleden</item>
+    </plurals>
+
+    <!-- Menu -->
+    <string name="menu_undo">Ongedaan maken</string>
+    <string name="menu_redo">Opnieuw</string>
+    <string name="menu_format">Formatteren</string>
+    <string name="menu_delete">Verwijderen</string>
+    <string name="menu_share">Delen</string>
+
+    <!-- Errors -->
+    <string name="error_title">Fout</string>
+    <string name="error_missing_vpn_permission">VPN-toestemming ontbreekt</string>
+    <string name="error_empty_configuration">Lege configuratie</string>
+    <string name="error_empty_file">Leeg bestand</string>
+    <string name="error_decode_profile">Kan profiel niet decoderen: %s</string>
+    <string name="error_invalid_configuration">Ongeldige sing-box-configuratie: %s</string>
+    <string name="error_profile_not_found">Profiel niet gevonden</string>
+    <string name="error_configuration_file_not_found">Configuratiebestand niet gevonden</string>
+    <string name="error_invalid_remote_profile_uri">Geen geldige URI voor een extern sing-box-profiel</string>
+    <string name="error_parse_profile_link">Kan profiellink niet verwerken</string>
+    <string name="error_start_command_server">Opdrachtserver starten</string>
+    <string name="error_create_service">Dienst aanmaken</string>
+    <string name="error_start_service">Dienst starten</string>
+    <string name="error_deprecated_warning">Waarschuwing over verouderde functie</string>
+    <string name="error_deprecated_documentation">Documentatie</string>
+    <string name="file_manager_missing">Je apparaat heeft geen standaard Android-bestandskiezer. Installeer er een, zoals Material Files.</string>
+    <string name="no_file_manager">Geen bestandsbeheerder gevonden</string>
+
+    <!-- Failed Operations -->
+    <string name="failed_save_profile">Kan profiel niet opslaan: %s</string>
+    <string name="failed_save_logs">Kan logboeken niet opslaan: %s</string>
+    <string name="failed_share_logs">Kan logboeken niet delen: %s</string>
+    <string name="failed_read_configuration">Kan configuratie niet lezen: %s</string>
+    <string name="failed_export_configuration">Kan configuratie niet exporteren: %s</string>
+    <string name="failed_update_profile">Kan profiel niet bijwerken: %s</string>
+
+    <!-- Success Messages -->
+    <string name="success_profile_saved">Profiel opgeslagen</string>
+    <string name="success_logs_saved">Logboeken opgeslagen</string>
+    <string name="success_configuration_saved">Configuratie opgeslagen</string>
+    <string name="success_configuration_exported">Configuratie geëxporteerd</string>
+    <string name="copied_to_clipboard">Gekopieerd naar klembord</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_clipboard_empty">Klembord is leeg</string>
+    <string name="toast_copied_to_clipboard">Geëxporteerd naar klembord</string>
+    <string name="toast_imported_from_clipboard">Geïmporteerd van klembord</string>
+
+    <!-- Scanning -->
+    <string name="profile_add_scan_use_front_camera">Camera aan voorkant</string>
+    <string name="profile_add_scan_use_vendor_analyzer">MLKit-analyse</string>
+    <string name="profile_add_scan_enable_torch">Zaklamp</string>
+    <string name="message_scanning">Scannen…</string>
+    <string name="message_scan_app_no_apps_found">Geen overeenkomende apps gevonden</string>
+    <string name="message_scan_app_found">De volgende apps zijn gevonden. Kies de gewenste actie.</string>
+
+    <!-- Icon Selection -->
+    <string name="icon">Symbool</string>
+    <plurals name="icon_count">
+        <item quantity="one">%d symbool</item>
+        <item quantity="other">%d symbolen</item>
+    </plurals>
+    <string name="no_icons_found">Geen symbolen gevonden</string>
+    <string name="no_icons_match">Geen symbolen gevonden voor \'%s\'</string>
+    <string name="profile_icon">Profielsymbool</string>
+    <string name="select_icon">Symbool kiezen</string>
+    <string name="select_profile_icon">Profielsymbool kiezen</string>
+    <string name="search_icons_placeholder">Symbolen zoeken…</string>
+    <string name="search_icons">Symbolen zoeken</string>
+    <string name="close_search">Zoeken sluiten</string>
+    <string name="current_icon_format">Huidig: %s</string>
+    <string name="categories">Categorieën</string>
+    <string name="all_icons">Alle symbolen</string>
+    <string name="back_to_categories">Terug naar categorieën</string>
+
+    <!-- QR Code -->
+
+    <!-- QR Stream (QRS) -->
+    <string name="share_as_qrs">Delen als QR-stream</string>
+    <string name="qrs_fps">FPS</string>
+    <string name="qrs_slice_size">Fragmentgrootte</string>
+    <string name="qrs_what_is_qrs">Wat is QRS?</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">Zoeken in document</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="content_description_back">Terug</string>
+    <string name="content_description_scroll_to_bottom">Naar beneden scrollen</string>
+    <string name="content_description_exit_selection_mode">Selectiemodus verlaten</string>
+    <string name="content_description_copy_selected">Selectie kopiëren</string>
+    <string name="content_description_clear_search">Zoekopdracht wissen</string>
+    <string name="content_description_qr_code">QR-code</string>
+    <string name="content_description_resume_logs">Logboeken hervatten</string>
+    <string name="content_description_pause_logs">Logboeken pauzeren</string>
+    <string name="content_description_collapse_search">Zoeken samenvouwen</string>
+    <string name="content_description_search_logs">Zoeken in logboeken</string>
+    <string name="content_description_more_options">Meer opties</string>
+
+    <!-- Tools -->
+    <string name="title_tools">Gereedschap</string>
+    <string name="title_network">Netwerk</string>
+    <string name="network_quality">Netwerkkwaliteit</string>
+    <string name="network_quality_url">URL</string>
+    <string name="network_quality_serial">Serieel</string>
+    <string name="network_quality_http3">HTTP/3</string>
+    <string name="network_quality_max_runtime">Maximale looptijd</string>
+    <string name="network_quality_max_runtime_30s">30 s</string>
+    <string name="network_quality_max_runtime_60s">60 s</string>
+    <string name="network_quality_start">Test starten</string>
+    <string name="network_quality_cancel">Test annuleren</string>
+    <string name="network_quality_idle_latency">Latentie in rust</string>
+    <string name="network_quality_download">Download</string>
+    <string name="network_quality_upload">Upload</string>
+    <string name="network_quality_download_rpm">Download-RPM</string>
+    <string name="network_quality_upload_rpm">Upload-RPM</string>
+    <string name="network_quality_confidence_high">Betrouwbaarheid: hoog</string>
+    <string name="network_quality_confidence_medium">Betrouwbaarheid: gemiddeld</string>
+    <string name="network_quality_confidence_low">Betrouwbaarheid: laag</string>
+    <string name="network_quality_metered_title">Verbinding met datalimiet</string>
+    <string name="network_quality_metered_message">Je gebruikt een verbinding met datalimiet. Deze test verbruikt een aanzienlijke hoeveelheid data.</string>
+    <string name="network_quality_metered_continue">Doorgaan</string>
+    <string name="tool_configuration">Configuratie</string>
+    <string name="tool_results">Resultaten</string>
+    <string name="tool_outbound">Uitgaand</string>
+    <string name="tool_default_outbound">Standaard</string>
+
+    <!-- Tailscale -->
+    <string name="tailscale_endpoints">Eindpunten</string>
+
+    <string name="tailscale_status">Status</string>
+    <string name="tailscale_state">Toestand</string>
+    <string name="tailscale_network">Netwerk</string>
+    <string name="tailscale_hostname">Hostnaam</string>
+    <string name="tailscale_open_auth_url">Authenticatie-URL openen</string>
+    <string name="tailscale_open_auth_url_qr_code">QR-code van authenticatie-URL tonen</string>
+    <string name="tailscale_this_device">Dit apparaat</string>
+    <string name="tailscale_logout">Uitloggen</string>
+    <string name="tailscale_reauthenticate">Opnieuw authenticeren</string>
+    <string name="tailscale_connected">Verbonden</string>
+    <string name="tailscale_not_connected">Niet verbonden</string>
+    <string name="tailscale_addresses">Tailscale-adressen</string>
+    <string name="tailscale_details">Details</string>
+    <string name="tailscale_key_expiry">Vervaldatum sleutel</string>
+    <string name="tailscale_exit_node">Exitnode</string>
+    <string name="tailscale_active">Actief</string>
+    <string name="tailscale_ping">Ping</string>
+    <string name="tailscale_ping_start">Starten</string>
+    <string name="tailscale_ping_stop">Stoppen</string>
+    <string name="tailscale_ping_direct">Directe verbinding</string>
+    <string name="tailscale_ping_derp">Verbinding via DERP-relay</string>
+    <string name="tailscale_ping_peer_relay">Verbinding via peer-relay</string>
+    <string name="tailscale_ping_endpoint">Eindpunt</string>
+    <string name="tailscale_ping_derp_region">DERP-regio</string>
+    <string name="tailscale_ping_peer_relay_address">Peer-relay</string>
+    <string name="tailscale_ping_connecting">Verbinden…</string>
+    <string name="tailscale_ping_no_data">Geen gegevens</string>
+    <string name="tailscale_shared_in">Gedeeld</string>
+    <string name="tailscale_expired">Verlopen</string>
+    <string name="tailscale_expires_relative">Verloopt %1$s</string>
+    <string name="tailscale_key_expiry_disabled">Vervaldatum sleutel uitgeschakeld</string>
+    <string name="tailscale_last_seen">Laatst gezien</string>
+    <string name="tailscale_available">Beschikbaar</string>
+    <string name="tailscale_yes">Ja</string>
+
+    <!-- Tailscale SSH -->
+    <string name="tailscale_ssh_connect">Verbinding maken via SSH</string>
+    <string name="tailscale_ssh_options">SSH-opties</string>
+    <string name="tailscale_ssh_username">Gebruikersnaam</string>
+    <string name="tailscale_ssh_terminal_type">Terminaltype</string>
+    <string name="tailscale_ssh_remember_options">SSH-opties onthouden</string>
+    <string name="tailscale_ssh_quick_connect">Snel verbinden</string>
+    <string name="tailscale_ssh_quick_connect_description">Indien ingeschakeld, kun je snel verbinding maken met deze peer via het contextmenu (lang drukken) op het Tailscale-item in Gereedschap en op de items in de peerlijst.\n\nDeze peer verschijnt ook in het menu \'Nieuwe sessie\' als je via SSH met andere peers bent verbonden.</string>
+    <string name="tailscale_ssh_terminal_hint">Je kunt het uiterlijk van de terminal aanpassen in Instellingen → Ghostty-configuratie.</string>
+    <string name="tailscale_ssh_connect_button">Verbinding maken</string>
+    <string name="tailscale_ssh_connecting">Verbinden…</string>
+    <string name="tailscale_ssh_no_sessions">Geen actieve sessies</string>
+    <string name="terminal_session_ended">Sessie beëindigd</string>
+    <string name="terminal_press_any_key">druk op een toets</string>
+    <string name="tailscale_ssh_new_session">Nieuwe sessie</string>
+    <string name="tailscale_ssh_close_session">Sessie sluiten</string>
+    <string name="terminal_notification_channel">Terminalmeldingen</string>
+
+    <!-- Terminal Configuration -->
+    <string name="tailscale_terminal_config">Ghostty-configuratie</string>
+    <string name="tailscale_terminal_light_theme">Licht thema</string>
+    <string name="tailscale_terminal_dark_theme">Donker thema</string>
+    <string name="tailscale_terminal_font_config">Lettertype</string>
+    <string name="tailscale_terminal_font">Lettertypefamilie</string>
+    <string name="tailscale_terminal_font_size">Lettergrootte</string>
+    <string name="tailscale_terminal_font_system">Systeemlettertypen</string>
+    <string name="tailscale_terminal_font_imported">Geïmporteerde lettertypen</string>
+    <string name="tailscale_terminal_import_font">Importeren uit bestand</string>
+    <string name="tailscale_terminal_manage_fonts">Geïmporteerde lettertypen beheren</string>
+    <string name="tailscale_terminal_manage_fonts_done">Gereed</string>
+    <string name="tailscale_terminal_search_themes">Thema\'s zoeken</string>
+    <string name="tailscale_terminal_light_config">Lichte configuratie</string>
+    <string name="tailscale_terminal_dark_config">Donkere configuratie</string>
+    <string name="tailscale_terminal_theme">Thema</string>
+    <string name="tailscale_terminal_custom_config">Aangepaste configuratie</string>
+    <string name="tailscale_terminal_edit_custom_config">Aangepaste configuratie bewerken</string>
+    <string name="tailscale_terminal_light_custom_config">Lichte aangepaste configuratie</string>
+    <string name="tailscale_terminal_dark_custom_config">Donkere aangepaste configuratie</string>
+    <string name="tailscale_terminal_font_follow_theme">Thema volgen</string>
+    <string name="tailscale_terminal_import_config">Importeren uit bestand</string>
+
+    <!-- Taildrop -->
+    <plurals name="taildrop_file_count">
+        <item quantity="one">%1$d bestand</item>
+        <item quantity="other">%1$d bestanden</item>
+    </plurals>
+    <string name="taildrop_send">Versturen</string>
+    <string name="taildrop_receive">Ontvangen</string>
+    <string name="taildrop_files">Bestanden</string>
+    <string name="taildrop_to">naar %1$s</string>
+    <string name="taildrop_from">van %1$s</string>
+    <string name="taildrop_save">Opslaan</string>
+    <string name="taildrop_share">Delen</string>
+    <string name="taildrop_delete">Verwijderen</string>
+    <string name="taildrop_drop_zone">Zet bestanden hier neer om te versturen, of tik om te selecteren</string>
+    <string name="taildrop_done">Gereed</string>
+    <string name="taildrop_no_targets">Geen apparaten kunnen bestanden ontvangen</string>
+    <string name="taildrop_no_files_selected">Geen bestanden geselecteerd</string>
+    <string name="taildrop_connecting">Verbinden…</string>
+    <string name="taildrop_dismiss">Negeren</string>
+    <string name="taildrop_open_app">sing-box openen</string>
+    <string name="taildrop_notification_title">Bestanden versturen</string>
+
+    <!-- STUN Test -->
+    <string name="stun_test">STUN-test</string>
+    <string name="stun_server">Server</string>
+    <string name="stun_start">Test starten</string>
+    <string name="stun_cancel">Test annuleren</string>
+    <string name="stun_external_address">Extern adres</string>
+    <string name="stun_latency">Latentie</string>
+    <string name="stun_nat_mapping">NAT-mapping</string>
+    <string name="stun_nat_filtering">NAT-filtering</string>
+    <string name="stun_nat_type_detection">Detectie van NAT-type</string>
+    <string name="stun_nat_not_supported">Niet ondersteund door server</string>
+
+    <!-- Shared Report -->
+    <string name="report_empty">Leeg</string>
+    <string name="report_section_reports">Rapporten</string>
+    <string name="report_section_files">Bestanden</string>
+    <string name="report_delete_all">Alles verwijderen</string>
+    <string name="report_share">Delen</string>
+    <string name="report_with_config">Met configuratie</string>
+    <string name="report_with_log">Met logboek</string>
+    <string name="report_share_privacy_warning">Logboeken en configuratiebestanden kunnen privégegevens bevatten en mogen niet openbaar worden gemaakt.</string>
+    <string name="report_share_privacy_warning_config">Configuratiebestanden kunnen privégegevens bevatten en mogen niet openbaar worden gemaakt.</string>
+    <string name="report_with_age_encryption">Versleutelen met age voor Project S</string>
+    <string name="report_age_encryption_description">[age](https://github.com/filosottile/age) is een moderne en veilige tool voor asymmetrische versleuteling. Indien ingeschakeld, wordt het zipbestand versleuteld met de openbare sleutel van dit project, zodat het openbaar kan worden geplaatst, bijvoorbeeld in GitHub-issues.</string>
+    <string name="report_metadata">Metadata</string>
+    <string name="report_configuration">Configuratie</string>
+    <string name="service_not_started">Dienst niet gestart</string>
+    <string name="service_reload_required">Laad de dienst opnieuw om de wijzigingen toe te passen</string>
+    <string name="service_restart_required">Start de dienst opnieuw om de wijzigingen toe te passen</string>
+
+    <!-- Crash Report -->
+    <string name="crash_report">Crashrapport</string>
+    <string name="crash_report_go_log">Go-crashlog</string>
+    <string name="crash_report_jvm_log">JVM-crashlog</string>
+    <string name="crash_report_description">Je ontvangt een rapport als er een crash optreedt.</string>
+
+    <!-- OOM Report -->
+    <string name="oom_report">OOM-rapport</string>
+    <string name="oom_report_description">Als de geheugenlimiet is ingeschakeld, ontvang je een rapport wanneer het geheugengebruik van de dienst de limiet overschrijdt. Je kunt het verzamelen van een rapport ook handmatig starten.</string>
+    <string name="oom_report_fetch">Geheugenrapport ophalen</string>
+    <string name="oom_report_enable_memory_limit">Geheugenlimiet inschakelen</string>
+    <string name="oom_report_enable_memory_limit_description">Stel een zachte geheugenlimiet in voor de dienst. De dienst onderneemt diverse stappen om binnen deze limiet te blijven.</string>
+    <string name="oom_report_memory_limit">Geheugenlimiet</string>
+    <string name="oom_report_kill_connections">Verbindingen verbreken</string>
+    <string name="oom_report_kill_connections_description">Verbreek alle verbindingen om geheugen vrij te maken wanneer het geheugengebruik van de dienst de limiet overschrijdt.</string>
+
+    <!-- Power Report -->
+    <string name="power_report">Energierapport</string>
+    <string name="power_report_enable">Energierapport inschakelen</string>
+    <string name="power_report_enable_description">Voor elke keer dat de dienst draait, wordt een rapport opgeslagen</string>
+
+    <!-- Xposed Module -->
+    <string name="xposed_description">Geprivilegieerde uitbreiding voor sing-box</string>
+
+    <!-- Privileged Enhancement -->
+    <string name="privilege_module_title">Privilegemodules</string>
+    <string name="lsposed_module_activated">LSPosed-module geactiveerd</string>
+    <string name="lsposed_module_pending_update">Update van LSPosed-module in behandeling</string>
+    <string name="lsposed_module_pending_downgrade">Downgrade van LSPosed-module in behandeling</string>
+    <string name="lsposed_module_not_activated">LSPosed-module niet geactiveerd</string>
+    <string name="privilege_settings">Geprivilegieerde uitbreiding</string>
+    <string name="privilege_settings_hide_title">Verbergen</string>
+    <string name="privilege_settings_hide_description">Voorkom VPN-detectie door geselecteerde apps</string>
+    <string name="privilege_settings_hide_manage">Beheren</string>
+    <string name="privilege_settings_hide_test">Test uitvoeren</string>
+    <string name="privilege_settings_hide_test_result">Testresultaat</string>
+    <string name="privilege_settings_hide_test_running">Detectietests uitvoeren…</string>
+    <string name="privilege_settings_hide_test_not_detected">Niet gedetecteerd</string>
+    <string name="privilege_settings_interface_rename_title">Interface hernoemen</string>
+    <string name="privilege_settings_interface_prefix">Interfacevoorvoegsel</string>
+    <string name="privilege_settings_vpn_detection_title">VPN-detectie</string>
+    <string name="privilege_settings_view_logs">Logboeken bekijken</string>
+    <string name="privilege_settings_export_debug">Foutopsporingsgegevens exporteren</string>
+    <string name="privilege_settings_hook_logs_empty">Geen logboeken</string>
+    <string name="hook_log_error_service_unavailable">Connectiviteitsdienst niet beschikbaar. Herstart het apparaat of activeer de LSPosed-module.</string>
+    <string name="hook_log_error_transaction_failed">Hook-transactie geweigerd. Herstart het apparaat om de LSPosed-module te laden.</string>
+    <string name="hook_log_error_remote">Externe fout bij het lezen van logboeken.</string>
+    <string name="hook_log_error_protocol">Logprotocol komt niet overeen. Herstart het apparaat om de LSPosed-module bij te werken.</string>
+    <string name="hook_log_error_unknown">Onbekende fout.</string>
+    <string name="privilege_settings_export_debug_complete">Export voltooid</string>
+    <string name="privilege_settings_export_debug_message">Dit bestand bevat privégegevens en mag niet openbaar worden gedeeld. Grootte: %s</string>
+    <string name="privilege_settings_export_debug_failed">Kan foutopsporingsgegevens niet exporteren: %s</string>
+    <string name="privilege_settings_risky_app_title">Waarschuwing</string>
+    <string name="privilege_settings_risky_vpn_message_single">Deze app is een VPN-app. Het tegengaan van VPN-detectie kan problemen veroorzaken: %1$s</string>
+    <string name="privilege_settings_risky_vpn_message_multi">Deze apps zijn VPN-apps. Het tegengaan van VPN-detectie kan problemen veroorzaken: %1$s</string>
+    <string name="privilege_settings_risky_management_message_single">Deze app heeft toestemmingen voor netwerkbeheer. Het tegengaan van VPN-detectie kan problemen veroorzaken: %1$s</string>
+    <string name="privilege_settings_risky_management_message_multi">Deze apps hebben toestemmingen voor netwerkbeheer. Het tegengaan van VPN-detectie kan problemen veroorzaken: %1$s</string>
+    <string name="privilege_module_restart_action">Opnieuw starten</string>
+    <string name="privilege_module_restart_failed">Kan herstart niet aanvragen: %1$s</string>
+    <string name="privilege_module_restart_notification_title">Herstart vereist</string>
+    <string name="privilege_module_restart_notification_message">LSPosed-module bijgewerkt. Herstart het apparaat om de wijzigingen toe te passen.</string>
+    <string name="privilege_module_restart_channel">LSPosed-module</string>
+
+    <!-- Remote Control -->
+    <string name="remote_control">Bediening op afstand</string>
+    <string name="remote_no_servers">Geen servers</string>
+    <string name="remote_new_server">Nieuwe server</string>
+    <string name="remote_edit_server">Server bewerken</string>
+    <string name="remote_local_device">Lokaal apparaat</string>
+    <string name="remote_manage_servers">Servers beheren…</string>
+    <string name="remote_secret">Geheim</string>
+    <string name="remote_optional">Optioneel</string>
+    <string name="remote_connecting">Verbinden…</string>
+    <string name="remote_disconnect">Verbinding verbreken</string>
+    <string name="remote_invalid_url">Ongeldige server-URL: %1$s. Verwacht: host:port, http://host:port of https://host:port</string>
+    <string name="remote_connect_failed">Kan geen verbinding maken met externe server %1$s</string>
+    <string name="remote_disconnected_from">Verbinding met externe server %1$s verbroken</string>
+    <string name="remote_checking">Controleren…</string>
+    <string name="remote_available">Beschikbaar</string>
+    <string name="remote_unavailable">Niet beschikbaar</string>
+
+    <string name="title_services">Diensten</string>
+    <string name="usbip_no_server">Geen usbip-server gevonden</string>
+    <string name="usbip_no_devices">Kies een USB-apparaat om te delen via deze usbip-server.</string>
+    <string name="usbip_no_usb_devices">Geen USB-apparaten aangesloten</string>
+    <string name="usbip_connect_device">USB-apparaat aansluiten</string>
+    <string name="usbip_detach">Loskoppelen</string>
+    <string name="usbip_state_attaching">Koppelen…</string>
+    <string name="usbip_state_ready">Gereed</string>
+    <string name="usbip_state_error">Fout</string>
+    <string name="usbip_state_idle">Inactief</string>
+    <string name="usbip_state_attached">Gekoppeld</string>
+    <string name="usbip_state_unavailable">Niet beschikbaar</string>
+    <string name="usbip_identity">Identiteit</string>
+    <string name="usbip_connection">Verbinding</string>
+    <string name="usbip_class_interfaces">Klasse en interfaces</string>
+    <string name="usbip_product">Product</string>
+    <string name="usbip_serial">Serienummer</string>
+    <string name="usbip_version">Versie</string>
+    <string name="usbip_bus_id">Bus-ID</string>
+    <string name="usbip_backend">Backend</string>
+    <string name="usbip_speed">Snelheid</string>
+    <string name="usbip_bus_device">Bus / apparaat</string>
+    <string name="usbip_device_class">Apparaatklasse</string>
+    <string name="usbip_configuration">Configuratie</string>
+    <string name="usbip_interface">Interface %1$d</string>
+    <string name="usbip_notification_title">USB/IP-deling</string>
+    <plurals name="usbip_notification_text">
+        <item quantity="one">%1$d USB-apparaat wordt gedeeld</item>
+        <item quantity="other">%1$d USB-apparaten worden gedeeld</item>
+    </plurals>
+
+    <string name="endpoint_status">Status</string>
+    <string name="endpoint_state">Toestand</string>
+    <string name="endpoint_authentication">Authenticatie</string>
+    <string name="endpoint_open_auth_url">Authenticatie-URL openen</string>
+    <string name="endpoint_open_auth_url_qr_code">QR-code van authenticatie-URL tonen</string>
+    <string name="endpoint_server">Server</string>
+    <string name="endpoint_network">Netwerk</string>
+    <string name="endpoint_cipher">Versleuteling</string>
+    <string name="endpoint_flavor">Variant</string>
+    <string name="endpoint_transport">Transport</string>
+    <string name="endpoint_connected">Verbonden</string>
+    <string name="endpoint_username">Gebruikersnaam</string>
+    <string name="endpoint_password">Wachtwoord</string>
+    <string name="endpoint_response">Antwoord</string>
+    <string name="endpoint_submit">Versturen</string>
+    <string name="endpoint_continue">Doorgaan</string>
+    <string name="endpoint_verifying">Verifiëren</string>
+    <string name="endpoint_globalprotect_sso_unsupported_android">GlobalProtect SAML-authenticatie via de browser wordt niet ondersteund op Android.</string>
+    <string name="endpoint_browser_cookie_missing">Browserauthenticatie is voltooid zonder de vereiste VPN-cookie.</string>
+    <string name="endpoint_browser_navigation_failed">Browsernavigatie mislukt: %1$s</string>
+    <string name="endpoint_browser_too_many_windows">De authenticatiepagina heeft te veel browservensters geopend.</string>
+    <string name="endpoint_browser_profile_unavailable">Browserauthenticatie is niet beschikbaar op dit apparaat.</string>
+</resources>

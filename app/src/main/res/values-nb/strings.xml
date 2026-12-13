@@ -1,0 +1,738 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- App -->
+    <string name="app_version_title">Appversjon</string>
+    <string name="badge_new">Ny</string>
+    <string name="language">Språk</string>
+    <string name="system_default">Systemstandard</string>
+
+    <!-- Common Actions -->
+    <string name="ok">OK</string>
+    <string name="cancel">Avbryt</string>
+    <string name="save">Lagre</string>
+    <string name="discard">Forkast</string>
+    <string name="edit">Rediger</string>
+    <string name="close">Lukk</string>
+    <string name="dismiss">Avvis</string>
+    <string name="stop">Stopp</string>
+    <string name="reset">Tilbakestill</string>
+    <string name="destroy">Slett</string>
+    <string name="clear">Tøm</string>
+    <string name="browse">Bla gjennom</string>
+    <string name="search">Søk</string>
+    <string name="action">Handling</string>
+    <string name="action_start">Start</string>
+    <string name="action_deselect">Fjern markering</string>
+    <string name="action_reload">Last inn på nytt</string>
+    <string name="action_restart">Start på nytt</string>
+    <string name="action_toggle">Slå av/på</string>
+    <string name="expand">Utvid</string>
+    <string name="collapse">Skjul</string>
+    <string name="expand_all">Utvid alle</string>
+    <string name="collapse_all">Skjul alle</string>
+    <string name="previous">Forrige</string>
+    <string name="next">Neste</string>
+    <string name="update">Oppdater</string>
+    <string name="read_more">Les mer</string>
+    <string name="no_thanks">Nei takk</string>
+    <string name="more_options">Flere valg</string>
+
+    <!-- Common States -->
+    <string name="enabled">På</string>
+    <string name="disabled">Av</string>
+    <string name="loading">Laster inn…</string>
+    <string name="calculating">Beregner…</string>
+    <string name="auto">Automatisk</string>
+    <string name="success">Vellykket</string>
+    <string name="default_text">Standard</string>
+
+    <!-- Navigation Titles -->
+    <string name="title_dashboard">Oversikt</string>
+    <string name="title_configuration">Profiler</string>
+    <string name="title_log">Logger</string>
+    <string name="title_settings">Innstillinger</string>
+    <string name="title_app_settings">App</string>
+    <string name="title_new_profile">Ny profil</string>
+    <string name="title_edit_profile">Rediger profil</string>
+    <string name="title_edit_configuration">Rediger konfigurasjon</string>
+    <string name="title_groups">Grupper</string>
+    <string name="title_debug">Feilsøking</string>
+    <string name="title_connections">Tilkoblinger</string>
+    <string name="title_others">Annet</string>
+    <string name="title_scan_result">Skanneresultat</string>
+
+    <!-- Status -->
+    <string name="status_default">Tjenesten er ikke startet</string>
+    <string name="status_starting">Starter</string>
+    <string name="status_stopping">Stopper</string>
+    <string name="status_started">Startet</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_items">Oversiktselementer</string>
+    <string name="memory">Minne</string>
+    <string name="goroutines">Goroutiner</string>
+    <string name="upload">Opplasting</string>
+    <string name="download">Nedlasting</string>
+    <string name="connections_in">Inngående</string>
+    <string name="connections_out">Utgående</string>
+    <string name="clash_mode">Clash-modus</string>
+    <string name="mode">Modus</string>
+    <string name="system_proxy">Systemproxy</string>
+    <string name="url_test">Test</string>
+    <string name="drag_handle_to_reorder">Dra i håndtaket for å endre rekkefølgen på elementene</string>
+    <string name="drag_to_reorder">Dra for å endre rekkefølgen</string>
+    <string name="reset_order">Tilbakestill rekkefølgen</string>
+
+    <!-- Connections -->
+    <string name="search_connections">Søk i tilkoblinger…</string>
+    <string name="close_connections_confirm">Vil du lukke alle tilkoblinger?</string>
+    <string name="connection_state_all">Alle</string>
+    <string name="connection_state_active">Aktive</string>
+    <string name="connection_state_closed">Lukket</string>
+    <string name="connection_empty_all">Ingen tilkoblinger</string>
+    <string name="connection_empty_active">Ingen aktive tilkoblinger</string>
+    <string name="connection_empty_closed">Ingen lukkede tilkoblinger</string>
+    <string name="connection_empty_search">Ingen samsvarende tilkoblinger</string>
+    <string name="connection_sort_date">Dato</string>
+    <string name="connection_sort_traffic">Trafikk</string>
+    <string name="connection_sort_traffic_total">Total trafikk</string>
+    <string name="connection_close">Lukk</string>
+    <string name="connection_close_all">Lukk alle</string>
+    <string name="connection_state">Tilstand</string>
+    <string name="connection_details">Tilkoblingsdetaljer</string>
+    <string name="connection_section_basic">Grunnleggende informasjon</string>
+    <string name="connection_section_metadata">Metadata</string>
+    <string name="connection_section_process">Prosessinformasjon</string>
+    <string name="connection_created_at">Opprettet</string>
+    <string name="connection_closed_at">Lukket</string>
+    <string name="connection_duration">Varighet</string>
+    <string name="connection_uplink">Opplink</string>
+    <string name="connection_downlink">Nedlink</string>
+    <string name="connection_inbound">Inngående</string>
+    <string name="connection_inbound_type">Inngående type</string>
+    <string name="connection_outbound">Utgående</string>
+    <string name="connection_outbound_type">Utgående type</string>
+    <string name="connection_ip_version">IP-versjon</string>
+    <string name="connection_network">Nettverk</string>
+    <string name="connection_source">Kilde</string>
+    <string name="connection_destination">Mål</string>
+    <string name="connection_domain">Domene</string>
+    <string name="connection_protocol">Protokoll</string>
+    <string name="connection_user">Bruker</string>
+    <string name="connection_from_outbound">Fra utgående</string>
+    <string name="connection_match_rule">Samsvarende regel</string>
+    <string name="connection_chain">Kjede</string>
+    <string name="connection_process_id">Prosess-ID</string>
+    <string name="connection_user_id">Bruker-ID</string>
+    <string name="connection_user_name">Brukernavn</string>
+    <string name="connection_process_path">Prosessbane</string>
+    <string name="connection_package_name">Pakkenavn</string>
+
+    <!-- Profiles -->
+    <string name="no_profiles">Ingen profiler er konfigurert</string>
+    <string name="add_profile">Legg til profil</string>
+    <string name="update_profile">Oppdater profil</string>
+    <string name="import_remote_profile">Importer ekstern profil</string>
+    <string name="import_remote_profile_message">Vil du importere den eksterne profilen %1$s? Appen kobler til %2$s for å laste ned konfigurasjonen.</string>
+    <string name="import_from_file_description">Importer konfigurasjon fra en lokal fil</string>
+    <string name="scan_qr_code_description">Skann en QR-kode med konfigurasjon</string>
+    <string name="create_new_profile_description">Opprett en ny profil fra bunnen av</string>
+    <string name="icloud_profile_unsupported">iCloud-profiler støttes ikke på denne plattformen</string>
+    <string name="profile_name">Navn</string>
+    <string name="profile_type">Type</string>
+    <string name="profile_source">Kilde</string>
+    <string name="profile_import_file">Importer fil</string>
+    <string name="profile_create">Opprett</string>
+    <string name="profile_share_url">Del URL som QR-kode</string>
+    <string name="profile_input_required">Påkrevd</string>
+    <string name="profile_update">Oppdater</string>
+    <string name="profile_auto_update">Automatisk oppdatering</string>
+    <string name="profile_auto_update_interval">Intervall for automatisk oppdatering (minutter)</string>
+    <string name="profile_auto_update_interval_minimum_hint">Minste verdi er 15</string>
+    <string name="profile_type_local">Lokal</string>
+    <string name="profile_type_remote">Ekstern</string>
+    <string name="profile_type_remote_updated">Ekstern • %s</string>
+    <string name="profile_source_create_new">Opprett ny</string>
+    <string name="profile_source_import">Importer</string>
+    <string name="profile_add_import_file">Importer fra fil</string>
+    <string name="profile_add_scan_qr_code">Skann QR-kode</string>
+    <string name="profile_add_create_manually">Opprett manuelt</string>
+    <string name="profile_override">Profiloverstyring</string>
+    <string name="basic_information">Grunnleggende informasjon</string>
+    <string name="remote_configuration">Ekstern konfigurasjon</string>
+    <string name="last_updated_format">Sist oppdatert: %s</string>
+    <string name="content">Innhold</string>
+    <string name="json_viewer">JSON-visning</string>
+    <string name="json_editor">JSON-redigering</string>
+    <string name="view_configuration">Vis konfigurasjon</string>
+    <string name="save_as_file">Lagre som fil</string>
+    <string name="share_as_file">Del som fil</string>
+    <string name="save_content_json">Lagre innhold som JSON-fil</string>
+    <string name="share_content_json">Del innhold som JSON-fil</string>
+    <string name="unsaved_changes">Ulagrede endringer</string>
+    <string name="unsaved_changes_message">Du har ulagrede endringer. Vil du forkaste dem?</string>
+    <string name="import_profile_confirm_title">Importer profil</string>
+    <string name="import_profile_confirm_message">Vil du importere profilen «%s»?</string>
+    <string name="import_action">Importer</string>
+
+    <!-- Groups -->
+    <string name="group_selected_title">Valgt</string>
+
+    <!-- Log -->
+    <string name="log_level">Loggnivå</string>
+    <string name="filter_label">Filter: %s</string>
+    <string name="clear_filter">Tøm</string>
+    <string name="clear_logs">Tøm logger</string>
+    <string name="search_logs_placeholder">Søk i logger…</string>
+    <string name="logs_copied_to_clipboard">Loggene ble kopiert til utklippstavlen</string>
+    <string name="no_logs_to_copy">Ingen logger å kopiere</string>
+    <string name="no_logs_to_share">Ingen logger å dele</string>
+    <string name="intent_share_logs">Del logger</string>
+    <string name="selected_count">%d valgt</string>
+    <string name="not_selected">Ikke valgt</string>
+    <string name="save_to_clipboard">Til utklippstavlen</string>
+    <string name="save_to_file">Til fil</string>
+
+    <!-- Settings -->
+    <string name="service">Tjeneste</string>
+    <string name="core">Kjerne</string>
+    <string name="core_version_title">Kjerneversjon</string>
+    <string name="core_data_size">Datastørrelse</string>
+    <string name="about">Om</string>
+    <string name="source_code">Kildekode</string>
+    <string name="sponsor">Spons</string>
+    <string name="working_directory">Arbeidsmappe</string>
+    <string name="beta_settings">Betainnstillinger</string>
+    <string name="disable_deprecated_warnings">Slå av advarsler om utfasing</string>
+    <string name="cache_size">Hurtigbufferstørrelse</string>
+    <string name="clear_cache">Tøm hurtigbuffer</string>
+    <string name="notification_settings">Varsling</string>
+    <string name="enable_notification">Slå på varsling</string>
+    <string name="dynamic_notification">Vis sanntidshastighet i varslingen</string>
+    <string name="disable_notification_description">På grunn av begrensninger i Android må du først gi tillatelse til varsler og deretter gå til Innstillinger for å slå av varslingskategorien.</string>
+    <string name="disable_notification_description_legacy">På grunn av begrensninger i Android må du først gi tillatelse til varsler og deretter gå til Appinfo for å slå av varsler.</string>
+    <string name="allow_bypass">Tillat omgåelse</string>
+    <string name="allow_bypass_description">Når dette er på, kan apper omgå VPN-tilkoblingen og bruke det underliggende nettverket direkte.</string>
+    <string name="android_documentation">Android-dokumentasjon</string>
+    <string name="auto_redirect">Automatisk omdirigering</string>
+    <string name="auto_redirect_description">Krever ROOT-tillatelse</string>
+    <string name="system_http_proxy">System-HTTP-proxy</string>
+    <string name="update_settings">Oppdateringsinnstillinger</string>
+
+    <!-- Per-App Proxy -->
+    <string name="per_app_proxy">Proxy per app</string>
+    <string name="per_app_proxy_mode">Proxymodus</string>
+    <string name="per_app_proxy_mode_include">Inkluder</string>
+    <string name="per_app_proxy_mode_include_description">Bare valgte apper slippes gjennom VPN</string>
+    <string name="per_app_proxy_mode_exclude">Ekskluder</string>
+    <string name="per_app_proxy_mode_exclude_description">Valgte apper blir ekskludert fra VPN</string>
+    <string name="per_app_proxy_action_copy">Kopier</string>
+    <string name="per_app_proxy_action_copy_package_name">Pakkenavn</string>
+    <string name="per_app_proxy_action_copy_uid">UID</string>
+    <string name="per_app_proxy_sort_mode">Sorter etter</string>
+    <string name="per_app_proxy_sort_mode_name">Etter navn</string>
+    <string name="per_app_proxy_sort_mode_package_name">Etter pakkenavn</string>
+    <string name="per_app_proxy_sort_mode_uid">Etter UID</string>
+    <string name="per_app_proxy_sort_mode_install_time">Etter installasjonstid</string>
+    <string name="per_app_proxy_sort_mode_update_time">Etter oppdateringstid</string>
+    <string name="per_app_proxy_sort_mode_reverse">Omvendt</string>
+    <string name="per_app_proxy_filter">Filter</string>
+    <string name="per_app_proxy_hide_system_apps">Skjul systemapper</string>
+    <string name="per_app_proxy_hide_offline_apps">Skjul frakoblede apper</string>
+    <string name="per_app_proxy_hide_disabled_apps">Skjul deaktiverte apper</string>
+    <string name="per_app_proxy_select">Velg</string>
+    <string name="per_app_proxy_select_all">Velg alle</string>
+    <string name="per_app_proxy_select_none">Fjern alle valg</string>
+    <string name="per_app_proxy_backup">Sikkerhetskopi</string>
+    <string name="per_app_proxy_import">Importer fra utklippstavlen</string>
+    <string name="per_app_proxy_export">Eksporter til utklippstavlen</string>
+    <string name="per_app_proxy_scan">Skann</string>
+    <string name="per_app_proxy_scan_china_apps">Kinesiske apper</string>
+    <string name="per_app_proxy_manage">Administrer</string>
+    <string name="content_description_app_icon">Appikon</string>
+    <string name="per_app_proxy_managed_mode">Administrert modus</string>
+    <string name="per_app_proxy_managed_mode_description">Ekskluder kinesiske apper automatisk</string>
+    <string name="per_app_proxy_package_query_mode">Modus</string>
+    <string name="per_app_proxy_shizuku_required">Når appen er installert fra Play Store, krever proxy per app Shizuku. Google Play nekter oss å bruke tillatelsen QUERY_ALL_PACKAGES (uten å forby andre lignende apper å gjøre det), og den er nødvendig for å vise applisten.</string>
+    <string name="per_app_proxy_root_required">Når appen er installert fra Play Store, krever proxy per app ROOT. Google Play nekter oss å bruke tillatelsen QUERY_ALL_PACKAGES (uten å forby andre lignende apper å gjøre det), og den er nødvendig for å vise applisten.</string>
+    <string name="privileged_access_required">Root- eller Shizuku-tilgang kreves for å hente hele applisten</string>
+
+    <!-- Permissions -->
+    <string name="background_permission">Bakgrunnstillatelse</string>
+    <string name="background_permission_description">Be om de nødvendige tillatelsene slik at VPN-en fungerer som den skal.\n\nHvis du bruker en enhet fra en kinesisk produsent, forsvinner kanskje ikke kortet etter at tillatelsen er gitt.</string>
+    <string name="request_background_permission">Ignorer batterioptimalisering</string>
+    <string name="location_permission_title">Posisjonstillatelse</string>
+    <string name="location_permission_description">Profilen inneholder &lt;strong&gt;rutingsregler for &lt;tt&gt;wifi_ssid&lt;/tt&gt; eller &lt;tt&gt;wifi_bssid&lt;/tt&gt;&lt;/strong&gt;. For at de skal fungere, bruker sing-box &lt;strong&gt;posisjonstillatelsen&lt;/strong&gt; &lt;strong&gt;i bakgrunnen&lt;/strong&gt; for å hente informasjon om det tilkoblede Wi-Fi-nettverket. Informasjonen brukes &lt;strong&gt;kun til ruting&lt;/strong&gt;.</string>
+    <string name="location_permission_background_description">I Android 10 og nyere kreves tillatelsen &lt;strong&gt;posisjon i bakgrunnen&lt;/strong&gt;. Velg &lt;strong&gt;Tillat hele tiden&lt;/strong&gt; for å gi tillatelsen.</string>
+    <string name="local_network_permission_title">Tillatelse for lokalt nettverk</string>
+    <string name="local_network_permission_description">Android 17 og nyere krever tillatelse for lokalt nettverk for å få tilgang til Wi-Fi- eller Ethernet-nettverket. Android ber om den som «Enheter i nærheten».</string>
+    <string name="notification_permission_title">Varslingstillatelse</string>
+    <string name="notification_permission_required_description">sing-box kan ikke vise nettverkshastighet i sanntid uten tillatelse til å sende varsler. Gi tillatelsen eller slå av varslingen om nettverkshastighet i sanntid før du starter tjenesten.</string>
+    <string name="root_access_required">Root-tilgang kreves</string>
+    <string name="root_access_denied">Root-tilgang ble avslått</string>
+
+    <!-- Updates -->
+    <string name="check_update">Se etter oppdateringer</string>
+    <string name="check_update_automatic">Automatisk oppdateringssjekk</string>
+    <string name="check_update_prompt_play">Vil du slå på automatisk sjekk etter oppdateringer fra **Play Store**?</string>
+    <string name="check_update_prompt_github">Vil du slå på automatisk sjekk etter oppdateringer fra **GitHub**?</string>
+    <string name="update_source">Oppdateringskilde</string>
+    <string name="update_source_github">GitHub</string>
+    <string name="update_source_fdroid">F-Droid</string>
+    <string name="github_token">GitHub-token</string>
+    <string name="github_token_description">Få høyere grenser for GitHub API-forespørsler</string>
+    <string name="update_track">Oppdateringskanal</string>
+    <string name="update_track_stable">Stabil</string>
+    <string name="update_track_beta">Beta</string>
+    <string name="update_track_not_supported">Gjeldende kanal støtter ikke oppdateringssjekk ennå</string>
+    <string name="view_release">Vis utgivelse</string>
+    <string name="downloading">Laster ned…</string>
+    <string name="exporting">Eksporterer…</string>
+    <string name="no_updates_available">Ingen tilgjengelige oppdateringer</string>
+    <string name="new_version_available">Ny versjon tilgjengelig: %s</string>
+    <string name="auto_update">Automatisk oppdatering</string>
+    <string name="auto_update_description">Last ned og installer oppdateringer automatisk i bakgrunnen</string>
+    <string name="fdroid_mirror">F-Droid-speil</string>
+    <string name="fdroid_mirror_test_all">Velg automatisk etter forsinkelse</string>
+    <string name="fdroid_mirror_testing">Tester…</string>
+    <string name="fdroid_mirror_latency">%d ms</string>
+    <string name="fdroid_mirror_failed">Mislyktes</string>
+    <string name="fdroid_mirror_add">Legg til speil</string>
+    <string name="fdroid_mirror_name_hint">Navn</string>
+    <string name="fdroid_mirror_url_hint">URL</string>
+    <string name="fdroid_mirror_custom">Egendefinert</string>
+    <string name="fdroid_mirror_invalid_url">Ugyldig URL</string>
+    <string name="fdroid_mirror_add_action">Legg til</string>
+    <string name="fdroid_mirror_delete">Slett</string>
+
+    <!-- Silent Install -->
+    <string name="silent_install">Stille installasjon</string>
+    <string name="silent_install_description">Installer oppdateringer uten å måtte gjøre noe</string>
+    <string name="silent_install_method">Installasjonsmetode</string>
+    <string name="silent_install_verify_failed">%s er ikke tilgjengelig, eller tillatelsen ble avslått</string>
+    <string name="install_method_package_installer">PackageInstaller</string>
+    <string name="install_method_shizuku">Shizuku</string>
+    <string name="install_method_root">ROOT</string>
+    <string name="package_installer_not_available">Installeringstillatelse er ikke gitt</string>
+    <string name="grant_install_permission">Gi installeringstillatelse</string>
+    <string name="grant_install_permission_description">Tillat installering av apper fra denne kilden</string>
+
+    <!-- Shizuku -->
+    <string name="shizuku_not_available">Shizuku er ikke installert eller kjører ikke</string>
+    <string name="shizuku_description">Shizuku lar apper bruke system-API-er direkte med høyere rettigheter</string>
+    <string name="get_shizuku">Hent Shizuku</string>
+    <string name="start_shizuku">Start Shizuku</string>
+    <string name="request_shizuku">Be om Shizuku-tilgang</string>
+
+    <!-- Time -->
+    <string name="time_just_now">Akkurat nå</string>
+    <string name="time_yesterday">I går</string>
+    <string name="time_now">Nå</string>
+    <string name="time_yesterday_short">1 d</string>
+    <string name="time_minutes_short">%d min</string>
+    <string name="time_hours_short">%d t</string>
+    <string name="time_days_short">%d d</string>
+    <plurals name="time_minutes_ago">
+        <item quantity="one">for %d minutt siden</item>
+        <item quantity="other">for %d minutter siden</item>
+    </plurals>
+    <plurals name="time_hours_ago">
+        <item quantity="one">for %d time siden</item>
+        <item quantity="other">for %d timer siden</item>
+    </plurals>
+    <plurals name="time_days_ago">
+        <item quantity="one">for %d dag siden</item>
+        <item quantity="other">for %d dager siden</item>
+    </plurals>
+
+    <!-- Menu -->
+    <string name="menu_undo">Angre</string>
+    <string name="menu_redo">Gjør om</string>
+    <string name="menu_format">Formater</string>
+    <string name="menu_delete">Slett</string>
+    <string name="menu_share">Del</string>
+
+    <!-- Errors -->
+    <string name="error_title">Feil</string>
+    <string name="error_missing_vpn_permission">Mangler VPN-tillatelse</string>
+    <string name="error_empty_configuration">Tom konfigurasjon</string>
+    <string name="error_empty_file">Tom fil</string>
+    <string name="error_decode_profile">Kunne ikke dekode profilen: %s</string>
+    <string name="error_invalid_configuration">Ugyldig sing-box-konfigurasjon: %s</string>
+    <string name="error_profile_not_found">Fant ikke profilen</string>
+    <string name="error_configuration_file_not_found">Fant ikke konfigurasjonsfilen</string>
+    <string name="error_invalid_remote_profile_uri">Ikke en gyldig URI for en ekstern sing-box-profil</string>
+    <string name="error_parse_profile_link">Kunne ikke tolke profillenken</string>
+    <string name="error_start_command_server">Start kommandoserver</string>
+    <string name="error_create_service">Opprett tjeneste</string>
+    <string name="error_start_service">Start tjeneste</string>
+    <string name="error_deprecated_warning">Advarsel om utfasing</string>
+    <string name="error_deprecated_documentation">Dokumentasjon</string>
+    <string name="file_manager_missing">Enheten mangler en standard filvelger for Android. Installer en, for eksempel Material Files.</string>
+    <string name="no_file_manager">Fant ingen filbehandler</string>
+
+    <!-- Failed Operations -->
+    <string name="failed_save_profile">Kunne ikke lagre profilen: %s</string>
+    <string name="failed_save_logs">Kunne ikke lagre loggene: %s</string>
+    <string name="failed_share_logs">Kunne ikke dele loggene: %s</string>
+    <string name="failed_read_configuration">Kunne ikke lese konfigurasjonen: %s</string>
+    <string name="failed_export_configuration">Kunne ikke eksportere konfigurasjonen: %s</string>
+    <string name="failed_update_profile">Kunne ikke oppdatere profilen: %s</string>
+
+    <!-- Success Messages -->
+    <string name="success_profile_saved">Profilen ble lagret</string>
+    <string name="success_logs_saved">Loggene ble lagret</string>
+    <string name="success_configuration_saved">Konfigurasjonen ble lagret</string>
+    <string name="success_configuration_exported">Konfigurasjonen ble eksportert</string>
+    <string name="copied_to_clipboard">Kopiert til utklippstavlen</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_clipboard_empty">Utklippstavlen er tom</string>
+    <string name="toast_copied_to_clipboard">Eksportert til utklippstavlen</string>
+    <string name="toast_imported_from_clipboard">Importert fra utklippstavlen</string>
+
+    <!-- Scanning -->
+    <string name="profile_add_scan_use_front_camera">Frontkamera</string>
+    <string name="profile_add_scan_use_vendor_analyzer">MLKit-analysator</string>
+    <string name="profile_add_scan_enable_torch">Lommelykt</string>
+    <string name="message_scanning">Skanner…</string>
+    <string name="message_scan_app_no_apps_found">Fant ingen samsvarende apper</string>
+    <string name="message_scan_app_found">Fant følgende apper. Velg handlingen du vil utføre.</string>
+
+    <!-- Icon Selection -->
+    <string name="icon">Ikon</string>
+    <plurals name="icon_count">
+        <item quantity="one">%d ikon</item>
+        <item quantity="other">%d ikoner</item>
+    </plurals>
+    <string name="no_icons_found">Fant ingen ikoner</string>
+    <string name="no_icons_match">Ingen ikoner samsvarer med «%s»</string>
+    <string name="profile_icon">Profilikon</string>
+    <string name="select_icon">Velg ikon</string>
+    <string name="select_profile_icon">Velg profilikon</string>
+    <string name="search_icons_placeholder">Søk etter ikoner…</string>
+    <string name="search_icons">Søk etter ikoner</string>
+    <string name="close_search">Lukk søk</string>
+    <string name="current_icon_format">Gjeldende: %s</string>
+    <string name="categories">Kategorier</string>
+    <string name="all_icons">Alle ikoner</string>
+    <string name="back_to_categories">Tilbake til kategorier</string>
+
+    <!-- QR Code -->
+
+    <!-- QR Stream (QRS) -->
+    <string name="share_as_qrs">Del som QR-strøm</string>
+    <string name="qrs_fps">FPS</string>
+    <string name="qrs_slice_size">Bitstørrelse</string>
+    <string name="qrs_what_is_qrs">Hva er QRS?</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">Finn i dokumentet</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="content_description_back">Tilbake</string>
+    <string name="content_description_scroll_to_bottom">Rull til bunnen</string>
+    <string name="content_description_exit_selection_mode">Avslutt valgmodus</string>
+    <string name="content_description_copy_selected">Kopier valgte</string>
+    <string name="content_description_clear_search">Tøm søk</string>
+    <string name="content_description_qr_code">QR-kode</string>
+    <string name="content_description_resume_logs">Gjenoppta logger</string>
+    <string name="content_description_pause_logs">Sett logger på pause</string>
+    <string name="content_description_collapse_search">Skjul søk</string>
+    <string name="content_description_search_logs">Søk i logger</string>
+    <string name="content_description_more_options">Flere valg</string>
+
+    <!-- Tools -->
+    <string name="title_tools">Verktøy</string>
+    <string name="title_network">Nettverk</string>
+    <string name="network_quality">Nettverkskvalitet</string>
+    <string name="network_quality_url">URL</string>
+    <string name="network_quality_serial">Seriell</string>
+    <string name="network_quality_http3">HTTP/3</string>
+    <string name="network_quality_max_runtime">Maks kjøretid</string>
+    <string name="network_quality_max_runtime_30s">30 s</string>
+    <string name="network_quality_max_runtime_60s">60 s</string>
+    <string name="network_quality_start">Start test</string>
+    <string name="network_quality_cancel">Avbryt test</string>
+    <string name="network_quality_idle_latency">Forsinkelse i hvile</string>
+    <string name="network_quality_download">Nedlasting</string>
+    <string name="network_quality_upload">Opplasting</string>
+    <string name="network_quality_download_rpm">RPM for nedlasting</string>
+    <string name="network_quality_upload_rpm">RPM for opplasting</string>
+    <string name="network_quality_confidence_high">Høy pålitelighet</string>
+    <string name="network_quality_confidence_medium">Middels pålitelighet</string>
+    <string name="network_quality_confidence_low">Lav pålitelighet</string>
+    <string name="network_quality_metered_title">Forbruksmålt tilkobling</string>
+    <string name="network_quality_metered_message">Du bruker en forbruksmålt tilkobling. Denne testen bruker mye data.</string>
+    <string name="network_quality_metered_continue">Fortsett</string>
+    <string name="tool_configuration">Konfigurasjon</string>
+    <string name="tool_results">Resultater</string>
+    <string name="tool_outbound">Utgående</string>
+    <string name="tool_default_outbound">Standard</string>
+
+    <!-- Tailscale -->
+    <string name="tailscale_endpoints">Endepunkter</string>
+
+    <string name="tailscale_status">Status</string>
+    <string name="tailscale_state">Tilstand</string>
+    <string name="tailscale_network">Nettverk</string>
+    <string name="tailscale_hostname">Vertsnavn</string>
+    <string name="tailscale_open_auth_url">Åpne autentiserings-URL</string>
+    <string name="tailscale_open_auth_url_qr_code">Vis QR-kode for autentiserings-URL</string>
+    <string name="tailscale_this_device">Denne enheten</string>
+    <string name="tailscale_logout">Logg ut</string>
+    <string name="tailscale_reauthenticate">Autentiser på nytt</string>
+    <string name="tailscale_connected">Tilkoblet</string>
+    <string name="tailscale_not_connected">Ikke tilkoblet</string>
+    <string name="tailscale_addresses">Tailscale-adresser</string>
+    <string name="tailscale_details">Detaljer</string>
+    <string name="tailscale_key_expiry">Nøkkelutløp</string>
+    <string name="tailscale_exit_node">Utgangsnode</string>
+    <string name="tailscale_active">Aktiv</string>
+    <string name="tailscale_ping">Ping</string>
+    <string name="tailscale_ping_start">Start</string>
+    <string name="tailscale_ping_stop">Stopp</string>
+    <string name="tailscale_ping_direct">Direkte tilkobling</string>
+    <string name="tailscale_ping_derp">Tilkobling via DERP-relé</string>
+    <string name="tailscale_ping_peer_relay">Tilkobling via noderelé</string>
+    <string name="tailscale_ping_endpoint">Endepunkt</string>
+    <string name="tailscale_ping_derp_region">DERP-region</string>
+    <string name="tailscale_ping_peer_relay_address">Noderelé</string>
+    <string name="tailscale_ping_connecting">Kobler til…</string>
+    <string name="tailscale_ping_no_data">Ingen data</string>
+    <string name="tailscale_shared_in">Delt inn</string>
+    <string name="tailscale_expired">Utløpt</string>
+    <string name="tailscale_expires_relative">Utløper %1$s</string>
+    <string name="tailscale_key_expiry_disabled">Nøkkelutløp er slått av</string>
+    <string name="tailscale_last_seen">Sist sett</string>
+    <string name="tailscale_available">Tilgjengelig</string>
+    <string name="tailscale_yes">Ja</string>
+
+    <!-- Tailscale SSH -->
+    <string name="tailscale_ssh_connect">Koble til via SSH</string>
+    <string name="tailscale_ssh_options">SSH-alternativer</string>
+    <string name="tailscale_ssh_username">Brukernavn</string>
+    <string name="tailscale_ssh_terminal_type">Terminaltype</string>
+    <string name="tailscale_ssh_remember_options">Husk SSH-alternativer</string>
+    <string name="tailscale_ssh_quick_connect">Hurtigtilkobling</string>
+    <string name="tailscale_ssh_quick_connect_description">Når dette er på, kan du raskt koble til denne noden via hurtigmenyen (trykk lenge) på Tailscale-oppføringen i Verktøy og på nodeoppføringene i nodelisten.\n\nNoden vises også i menyen Ny økt når du er koblet til andre noder via SSH.</string>
+    <string name="tailscale_ssh_terminal_hint">Du kan tilpasse utseendet til terminalen i Innstillinger → Ghostty-konfigurasjon.</string>
+    <string name="tailscale_ssh_connect_button">Koble til</string>
+    <string name="tailscale_ssh_connecting">Kobler til…</string>
+    <string name="tailscale_ssh_no_sessions">Ingen aktive økter</string>
+    <string name="terminal_session_ended">Økten er avsluttet</string>
+    <string name="terminal_press_any_key">trykk på en tast</string>
+    <string name="tailscale_ssh_new_session">Ny økt</string>
+    <string name="tailscale_ssh_close_session">Lukk økt</string>
+    <string name="terminal_notification_channel">Terminalvarsler</string>
+
+    <!-- Terminal Configuration -->
+    <string name="tailscale_terminal_config">Ghostty-konfigurasjon</string>
+    <string name="tailscale_terminal_light_theme">Lyst tema</string>
+    <string name="tailscale_terminal_dark_theme">Mørkt tema</string>
+    <string name="tailscale_terminal_font_config">Skrift</string>
+    <string name="tailscale_terminal_font">Skriftfamilie</string>
+    <string name="tailscale_terminal_font_size">Skriftstørrelse</string>
+    <string name="tailscale_terminal_font_system">Systemskrifter</string>
+    <string name="tailscale_terminal_font_imported">Importerte skrifter</string>
+    <string name="tailscale_terminal_import_font">Importer fra fil</string>
+    <string name="tailscale_terminal_manage_fonts">Administrer importerte skrifter</string>
+    <string name="tailscale_terminal_manage_fonts_done">Ferdig</string>
+    <string name="tailscale_terminal_search_themes">Søk etter temaer</string>
+    <string name="tailscale_terminal_light_config">Lys konfigurasjon</string>
+    <string name="tailscale_terminal_dark_config">Mørk konfigurasjon</string>
+    <string name="tailscale_terminal_theme">Tema</string>
+    <string name="tailscale_terminal_custom_config">Egendefinert konfigurasjon</string>
+    <string name="tailscale_terminal_edit_custom_config">Rediger egendefinert konfigurasjon</string>
+    <string name="tailscale_terminal_light_custom_config">Lys egendefinert konfigurasjon</string>
+    <string name="tailscale_terminal_dark_custom_config">Mørk egendefinert konfigurasjon</string>
+    <string name="tailscale_terminal_font_follow_theme">Følg tema</string>
+    <string name="tailscale_terminal_import_config">Importer fra fil</string>
+
+    <!-- Taildrop -->
+    <plurals name="taildrop_file_count">
+        <item quantity="one">%1$d fil</item>
+        <item quantity="other">%1$d filer</item>
+    </plurals>
+    <string name="taildrop_send">Send</string>
+    <string name="taildrop_receive">Motta</string>
+    <string name="taildrop_files">Filer</string>
+    <string name="taildrop_to">til %1$s</string>
+    <string name="taildrop_from">fra %1$s</string>
+    <string name="taildrop_save">Lagre</string>
+    <string name="taildrop_share">Del</string>
+    <string name="taildrop_delete">Slett</string>
+    <string name="taildrop_drop_zone">Slipp filer her for å sende dem, eller trykk for å velge</string>
+    <string name="taildrop_done">Ferdig</string>
+    <string name="taildrop_no_targets">Ingen enheter kan motta filer</string>
+    <string name="taildrop_no_files_selected">Ingen filer er valgt</string>
+    <string name="taildrop_connecting">Kobler til…</string>
+    <string name="taildrop_dismiss">Avvis</string>
+    <string name="taildrop_open_app">Åpne sing-box</string>
+    <string name="taildrop_notification_title">Sender filer</string>
+
+    <!-- STUN Test -->
+    <string name="stun_test">STUN-test</string>
+    <string name="stun_server">Server</string>
+    <string name="stun_start">Start test</string>
+    <string name="stun_cancel">Avbryt test</string>
+    <string name="stun_external_address">Ekstern adresse</string>
+    <string name="stun_latency">Forsinkelse</string>
+    <string name="stun_nat_mapping">NAT-tilordning</string>
+    <string name="stun_nat_filtering">NAT-filtrering</string>
+    <string name="stun_nat_type_detection">Registrering av NAT-type</string>
+    <string name="stun_nat_not_supported">Støttes ikke av serveren</string>
+
+    <!-- Shared Report -->
+    <string name="report_empty">Tom</string>
+    <string name="report_section_reports">Rapporter</string>
+    <string name="report_section_files">Filer</string>
+    <string name="report_delete_all">Slett alle</string>
+    <string name="report_share">Del</string>
+    <string name="report_with_config">Med konfigurasjon</string>
+    <string name="report_with_log">Med logg</string>
+    <string name="report_share_privacy_warning">Logger og konfigurasjonsfiler kan inneholde privat innhold og bør ikke offentliggjøres.</string>
+    <string name="report_share_privacy_warning_config">Konfigurasjonsfiler kan inneholde privat innhold og bør ikke offentliggjøres.</string>
+    <string name="report_with_age_encryption">Krypter med age for Project S</string>
+    <string name="report_age_encryption_description">[age](https://github.com/filosottile/age) er et moderne og sikkert verktøy for asymmetrisk kryptering. Når dette er på, krypteres ZIP-filen med prosjektets offentlige nøkkel, slik at den kan publiseres offentlig, for eksempel i GitHub-saker.</string>
+    <string name="report_metadata">Metadata</string>
+    <string name="report_configuration">Konfigurasjon</string>
+    <string name="service_not_started">Tjenesten er ikke startet</string>
+    <string name="service_reload_required">Last inn tjenesten på nytt for å ta i bruk endringene</string>
+    <string name="service_restart_required">Start tjenesten på nytt for å ta i bruk endringene</string>
+
+    <!-- Crash Report -->
+    <string name="crash_report">Krasjrapport</string>
+    <string name="crash_report_go_log">Go-krasjlogg</string>
+    <string name="crash_report_jvm_log">JVM-krasjlogg</string>
+    <string name="crash_report_description">Du får en rapport når det oppstår et krasj.</string>
+
+    <!-- OOM Report -->
+    <string name="oom_report">OOM-rapport</string>
+    <string name="oom_report_description">Når minnegrensen er på, får du en rapport hvis minnebruken til tjenesten overskrider grensen. Du kan også starte innsamling av rapporter manuelt.</string>
+    <string name="oom_report_fetch">Hent minnerapport</string>
+    <string name="oom_report_enable_memory_limit">Slå på minnegrense</string>
+    <string name="oom_report_enable_memory_limit_description">Angi en myk minnegrense for tjenesten. Tjenesten gjør flere tiltak for å prøve å holde seg innenfor grensen.</string>
+    <string name="oom_report_memory_limit">Minnegrense</string>
+    <string name="oom_report_kill_connections">Avbryt tilkoblinger</string>
+    <string name="oom_report_kill_connections_description">Avbryt alle tilkoblinger for å frigjøre minne når minnebruken til tjenesten overskrider grensen.</string>
+
+    <!-- Power Report -->
+    <string name="power_report">Strømrapport</string>
+    <string name="power_report_enable">Slå på strømrapport</string>
+    <string name="power_report_enable_description">Det lagres en rapport for hver kjøring av tjenesten</string>
+
+    <!-- Xposed Module -->
+    <string name="xposed_description">Privilegert forbedring for sing-box</string>
+
+    <!-- Privileged Enhancement -->
+    <string name="privilege_module_title">Privilegiemoduler</string>
+    <string name="lsposed_module_activated">LSPosed-modulen er aktivert</string>
+    <string name="lsposed_module_pending_update">LSPosed-modulen venter på oppdatering</string>
+    <string name="lsposed_module_pending_downgrade">LSPosed-modulen venter på nedgradering</string>
+    <string name="lsposed_module_not_activated">LSPosed-modulen er ikke aktivert</string>
+    <string name="privilege_settings">Privilegert forbedring</string>
+    <string name="privilege_settings_hide_title">Skjuling</string>
+    <string name="privilege_settings_hide_description">Motstå VPN-registrering i valgte apper</string>
+    <string name="privilege_settings_hide_manage">Administrer</string>
+    <string name="privilege_settings_hide_test">Kjør test</string>
+    <string name="privilege_settings_hide_test_result">Testresultat</string>
+    <string name="privilege_settings_hide_test_running">Kjører registreringstester…</string>
+    <string name="privilege_settings_hide_test_not_detected">Ikke registrert</string>
+    <string name="privilege_settings_interface_rename_title">Gi nytt navn til grensesnitt</string>
+    <string name="privilege_settings_interface_prefix">Grensesnittprefiks</string>
+    <string name="privilege_settings_vpn_detection_title">VPN-registrering</string>
+    <string name="privilege_settings_view_logs">Vis logger</string>
+    <string name="privilege_settings_export_debug">Eksporter feilsøkingsinfo</string>
+    <string name="privilege_settings_hook_logs_empty">Ingen logger</string>
+    <string name="hook_log_error_service_unavailable">Tilkoblingstjenesten er utilgjengelig. Start enheten på nytt eller aktiver LSPosed-modulen.</string>
+    <string name="hook_log_error_transaction_failed">Hook-transaksjonen ble avvist. Start enheten på nytt for å laste inn LSPosed-modulen.</string>
+    <string name="hook_log_error_remote">Ekstern feil under lesing av logger.</string>
+    <string name="hook_log_error_protocol">Loggprotokollen samsvarer ikke. Start enheten på nytt for å oppdatere LSPosed-modulen.</string>
+    <string name="hook_log_error_unknown">Ukjent feil.</string>
+    <string name="privilege_settings_export_debug_complete">Eksporten er fullført</string>
+    <string name="privilege_settings_export_debug_message">Filen inneholder privat informasjon og bør ikke deles offentlig. Størrelse: %s</string>
+    <string name="privilege_settings_export_debug_failed">Kunne ikke eksportere feilsøkingsinfo: %s</string>
+    <string name="privilege_settings_risky_app_title">Advarsel</string>
+    <string name="privilege_settings_risky_vpn_message_single">Denne appen er en VPN-app. Å motstå VPN-registrering kan føre til problemer: %1$s</string>
+    <string name="privilege_settings_risky_vpn_message_multi">Disse appene er VPN-apper. Å motstå VPN-registrering kan føre til problemer: %1$s</string>
+    <string name="privilege_settings_risky_management_message_single">Denne appen har tillatelser til nettverksadministrasjon. Å motstå VPN-registrering kan føre til problemer: %1$s</string>
+    <string name="privilege_settings_risky_management_message_multi">Disse appene har tillatelser til nettverksadministrasjon. Å motstå VPN-registrering kan føre til problemer: %1$s</string>
+    <string name="privilege_module_restart_action">Start på nytt</string>
+    <string name="privilege_module_restart_failed">Kunne ikke be om omstart: %1$s</string>
+    <string name="privilege_module_restart_notification_title">Omstart kreves</string>
+    <string name="privilege_module_restart_notification_message">LSPosed-modulen er oppdatert. Start enheten på nytt for å ta i bruk endringene.</string>
+    <string name="privilege_module_restart_channel">LSPosed-modul</string>
+
+    <!-- Remote Control -->
+    <string name="remote_control">Fjernkontroll</string>
+    <string name="remote_no_servers">Ingen servere</string>
+    <string name="remote_new_server">Ny server</string>
+    <string name="remote_edit_server">Rediger server</string>
+    <string name="remote_local_device">Lokal enhet</string>
+    <string name="remote_manage_servers">Administrer servere…</string>
+    <string name="remote_secret">Hemmelighet</string>
+    <string name="remote_optional">Valgfritt</string>
+    <string name="remote_connecting">Kobler til…</string>
+    <string name="remote_disconnect">Koble fra</string>
+    <string name="remote_invalid_url">Ugyldig server-URL: %1$s. Forventet host:port, http://host:port eller https://host:port</string>
+    <string name="remote_connect_failed">Kunne ikke koble til den eksterne serveren %1$s</string>
+    <string name="remote_disconnected_from">Koblet fra den eksterne serveren %1$s</string>
+    <string name="remote_checking">Sjekker…</string>
+    <string name="remote_available">Tilgjengelig</string>
+    <string name="remote_unavailable">Utilgjengelig</string>
+
+    <string name="title_services">Tjenester</string>
+    <string name="usbip_no_server">Fant ingen usbip-server</string>
+    <string name="usbip_no_devices">Velg en USB-enhet for å dele den gjennom denne usbip-serveren.</string>
+    <string name="usbip_no_usb_devices">Ingen USB-enheter er tilkoblet</string>
+    <string name="usbip_connect_device">Koble til USB-enhet</string>
+    <string name="usbip_detach">Koble fra</string>
+    <string name="usbip_state_attaching">Kobler til…</string>
+    <string name="usbip_state_ready">Klar</string>
+    <string name="usbip_state_error">Feil</string>
+    <string name="usbip_state_idle">Inaktiv</string>
+    <string name="usbip_state_attached">Tilkoblet</string>
+    <string name="usbip_state_unavailable">Utilgjengelig</string>
+    <string name="usbip_identity">Identitet</string>
+    <string name="usbip_connection">Tilkobling</string>
+    <string name="usbip_class_interfaces">Klasse og grensesnitt</string>
+    <string name="usbip_product">Produkt</string>
+    <string name="usbip_serial">Serienummer</string>
+    <string name="usbip_version">Versjon</string>
+    <string name="usbip_bus_id">Buss-ID</string>
+    <string name="usbip_backend">Bakende</string>
+    <string name="usbip_speed">Hastighet</string>
+    <string name="usbip_bus_device">Buss / enhet</string>
+    <string name="usbip_device_class">Enhetsklasse</string>
+    <string name="usbip_configuration">Konfigurasjon</string>
+    <string name="usbip_interface">Grensesnitt %1$d</string>
+    <string name="usbip_notification_title">USB/IP-deling</string>
+    <plurals name="usbip_notification_text">
+        <item quantity="one">Deler %1$d USB-enhet</item>
+        <item quantity="other">Deler %1$d USB-enheter</item>
+    </plurals>
+
+    <string name="endpoint_status">Status</string>
+    <string name="endpoint_state">Tilstand</string>
+    <string name="endpoint_authentication">Autentisering</string>
+    <string name="endpoint_open_auth_url">Åpne autentiserings-URL</string>
+    <string name="endpoint_open_auth_url_qr_code">Vis QR-kode for autentiserings-URL</string>
+    <string name="endpoint_server">Server</string>
+    <string name="endpoint_network">Nettverk</string>
+    <string name="endpoint_cipher">Chiffer</string>
+    <string name="endpoint_flavor">Variant</string>
+    <string name="endpoint_transport">Transport</string>
+    <string name="endpoint_connected">Tilkoblet</string>
+    <string name="endpoint_username">Brukernavn</string>
+    <string name="endpoint_password">Passord</string>
+    <string name="endpoint_response">Svar</string>
+    <string name="endpoint_submit">Send inn</string>
+    <string name="endpoint_continue">Fortsett</string>
+    <string name="endpoint_verifying">Bekrefter</string>
+    <string name="endpoint_globalprotect_sso_unsupported_android">GlobalProtect SAML-autentisering i nettleser støttes ikke på Android.</string>
+    <string name="endpoint_browser_cookie_missing">Autentiseringen i nettleseren ble fullført uten den nødvendige VPN-informasjonskapselen.</string>
+    <string name="endpoint_browser_navigation_failed">Navigeringen i nettleseren mislyktes: %1$s</string>
+    <string name="endpoint_browser_too_many_windows">Autentiseringssiden åpnet for mange nettleservinduer.</string>
+    <string name="endpoint_browser_profile_unavailable">Autentisering i nettleser er ikke tilgjengelig på denne enheten.</string>
+</resources>

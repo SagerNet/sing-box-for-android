@@ -1,0 +1,744 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- App -->
+    <string name="app_version_title">Versiunea aplicației</string>
+    <string name="badge_new">Nou</string>
+    <string name="language">Limbă</string>
+    <string name="system_default">Setarea sistemului</string>
+
+    <!-- Common Actions -->
+    <string name="ok">OK</string>
+    <string name="cancel">Anulați</string>
+    <string name="save">Salvați</string>
+    <string name="discard">Renunțați</string>
+    <string name="edit">Editați</string>
+    <string name="close">Închideți</string>
+    <string name="dismiss">Ignorați</string>
+    <string name="stop">Opriți</string>
+    <string name="reset">Resetați</string>
+    <string name="destroy">Distrugeți</string>
+    <string name="clear">Ștergeți</string>
+    <string name="browse">Răsfoiți</string>
+    <string name="search">Căutați</string>
+    <string name="action">Acțiune</string>
+    <string name="action_start">Porniți</string>
+    <string name="action_deselect">Deselectați</string>
+    <string name="action_reload">Reîncărcați</string>
+    <string name="action_restart">Reporniți</string>
+    <string name="action_toggle">Comutați</string>
+    <string name="expand">Extindeți</string>
+    <string name="collapse">Restrângeți</string>
+    <string name="expand_all">Extindeți tot</string>
+    <string name="collapse_all">Restrângeți tot</string>
+    <string name="previous">Anterior</string>
+    <string name="next">Următor</string>
+    <string name="update">Actualizați</string>
+    <string name="read_more">Citiți mai mult</string>
+    <string name="no_thanks">Nu, mulțumesc</string>
+    <string name="more_options">Mai multe opțiuni</string>
+
+    <!-- Common States -->
+    <string name="enabled">Activat</string>
+    <string name="disabled">Dezactivat</string>
+    <string name="loading">Se încarcă…</string>
+    <string name="calculating">Se calculează…</string>
+    <string name="auto">Automat</string>
+    <string name="success">Succes</string>
+    <string name="default_text">Implicit</string>
+
+    <!-- Navigation Titles -->
+    <string name="title_dashboard">Tablou de bord</string>
+    <string name="title_configuration">Profiluri</string>
+    <string name="title_log">Jurnale</string>
+    <string name="title_settings">Configurări</string>
+    <string name="title_app_settings">Aplicație</string>
+    <string name="title_new_profile">Profil nou</string>
+    <string name="title_edit_profile">Editare profil</string>
+    <string name="title_edit_configuration">Editare configurație</string>
+    <string name="title_groups">Grupuri</string>
+    <string name="title_debug">Depanare</string>
+    <string name="title_connections">Conexiuni</string>
+    <string name="title_others">Altele</string>
+    <string name="title_scan_result">Rezultatul scanării</string>
+
+    <!-- Status -->
+    <string name="status_default">Serviciul nu este pornit</string>
+    <string name="status_starting">Se pornește</string>
+    <string name="status_stopping">Se oprește</string>
+    <string name="status_started">Pornit</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_items">Elementele tabloului de bord</string>
+    <string name="memory">Memorie</string>
+    <string name="goroutines">Goroutine</string>
+    <string name="upload">Încărcare</string>
+    <string name="download">Descărcare</string>
+    <string name="connections_in">Intrare</string>
+    <string name="connections_out">Ieșire</string>
+    <string name="clash_mode">Mod Clash</string>
+    <string name="mode">Mod</string>
+    <string name="system_proxy">Proxy de sistem</string>
+    <string name="url_test">Testare</string>
+    <string name="drag_handle_to_reorder">Trageți de mâner pentru a reordona elementele</string>
+    <string name="drag_to_reorder">Trageți pentru a reordona</string>
+    <string name="reset_order">Resetați ordinea</string>
+
+    <!-- Connections -->
+    <string name="search_connections">Căutați conexiuni…</string>
+    <string name="close_connections_confirm">Închideți toate conexiunile?</string>
+    <string name="connection_state_all">Toate</string>
+    <string name="connection_state_active">Active</string>
+    <string name="connection_state_closed">Închise</string>
+    <string name="connection_empty_all">Nicio conexiune</string>
+    <string name="connection_empty_active">Nicio conexiune activă</string>
+    <string name="connection_empty_closed">Nicio conexiune închisă</string>
+    <string name="connection_empty_search">Nicio conexiune corespunzătoare</string>
+    <string name="connection_sort_date">Dată</string>
+    <string name="connection_sort_traffic">Trafic</string>
+    <string name="connection_sort_traffic_total">Trafic total</string>
+    <string name="connection_close">Închideți</string>
+    <string name="connection_close_all">Închideți tot</string>
+    <string name="connection_state">Stare</string>
+    <string name="connection_details">Detaliile conexiunii</string>
+    <string name="connection_section_basic">Informații de bază</string>
+    <string name="connection_section_metadata">Metadate</string>
+    <string name="connection_section_process">Informații despre proces</string>
+    <string name="connection_created_at">Creată la</string>
+    <string name="connection_closed_at">Închisă la</string>
+    <string name="connection_duration">Durată</string>
+    <string name="connection_uplink">Trafic ascendent</string>
+    <string name="connection_downlink">Trafic descendent</string>
+    <string name="connection_inbound">Intrare</string>
+    <string name="connection_inbound_type">Tip intrare</string>
+    <string name="connection_outbound">Ieșire</string>
+    <string name="connection_outbound_type">Tip ieșire</string>
+    <string name="connection_ip_version">Versiune IP</string>
+    <string name="connection_network">Rețea</string>
+    <string name="connection_source">Sursă</string>
+    <string name="connection_destination">Destinație</string>
+    <string name="connection_domain">Domeniu</string>
+    <string name="connection_protocol">Protocol</string>
+    <string name="connection_user">Utilizator</string>
+    <string name="connection_from_outbound">Din ieșirea</string>
+    <string name="connection_match_rule">Regulă potrivită</string>
+    <string name="connection_chain">Lanț</string>
+    <string name="connection_process_id">ID proces</string>
+    <string name="connection_user_id">ID utilizator</string>
+    <string name="connection_user_name">Nume utilizator</string>
+    <string name="connection_process_path">Cale proces</string>
+    <string name="connection_package_name">Nume pachet</string>
+
+    <!-- Profiles -->
+    <string name="no_profiles">Niciun profil configurat</string>
+    <string name="add_profile">Adăugați un profil</string>
+    <string name="update_profile">Actualizați profilul</string>
+    <string name="import_remote_profile">Importați profilul la distanță</string>
+    <string name="import_remote_profile_message">Sigur doriți să importați profilul la distanță %1$s? Vă veți conecta la %2$s pentru a descărca configurația.</string>
+    <string name="import_from_file_description">Importați configurația dintr-un fișier local</string>
+    <string name="scan_qr_code_description">Scanați un cod QR de configurație</string>
+    <string name="create_new_profile_description">Creați un profil nou de la zero</string>
+    <string name="icloud_profile_unsupported">Profilurile iCloud nu sunt acceptate pe platforma actuală</string>
+    <string name="profile_name">Nume</string>
+    <string name="profile_type">Tip</string>
+    <string name="profile_source">Sursă</string>
+    <string name="profile_import_file">Importați fișierul</string>
+    <string name="profile_create">Creați</string>
+    <string name="profile_share_url">Partajați URL-ul ca cod QR</string>
+    <string name="profile_input_required">Obligatoriu</string>
+    <string name="profile_update">Actualizați</string>
+    <string name="profile_auto_update">Actualizare automată</string>
+    <string name="profile_auto_update_interval">Interval de actualizare automată (minute)</string>
+    <string name="profile_auto_update_interval_minimum_hint">Valoarea minimă este 15</string>
+    <string name="profile_type_local">Local</string>
+    <string name="profile_type_remote">La distanță</string>
+    <string name="profile_type_remote_updated">La distanță • %s</string>
+    <string name="profile_source_create_new">Creare nouă</string>
+    <string name="profile_source_import">Importare</string>
+    <string name="profile_add_import_file">Importați din fișier</string>
+    <string name="profile_add_scan_qr_code">Scanați codul QR</string>
+    <string name="profile_add_create_manually">Creați manual</string>
+    <string name="profile_override">Suprascriere profil</string>
+    <string name="basic_information">Informații de bază</string>
+    <string name="remote_configuration">Configurație la distanță</string>
+    <string name="last_updated_format">Ultima actualizare: %s</string>
+    <string name="content">Conținut</string>
+    <string name="json_viewer">Vizualizator JSON</string>
+    <string name="json_editor">Editor JSON</string>
+    <string name="view_configuration">Vizualizați configurația</string>
+    <string name="save_as_file">Salvați ca fișier</string>
+    <string name="share_as_file">Partajați ca fișier</string>
+    <string name="save_content_json">Salvați conținutul ca fișier JSON</string>
+    <string name="share_content_json">Partajați conținutul ca fișier JSON</string>
+    <string name="unsaved_changes">Modificări nesalvate</string>
+    <string name="unsaved_changes_message">Aveți modificări nesalvate. Doriți să renunțați la ele?</string>
+    <string name="import_profile_confirm_title">Importare profil</string>
+    <string name="import_profile_confirm_message">Importați profilul „%s”?</string>
+    <string name="import_action">Importați</string>
+
+    <!-- Groups -->
+    <string name="group_selected_title">Selectat</string>
+
+    <!-- Log -->
+    <string name="log_level">Nivel jurnal</string>
+    <string name="filter_label">Filtru: %s</string>
+    <string name="clear_filter">Ștergeți</string>
+    <string name="clear_logs">Ștergeți jurnalele</string>
+    <string name="search_logs_placeholder">Căutați în jurnale…</string>
+    <string name="logs_copied_to_clipboard">Jurnalele au fost copiate în clipboard</string>
+    <string name="no_logs_to_copy">Nu există jurnale de copiat</string>
+    <string name="no_logs_to_share">Nu există jurnale de partajat</string>
+    <string name="intent_share_logs">Partajați jurnalele</string>
+    <string name="selected_count">Selectate: %d</string>
+    <string name="not_selected">Neselectat</string>
+    <string name="save_to_clipboard">În clipboard</string>
+    <string name="save_to_file">În fișier</string>
+
+    <!-- Settings -->
+    <string name="service">Serviciu</string>
+    <string name="core">Nucleu</string>
+    <string name="core_version_title">Versiune nucleu</string>
+    <string name="core_data_size">Dimensiunea datelor</string>
+    <string name="about">Despre</string>
+    <string name="source_code">Cod sursă</string>
+    <string name="sponsor">Sponsorizare</string>
+    <string name="working_directory">Director de lucru</string>
+    <string name="beta_settings">Configurări beta</string>
+    <string name="disable_deprecated_warnings">Dezactivare avertismente de depreciere</string>
+    <string name="cache_size">Dimensiune cache</string>
+    <string name="clear_cache">Goliți cache-ul</string>
+    <string name="notification_settings">Notificare</string>
+    <string name="enable_notification">Activare notificare</string>
+    <string name="dynamic_notification">Afișare viteză în timp real în notificare</string>
+    <string name="disable_notification_description">Din cauza restricțiilor Android, trebuie mai întâi să acordați permisiunea pentru notificări, apoi să accesați Configurări pentru a dezactiva categoria de notificări.</string>
+    <string name="disable_notification_description_legacy">Din cauza restricțiilor Android, trebuie mai întâi să acordați permisiunea pentru notificări, apoi să accesați Informații despre aplicație pentru a dezactiva notificările.</string>
+    <string name="allow_bypass">Permitere ocolire</string>
+    <string name="allow_bypass_description">Dacă opțiunea este activată, aplicațiile pot ocoli această conexiune VPN și pot folosi direct rețeaua subiacentă.</string>
+    <string name="android_documentation">Documentație Android</string>
+    <string name="auto_redirect">Redirecționare automată</string>
+    <string name="auto_redirect_description">Necesită permisiune ROOT</string>
+    <string name="system_http_proxy">Proxy HTTP de sistem</string>
+    <string name="update_settings">Configurări de actualizare</string>
+
+    <!-- Per-App Proxy -->
+    <string name="per_app_proxy">Proxy per aplicație</string>
+    <string name="per_app_proxy_mode">Mod proxy</string>
+    <string name="per_app_proxy_mode_include">Includere</string>
+    <string name="per_app_proxy_mode_include_description">Doar aplicațiile selectate trec prin VPN</string>
+    <string name="per_app_proxy_mode_exclude">Excludere</string>
+    <string name="per_app_proxy_mode_exclude_description">Aplicațiile selectate vor fi excluse din VPN</string>
+    <string name="per_app_proxy_action_copy">Copiați</string>
+    <string name="per_app_proxy_action_copy_package_name">Nume pachet</string>
+    <string name="per_app_proxy_action_copy_uid">UID</string>
+    <string name="per_app_proxy_sort_mode">Sortare după</string>
+    <string name="per_app_proxy_sort_mode_name">După nume</string>
+    <string name="per_app_proxy_sort_mode_package_name">După numele pachetului</string>
+    <string name="per_app_proxy_sort_mode_uid">După UID</string>
+    <string name="per_app_proxy_sort_mode_install_time">După data instalării</string>
+    <string name="per_app_proxy_sort_mode_update_time">După data actualizării</string>
+    <string name="per_app_proxy_sort_mode_reverse">Ordine inversă</string>
+    <string name="per_app_proxy_filter">Filtru</string>
+    <string name="per_app_proxy_hide_system_apps">Ascundere aplicații de sistem</string>
+    <string name="per_app_proxy_hide_offline_apps">Ascundere aplicații offline</string>
+    <string name="per_app_proxy_hide_disabled_apps">Ascundere aplicații dezactivate</string>
+    <string name="per_app_proxy_select">Selectați</string>
+    <string name="per_app_proxy_select_all">Selectați tot</string>
+    <string name="per_app_proxy_select_none">Deselectați tot</string>
+    <string name="per_app_proxy_backup">Copie de rezervă</string>
+    <string name="per_app_proxy_import">Importați din clipboard</string>
+    <string name="per_app_proxy_export">Exportați în clipboard</string>
+    <string name="per_app_proxy_scan">Scanați</string>
+    <string name="per_app_proxy_scan_china_apps">Aplicații chinezești</string>
+    <string name="per_app_proxy_manage">Gestionați</string>
+    <string name="content_description_app_icon">Pictograma aplicației</string>
+    <string name="per_app_proxy_managed_mode">Mod gestionat</string>
+    <string name="per_app_proxy_managed_mode_description">Excludere automată a aplicațiilor chinezești</string>
+    <string name="per_app_proxy_package_query_mode">Mod</string>
+    <string name="per_app_proxy_shizuku_required">Când aplicația este instalată din Magazin Play, proxy-ul per aplicație necesită Shizuku. Google Play refuză să ne permită utilizarea permisiunii QUERY_ALL_PACKAGES (deși nu interzice altor aplicații similare să o facă), permisiune necesară pentru listarea aplicațiilor.</string>
+    <string name="per_app_proxy_root_required">Când aplicația este instalată din Magazin Play, proxy-ul per aplicație necesită ROOT. Google Play refuză să ne permită utilizarea permisiunii QUERY_ALL_PACKAGES (deși nu interzice altor aplicații similare să o facă), permisiune necesară pentru listarea aplicațiilor.</string>
+    <string name="privileged_access_required">Pentru lista completă de aplicații este necesar acces root sau Shizuku</string>
+
+    <!-- Permissions -->
+    <string name="background_permission">Permisiune în fundal</string>
+    <string name="background_permission_description">Solicitați permisiunile necesare pentru ca VPN-ul să funcționeze corect.\n\nDacă folosiți un dispozitiv produs de o companie chineză, este posibil ca acest card să nu dispară după acordarea permisiunii.</string>
+    <string name="request_background_permission">Ignorați optimizarea bateriei</string>
+    <string name="location_permission_title">Permisiune de localizare</string>
+    <string name="location_permission_description">Profilul dvs. conține &lt;strong&gt;reguli de rutare &lt;tt&gt;wifi_ssid&lt;/tt&gt; sau &lt;tt&gt;wifi_bssid&lt;/tt&gt;&lt;/strong&gt;. Pentru ca acestea să funcționeze, sing-box folosește permisiunea de &lt;strong&gt;localizare&lt;/strong&gt; &lt;strong&gt;în fundal&lt;/strong&gt; pentru a obține informații despre rețeaua Wi-Fi conectată. Informațiile vor fi folosite &lt;strong&gt;exclusiv pentru rutare&lt;/strong&gt;.</string>
+    <string name="location_permission_background_description">Pe Android 10 și versiunile ulterioare este necesară permisiunea de &lt;strong&gt;localizare în fundal&lt;/strong&gt;. Selectați &lt;strong&gt;Permite tot timpul&lt;/strong&gt; pentru a acorda permisiunea.</string>
+    <string name="local_network_permission_title">Permisiune pentru rețeaua locală</string>
+    <string name="local_network_permission_description">Android 17 și versiunile ulterioare necesită permisiunea pentru rețeaua locală pentru a accesa rețeaua Wi-Fi sau Ethernet. Android o solicită ca permisiune pentru dispozitive din apropiere.</string>
+    <string name="notification_permission_title">Permisiune pentru notificări</string>
+    <string name="notification_permission_required_description">sing-box nu poate afișa vitezele rețelei în timp real fără permisiunea de a trimite notificări. Acordați permisiunea sau dezactivați notificarea cu vitezele rețelei în timp real înainte de a porni serviciul.</string>
+    <string name="root_access_required">Este necesar acces root</string>
+    <string name="root_access_denied">Accesul root a fost refuzat</string>
+
+    <!-- Updates -->
+    <string name="check_update">Căutați actualizări</string>
+    <string name="check_update_automatic">Verificare automată a actualizărilor</string>
+    <string name="check_update_prompt_play">Doriți să activați verificarea automată a actualizărilor din **Magazin Play**?</string>
+    <string name="check_update_prompt_github">Doriți să activați verificarea automată a actualizărilor de pe **GitHub**?</string>
+    <string name="update_source">Sursă actualizări</string>
+    <string name="update_source_github">GitHub</string>
+    <string name="update_source_fdroid">F-Droid</string>
+    <string name="github_token">Token GitHub</string>
+    <string name="github_token_description">Obțineți limite mai mari de solicitări pentru API-ul GitHub</string>
+    <string name="update_track">Canal de actualizare</string>
+    <string name="update_track_stable">Stabil</string>
+    <string name="update_track_beta">Beta</string>
+    <string name="update_track_not_supported">Canalul actual nu acceptă încă verificarea actualizărilor</string>
+    <string name="view_release">Vedeți versiunea</string>
+    <string name="downloading">Se descarcă…</string>
+    <string name="exporting">Se exportă…</string>
+    <string name="no_updates_available">Nu există actualizări disponibile</string>
+    <string name="new_version_available">Versiune nouă disponibilă: %s</string>
+    <string name="auto_update">Actualizare automată</string>
+    <string name="auto_update_description">Descărcare și instalare automată a actualizărilor în fundal</string>
+    <string name="fdroid_mirror">Oglindă F-Droid</string>
+    <string name="fdroid_mirror_test_all">Selectare automată după latență</string>
+    <string name="fdroid_mirror_testing">Se testează…</string>
+    <string name="fdroid_mirror_latency">%d ms</string>
+    <string name="fdroid_mirror_failed">Eșuat</string>
+    <string name="fdroid_mirror_add">Adăugați o oglindă</string>
+    <string name="fdroid_mirror_name_hint">Nume</string>
+    <string name="fdroid_mirror_url_hint">URL</string>
+    <string name="fdroid_mirror_custom">Personalizată</string>
+    <string name="fdroid_mirror_invalid_url">URL nevalid</string>
+    <string name="fdroid_mirror_add_action">Adăugați</string>
+    <string name="fdroid_mirror_delete">Ștergeți</string>
+
+    <!-- Silent Install -->
+    <string name="silent_install">Instalare silențioasă</string>
+    <string name="silent_install_description">Instalare actualizări fără interacțiune</string>
+    <string name="silent_install_method">Metodă de instalare</string>
+    <string name="silent_install_verify_failed">%s nu este disponibil sau permisiunea a fost refuzată</string>
+    <string name="install_method_package_installer">PackageInstaller</string>
+    <string name="install_method_shizuku">Shizuku</string>
+    <string name="install_method_root">ROOT</string>
+    <string name="package_installer_not_available">Permisiunea de instalare nu a fost acordată</string>
+    <string name="grant_install_permission">Acordați permisiunea de instalare</string>
+    <string name="grant_install_permission_description">Permiteți instalarea aplicațiilor din această sursă</string>
+
+    <!-- Shizuku -->
+    <string name="shizuku_not_available">Shizuku nu este instalat sau nu rulează</string>
+    <string name="shizuku_description">Shizuku permite aplicațiilor să folosească direct API-urile de sistem cu privilegii mai mari</string>
+    <string name="get_shizuku">Obțineți Shizuku</string>
+    <string name="start_shizuku">Porniți Shizuku</string>
+    <string name="request_shizuku">Solicitați Shizuku</string>
+
+    <!-- Time -->
+    <string name="time_just_now">Chiar acum</string>
+    <string name="time_yesterday">Ieri</string>
+    <string name="time_now">Acum</string>
+    <string name="time_yesterday_short">1 z</string>
+    <string name="time_minutes_short">%d min</string>
+    <string name="time_hours_short">%d h</string>
+    <string name="time_days_short">%d z</string>
+    <plurals name="time_minutes_ago">
+        <item quantity="one">acum %d minut</item>
+        <item quantity="few">acum %d minute</item>
+        <item quantity="other">acum %d de minute</item>
+    </plurals>
+    <plurals name="time_hours_ago">
+        <item quantity="one">acum %d oră</item>
+        <item quantity="few">acum %d ore</item>
+        <item quantity="other">acum %d de ore</item>
+    </plurals>
+    <plurals name="time_days_ago">
+        <item quantity="one">acum %d zi</item>
+        <item quantity="few">acum %d zile</item>
+        <item quantity="other">acum %d de zile</item>
+    </plurals>
+
+    <!-- Menu -->
+    <string name="menu_undo">Anulare</string>
+    <string name="menu_redo">Refacere</string>
+    <string name="menu_format">Formatare</string>
+    <string name="menu_delete">Ștergere</string>
+    <string name="menu_share">Partajare</string>
+
+    <!-- Errors -->
+    <string name="error_title">Eroare</string>
+    <string name="error_missing_vpn_permission">Lipsește permisiunea VPN</string>
+    <string name="error_empty_configuration">Configurație goală</string>
+    <string name="error_empty_file">Fișier gol</string>
+    <string name="error_decode_profile">Decodarea profilului nu a reușit: %s</string>
+    <string name="error_invalid_configuration">Configurație sing-box nevalidă: %s</string>
+    <string name="error_profile_not_found">Profilul nu a fost găsit</string>
+    <string name="error_configuration_file_not_found">Fișierul de configurație nu a fost găsit</string>
+    <string name="error_invalid_remote_profile_uri">Nu este un URI valid de profil sing-box la distanță</string>
+    <string name="error_parse_profile_link">Analizarea linkului de profil nu a reușit</string>
+    <string name="error_start_command_server">Pornire server de comenzi</string>
+    <string name="error_create_service">Creare serviciu</string>
+    <string name="error_start_service">Pornire serviciu</string>
+    <string name="error_deprecated_warning">Avertisment de depreciere</string>
+    <string name="error_deprecated_documentation">Documentație</string>
+    <string name="file_manager_missing">Dispozitivul nu are un selector de fișiere standard Android. Instalați unul, de exemplu Material Files.</string>
+    <string name="no_file_manager">Nu s-a găsit niciun manager de fișiere</string>
+
+    <!-- Failed Operations -->
+    <string name="failed_save_profile">Salvarea profilului nu a reușit: %s</string>
+    <string name="failed_save_logs">Salvarea jurnalelor nu a reușit: %s</string>
+    <string name="failed_share_logs">Partajarea jurnalelor nu a reușit: %s</string>
+    <string name="failed_read_configuration">Citirea configurației nu a reușit: %s</string>
+    <string name="failed_export_configuration">Exportarea configurației nu a reușit: %s</string>
+    <string name="failed_update_profile">Actualizarea profilului nu a reușit: %s</string>
+
+    <!-- Success Messages -->
+    <string name="success_profile_saved">Profilul a fost salvat</string>
+    <string name="success_logs_saved">Jurnalele au fost salvate</string>
+    <string name="success_configuration_saved">Configurația a fost salvată</string>
+    <string name="success_configuration_exported">Configurația a fost exportată</string>
+    <string name="copied_to_clipboard">Copiat în clipboard</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_clipboard_empty">Clipboardul este gol</string>
+    <string name="toast_copied_to_clipboard">Exportat în clipboard</string>
+    <string name="toast_imported_from_clipboard">Importat din clipboard</string>
+
+    <!-- Scanning -->
+    <string name="profile_add_scan_use_front_camera">Camera frontală</string>
+    <string name="profile_add_scan_use_vendor_analyzer">Analizor MLKit</string>
+    <string name="profile_add_scan_enable_torch">Lanternă</string>
+    <string name="message_scanning">Se scanează…</string>
+    <string name="message_scan_app_no_apps_found">Nu s-au găsit aplicații corespunzătoare</string>
+    <string name="message_scan_app_found">S-au găsit următoarele aplicații. Alegeți acțiunea dorită.</string>
+
+    <!-- Icon Selection -->
+    <string name="icon">Pictogramă</string>
+    <plurals name="icon_count">
+        <item quantity="one">%d pictogramă</item>
+        <item quantity="few">%d pictograme</item>
+        <item quantity="other">%d de pictograme</item>
+    </plurals>
+    <string name="no_icons_found">Nu s-au găsit pictograme</string>
+    <string name="no_icons_match">Nicio pictogramă nu corespunde cu „%s”</string>
+    <string name="profile_icon">Pictograma profilului</string>
+    <string name="select_icon">Selectați pictograma</string>
+    <string name="select_profile_icon">Selectați pictograma profilului</string>
+    <string name="search_icons_placeholder">Căutați pictograme…</string>
+    <string name="search_icons">Căutați pictograme</string>
+    <string name="close_search">Închideți căutarea</string>
+    <string name="current_icon_format">Actuală: %s</string>
+    <string name="categories">Categorii</string>
+    <string name="all_icons">Toate pictogramele</string>
+    <string name="back_to_categories">Înapoi la categorii</string>
+
+    <!-- QR Code -->
+
+    <!-- QR Stream (QRS) -->
+    <string name="share_as_qrs">Partajați ca flux QR</string>
+    <string name="qrs_fps">FPS</string>
+    <string name="qrs_slice_size">Dimensiune fragment</string>
+    <string name="qrs_what_is_qrs">Ce este QRS</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">Căutați în document</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="content_description_back">Înapoi</string>
+    <string name="content_description_scroll_to_bottom">Derulați până jos</string>
+    <string name="content_description_exit_selection_mode">Ieșiți din modul de selecție</string>
+    <string name="content_description_copy_selected">Copiați selecția</string>
+    <string name="content_description_clear_search">Ștergeți căutarea</string>
+    <string name="content_description_qr_code">Cod QR</string>
+    <string name="content_description_resume_logs">Reluați jurnalele</string>
+    <string name="content_description_pause_logs">Întrerupeți jurnalele</string>
+    <string name="content_description_collapse_search">Restrângeți căutarea</string>
+    <string name="content_description_search_logs">Căutați în jurnale</string>
+    <string name="content_description_more_options">Mai multe opțiuni</string>
+
+    <!-- Tools -->
+    <string name="title_tools">Instrumente</string>
+    <string name="title_network">Rețea</string>
+    <string name="network_quality">Calitatea rețelei</string>
+    <string name="network_quality_url">URL</string>
+    <string name="network_quality_serial">Secvențial</string>
+    <string name="network_quality_http3">HTTP/3</string>
+    <string name="network_quality_max_runtime">Durată maximă</string>
+    <string name="network_quality_max_runtime_30s">30 s</string>
+    <string name="network_quality_max_runtime_60s">60 s</string>
+    <string name="network_quality_start">Porniți testul</string>
+    <string name="network_quality_cancel">Anulați testul</string>
+    <string name="network_quality_idle_latency">Latență în repaus</string>
+    <string name="network_quality_download">Descărcare</string>
+    <string name="network_quality_upload">Încărcare</string>
+    <string name="network_quality_download_rpm">RPM descărcare</string>
+    <string name="network_quality_upload_rpm">RPM încărcare</string>
+    <string name="network_quality_confidence_high">Încredere ridicată</string>
+    <string name="network_quality_confidence_medium">Încredere medie</string>
+    <string name="network_quality_confidence_low">Încredere scăzută</string>
+    <string name="network_quality_metered_title">Conexiune contorizată</string>
+    <string name="network_quality_metered_message">Folosiți o conexiune contorizată. Acest test va consuma o cantitate semnificativă de date.</string>
+    <string name="network_quality_metered_continue">Continuați</string>
+    <string name="tool_configuration">Configurație</string>
+    <string name="tool_results">Rezultate</string>
+    <string name="tool_outbound">Ieșire</string>
+    <string name="tool_default_outbound">Implicit</string>
+
+    <!-- Tailscale -->
+    <string name="tailscale_endpoints">Puncte finale</string>
+
+    <string name="tailscale_status">Status</string>
+    <string name="tailscale_state">Stare</string>
+    <string name="tailscale_network">Rețea</string>
+    <string name="tailscale_hostname">Nume gazdă</string>
+    <string name="tailscale_open_auth_url">Deschideți URL-ul de autentificare</string>
+    <string name="tailscale_open_auth_url_qr_code">Afișați codul QR al URL-ului de autentificare</string>
+    <string name="tailscale_this_device">Acest dispozitiv</string>
+    <string name="tailscale_logout">Deconectați-vă</string>
+    <string name="tailscale_reauthenticate">Reautentificați-vă</string>
+    <string name="tailscale_connected">Conectat</string>
+    <string name="tailscale_not_connected">Neconectat</string>
+    <string name="tailscale_addresses">Adrese Tailscale</string>
+    <string name="tailscale_details">Detalii</string>
+    <string name="tailscale_key_expiry">Expirarea cheii</string>
+    <string name="tailscale_exit_node">Nod de ieșire</string>
+    <string name="tailscale_active">Activ</string>
+    <string name="tailscale_ping">Ping</string>
+    <string name="tailscale_ping_start">Porniți</string>
+    <string name="tailscale_ping_stop">Opriți</string>
+    <string name="tailscale_ping_direct">Conexiune directă</string>
+    <string name="tailscale_ping_derp">Conexiune prin releu DERP</string>
+    <string name="tailscale_ping_peer_relay">Conexiune prin peer relay</string>
+    <string name="tailscale_ping_endpoint">Punct final</string>
+    <string name="tailscale_ping_derp_region">Regiune DERP</string>
+    <string name="tailscale_ping_peer_relay_address">Peer relay</string>
+    <string name="tailscale_ping_connecting">Se conectează…</string>
+    <string name="tailscale_ping_no_data">Nu există date</string>
+    <string name="tailscale_shared_in">Partajat</string>
+    <string name="tailscale_expired">Expirat</string>
+    <string name="tailscale_expires_relative">Expiră %1$s</string>
+    <string name="tailscale_key_expiry_disabled">Expirarea cheii este dezactivată</string>
+    <string name="tailscale_last_seen">Văzut ultima dată</string>
+    <string name="tailscale_available">Disponibil</string>
+    <string name="tailscale_yes">Da</string>
+
+    <!-- Tailscale SSH -->
+    <string name="tailscale_ssh_connect">Conectați-vă prin SSH</string>
+    <string name="tailscale_ssh_options">Opțiuni SSH</string>
+    <string name="tailscale_ssh_username">Nume de utilizator</string>
+    <string name="tailscale_ssh_terminal_type">Tip de terminal</string>
+    <string name="tailscale_ssh_remember_options">Memorare opțiuni SSH</string>
+    <string name="tailscale_ssh_quick_connect">Conectare rapidă</string>
+    <string name="tailscale_ssh_quick_connect_description">Dacă opțiunea este activată, vă puteți conecta rapid la acest dispozitiv din meniul contextual (apăsare lungă) al intrării Tailscale din Instrumente și al intrărilor din lista de dispozitive.\n\nDe asemenea, acest dispozitiv va apărea în meniul „Sesiune nouă” în timpul conexiunilor SSH la alte dispozitive.</string>
+    <string name="tailscale_ssh_terminal_hint">Puteți personaliza aspectul terminalului în Configurări → Configurație Ghostty.</string>
+    <string name="tailscale_ssh_connect_button">Conectați</string>
+    <string name="tailscale_ssh_connecting">Se conectează…</string>
+    <string name="tailscale_ssh_no_sessions">Nicio sesiune activă</string>
+    <string name="terminal_session_ended">Sesiune încheiată</string>
+    <string name="terminal_press_any_key">apăsați orice tastă</string>
+    <string name="tailscale_ssh_new_session">Sesiune nouă</string>
+    <string name="tailscale_ssh_close_session">Închideți sesiunea</string>
+    <string name="terminal_notification_channel">Notificări terminal</string>
+
+    <!-- Terminal Configuration -->
+    <string name="tailscale_terminal_config">Configurație Ghostty</string>
+    <string name="tailscale_terminal_light_theme">Temă luminoasă</string>
+    <string name="tailscale_terminal_dark_theme">Temă întunecată</string>
+    <string name="tailscale_terminal_font_config">Font</string>
+    <string name="tailscale_terminal_font">Familie de fonturi</string>
+    <string name="tailscale_terminal_font_size">Dimensiune font</string>
+    <string name="tailscale_terminal_font_system">Fonturi de sistem</string>
+    <string name="tailscale_terminal_font_imported">Fonturi importate</string>
+    <string name="tailscale_terminal_import_font">Importați din fișier</string>
+    <string name="tailscale_terminal_manage_fonts">Gestionați fonturile importate</string>
+    <string name="tailscale_terminal_manage_fonts_done">Gata</string>
+    <string name="tailscale_terminal_search_themes">Căutați teme</string>
+    <string name="tailscale_terminal_light_config">Configurație luminoasă</string>
+    <string name="tailscale_terminal_dark_config">Configurație întunecată</string>
+    <string name="tailscale_terminal_theme">Temă</string>
+    <string name="tailscale_terminal_custom_config">Configurație personalizată</string>
+    <string name="tailscale_terminal_edit_custom_config">Editați configurația personalizată</string>
+    <string name="tailscale_terminal_light_custom_config">Configurație personalizată luminoasă</string>
+    <string name="tailscale_terminal_dark_custom_config">Configurație personalizată întunecată</string>
+    <string name="tailscale_terminal_font_follow_theme">Conform temei</string>
+    <string name="tailscale_terminal_import_config">Importați din fișier</string>
+
+    <!-- Taildrop -->
+    <plurals name="taildrop_file_count">
+        <item quantity="one">%1$d fișier</item>
+        <item quantity="few">%1$d fișiere</item>
+        <item quantity="other">%1$d de fișiere</item>
+    </plurals>
+    <string name="taildrop_send">Trimiteți</string>
+    <string name="taildrop_receive">Primiți</string>
+    <string name="taildrop_files">Fișiere</string>
+    <string name="taildrop_to">către %1$s</string>
+    <string name="taildrop_from">de la %1$s</string>
+    <string name="taildrop_save">Salvați</string>
+    <string name="taildrop_share">Partajați</string>
+    <string name="taildrop_delete">Ștergeți</string>
+    <string name="taildrop_drop_zone">Plasați fișierele aici pentru a le trimite sau atingeți pentru a le selecta</string>
+    <string name="taildrop_done">Gata</string>
+    <string name="taildrop_no_targets">Niciun dispozitiv nu poate primi fișiere</string>
+    <string name="taildrop_no_files_selected">Niciun fișier selectat</string>
+    <string name="taildrop_connecting">Se conectează…</string>
+    <string name="taildrop_dismiss">Închideți</string>
+    <string name="taildrop_open_app">Deschideți sing-box</string>
+    <string name="taildrop_notification_title">Se trimit fișiere</string>
+
+    <!-- STUN Test -->
+    <string name="stun_test">Test STUN</string>
+    <string name="stun_server">Server</string>
+    <string name="stun_start">Porniți testul</string>
+    <string name="stun_cancel">Anulați testul</string>
+    <string name="stun_external_address">Adresă externă</string>
+    <string name="stun_latency">Latență</string>
+    <string name="stun_nat_mapping">Mapare NAT</string>
+    <string name="stun_nat_filtering">Filtrare NAT</string>
+    <string name="stun_nat_type_detection">Detectarea tipului de NAT</string>
+    <string name="stun_nat_not_supported">Neacceptat de server</string>
+
+    <!-- Shared Report -->
+    <string name="report_empty">Gol</string>
+    <string name="report_section_reports">Rapoarte</string>
+    <string name="report_section_files">Fișiere</string>
+    <string name="report_delete_all">Ștergeți tot</string>
+    <string name="report_share">Partajați</string>
+    <string name="report_with_config">Cu configurație</string>
+    <string name="report_with_log">Cu jurnal</string>
+    <string name="report_share_privacy_warning">Jurnalele și fișierele de configurație pot conține informații private și nu ar trebui făcute publice.</string>
+    <string name="report_share_privacy_warning_config">Fișierele de configurație pot conține informații private și nu ar trebui făcute publice.</string>
+    <string name="report_with_age_encryption">Criptare cu age pentru Project S</string>
+    <string name="report_age_encryption_description">[age](https://github.com/filosottile/age) este un instrument modern și sigur de criptare asimetrică. Dacă opțiunea este activată, fișierul zip este criptat cu cheia publică a acestui proiect, astfel încât poate fi publicat, de exemplu în issue-urile GitHub.</string>
+    <string name="report_metadata">Metadate</string>
+    <string name="report_configuration">Configurație</string>
+    <string name="service_not_started">Serviciul nu este pornit</string>
+    <string name="service_reload_required">Reîncărcați serviciul pentru a aplica modificările</string>
+    <string name="service_restart_required">Reporniți serviciul pentru a aplica modificările</string>
+
+    <!-- Crash Report -->
+    <string name="crash_report">Raport de blocare</string>
+    <string name="crash_report_go_log">Jurnal de blocare Go</string>
+    <string name="crash_report_jvm_log">Jurnal de blocare JVM</string>
+    <string name="crash_report_description">Veți primi un raport atunci când apare o blocare.</string>
+
+    <!-- OOM Report -->
+    <string name="oom_report">Raport OOM</string>
+    <string name="oom_report_description">Când limita de memorie este activată, veți primi un raport dacă memoria serviciului depășește limita. De asemenea, puteți declanșa manual colectarea raportului.</string>
+    <string name="oom_report_fetch">Obțineți raportul de memorie</string>
+    <string name="oom_report_enable_memory_limit">Activare limită de memorie</string>
+    <string name="oom_report_enable_memory_limit_description">Stabilește o limită flexibilă de memorie pentru serviciu. Serviciul va efectua mai multe operațiuni pentru a încerca să rămână în această limită.</string>
+    <string name="oom_report_memory_limit">Limită de memorie</string>
+    <string name="oom_report_kill_connections">Închidere forțată a conexiunilor</string>
+    <string name="oom_report_kill_connections_description">Închide forțat toate conexiunile pentru a elibera memorie când memoria serviciului depășește limita.</string>
+
+    <!-- Power Report -->
+    <string name="power_report">Raport de consum</string>
+    <string name="power_report_enable">Activare raport de consum</string>
+    <string name="power_report_enable_description">Se salvează un raport pentru fiecare rulare a serviciului</string>
+
+    <!-- Xposed Module -->
+    <string name="xposed_description">Îmbunătățire privilegiată pentru sing-box</string>
+
+    <!-- Privileged Enhancement -->
+    <string name="privilege_module_title">Module privilegiate</string>
+    <string name="lsposed_module_activated">Modulul LSPosed este activat</string>
+    <string name="lsposed_module_pending_update">Actualizare în așteptare pentru modulul LSPosed</string>
+    <string name="lsposed_module_pending_downgrade">Retrogradare în așteptare pentru modulul LSPosed</string>
+    <string name="lsposed_module_not_activated">Modulul LSPosed nu este activat</string>
+    <string name="privilege_settings">Îmbunătățire privilegiată</string>
+    <string name="privilege_settings_hide_title">Configurări de ascundere</string>
+    <string name="privilege_settings_hide_description">Contracarare detectare VPN pentru aplicațiile selectate</string>
+    <string name="privilege_settings_hide_manage">Gestionați</string>
+    <string name="privilege_settings_hide_test">Rulați testul</string>
+    <string name="privilege_settings_hide_test_result">Rezultatul testului</string>
+    <string name="privilege_settings_hide_test_running">Se rulează testele de detectare…</string>
+    <string name="privilege_settings_hide_test_not_detected">Nedetectat</string>
+    <string name="privilege_settings_interface_rename_title">Redenumire interfață</string>
+    <string name="privilege_settings_interface_prefix">Prefix interfață</string>
+    <string name="privilege_settings_vpn_detection_title">Detectare VPN</string>
+    <string name="privilege_settings_view_logs">Vedeți jurnalele</string>
+    <string name="privilege_settings_export_debug">Exportați informațiile de depanare</string>
+    <string name="privilege_settings_hook_logs_empty">Nu există jurnale</string>
+    <string name="hook_log_error_service_unavailable">Serviciul de conectivitate nu este disponibil. Reporniți dispozitivul sau activați modulul LSPosed.</string>
+    <string name="hook_log_error_transaction_failed">Tranzacția hook a fost respinsă. Reporniți dispozitivul pentru a încărca modulul LSPosed.</string>
+    <string name="hook_log_error_remote">Eroare la distanță la citirea jurnalelor.</string>
+    <string name="hook_log_error_protocol">Nepotrivire de protocol pentru jurnale. Reporniți dispozitivul pentru a actualiza modulul LSPosed.</string>
+    <string name="hook_log_error_unknown">Eroare necunoscută.</string>
+    <string name="privilege_settings_export_debug_complete">Exportare finalizată</string>
+    <string name="privilege_settings_export_debug_message">Acest fișier conține informații private și nu ar trebui partajat public. Dimensiune: %s</string>
+    <string name="privilege_settings_export_debug_failed">Exportarea informațiilor de depanare nu a reușit: %s</string>
+    <string name="privilege_settings_risky_app_title">Avertisment</string>
+    <string name="privilege_settings_risky_vpn_message_single">Aceasta este o aplicație VPN. Contracararea detectării VPN poate cauza probleme: %1$s</string>
+    <string name="privilege_settings_risky_vpn_message_multi">Acestea sunt aplicații VPN. Contracararea detectării VPN poate cauza probleme: %1$s</string>
+    <string name="privilege_settings_risky_management_message_single">Această aplicație are permisiuni de gestionare a rețelei. Contracararea detectării VPN poate cauza probleme: %1$s</string>
+    <string name="privilege_settings_risky_management_message_multi">Aceste aplicații au permisiuni de gestionare a rețelei. Contracararea detectării VPN poate cauza probleme: %1$s</string>
+    <string name="privilege_module_restart_action">Reporniți</string>
+    <string name="privilege_module_restart_failed">Solicitarea repornirii nu a reușit: %1$s</string>
+    <string name="privilege_module_restart_notification_title">Este necesară repornirea</string>
+    <string name="privilege_module_restart_notification_message">Modulul LSPosed a fost actualizat. Reporniți dispozitivul pentru a aplica modificările.</string>
+    <string name="privilege_module_restart_channel">Modul LSPosed</string>
+
+    <!-- Remote Control -->
+    <string name="remote_control">Control la distanță</string>
+    <string name="remote_no_servers">Niciun server</string>
+    <string name="remote_new_server">Server nou</string>
+    <string name="remote_edit_server">Editare server</string>
+    <string name="remote_local_device">Dispozitiv local</string>
+    <string name="remote_manage_servers">Gestionare servere…</string>
+    <string name="remote_secret">Secret</string>
+    <string name="remote_optional">Opțional</string>
+    <string name="remote_connecting">Se conectează…</string>
+    <string name="remote_disconnect">Deconectați</string>
+    <string name="remote_invalid_url">URL de server nevalid: %1$s. Format așteptat: host:port, http://host:port sau https://host:port</string>
+    <string name="remote_connect_failed">Conectarea la serverul la distanță %1$s nu a reușit</string>
+    <string name="remote_disconnected_from">Deconectat de la serverul la distanță %1$s</string>
+    <string name="remote_checking">Se verifică…</string>
+    <string name="remote_available">Disponibil</string>
+    <string name="remote_unavailable">Indisponibil</string>
+
+    <string name="title_services">Servicii</string>
+    <string name="usbip_no_server">Nu s-a găsit niciun usbip-server</string>
+    <string name="usbip_no_devices">Alegeți un dispozitiv USB pentru a-l partaja prin acest usbip-server.</string>
+    <string name="usbip_no_usb_devices">Niciun dispozitiv USB conectat</string>
+    <string name="usbip_connect_device">Conectați un dispozitiv USB</string>
+    <string name="usbip_detach">Detașați</string>
+    <string name="usbip_state_attaching">Se atașează…</string>
+    <string name="usbip_state_ready">Pregătit</string>
+    <string name="usbip_state_error">Eroare</string>
+    <string name="usbip_state_idle">Inactiv</string>
+    <string name="usbip_state_attached">Atașat</string>
+    <string name="usbip_state_unavailable">Indisponibil</string>
+    <string name="usbip_identity">Identitate</string>
+    <string name="usbip_connection">Conexiune</string>
+    <string name="usbip_class_interfaces">Clasă și interfețe</string>
+    <string name="usbip_product">Produs</string>
+    <string name="usbip_serial">Număr de serie</string>
+    <string name="usbip_version">Versiune</string>
+    <string name="usbip_bus_id">ID magistrală</string>
+    <string name="usbip_backend">Backend</string>
+    <string name="usbip_speed">Viteză</string>
+    <string name="usbip_bus_device">Magistrală / dispozitiv</string>
+    <string name="usbip_device_class">Clasa dispozitivului</string>
+    <string name="usbip_configuration">Configurație</string>
+    <string name="usbip_interface">Interfața %1$d</string>
+    <string name="usbip_notification_title">Partajare USB/IP</string>
+    <plurals name="usbip_notification_text">
+        <item quantity="one">Se partajează %1$d dispozitiv USB</item>
+        <item quantity="few">Se partajează %1$d dispozitive USB</item>
+        <item quantity="other">Se partajează %1$d de dispozitive USB</item>
+    </plurals>
+
+    <string name="endpoint_status">Status</string>
+    <string name="endpoint_state">Stare</string>
+    <string name="endpoint_authentication">Autentificare</string>
+    <string name="endpoint_open_auth_url">Deschideți URL-ul de autentificare</string>
+    <string name="endpoint_open_auth_url_qr_code">Afișați codul QR al URL-ului de autentificare</string>
+    <string name="endpoint_server">Server</string>
+    <string name="endpoint_network">Rețea</string>
+    <string name="endpoint_cipher">Cifru</string>
+    <string name="endpoint_flavor">Variantă de protocol</string>
+    <string name="endpoint_transport">Transport</string>
+    <string name="endpoint_connected">Conectat</string>
+    <string name="endpoint_username">Nume de utilizator</string>
+    <string name="endpoint_password">Parolă</string>
+    <string name="endpoint_response">Răspuns</string>
+    <string name="endpoint_submit">Trimiteți</string>
+    <string name="endpoint_continue">Continuați</string>
+    <string name="endpoint_verifying">Se verifică</string>
+    <string name="endpoint_globalprotect_sso_unsupported_android">Autentificarea GlobalProtect SAML prin browser nu este acceptată pe Android.</string>
+    <string name="endpoint_browser_cookie_missing">Autentificarea prin browser s-a încheiat fără cookie-ul VPN necesar.</string>
+    <string name="endpoint_browser_navigation_failed">Navigarea în browser nu a reușit: %1$s</string>
+    <string name="endpoint_browser_too_many_windows">Pagina de autentificare a deschis prea multe ferestre de browser.</string>
+    <string name="endpoint_browser_profile_unavailable">Autentificarea prin browser nu este disponibilă pe acest dispozitiv.</string>
+</resources>

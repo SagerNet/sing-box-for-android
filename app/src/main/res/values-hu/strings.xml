@@ -1,0 +1,738 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- App -->
+    <string name="app_version_title">Alkalmazás verziója</string>
+    <string name="badge_new">Új</string>
+    <string name="language">Nyelv</string>
+    <string name="system_default">Rendszer alapértelmezése</string>
+
+    <!-- Common Actions -->
+    <string name="ok">OK</string>
+    <string name="cancel">Mégse</string>
+    <string name="save">Mentés</string>
+    <string name="discard">Elvetés</string>
+    <string name="edit">Szerkesztés</string>
+    <string name="close">Bezárás</string>
+    <string name="dismiss">Elvetés</string>
+    <string name="stop">Leállítás</string>
+    <string name="reset">Visszaállítás</string>
+    <string name="destroy">Megsemmisítés</string>
+    <string name="clear">Törlés</string>
+    <string name="browse">Tallózás</string>
+    <string name="search">Keresés</string>
+    <string name="action">Művelet</string>
+    <string name="action_start">Indítás</string>
+    <string name="action_deselect">Kijelölés megszüntetése</string>
+    <string name="action_reload">Újratöltés</string>
+    <string name="action_restart">Újraindítás</string>
+    <string name="action_toggle">Átkapcsolás</string>
+    <string name="expand">Kibontás</string>
+    <string name="collapse">Összecsukás</string>
+    <string name="expand_all">Összes kibontása</string>
+    <string name="collapse_all">Összes összecsukása</string>
+    <string name="previous">Előző</string>
+    <string name="next">Következő</string>
+    <string name="update">Frissítés</string>
+    <string name="read_more">További információ</string>
+    <string name="no_thanks">Köszönöm, nem</string>
+    <string name="more_options">További lehetőségek</string>
+
+    <!-- Common States -->
+    <string name="enabled">Bekapcsolva</string>
+    <string name="disabled">Kikapcsolva</string>
+    <string name="loading">Betöltés…</string>
+    <string name="calculating">Számítás…</string>
+    <string name="auto">Automatikus</string>
+    <string name="success">Sikeres</string>
+    <string name="default_text">Alapértelmezett</string>
+
+    <!-- Navigation Titles -->
+    <string name="title_dashboard">Irányítópult</string>
+    <string name="title_configuration">Profilok</string>
+    <string name="title_log">Naplók</string>
+    <string name="title_settings">Beállítások</string>
+    <string name="title_app_settings">Alkalmazás</string>
+    <string name="title_new_profile">Új profil</string>
+    <string name="title_edit_profile">Profil szerkesztése</string>
+    <string name="title_edit_configuration">Konfiguráció szerkesztése</string>
+    <string name="title_groups">Csoportok</string>
+    <string name="title_debug">Hibakeresés</string>
+    <string name="title_connections">Kapcsolatok</string>
+    <string name="title_others">Egyéb</string>
+    <string name="title_scan_result">Beolvasás eredménye</string>
+
+    <!-- Status -->
+    <string name="status_default">A szolgáltatás nem fut</string>
+    <string name="status_starting">Indítás</string>
+    <string name="status_stopping">Leállítás</string>
+    <string name="status_started">Elindítva</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_items">Irányítópult elemei</string>
+    <string name="memory">Memória</string>
+    <string name="goroutines">Gorutinok</string>
+    <string name="upload">Feltöltés</string>
+    <string name="download">Letöltés</string>
+    <string name="connections_in">Bejövő</string>
+    <string name="connections_out">Kimenő</string>
+    <string name="clash_mode">Clash mód</string>
+    <string name="mode">Mód</string>
+    <string name="system_proxy">Rendszerproxy</string>
+    <string name="url_test">Teszt</string>
+    <string name="drag_handle_to_reorder">Az elemek átrendezéséhez húzza a fogantyút</string>
+    <string name="drag_to_reorder">Húzással átrendezhető</string>
+    <string name="reset_order">Sorrend visszaállítása</string>
+
+    <!-- Connections -->
+    <string name="search_connections">Kapcsolatok keresése…</string>
+    <string name="close_connections_confirm">Bezárja az összes kapcsolatot?</string>
+    <string name="connection_state_all">Összes</string>
+    <string name="connection_state_active">Aktív</string>
+    <string name="connection_state_closed">Lezárt</string>
+    <string name="connection_empty_all">Nincsenek kapcsolatok</string>
+    <string name="connection_empty_active">Nincsenek aktív kapcsolatok</string>
+    <string name="connection_empty_closed">Nincsenek lezárt kapcsolatok</string>
+    <string name="connection_empty_search">Nincsenek egyező kapcsolatok</string>
+    <string name="connection_sort_date">Dátum</string>
+    <string name="connection_sort_traffic">Forgalom</string>
+    <string name="connection_sort_traffic_total">Teljes forgalom</string>
+    <string name="connection_close">Bezárás</string>
+    <string name="connection_close_all">Összes bezárása</string>
+    <string name="connection_state">Állapot</string>
+    <string name="connection_details">Kapcsolat részletei</string>
+    <string name="connection_section_basic">Alapadatok</string>
+    <string name="connection_section_metadata">Metaadatok</string>
+    <string name="connection_section_process">Folyamatadatok</string>
+    <string name="connection_created_at">Létrehozva</string>
+    <string name="connection_closed_at">Lezárva</string>
+    <string name="connection_duration">Időtartam</string>
+    <string name="connection_uplink">Feltöltés</string>
+    <string name="connection_downlink">Letöltés</string>
+    <string name="connection_inbound">Bejövő</string>
+    <string name="connection_inbound_type">Bejövő típusa</string>
+    <string name="connection_outbound">Kimenő</string>
+    <string name="connection_outbound_type">Kimenő típusa</string>
+    <string name="connection_ip_version">IP-verzió</string>
+    <string name="connection_network">Hálózat</string>
+    <string name="connection_source">Forrás</string>
+    <string name="connection_destination">Cél</string>
+    <string name="connection_domain">Domain</string>
+    <string name="connection_protocol">Protokoll</string>
+    <string name="connection_user">Felhasználó</string>
+    <string name="connection_from_outbound">Kimenőből</string>
+    <string name="connection_match_rule">Egyező szabály</string>
+    <string name="connection_chain">Lánc</string>
+    <string name="connection_process_id">Folyamatazonosító</string>
+    <string name="connection_user_id">Felhasználói azonosító</string>
+    <string name="connection_user_name">Felhasználónév</string>
+    <string name="connection_process_path">Folyamat elérési útja</string>
+    <string name="connection_package_name">Csomagnév</string>
+
+    <!-- Profiles -->
+    <string name="no_profiles">Nincs beállított profil</string>
+    <string name="add_profile">Profil hozzáadása</string>
+    <string name="update_profile">Profil frissítése</string>
+    <string name="import_remote_profile">Távoli profil importálása</string>
+    <string name="import_remote_profile_message">Biztosan importálja a következő távoli profilt: %1$s? A konfiguráció letöltéséhez a következőhöz fog csatlakozni: %2$s.</string>
+    <string name="import_from_file_description">Konfiguráció importálása helyi fájlból</string>
+    <string name="scan_qr_code_description">Konfigurációs QR-kód beolvasása</string>
+    <string name="create_new_profile_description">Új profil létrehozása a semmiből</string>
+    <string name="icloud_profile_unsupported">Az iCloud-profilok nem támogatottak ezen a platformon</string>
+    <string name="profile_name">Név</string>
+    <string name="profile_type">Típus</string>
+    <string name="profile_source">Forrás</string>
+    <string name="profile_import_file">Fájl importálása</string>
+    <string name="profile_create">Létrehozás</string>
+    <string name="profile_share_url">URL megosztása QR-kódként</string>
+    <string name="profile_input_required">Kötelező</string>
+    <string name="profile_update">Frissítés</string>
+    <string name="profile_auto_update">Automatikus frissítés</string>
+    <string name="profile_auto_update_interval">Automatikus frissítés gyakorisága (perc)</string>
+    <string name="profile_auto_update_interval_minimum_hint">A minimális érték 15</string>
+    <string name="profile_type_local">Helyi</string>
+    <string name="profile_type_remote">Távoli</string>
+    <string name="profile_type_remote_updated">Távoli • %s</string>
+    <string name="profile_source_create_new">Új létrehozása</string>
+    <string name="profile_source_import">Importálás</string>
+    <string name="profile_add_import_file">Importálás fájlból</string>
+    <string name="profile_add_scan_qr_code">QR-kód beolvasása</string>
+    <string name="profile_add_create_manually">Létrehozás manuálisan</string>
+    <string name="profile_override">Profil felülbírálása</string>
+    <string name="basic_information">Alapadatok</string>
+    <string name="remote_configuration">Távoli konfiguráció</string>
+    <string name="last_updated_format">Utoljára frissítve: %s</string>
+    <string name="content">Tartalom</string>
+    <string name="json_viewer">JSON-megjelenítő</string>
+    <string name="json_editor">JSON-szerkesztő</string>
+    <string name="view_configuration">Konfiguráció megtekintése</string>
+    <string name="save_as_file">Mentés fájlként</string>
+    <string name="share_as_file">Megosztás fájlként</string>
+    <string name="save_content_json">Tartalom mentése JSON-fájlként</string>
+    <string name="share_content_json">Tartalom megosztása JSON-fájlként</string>
+    <string name="unsaved_changes">Nem mentett módosítások</string>
+    <string name="unsaved_changes_message">Nem mentett módosításai vannak. Elveti őket?</string>
+    <string name="import_profile_confirm_title">Profil importálása</string>
+    <string name="import_profile_confirm_message">Importálja a(z) „%s” profilt?</string>
+    <string name="import_action">Importálás</string>
+
+    <!-- Groups -->
+    <string name="group_selected_title">Kiválasztva</string>
+
+    <!-- Log -->
+    <string name="log_level">Naplózási szint</string>
+    <string name="filter_label">Szűrő: %s</string>
+    <string name="clear_filter">Törlés</string>
+    <string name="clear_logs">Naplók törlése</string>
+    <string name="search_logs_placeholder">Keresés a naplókban…</string>
+    <string name="logs_copied_to_clipboard">Naplók vágólapra másolva</string>
+    <string name="no_logs_to_copy">Nincs másolható napló</string>
+    <string name="no_logs_to_share">Nincs megosztható napló</string>
+    <string name="intent_share_logs">Naplók megosztása</string>
+    <string name="selected_count">%d kiválasztva</string>
+    <string name="not_selected">Nincs kiválasztva</string>
+    <string name="save_to_clipboard">Vágólapra</string>
+    <string name="save_to_file">Fájlba</string>
+
+    <!-- Settings -->
+    <string name="service">Szolgáltatás</string>
+    <string name="core">Mag</string>
+    <string name="core_version_title">Mag verziója</string>
+    <string name="core_data_size">Adatméret</string>
+    <string name="about">Névjegy</string>
+    <string name="source_code">Forráskód</string>
+    <string name="sponsor">Támogatás</string>
+    <string name="working_directory">Munkakönyvtár</string>
+    <string name="beta_settings">Béta beállítások</string>
+    <string name="disable_deprecated_warnings">Elavult funkciókra vonatkozó figyelmeztetések kikapcsolása</string>
+    <string name="cache_size">Gyorsítótár mérete</string>
+    <string name="clear_cache">Gyorsítótár törlése</string>
+    <string name="notification_settings">Értesítés</string>
+    <string name="enable_notification">Értesítés bekapcsolása</string>
+    <string name="dynamic_notification">Valós idejű sebesség megjelenítése az értesítésben</string>
+    <string name="disable_notification_description">Az Android korlátozásai miatt először meg kell adnia az értesítési engedélyt, majd a Beállításokban kikapcsolhatja az értesítési kategóriát.</string>
+    <string name="disable_notification_description_legacy">Az Android korlátozásai miatt először meg kell adnia az értesítési engedélyt, majd az Alkalmazásinformációkban kikapcsolhatja az értesítéseket.</string>
+    <string name="allow_bypass">Megkerülés engedélyezése</string>
+    <string name="allow_bypass_description">Ha be van kapcsolva, az alkalmazások megkerülhetik ezt a VPN-kapcsolatot, és közvetlenül a mögöttes hálózatot használhatják.</string>
+    <string name="android_documentation">Android-dokumentáció</string>
+    <string name="auto_redirect">Automatikus átirányítás</string>
+    <string name="auto_redirect_description">ROOT-jogosultság szükséges</string>
+    <string name="system_http_proxy">Rendszerszintű HTTP-proxy</string>
+    <string name="update_settings">Frissítési beállítások</string>
+
+    <!-- Per-App Proxy -->
+    <string name="per_app_proxy">Alkalmazásonkénti proxy</string>
+    <string name="per_app_proxy_mode">Proxy mód</string>
+    <string name="per_app_proxy_mode_include">Belefoglalás</string>
+    <string name="per_app_proxy_mode_include_description">Csak a kiválasztott alkalmazások forgalma halad át a VPN-en</string>
+    <string name="per_app_proxy_mode_exclude">Kizárás</string>
+    <string name="per_app_proxy_mode_exclude_description">A kiválasztott alkalmazások ki lesznek zárva a VPN-ből</string>
+    <string name="per_app_proxy_action_copy">Másolás</string>
+    <string name="per_app_proxy_action_copy_package_name">Csomagnév</string>
+    <string name="per_app_proxy_action_copy_uid">UID</string>
+    <string name="per_app_proxy_sort_mode">Rendezés</string>
+    <string name="per_app_proxy_sort_mode_name">Név szerint</string>
+    <string name="per_app_proxy_sort_mode_package_name">Csomagnév szerint</string>
+    <string name="per_app_proxy_sort_mode_uid">UID szerint</string>
+    <string name="per_app_proxy_sort_mode_install_time">Telepítés ideje szerint</string>
+    <string name="per_app_proxy_sort_mode_update_time">Frissítés ideje szerint</string>
+    <string name="per_app_proxy_sort_mode_reverse">Fordított sorrend</string>
+    <string name="per_app_proxy_filter">Szűrő</string>
+    <string name="per_app_proxy_hide_system_apps">Rendszeralkalmazások elrejtése</string>
+    <string name="per_app_proxy_hide_offline_apps">Offline alkalmazások elrejtése</string>
+    <string name="per_app_proxy_hide_disabled_apps">Letiltott alkalmazások elrejtése</string>
+    <string name="per_app_proxy_select">Kiválasztás</string>
+    <string name="per_app_proxy_select_all">Összes kiválasztása</string>
+    <string name="per_app_proxy_select_none">Összes kijelölés törlése</string>
+    <string name="per_app_proxy_backup">Biztonsági mentés</string>
+    <string name="per_app_proxy_import">Importálás vágólapról</string>
+    <string name="per_app_proxy_export">Exportálás vágólapra</string>
+    <string name="per_app_proxy_scan">Keresés</string>
+    <string name="per_app_proxy_scan_china_apps">Kínai alkalmazások</string>
+    <string name="per_app_proxy_manage">Kezelés</string>
+    <string name="content_description_app_icon">Alkalmazásikon</string>
+    <string name="per_app_proxy_managed_mode">Felügyelt mód</string>
+    <string name="per_app_proxy_managed_mode_description">Kínai alkalmazások automatikus kizárása</string>
+    <string name="per_app_proxy_package_query_mode">Mód</string>
+    <string name="per_app_proxy_shizuku_required">Play Áruházból telepítve az alkalmazásonkénti proxyhoz Shizuku szükséges. A Google Play nem engedélyezi számunkra az alkalmazások listázásához szükséges QUERY_ALL_PACKAGES engedély használatát (miközben más hasonló alkalmazásoknak nem tiltja meg).</string>
+    <string name="per_app_proxy_root_required">Play Áruházból telepítve az alkalmazásonkénti proxyhoz ROOT szükséges. A Google Play nem engedélyezi számunkra az alkalmazások listázásához szükséges QUERY_ALL_PACKAGES engedély használatát (miközben más hasonló alkalmazásoknak nem tiltja meg).</string>
+    <string name="privileged_access_required">A teljes alkalmazáslista lekéréséhez Root- vagy Shizuku-hozzáférés szükséges</string>
+
+    <!-- Permissions -->
+    <string name="background_permission">Háttérengedély</string>
+    <string name="background_permission_description">Adja meg a szükséges engedélyeket a VPN megfelelő működéséhez.\n\nHa kínai gyártó készülékét használja, előfordulhat, hogy a kártya az engedély megadása után sem tűnik el.</string>
+    <string name="request_background_permission">Akkumulátor-optimalizálás figyelmen kívül hagyása</string>
+    <string name="location_permission_title">Helymeghatározási engedély</string>
+    <string name="location_permission_description">A profilja &lt;strong&gt;&lt;tt&gt;wifi_ssid&lt;/tt&gt; vagy &lt;tt&gt;wifi_bssid&lt;/tt&gt; útválasztási szabályokat&lt;/strong&gt; tartalmaz. Ezek működéséhez a sing-box &lt;strong&gt;a háttérben&lt;/strong&gt; használja a &lt;strong&gt;helymeghatározási&lt;/strong&gt; engedélyt a csatlakoztatott Wi-Fi-hálózat adatainak lekéréséhez. Az adatokat &lt;strong&gt;kizárólag útválasztásra&lt;/strong&gt; használja.</string>
+    <string name="location_permission_background_description">Android 10 és újabb rendszeren &lt;strong&gt;háttérbeli helymeghatározási&lt;/strong&gt; engedély szükséges. Az engedély megadásához válassza a &lt;strong&gt;Mindig engedélyezett&lt;/strong&gt; lehetőséget.</string>
+    <string name="local_network_permission_title">Helyi hálózati engedély</string>
+    <string name="local_network_permission_description">Az Android 17 és újabb verziók helyi hálózati engedélyt igényelnek a Wi-Fi- vagy Ethernet-hálózat eléréséhez. Az Android ezt a közeli eszközökre vonatkozó engedélyként kéri.</string>
+    <string name="notification_permission_title">Értesítési engedély</string>
+    <string name="notification_permission_required_description">Értesítésküldési engedély nélkül a sing-box nem tudja megjeleníteni a valós idejű hálózati sebességet. A szolgáltatás indítása előtt adja meg az engedélyt, vagy kapcsolja ki a valós idejű hálózati sebesség értesítését.</string>
+    <string name="root_access_required">Root-hozzáférés szükséges</string>
+    <string name="root_access_denied">Root-hozzáférés megtagadva</string>
+
+    <!-- Updates -->
+    <string name="check_update">Frissítések keresése</string>
+    <string name="check_update_automatic">Automatikus frissítéskeresés</string>
+    <string name="check_update_prompt_play">Bekapcsolja az automatikus frissítéskeresést a **Play Áruházból**?</string>
+    <string name="check_update_prompt_github">Bekapcsolja az automatikus frissítéskeresést a **GitHubról**?</string>
+    <string name="update_source">Frissítési forrás</string>
+    <string name="update_source_github">GitHub</string>
+    <string name="update_source_fdroid">F-Droid</string>
+    <string name="github_token">GitHub-token</string>
+    <string name="github_token_description">Magasabb GitHub API-kéréskorlátok</string>
+    <string name="update_track">Frissítési csatorna</string>
+    <string name="update_track_stable">Stabil</string>
+    <string name="update_track_beta">Béta</string>
+    <string name="update_track_not_supported">A jelenlegi csatorna még nem támogatja a frissítéskeresést</string>
+    <string name="view_release">Kiadás megtekintése</string>
+    <string name="downloading">Letöltés…</string>
+    <string name="exporting">Exportálás…</string>
+    <string name="no_updates_available">Nincs elérhető frissítés</string>
+    <string name="new_version_available">Új verzió érhető el: %s</string>
+    <string name="auto_update">Automatikus frissítés</string>
+    <string name="auto_update_description">Frissítések automatikus letöltése és telepítése a háttérben</string>
+    <string name="fdroid_mirror">F-Droid-tükör</string>
+    <string name="fdroid_mirror_test_all">Automatikus kiválasztás késleltetés alapján</string>
+    <string name="fdroid_mirror_testing">Tesztelés…</string>
+    <string name="fdroid_mirror_latency">%d ms</string>
+    <string name="fdroid_mirror_failed">Sikertelen</string>
+    <string name="fdroid_mirror_add">Tükör hozzáadása</string>
+    <string name="fdroid_mirror_name_hint">Név</string>
+    <string name="fdroid_mirror_url_hint">URL</string>
+    <string name="fdroid_mirror_custom">Egyéni</string>
+    <string name="fdroid_mirror_invalid_url">Érvénytelen URL</string>
+    <string name="fdroid_mirror_add_action">Hozzáadás</string>
+    <string name="fdroid_mirror_delete">Törlés</string>
+
+    <!-- Silent Install -->
+    <string name="silent_install">Csendes telepítés</string>
+    <string name="silent_install_description">Frissítések telepítése felhasználói beavatkozás nélkül</string>
+    <string name="silent_install_method">Telepítési mód</string>
+    <string name="silent_install_verify_failed">%s nem érhető el, vagy az engedély megtagadva</string>
+    <string name="install_method_package_installer">PackageInstaller</string>
+    <string name="install_method_shizuku">Shizuku</string>
+    <string name="install_method_root">ROOT</string>
+    <string name="package_installer_not_available">A telepítési engedély nincs megadva</string>
+    <string name="grant_install_permission">Telepítési engedély megadása</string>
+    <string name="grant_install_permission_description">Alkalmazások telepítésének engedélyezése ebből a forrásból</string>
+
+    <!-- Shizuku -->
+    <string name="shizuku_not_available">A Shizuku nincs telepítve vagy nem fut</string>
+    <string name="shizuku_description">A Shizuku lehetővé teszi, hogy az alkalmazások magasabb jogosultsággal, közvetlenül használják a rendszer API-jait</string>
+    <string name="get_shizuku">Shizuku beszerzése</string>
+    <string name="start_shizuku">Shizuku indítása</string>
+    <string name="request_shizuku">Shizuku kérése</string>
+
+    <!-- Time -->
+    <string name="time_just_now">Az imént</string>
+    <string name="time_yesterday">Tegnap</string>
+    <string name="time_now">Most</string>
+    <string name="time_yesterday_short">1 n</string>
+    <string name="time_minutes_short">%d p</string>
+    <string name="time_hours_short">%d ó</string>
+    <string name="time_days_short">%d n</string>
+    <plurals name="time_minutes_ago">
+        <item quantity="one">%d perce</item>
+        <item quantity="other">%d perce</item>
+    </plurals>
+    <plurals name="time_hours_ago">
+        <item quantity="one">%d órája</item>
+        <item quantity="other">%d órája</item>
+    </plurals>
+    <plurals name="time_days_ago">
+        <item quantity="one">%d napja</item>
+        <item quantity="other">%d napja</item>
+    </plurals>
+
+    <!-- Menu -->
+    <string name="menu_undo">Visszavonás</string>
+    <string name="menu_redo">Ismétlés</string>
+    <string name="menu_format">Formázás</string>
+    <string name="menu_delete">Törlés</string>
+    <string name="menu_share">Megosztás</string>
+
+    <!-- Errors -->
+    <string name="error_title">Hiba</string>
+    <string name="error_missing_vpn_permission">Hiányzó VPN-engedély</string>
+    <string name="error_empty_configuration">Üres konfiguráció</string>
+    <string name="error_empty_file">Üres fájl</string>
+    <string name="error_decode_profile">Nem sikerült dekódolni a profilt: %s</string>
+    <string name="error_invalid_configuration">Érvénytelen sing-box-konfiguráció: %s</string>
+    <string name="error_profile_not_found">A profil nem található</string>
+    <string name="error_configuration_file_not_found">A konfigurációs fájl nem található</string>
+    <string name="error_invalid_remote_profile_uri">Érvénytelen sing-box távoli profil URI</string>
+    <string name="error_parse_profile_link">Nem sikerült feldolgozni a profilhivatkozást</string>
+    <string name="error_start_command_server">Parancskiszolgáló indítása</string>
+    <string name="error_create_service">Szolgáltatás létrehozása</string>
+    <string name="error_start_service">Szolgáltatás indítása</string>
+    <string name="error_deprecated_warning">Elavulási figyelmeztetés</string>
+    <string name="error_deprecated_documentation">Dokumentáció</string>
+    <string name="file_manager_missing">Az eszközről hiányzik az Android szabványos fájlválasztója. Telepítsen egyet, például a Material Files alkalmazást.</string>
+    <string name="no_file_manager">Nem található fájlkezelő</string>
+
+    <!-- Failed Operations -->
+    <string name="failed_save_profile">Nem sikerült menteni a profilt: %s</string>
+    <string name="failed_save_logs">Nem sikerült menteni a naplókat: %s</string>
+    <string name="failed_share_logs">Nem sikerült megosztani a naplókat: %s</string>
+    <string name="failed_read_configuration">Nem sikerült beolvasni a konfigurációt: %s</string>
+    <string name="failed_export_configuration">Nem sikerült exportálni a konfigurációt: %s</string>
+    <string name="failed_update_profile">Nem sikerült frissíteni a profilt: %s</string>
+
+    <!-- Success Messages -->
+    <string name="success_profile_saved">Profil sikeresen mentve</string>
+    <string name="success_logs_saved">Naplók sikeresen mentve</string>
+    <string name="success_configuration_saved">Konfiguráció mentve</string>
+    <string name="success_configuration_exported">Konfiguráció sikeresen exportálva</string>
+    <string name="copied_to_clipboard">Vágólapra másolva</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_clipboard_empty">A vágólap üres</string>
+    <string name="toast_copied_to_clipboard">Exportálva a vágólapra</string>
+    <string name="toast_imported_from_clipboard">Importálva a vágólapról</string>
+
+    <!-- Scanning -->
+    <string name="profile_add_scan_use_front_camera">Elülső kamera</string>
+    <string name="profile_add_scan_use_vendor_analyzer">MLKit-elemző</string>
+    <string name="profile_add_scan_enable_torch">Zseblámpa</string>
+    <string name="message_scanning">Keresés…</string>
+    <string name="message_scan_app_no_apps_found">Nem található egyező alkalmazás</string>
+    <string name="message_scan_app_found">A következő alkalmazások találhatók. Válassza ki a kívánt műveletet.</string>
+
+    <!-- Icon Selection -->
+    <string name="icon">Ikon</string>
+    <plurals name="icon_count">
+        <item quantity="one">%d ikon</item>
+        <item quantity="other">%d ikon</item>
+    </plurals>
+    <string name="no_icons_found">Nem található ikon</string>
+    <string name="no_icons_match">Nincs a(z) „%s” kifejezésnek megfelelő ikon</string>
+    <string name="profile_icon">Profilikon</string>
+    <string name="select_icon">Ikon kiválasztása</string>
+    <string name="select_profile_icon">Profilikon kiválasztása</string>
+    <string name="search_icons_placeholder">Ikonok keresése…</string>
+    <string name="search_icons">Ikonok keresése</string>
+    <string name="close_search">Keresés bezárása</string>
+    <string name="current_icon_format">Jelenlegi: %s</string>
+    <string name="categories">Kategóriák</string>
+    <string name="all_icons">Összes ikon</string>
+    <string name="back_to_categories">Vissza a kategóriákhoz</string>
+
+    <!-- QR Code -->
+
+    <!-- QR Stream (QRS) -->
+    <string name="share_as_qrs">Megosztás QR Streamként</string>
+    <string name="qrs_fps">Képkocka/s</string>
+    <string name="qrs_slice_size">Szelet mérete</string>
+    <string name="qrs_what_is_qrs">Mi az a QRS?</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">Keresés a dokumentumban</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="content_description_back">Vissza</string>
+    <string name="content_description_scroll_to_bottom">Görgetés az aljára</string>
+    <string name="content_description_exit_selection_mode">Kilépés a kijelölési módból</string>
+    <string name="content_description_copy_selected">Kijelöltek másolása</string>
+    <string name="content_description_clear_search">Keresés törlése</string>
+    <string name="content_description_qr_code">QR-kód</string>
+    <string name="content_description_resume_logs">Naplózás folytatása</string>
+    <string name="content_description_pause_logs">Naplózás szüneteltetése</string>
+    <string name="content_description_collapse_search">Keresés összecsukása</string>
+    <string name="content_description_search_logs">Keresés a naplókban</string>
+    <string name="content_description_more_options">További lehetőségek</string>
+
+    <!-- Tools -->
+    <string name="title_tools">Eszközök</string>
+    <string name="title_network">Hálózat</string>
+    <string name="network_quality">Hálózati minőség</string>
+    <string name="network_quality_url">URL</string>
+    <string name="network_quality_serial">Soros</string>
+    <string name="network_quality_http3">HTTP/3</string>
+    <string name="network_quality_max_runtime">Maximális futásidő</string>
+    <string name="network_quality_max_runtime_30s">30 mp</string>
+    <string name="network_quality_max_runtime_60s">60 mp</string>
+    <string name="network_quality_start">Teszt indítása</string>
+    <string name="network_quality_cancel">Teszt megszakítása</string>
+    <string name="network_quality_idle_latency">Késleltetés üresjáratban</string>
+    <string name="network_quality_download">Letöltés</string>
+    <string name="network_quality_upload">Feltöltés</string>
+    <string name="network_quality_download_rpm">Letöltési RPM</string>
+    <string name="network_quality_upload_rpm">Feltöltési RPM</string>
+    <string name="network_quality_confidence_high">Megbízhatóság: magas</string>
+    <string name="network_quality_confidence_medium">Megbízhatóság: közepes</string>
+    <string name="network_quality_confidence_low">Megbízhatóság: alacsony</string>
+    <string name="network_quality_metered_title">Forgalomkorlátos kapcsolat</string>
+    <string name="network_quality_metered_message">Forgalomkorlátos kapcsolatot használ. Ez a teszt jelentős mennyiségű adatot fog felhasználni.</string>
+    <string name="network_quality_metered_continue">Folytatás</string>
+    <string name="tool_configuration">Konfiguráció</string>
+    <string name="tool_results">Eredmények</string>
+    <string name="tool_outbound">Kimenő</string>
+    <string name="tool_default_outbound">Alapértelmezett</string>
+
+    <!-- Tailscale -->
+    <string name="tailscale_endpoints">Végpontok</string>
+
+    <string name="tailscale_status">Állapot</string>
+    <string name="tailscale_state">Állapot</string>
+    <string name="tailscale_network">Hálózat</string>
+    <string name="tailscale_hostname">Gazdagépnév</string>
+    <string name="tailscale_open_auth_url">Hitelesítési URL megnyitása</string>
+    <string name="tailscale_open_auth_url_qr_code">Hitelesítési URL QR-kódjának megjelenítése</string>
+    <string name="tailscale_this_device">Ez az eszköz</string>
+    <string name="tailscale_logout">Kijelentkezés</string>
+    <string name="tailscale_reauthenticate">Újrahitelesítés</string>
+    <string name="tailscale_connected">Csatlakozva</string>
+    <string name="tailscale_not_connected">Nincs csatlakozva</string>
+    <string name="tailscale_addresses">Tailscale-címek</string>
+    <string name="tailscale_details">Részletek</string>
+    <string name="tailscale_key_expiry">Kulcs lejárata</string>
+    <string name="tailscale_exit_node">Kilépési csomópont</string>
+    <string name="tailscale_active">Aktív</string>
+    <string name="tailscale_ping">Ping</string>
+    <string name="tailscale_ping_start">Indítás</string>
+    <string name="tailscale_ping_stop">Leállítás</string>
+    <string name="tailscale_ping_direct">Közvetlen kapcsolat</string>
+    <string name="tailscale_ping_derp">DERP-továbbítású kapcsolat</string>
+    <string name="tailscale_ping_peer_relay">Társ-továbbítású kapcsolat</string>
+    <string name="tailscale_ping_endpoint">Végpont</string>
+    <string name="tailscale_ping_derp_region">DERP-régió</string>
+    <string name="tailscale_ping_peer_relay_address">Társtovábbító</string>
+    <string name="tailscale_ping_connecting">Csatlakozás…</string>
+    <string name="tailscale_ping_no_data">Nincs adat</string>
+    <string name="tailscale_shared_in">Megosztva ide</string>
+    <string name="tailscale_expired">Lejárt</string>
+    <string name="tailscale_expires_relative">Lejárat: %1$s</string>
+    <string name="tailscale_key_expiry_disabled">Kulcslejárat kikapcsolva</string>
+    <string name="tailscale_last_seen">Utoljára látva</string>
+    <string name="tailscale_available">Elérhető</string>
+    <string name="tailscale_yes">Igen</string>
+
+    <!-- Tailscale SSH -->
+    <string name="tailscale_ssh_connect">Csatlakozás SSH-n keresztül</string>
+    <string name="tailscale_ssh_options">SSH-beállítások</string>
+    <string name="tailscale_ssh_username">Felhasználónév</string>
+    <string name="tailscale_ssh_terminal_type">Terminál típusa</string>
+    <string name="tailscale_ssh_remember_options">SSH-beállítások megjegyzése</string>
+    <string name="tailscale_ssh_quick_connect">Gyors csatlakozás</string>
+    <string name="tailscale_ssh_quick_connect_description">Ha be van kapcsolva, gyorsan csatlakozhat ehhez a társhoz az Eszközök Tailscale-bejegyzésének és a társlista bejegyzéseinek helyi menüjéből (hosszú nyomás).\n\nEz a társ az Új munkamenet menüben is megjelenik, ha SSH-n keresztül más társakhoz csatlakozik.</string>
+    <string name="tailscale_ssh_terminal_hint">A terminál megjelenését a Beállítások → Ghostty-konfiguráció menüpontban szabhatja testre.</string>
+    <string name="tailscale_ssh_connect_button">Csatlakozás</string>
+    <string name="tailscale_ssh_connecting">Csatlakozás…</string>
+    <string name="tailscale_ssh_no_sessions">Nincsenek aktív munkamenetek</string>
+    <string name="terminal_session_ended">A munkamenet véget ért</string>
+    <string name="terminal_press_any_key">nyomjon meg egy billentyűt</string>
+    <string name="tailscale_ssh_new_session">Új munkamenet</string>
+    <string name="tailscale_ssh_close_session">Munkamenet bezárása</string>
+    <string name="terminal_notification_channel">Terminálértesítések</string>
+
+    <!-- Terminal Configuration -->
+    <string name="tailscale_terminal_config">Ghostty-konfiguráció</string>
+    <string name="tailscale_terminal_light_theme">Világos téma</string>
+    <string name="tailscale_terminal_dark_theme">Sötét téma</string>
+    <string name="tailscale_terminal_font_config">Betűtípus</string>
+    <string name="tailscale_terminal_font">Betűcsalád</string>
+    <string name="tailscale_terminal_font_size">Betűméret</string>
+    <string name="tailscale_terminal_font_system">Rendszer-betűtípusok</string>
+    <string name="tailscale_terminal_font_imported">Importált betűtípusok</string>
+    <string name="tailscale_terminal_import_font">Importálás fájlból</string>
+    <string name="tailscale_terminal_manage_fonts">Importált betűtípusok kezelése</string>
+    <string name="tailscale_terminal_manage_fonts_done">Kész</string>
+    <string name="tailscale_terminal_search_themes">Témák keresése</string>
+    <string name="tailscale_terminal_light_config">Világos konfiguráció</string>
+    <string name="tailscale_terminal_dark_config">Sötét konfiguráció</string>
+    <string name="tailscale_terminal_theme">Téma</string>
+    <string name="tailscale_terminal_custom_config">Egyéni konfiguráció</string>
+    <string name="tailscale_terminal_edit_custom_config">Egyéni konfiguráció szerkesztése</string>
+    <string name="tailscale_terminal_light_custom_config">Világos egyéni konfiguráció</string>
+    <string name="tailscale_terminal_dark_custom_config">Sötét egyéni konfiguráció</string>
+    <string name="tailscale_terminal_font_follow_theme">Téma követése</string>
+    <string name="tailscale_terminal_import_config">Importálás fájlból</string>
+
+    <!-- Taildrop -->
+    <plurals name="taildrop_file_count">
+        <item quantity="one">%1$d fájl</item>
+        <item quantity="other">%1$d fájl</item>
+    </plurals>
+    <string name="taildrop_send">Küldés</string>
+    <string name="taildrop_receive">Fogadás</string>
+    <string name="taildrop_files">Fájlok</string>
+    <string name="taildrop_to">címzett: %1$s</string>
+    <string name="taildrop_from">feladó: %1$s</string>
+    <string name="taildrop_save">Mentés</string>
+    <string name="taildrop_share">Megosztás</string>
+    <string name="taildrop_delete">Törlés</string>
+    <string name="taildrop_drop_zone">Küldéshez ejtse ide a fájlokat, vagy koppintson a kiválasztáshoz</string>
+    <string name="taildrop_done">Kész</string>
+    <string name="taildrop_no_targets">Nincs fájlok fogadására képes eszköz</string>
+    <string name="taildrop_no_files_selected">Nincs kiválasztott fájl</string>
+    <string name="taildrop_connecting">Csatlakozás…</string>
+    <string name="taildrop_dismiss">Elvetés</string>
+    <string name="taildrop_open_app">sing-box megnyitása</string>
+    <string name="taildrop_notification_title">Fájlok küldése</string>
+
+    <!-- STUN Test -->
+    <string name="stun_test">STUN-teszt</string>
+    <string name="stun_server">Kiszolgáló</string>
+    <string name="stun_start">Teszt indítása</string>
+    <string name="stun_cancel">Teszt megszakítása</string>
+    <string name="stun_external_address">Külső cím</string>
+    <string name="stun_latency">Késleltetés</string>
+    <string name="stun_nat_mapping">NAT-leképezés</string>
+    <string name="stun_nat_filtering">NAT-szűrés</string>
+    <string name="stun_nat_type_detection">NAT-típus észlelése</string>
+    <string name="stun_nat_not_supported">A kiszolgáló nem támogatja</string>
+
+    <!-- Shared Report -->
+    <string name="report_empty">Üres</string>
+    <string name="report_section_reports">Jelentések</string>
+    <string name="report_section_files">Fájlok</string>
+    <string name="report_delete_all">Összes törlése</string>
+    <string name="report_share">Megosztás</string>
+    <string name="report_with_config">Konfigurációval</string>
+    <string name="report_with_log">Naplóval</string>
+    <string name="report_share_privacy_warning">A naplók és a konfigurációs fájlok személyes adatokat tartalmazhatnak, ezért nem szabad nyilvánosságra hozni őket.</string>
+    <string name="report_share_privacy_warning_config">A konfigurációs fájlok személyes adatokat tartalmazhatnak, ezért nem szabad nyilvánosságra hozni őket.</string>
+    <string name="report_with_age_encryption">Titkosítás age-dzsel a Project S számára</string>
+    <string name="report_age_encryption_description">Az [age](https://github.com/filosottile/age) egy modern és biztonságos aszimmetrikus titkosítóeszköz. Ha be van kapcsolva, a zip-fájl a projekt nyilvános kulcsával lesz titkosítva, így nyilvánosan is közzétehető, például GitHub-issue-kban.</string>
+    <string name="report_metadata">Metaadatok</string>
+    <string name="report_configuration">Konfiguráció</string>
+    <string name="service_not_started">A szolgáltatás nem fut</string>
+    <string name="service_reload_required">A módosítások alkalmazásához töltse újra a szolgáltatást</string>
+    <string name="service_restart_required">A módosítások alkalmazásához indítsa újra a szolgáltatást</string>
+
+    <!-- Crash Report -->
+    <string name="crash_report">Összeomlási jelentés</string>
+    <string name="crash_report_go_log">Go-összeomlási napló</string>
+    <string name="crash_report_jvm_log">JVM-összeomlási napló</string>
+    <string name="crash_report_description">Összeomlás esetén jelentést fog kapni.</string>
+
+    <!-- OOM Report -->
+    <string name="oom_report">Memóriahiány-jelentés</string>
+    <string name="oom_report_description">Ha a memóriakorlát be van kapcsolva, jelentést kap, amikor a szolgáltatás memóriahasználata túllépi a korlátot. A jelentésgyűjtést manuálisan is elindíthatja.</string>
+    <string name="oom_report_fetch">Memóriajelentés lekérése</string>
+    <string name="oom_report_enable_memory_limit">Memóriakorlát bekapcsolása</string>
+    <string name="oom_report_enable_memory_limit_description">Puha memóriakorlát beállítása a szolgáltatás számára. A szolgáltatás többféle eljárással igyekszik a korláton belül maradni.</string>
+    <string name="oom_report_memory_limit">Memóriakorlát</string>
+    <string name="oom_report_kill_connections">Kapcsolatok bontása</string>
+    <string name="oom_report_kill_connections_description">Az összes kapcsolat bontása a memória felszabadításához, ha a szolgáltatás memóriahasználata túllépi a korlátot.</string>
+
+    <!-- Power Report -->
+    <string name="power_report">Energiajelentés</string>
+    <string name="power_report_enable">Energiajelentés bekapcsolása</string>
+    <string name="power_report_enable_description">A szolgáltatás minden futtatásáról jelentés készül</string>
+
+    <!-- Xposed Module -->
+    <string name="xposed_description">Jogosultsági bővítmény a sing-boxhoz</string>
+
+    <!-- Privileged Enhancement -->
+    <string name="privilege_module_title">Jogosultsági modulok</string>
+    <string name="lsposed_module_activated">LSPosed-modul aktiválva</string>
+    <string name="lsposed_module_pending_update">LSPosed-modul frissítése függőben</string>
+    <string name="lsposed_module_pending_downgrade">LSPosed-modul visszaléptetése függőben</string>
+    <string name="lsposed_module_not_activated">LSPosed-modul nincs aktiválva</string>
+    <string name="privilege_settings">Jogosultsági bővítmény</string>
+    <string name="privilege_settings_hide_title">Elrejtési beállítások</string>
+    <string name="privilege_settings_hide_description">VPN-észlelés kivédése a kiválasztott alkalmazásoknál</string>
+    <string name="privilege_settings_hide_manage">Kezelés</string>
+    <string name="privilege_settings_hide_test">Teszt futtatása</string>
+    <string name="privilege_settings_hide_test_result">Teszt eredménye</string>
+    <string name="privilege_settings_hide_test_running">Észlelési tesztek futtatása…</string>
+    <string name="privilege_settings_hide_test_not_detected">Nem észlelhető</string>
+    <string name="privilege_settings_interface_rename_title">Interfész átnevezése</string>
+    <string name="privilege_settings_interface_prefix">Interfész előtagja</string>
+    <string name="privilege_settings_vpn_detection_title">VPN-észlelés</string>
+    <string name="privilege_settings_view_logs">Naplók megtekintése</string>
+    <string name="privilege_settings_export_debug">Hibakeresési adatok exportálása</string>
+    <string name="privilege_settings_hook_logs_empty">Nincsenek naplók</string>
+    <string name="hook_log_error_service_unavailable">A kapcsolatkezelő szolgáltatás nem érhető el. Indítsa újra az eszközt, vagy aktiválja az LSPosed-modult.</string>
+    <string name="hook_log_error_transaction_failed">A hook-tranzakció elutasítva. Az LSPosed-modul betöltéséhez indítsa újra az eszközt.</string>
+    <string name="hook_log_error_remote">Távoli hiba történt a naplók olvasása közben.</string>
+    <string name="hook_log_error_protocol">Naplóprotokoll-eltérés. Az LSPosed-modul frissítéséhez indítsa újra az eszközt.</string>
+    <string name="hook_log_error_unknown">Ismeretlen hiba.</string>
+    <string name="privilege_settings_export_debug_complete">Az exportálás befejeződött</string>
+    <string name="privilege_settings_export_debug_message">Ez a fájl személyes adatokat tartalmaz, ezért nem szabad nyilvánosan megosztani. Méret: %s</string>
+    <string name="privilege_settings_export_debug_failed">Nem sikerült exportálni a hibakeresési adatokat: %s</string>
+    <string name="privilege_settings_risky_app_title">Figyelmeztetés</string>
+    <string name="privilege_settings_risky_vpn_message_single">Ez az alkalmazás VPN-alkalmazás. A VPN-észlelés kivédése problémákat okozhat: %1$s</string>
+    <string name="privilege_settings_risky_vpn_message_multi">Ezek az alkalmazások VPN-alkalmazások. A VPN-észlelés kivédése problémákat okozhat: %1$s</string>
+    <string name="privilege_settings_risky_management_message_single">Ez az alkalmazás hálózatkezelési engedélyekkel rendelkezik. A VPN-észlelés kivédése problémákat okozhat: %1$s</string>
+    <string name="privilege_settings_risky_management_message_multi">Ezek az alkalmazások hálózatkezelési engedélyekkel rendelkeznek. A VPN-észlelés kivédése problémákat okozhat: %1$s</string>
+    <string name="privilege_module_restart_action">Újraindítás</string>
+    <string name="privilege_module_restart_failed">Nem sikerült újraindítást kérni: %1$s</string>
+    <string name="privilege_module_restart_notification_title">Újraindítás szükséges</string>
+    <string name="privilege_module_restart_notification_message">Az LSPosed-modul frissült. A módosítások alkalmazásához indítsa újra az eszközt.</string>
+    <string name="privilege_module_restart_channel">LSPosed-modul</string>
+
+    <!-- Remote Control -->
+    <string name="remote_control">Távvezérlés</string>
+    <string name="remote_no_servers">Nincsenek kiszolgálók</string>
+    <string name="remote_new_server">Új kiszolgáló</string>
+    <string name="remote_edit_server">Kiszolgáló szerkesztése</string>
+    <string name="remote_local_device">Helyi eszköz</string>
+    <string name="remote_manage_servers">Kiszolgálók kezelése…</string>
+    <string name="remote_secret">Titkos kulcs</string>
+    <string name="remote_optional">Nem kötelező</string>
+    <string name="remote_connecting">Csatlakozás…</string>
+    <string name="remote_disconnect">Kapcsolat bontása</string>
+    <string name="remote_invalid_url">Érvénytelen kiszolgáló-URL: %1$s. Várt formátum: host:port, http://host:port vagy https://host:port</string>
+    <string name="remote_connect_failed">Nem sikerült csatlakozni a távoli kiszolgálóhoz: %1$s</string>
+    <string name="remote_disconnected_from">Kapcsolat bontva a távoli kiszolgálóval: %1$s</string>
+    <string name="remote_checking">Ellenőrzés…</string>
+    <string name="remote_available">Elérhető</string>
+    <string name="remote_unavailable">Nem érhető el</string>
+
+    <string name="title_services">Szolgáltatások</string>
+    <string name="usbip_no_server">Nem található usbip-server</string>
+    <string name="usbip_no_devices">Válasszon ki egy USB-eszközt, amelyet ezen az usbip-serveren keresztül szeretne megosztani.</string>
+    <string name="usbip_no_usb_devices">Nincs csatlakoztatott USB-eszköz</string>
+    <string name="usbip_connect_device">USB-eszköz csatlakoztatása</string>
+    <string name="usbip_detach">Leválasztás</string>
+    <string name="usbip_state_attaching">Csatolás…</string>
+    <string name="usbip_state_ready">Kész</string>
+    <string name="usbip_state_error">Hiba</string>
+    <string name="usbip_state_idle">Tétlen</string>
+    <string name="usbip_state_attached">Csatolva</string>
+    <string name="usbip_state_unavailable">Nem érhető el</string>
+    <string name="usbip_identity">Azonosító adatok</string>
+    <string name="usbip_connection">Kapcsolat</string>
+    <string name="usbip_class_interfaces">Osztály és interfészek</string>
+    <string name="usbip_product">Termék</string>
+    <string name="usbip_serial">Sorozatszám</string>
+    <string name="usbip_version">Verzió</string>
+    <string name="usbip_bus_id">Buszazonosító</string>
+    <string name="usbip_backend">Háttérrendszer</string>
+    <string name="usbip_speed">Sebesség</string>
+    <string name="usbip_bus_device">Busz / eszköz</string>
+    <string name="usbip_device_class">Eszközosztály</string>
+    <string name="usbip_configuration">Konfiguráció</string>
+    <string name="usbip_interface">%1$d. interfész</string>
+    <string name="usbip_notification_title">USB/IP-megosztás</string>
+    <plurals name="usbip_notification_text">
+        <item quantity="one">%1$d USB-eszköz megosztása</item>
+        <item quantity="other">%1$d USB-eszköz megosztása</item>
+    </plurals>
+
+    <string name="endpoint_status">Állapot</string>
+    <string name="endpoint_state">Állapot</string>
+    <string name="endpoint_authentication">Hitelesítés</string>
+    <string name="endpoint_open_auth_url">Hitelesítési URL megnyitása</string>
+    <string name="endpoint_open_auth_url_qr_code">Hitelesítési URL QR-kódjának megjelenítése</string>
+    <string name="endpoint_server">Kiszolgáló</string>
+    <string name="endpoint_network">Hálózat</string>
+    <string name="endpoint_cipher">Titkosítás</string>
+    <string name="endpoint_flavor">Protokollváltozat</string>
+    <string name="endpoint_transport">Átvitel</string>
+    <string name="endpoint_connected">Csatlakozva</string>
+    <string name="endpoint_username">Felhasználónév</string>
+    <string name="endpoint_password">Jelszó</string>
+    <string name="endpoint_response">Válasz</string>
+    <string name="endpoint_submit">Küldés</string>
+    <string name="endpoint_continue">Folytatás</string>
+    <string name="endpoint_verifying">Ellenőrzés</string>
+    <string name="endpoint_globalprotect_sso_unsupported_android">A GlobalProtect SAML böngészős hitelesítés nem támogatott Androidon.</string>
+    <string name="endpoint_browser_cookie_missing">A böngészős hitelesítés a szükséges VPN-cookie nélkül fejeződött be.</string>
+    <string name="endpoint_browser_navigation_failed">A böngészőben történő navigáció sikertelen: %1$s</string>
+    <string name="endpoint_browser_too_many_windows">A hitelesítési oldal túl sok böngészőablakot nyitott meg.</string>
+    <string name="endpoint_browser_profile_unavailable">A böngészős hitelesítés nem érhető el ezen az eszközön.</string>
+</resources>

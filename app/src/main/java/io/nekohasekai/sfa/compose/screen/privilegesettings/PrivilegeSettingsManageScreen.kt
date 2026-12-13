@@ -69,13 +69,13 @@ import io.nekohasekai.sfa.compose.topbar.OverrideTopBar
 import io.nekohasekai.sfa.constant.Status
 import io.nekohasekai.sfa.database.Settings
 import io.nekohasekai.sfa.ktx.clipboardText
+import io.nekohasekai.sfa.utils.AppLanguage
 import io.nekohasekai.sfa.utils.PrivilegeSettingsClient
 import io.nekohasekai.sfa.vendor.PackageQueryManager
 import io.nekohasekai.sfa.vendor.PrivilegedAccessRequiredException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import java.util.Locale
 
 private data class LoadResult(val packages: List<PackageCache>, val selectedUids: Set<Int>)
 
@@ -213,7 +213,7 @@ fun PrivilegeSettingsManageScreen(
         val managementApps = packages.filter { it.uid in managementUids }.distinctBy { it.packageName }
         if (vpnApps.isEmpty() && managementApps.isEmpty()) return
 
-        val listSeparator = if (Locale.getDefault().language == "zh") "、" else ", "
+        val listSeparator = if (AppLanguage.primaryLocale(context).language == "zh") "、" else ", "
         val messages = ArrayList<String>(2)
         if (vpnApps.isNotEmpty()) {
             val labelList = vpnApps.map { it.applicationLabel }.distinct().sorted()

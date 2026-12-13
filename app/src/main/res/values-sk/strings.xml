@@ -1,0 +1,750 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- App -->
+    <string name="app_version_title">Verzia aplikácie</string>
+    <string name="badge_new">Nové</string>
+    <string name="language">Jazyk</string>
+    <string name="system_default">Predvolené systémom</string>
+
+    <!-- Common Actions -->
+    <string name="ok">OK</string>
+    <string name="cancel">Zrušiť</string>
+    <string name="save">Uložiť</string>
+    <string name="discard">Zahodiť</string>
+    <string name="edit">Upraviť</string>
+    <string name="close">Zavrieť</string>
+    <string name="dismiss">Zamietnuť</string>
+    <string name="stop">Zastaviť</string>
+    <string name="reset">Resetovať</string>
+    <string name="destroy">Zničiť</string>
+    <string name="clear">Vymazať</string>
+    <string name="browse">Prehľadávať</string>
+    <string name="search">Hľadať</string>
+    <string name="action">Akcia</string>
+    <string name="action_start">Spustiť</string>
+    <string name="action_deselect">Zrušiť výber</string>
+    <string name="action_reload">Znova načítať</string>
+    <string name="action_restart">Reštartovať</string>
+    <string name="action_toggle">Prepnúť</string>
+    <string name="expand">Rozbaliť</string>
+    <string name="collapse">Zbaliť</string>
+    <string name="expand_all">Rozbaliť všetko</string>
+    <string name="collapse_all">Zbaliť všetko</string>
+    <string name="previous">Predchádzajúce</string>
+    <string name="next">Ďalšie</string>
+    <string name="update">Aktualizovať</string>
+    <string name="read_more">Čítať ďalej</string>
+    <string name="no_thanks">Nie, ďakujem</string>
+    <string name="more_options">Ďalšie možnosti</string>
+
+    <!-- Common States -->
+    <string name="enabled">Zapnuté</string>
+    <string name="disabled">Vypnuté</string>
+    <string name="loading">Načítavam…</string>
+    <string name="calculating">Počítam…</string>
+    <string name="auto">Autom.</string>
+    <string name="success">Úspech</string>
+    <string name="default_text">Predvolené</string>
+
+    <!-- Navigation Titles -->
+    <string name="title_dashboard">Prehľad</string>
+    <string name="title_configuration">Profily</string>
+    <string name="title_log">Záznamy</string>
+    <string name="title_settings">Nastavenia</string>
+    <string name="title_app_settings">Aplikácia</string>
+    <string name="title_new_profile">Nový profil</string>
+    <string name="title_edit_profile">Upraviť profil</string>
+    <string name="title_edit_configuration">Upraviť konfiguráciu</string>
+    <string name="title_groups">Skupiny</string>
+    <string name="title_debug">Ladenie</string>
+    <string name="title_connections">Pripojenia</string>
+    <string name="title_others">Ostatné</string>
+    <string name="title_scan_result">Výsledok skenovania</string>
+
+    <!-- Status -->
+    <string name="status_default">Služba nie je spustená</string>
+    <string name="status_starting">Spúšťa sa</string>
+    <string name="status_stopping">Zastavuje sa</string>
+    <string name="status_started">Spustená</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_items">Položky prehľadu</string>
+    <string name="memory">Pamäť</string>
+    <string name="goroutines">Gorutiny</string>
+    <string name="upload">Odosielanie</string>
+    <string name="download">Sťahovanie</string>
+    <string name="connections_in">Vstup</string>
+    <string name="connections_out">Výstup</string>
+    <string name="clash_mode">Režim Clash</string>
+    <string name="mode">Režim</string>
+    <string name="system_proxy">Systémový proxy</string>
+    <string name="url_test">Otestovať</string>
+    <string name="drag_handle_to_reorder">Potiahnutím úchytu zmeníte poradie položiek</string>
+    <string name="drag_to_reorder">Potiahnutím zmeníte poradie</string>
+    <string name="reset_order">Obnoviť poradie</string>
+
+    <!-- Connections -->
+    <string name="search_connections">Hľadať pripojenia…</string>
+    <string name="close_connections_confirm">Zavrieť všetky pripojenia?</string>
+    <string name="connection_state_all">Všetky</string>
+    <string name="connection_state_active">Aktívne</string>
+    <string name="connection_state_closed">Zatvorené</string>
+    <string name="connection_empty_all">Žiadne pripojenia</string>
+    <string name="connection_empty_active">Žiadne aktívne pripojenia</string>
+    <string name="connection_empty_closed">Žiadne zatvorené pripojenia</string>
+    <string name="connection_empty_search">Žiadne zodpovedajúce pripojenia</string>
+    <string name="connection_sort_date">Dátum</string>
+    <string name="connection_sort_traffic">Prenos</string>
+    <string name="connection_sort_traffic_total">Celkový prenos</string>
+    <string name="connection_close">Zavrieť</string>
+    <string name="connection_close_all">Zavrieť všetky</string>
+    <string name="connection_state">Stav</string>
+    <string name="connection_details">Podrobnosti pripojenia</string>
+    <string name="connection_section_basic">Základné informácie</string>
+    <string name="connection_section_metadata">Metadáta</string>
+    <string name="connection_section_process">Informácie o procese</string>
+    <string name="connection_created_at">Vytvorené</string>
+    <string name="connection_closed_at">Zatvorené</string>
+    <string name="connection_duration">Trvanie</string>
+    <string name="connection_uplink">Odoslané</string>
+    <string name="connection_downlink">Prijaté</string>
+    <string name="connection_inbound">Vstup</string>
+    <string name="connection_inbound_type">Typ vstupu</string>
+    <string name="connection_outbound">Výstup</string>
+    <string name="connection_outbound_type">Typ výstupu</string>
+    <string name="connection_ip_version">Verzia IP</string>
+    <string name="connection_network">Sieť</string>
+    <string name="connection_source">Zdroj</string>
+    <string name="connection_destination">Cieľ</string>
+    <string name="connection_domain">Doména</string>
+    <string name="connection_protocol">Protokol</string>
+    <string name="connection_user">Používateľ</string>
+    <string name="connection_from_outbound">Z výstupu</string>
+    <string name="connection_match_rule">Zhodné pravidlo</string>
+    <string name="connection_chain">Reťazec</string>
+    <string name="connection_process_id">ID procesu</string>
+    <string name="connection_user_id">ID používateľa</string>
+    <string name="connection_user_name">Meno používateľa</string>
+    <string name="connection_process_path">Cesta procesu</string>
+    <string name="connection_package_name">Názov balíka</string>
+
+    <!-- Profiles -->
+    <string name="no_profiles">Nie sú nakonfigurované žiadne profily</string>
+    <string name="add_profile">Pridať profil</string>
+    <string name="update_profile">Aktualizovať profil</string>
+    <string name="import_remote_profile">Importovať vzdialený profil</string>
+    <string name="import_remote_profile_message">Naozaj chcete importovať vzdialený profil %1$s? Na stiahnutie konfigurácie sa pripojíte k %2$s.</string>
+    <string name="import_from_file_description">Importovať konfiguráciu z lokálneho súboru</string>
+    <string name="scan_qr_code_description">Naskenovať QR kód s konfiguráciou</string>
+    <string name="create_new_profile_description">Vytvoriť nový profil od začiatku</string>
+    <string name="icloud_profile_unsupported">Profil iCloud nie je na tejto platforme podporovaný</string>
+    <string name="profile_name">Názov</string>
+    <string name="profile_type">Typ</string>
+    <string name="profile_source">Zdroj</string>
+    <string name="profile_import_file">Importovať súbor</string>
+    <string name="profile_create">Vytvoriť</string>
+    <string name="profile_share_url">Zdieľať URL ako QR kód</string>
+    <string name="profile_input_required">Povinné</string>
+    <string name="profile_update">Aktualizovať</string>
+    <string name="profile_auto_update">Automatická aktualizácia</string>
+    <string name="profile_auto_update_interval">Interval automatickej aktualizácie (minúty)</string>
+    <string name="profile_auto_update_interval_minimum_hint">Minimálna hodnota je 15</string>
+    <string name="profile_type_local">Lokálny</string>
+    <string name="profile_type_remote">Vzdialený</string>
+    <string name="profile_type_remote_updated">Vzdialený • %s</string>
+    <string name="profile_source_create_new">Vytvoriť nový</string>
+    <string name="profile_source_import">Importovať</string>
+    <string name="profile_add_import_file">Importovať zo súboru</string>
+    <string name="profile_add_scan_qr_code">Naskenovať QR kód</string>
+    <string name="profile_add_create_manually">Vytvoriť ručne</string>
+    <string name="profile_override">Prepísanie profilu</string>
+    <string name="basic_information">Základné informácie</string>
+    <string name="remote_configuration">Vzdialená konfigurácia</string>
+    <string name="last_updated_format">Naposledy aktualizované: %s</string>
+    <string name="content">Obsah</string>
+    <string name="json_viewer">Zobrazovač JSON</string>
+    <string name="json_editor">Editor JSON</string>
+    <string name="view_configuration">Zobraziť konfiguráciu</string>
+    <string name="save_as_file">Uložiť ako súbor</string>
+    <string name="share_as_file">Zdieľať ako súbor</string>
+    <string name="save_content_json">Uložiť obsah ako súbor JSON</string>
+    <string name="share_content_json">Zdieľať obsah ako súbor JSON</string>
+    <string name="unsaved_changes">Neuložené zmeny</string>
+    <string name="unsaved_changes_message">Máte neuložené zmeny. Chcete ich zahodiť?</string>
+    <string name="import_profile_confirm_title">Importovať profil</string>
+    <string name="import_profile_confirm_message">Importovať profil „%s“?</string>
+    <string name="import_action">Importovať</string>
+
+    <!-- Groups -->
+    <string name="group_selected_title">Vybrané</string>
+
+    <!-- Log -->
+    <string name="log_level">Úroveň záznamov</string>
+    <string name="filter_label">Filter: %s</string>
+    <string name="clear_filter">Vymazať</string>
+    <string name="clear_logs">Vymazať záznamy</string>
+    <string name="search_logs_placeholder">Hľadať v záznamoch…</string>
+    <string name="logs_copied_to_clipboard">Záznamy boli skopírované do schránky</string>
+    <string name="no_logs_to_copy">Žiadne záznamy na kopírovanie</string>
+    <string name="no_logs_to_share">Žiadne záznamy na zdieľanie</string>
+    <string name="intent_share_logs">Zdieľať záznamy</string>
+    <string name="selected_count">Vybrané: %d</string>
+    <string name="not_selected">Nevybrané</string>
+    <string name="save_to_clipboard">Do schránky</string>
+    <string name="save_to_file">Do súboru</string>
+
+    <!-- Settings -->
+    <string name="service">Služba</string>
+    <string name="core">Jadro</string>
+    <string name="core_version_title">Verzia jadra</string>
+    <string name="core_data_size">Veľkosť dát</string>
+    <string name="about">Informácie</string>
+    <string name="source_code">Zdrojový kód</string>
+    <string name="sponsor">Podporiť</string>
+    <string name="working_directory">Pracovný adresár</string>
+    <string name="beta_settings">Nastavenia beta</string>
+    <string name="disable_deprecated_warnings">Vypnúť upozornenia na zastarané funkcie</string>
+    <string name="cache_size">Veľkosť vyrovnávacej pamäte</string>
+    <string name="clear_cache">Vymazať vyrovnávaciu pamäť</string>
+    <string name="notification_settings">Upozornenie</string>
+    <string name="enable_notification">Zapnúť upozornenie</string>
+    <string name="dynamic_notification">Zobrazovať rýchlosť v reálnom čase v upozornení</string>
+    <string name="disable_notification_description">Kvôli obmedzeniam systému Android musíte najprv udeliť povolenie na upozornenia a potom v Nastaveniach vypnúť kategóriu upozornení.</string>
+    <string name="disable_notification_description_legacy">Kvôli obmedzeniam systému Android musíte najprv udeliť povolenie na upozornenia a potom v časti Informácie o aplikácii vypnúť upozornenia.</string>
+    <string name="allow_bypass">Povoliť obídenie</string>
+    <string name="allow_bypass_description">Ak je táto možnosť zapnutá, aplikácie môžu obísť toto pripojenie VPN a namiesto toho priamo použiť podkladovú sieť.</string>
+    <string name="android_documentation">Dokumentácia Android</string>
+    <string name="auto_redirect">Automatické presmerovanie</string>
+    <string name="auto_redirect_description">Vyžaduje sa povolenie ROOT</string>
+    <string name="system_http_proxy">Systémový HTTP proxy</string>
+    <string name="update_settings">Nastavenia aktualizácií</string>
+
+    <!-- Per-App Proxy -->
+    <string name="per_app_proxy">Proxy pre aplikácie</string>
+    <string name="per_app_proxy_mode">Režim proxy</string>
+    <string name="per_app_proxy_mode_include">Zahrnúť</string>
+    <string name="per_app_proxy_mode_include_description">Cez VPN môžu prechádzať iba vybrané aplikácie</string>
+    <string name="per_app_proxy_mode_exclude">Vylúčiť</string>
+    <string name="per_app_proxy_mode_exclude_description">Vybrané aplikácie budú z VPN vylúčené</string>
+    <string name="per_app_proxy_action_copy">Kopírovať</string>
+    <string name="per_app_proxy_action_copy_package_name">Názov balíka</string>
+    <string name="per_app_proxy_action_copy_uid">UID</string>
+    <string name="per_app_proxy_sort_mode">Zoradiť podľa</string>
+    <string name="per_app_proxy_sort_mode_name">Podľa názvu</string>
+    <string name="per_app_proxy_sort_mode_package_name">Podľa názvu balíka</string>
+    <string name="per_app_proxy_sort_mode_uid">Podľa UID</string>
+    <string name="per_app_proxy_sort_mode_install_time">Podľa času inštalácie</string>
+    <string name="per_app_proxy_sort_mode_update_time">Podľa času aktualizácie</string>
+    <string name="per_app_proxy_sort_mode_reverse">Obrátené poradie</string>
+    <string name="per_app_proxy_filter">Filter</string>
+    <string name="per_app_proxy_hide_system_apps">Skryť systémové aplikácie</string>
+    <string name="per_app_proxy_hide_offline_apps">Skryť offline aplikácie</string>
+    <string name="per_app_proxy_hide_disabled_apps">Skryť vypnuté aplikácie</string>
+    <string name="per_app_proxy_select">Vybrať</string>
+    <string name="per_app_proxy_select_all">Vybrať všetko</string>
+    <string name="per_app_proxy_select_none">Zrušiť výber všetkého</string>
+    <string name="per_app_proxy_backup">Záloha</string>
+    <string name="per_app_proxy_import">Importovať zo schránky</string>
+    <string name="per_app_proxy_export">Exportovať do schránky</string>
+    <string name="per_app_proxy_scan">Skenovať</string>
+    <string name="per_app_proxy_scan_china_apps">Čínske aplikácie</string>
+    <string name="per_app_proxy_manage">Spravovať</string>
+    <string name="content_description_app_icon">Ikona aplikácie</string>
+    <string name="per_app_proxy_managed_mode">Spravovaný režim</string>
+    <string name="per_app_proxy_managed_mode_description">Automaticky vylúčiť čínske aplikácie</string>
+    <string name="per_app_proxy_package_query_mode">Režim</string>
+    <string name="per_app_proxy_shizuku_required">Pri inštalácii z Obchodu Play vyžaduje proxy pre aplikácie Shizuku. Google Play nám odmieta povoliť používanie povolenia QUERY_ALL_PACKAGES (hoci iným podobným aplikáciám to nezakazuje), ktoré je potrebné na zobrazenie zoznamu aplikácií.</string>
+    <string name="per_app_proxy_root_required">Pri inštalácii z Obchodu Play vyžaduje proxy pre aplikácie ROOT. Google Play nám odmieta povoliť používanie povolenia QUERY_ALL_PACKAGES (hoci iným podobným aplikáciám to nezakazuje), ktoré je potrebné na zobrazenie zoznamu aplikácií.</string>
+    <string name="privileged_access_required">Na získanie úplného zoznamu aplikácií sa vyžaduje prístup root alebo Shizuku</string>
+
+    <!-- Permissions -->
+    <string name="background_permission">Povolenie na činnosť na pozadí</string>
+    <string name="background_permission_description">Požiadajte o potrebné povolenia, aby VPN fungovala správne.\n\nAk používate zariadenie od čínskej spoločnosti, karta nemusí po udelení povolenia zmiznúť.</string>
+    <string name="request_background_permission">Ignorovať optimalizáciu batérie</string>
+    <string name="location_permission_title">Povolenie na prístup k polohe</string>
+    <string name="location_permission_description">Váš profil obsahuje &lt;strong&gt;pravidlá smerovania &lt;tt&gt;wifi_ssid&lt;/tt&gt; alebo &lt;tt&gt;wifi_bssid&lt;/tt&gt;&lt;/strong&gt;. Aby fungovali, sing-box používa povolenie na prístup k &lt;strong&gt;polohe&lt;/strong&gt; &lt;strong&gt;na pozadí&lt;/strong&gt; na získanie informácií o pripojenej sieti Wi-Fi. Tieto informácie sa budú používať &lt;strong&gt;iba na účely smerovania&lt;/strong&gt;.</string>
+    <string name="location_permission_background_description">V systéme Android 10 a novšom sa vyžaduje povolenie na prístup k &lt;strong&gt;polohe na pozadí&lt;/strong&gt;. Povolenie udelíte výberom možnosti &lt;strong&gt;Povoliť vždy&lt;/strong&gt;.</string>
+    <string name="local_network_permission_title">Povolenie na prístup k miestnej sieti</string>
+    <string name="local_network_permission_description">Android 17 a novšie verzie vyžadujú na prístup k sieti Wi-Fi alebo Ethernet povolenie na prístup k miestnej sieti. Android oň žiada ako o povolenie pre zariadenia v okolí.</string>
+    <string name="notification_permission_title">Povolenie na upozornenia</string>
+    <string name="notification_permission_required_description">sing-box nemôže bez povolenia na odosielanie upozornení zobrazovať rýchlosť siete v reálnom čase. Pred spustením služby udeľte povolenie alebo vypnite upozornenie s rýchlosťou siete v reálnom čase.</string>
+    <string name="root_access_required">Vyžaduje sa prístup root</string>
+    <string name="root_access_denied">Prístup root bol zamietnutý</string>
+
+    <!-- Updates -->
+    <string name="check_update">Skontrolovať aktualizácie</string>
+    <string name="check_update_automatic">Automatická kontrola aktualizácií</string>
+    <string name="check_update_prompt_play">Chcete zapnúť automatickú kontrolu aktualizácií z **Obchodu Play**?</string>
+    <string name="check_update_prompt_github">Chcete zapnúť automatickú kontrolu aktualizácií z **GitHubu**?</string>
+    <string name="update_source">Zdroj aktualizácií</string>
+    <string name="update_source_github">GitHub</string>
+    <string name="update_source_fdroid">F-Droid</string>
+    <string name="github_token">Token GitHub</string>
+    <string name="github_token_description">Získajte vyššie limity požiadaviek na GitHub API</string>
+    <string name="update_track">Kanál aktualizácií</string>
+    <string name="update_track_stable">Stabilný</string>
+    <string name="update_track_beta">Beta</string>
+    <string name="update_track_not_supported">Aktuálny kanál zatiaľ nepodporuje kontrolu aktualizácií</string>
+    <string name="view_release">Zobraziť vydanie</string>
+    <string name="downloading">Sťahujem…</string>
+    <string name="exporting">Exportujem…</string>
+    <string name="no_updates_available">Nie sú k dispozícii žiadne aktualizácie</string>
+    <string name="new_version_available">K dispozícii je nová verzia: %s</string>
+    <string name="auto_update">Automatická aktualizácia</string>
+    <string name="auto_update_description">Automaticky sťahovať a inštalovať aktualizácie na pozadí</string>
+    <string name="fdroid_mirror">Zrkadlo F-Droid</string>
+    <string name="fdroid_mirror_test_all">Vybrať automaticky podľa odozvy</string>
+    <string name="fdroid_mirror_testing">Testujem…</string>
+    <string name="fdroid_mirror_latency">%d ms</string>
+    <string name="fdroid_mirror_failed">Zlyhalo</string>
+    <string name="fdroid_mirror_add">Pridať zrkadlo</string>
+    <string name="fdroid_mirror_name_hint">Názov</string>
+    <string name="fdroid_mirror_url_hint">URL</string>
+    <string name="fdroid_mirror_custom">Vlastné</string>
+    <string name="fdroid_mirror_invalid_url">Neplatná URL</string>
+    <string name="fdroid_mirror_add_action">Pridať</string>
+    <string name="fdroid_mirror_delete">Odstrániť</string>
+
+    <!-- Silent Install -->
+    <string name="silent_install">Tichá inštalácia</string>
+    <string name="silent_install_description">Inštalovať aktualizácie bez interakcie</string>
+    <string name="silent_install_method">Spôsob inštalácie</string>
+    <string name="silent_install_verify_failed">%s nie je k dispozícii alebo bolo povolenie zamietnuté</string>
+    <string name="install_method_package_installer">PackageInstaller</string>
+    <string name="install_method_shizuku">Shizuku</string>
+    <string name="install_method_root">ROOT</string>
+    <string name="package_installer_not_available">Povolenie na inštaláciu nebolo udelené</string>
+    <string name="grant_install_permission">Udeliť povolenie na inštaláciu</string>
+    <string name="grant_install_permission_description">Povoliť inštaláciu aplikácií z tohto zdroja</string>
+
+    <!-- Shizuku -->
+    <string name="shizuku_not_available">Shizuku nie je nainštalované alebo nie je spustené</string>
+    <string name="shizuku_description">Shizuku umožňuje aplikáciám používať systémové API priamo s vyššími oprávneniami</string>
+    <string name="get_shizuku">Stiahnuť Shizuku</string>
+    <string name="start_shizuku">Spustiť Shizuku</string>
+    <string name="request_shizuku">Požiadať o Shizuku</string>
+
+    <!-- Time -->
+    <string name="time_just_now">Práve teraz</string>
+    <string name="time_yesterday">Včera</string>
+    <string name="time_now">Teraz</string>
+    <string name="time_yesterday_short">1 d</string>
+    <string name="time_minutes_short">%d min</string>
+    <string name="time_hours_short">%d h</string>
+    <string name="time_days_short">%d d</string>
+    <plurals name="time_minutes_ago">
+        <item quantity="one">pred %d minútou</item>
+        <item quantity="few">pred %d minútami</item>
+        <item quantity="many">pred %d minúty</item>
+        <item quantity="other">pred %d minútami</item>
+    </plurals>
+    <plurals name="time_hours_ago">
+        <item quantity="one">pred %d hodinou</item>
+        <item quantity="few">pred %d hodinami</item>
+        <item quantity="many">pred %d hodiny</item>
+        <item quantity="other">pred %d hodinami</item>
+    </plurals>
+    <plurals name="time_days_ago">
+        <item quantity="one">pred %d dňom</item>
+        <item quantity="few">pred %d dňami</item>
+        <item quantity="many">pred %d dňa</item>
+        <item quantity="other">pred %d dňami</item>
+    </plurals>
+
+    <!-- Menu -->
+    <string name="menu_undo">Odvolať</string>
+    <string name="menu_redo">Znova vykonať</string>
+    <string name="menu_format">Formátovať</string>
+    <string name="menu_delete">Odstrániť</string>
+    <string name="menu_share">Zdieľať</string>
+
+    <!-- Errors -->
+    <string name="error_title">Chyba</string>
+    <string name="error_missing_vpn_permission">Chýba povolenie VPN</string>
+    <string name="error_empty_configuration">Prázdna konfigurácia</string>
+    <string name="error_empty_file">Prázdny súbor</string>
+    <string name="error_decode_profile">Profil sa nepodarilo dekódovať: %s</string>
+    <string name="error_invalid_configuration">Neplatná konfigurácia sing-box: %s</string>
+    <string name="error_profile_not_found">Profil sa nenašiel</string>
+    <string name="error_configuration_file_not_found">Konfiguračný súbor sa nenašiel</string>
+    <string name="error_invalid_remote_profile_uri">Nie je to platný URI vzdialeného profilu sing-box</string>
+    <string name="error_parse_profile_link">Odkaz na profil sa nepodarilo spracovať</string>
+    <string name="error_start_command_server">Spustenie príkazového servera</string>
+    <string name="error_create_service">Vytvorenie služby</string>
+    <string name="error_start_service">Spustenie služby</string>
+    <string name="error_deprecated_warning">Upozornenie na zastaranú funkciu</string>
+    <string name="error_deprecated_documentation">Dokumentácia</string>
+    <string name="file_manager_missing">Vaše zariadenie nemá štandardný výber súborov systému Android. Nainštalujte si niektorý, napríklad Material Files.</string>
+    <string name="no_file_manager">Nenašiel sa žiadny správca súborov</string>
+
+    <!-- Failed Operations -->
+    <string name="failed_save_profile">Profil sa nepodarilo uložiť: %s</string>
+    <string name="failed_save_logs">Záznamy sa nepodarilo uložiť: %s</string>
+    <string name="failed_share_logs">Záznamy sa nepodarilo zdieľať: %s</string>
+    <string name="failed_read_configuration">Konfiguráciu sa nepodarilo prečítať: %s</string>
+    <string name="failed_export_configuration">Konfiguráciu sa nepodarilo exportovať: %s</string>
+    <string name="failed_update_profile">Profil sa nepodarilo aktualizovať: %s</string>
+
+    <!-- Success Messages -->
+    <string name="success_profile_saved">Profil bol úspešne uložený</string>
+    <string name="success_logs_saved">Záznamy boli úspešne uložené</string>
+    <string name="success_configuration_saved">Konfigurácia bola uložená</string>
+    <string name="success_configuration_exported">Konfigurácia bola úspešne exportovaná</string>
+    <string name="copied_to_clipboard">Skopírované do schránky</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_clipboard_empty">Schránka je prázdna</string>
+    <string name="toast_copied_to_clipboard">Exportované do schránky</string>
+    <string name="toast_imported_from_clipboard">Importované zo schránky</string>
+
+    <!-- Scanning -->
+    <string name="profile_add_scan_use_front_camera">Predný fotoaparát</string>
+    <string name="profile_add_scan_use_vendor_analyzer">Analyzátor MLKit</string>
+    <string name="profile_add_scan_enable_torch">Baterka</string>
+    <string name="message_scanning">Skenujem…</string>
+    <string name="message_scan_app_no_apps_found">Nenašli sa žiadne zodpovedajúce aplikácie</string>
+    <string name="message_scan_app_found">Našli sa nasledujúce aplikácie. Vyberte požadovanú akciu.</string>
+
+    <!-- Icon Selection -->
+    <string name="icon">Ikona</string>
+    <plurals name="icon_count">
+        <item quantity="one">%d ikona</item>
+        <item quantity="few">%d ikony</item>
+        <item quantity="many">%d ikony</item>
+        <item quantity="other">%d ikon</item>
+    </plurals>
+    <string name="no_icons_found">Nenašli sa žiadne ikony</string>
+    <string name="no_icons_match">Výrazu „%s“ nezodpovedajú žiadne ikony</string>
+    <string name="profile_icon">Ikona profilu</string>
+    <string name="select_icon">Vybrať ikonu</string>
+    <string name="select_profile_icon">Vybrať ikonu profilu</string>
+    <string name="search_icons_placeholder">Hľadať ikony…</string>
+    <string name="search_icons">Hľadať ikony</string>
+    <string name="close_search">Zavrieť vyhľadávanie</string>
+    <string name="current_icon_format">Aktuálna: %s</string>
+    <string name="categories">Kategórie</string>
+    <string name="all_icons">Všetky ikony</string>
+    <string name="back_to_categories">Späť na kategórie</string>
+
+    <!-- QR Code -->
+
+    <!-- QR Stream (QRS) -->
+    <string name="share_as_qrs">Zdieľať ako QR stream</string>
+    <string name="qrs_fps">FPS</string>
+    <string name="qrs_slice_size">Veľkosť časti</string>
+    <string name="qrs_what_is_qrs">Čo je QRS</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">Hľadať v dokumente</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="content_description_back">Späť</string>
+    <string name="content_description_scroll_to_bottom">Posunúť nadol</string>
+    <string name="content_description_exit_selection_mode">Ukončiť režim výberu</string>
+    <string name="content_description_copy_selected">Kopírovať vybrané</string>
+    <string name="content_description_clear_search">Vymazať vyhľadávanie</string>
+    <string name="content_description_qr_code">QR kód</string>
+    <string name="content_description_resume_logs">Pokračovať v záznamoch</string>
+    <string name="content_description_pause_logs">Pozastaviť záznamy</string>
+    <string name="content_description_collapse_search">Zbaliť vyhľadávanie</string>
+    <string name="content_description_search_logs">Hľadať v záznamoch</string>
+    <string name="content_description_more_options">Ďalšie možnosti</string>
+
+    <!-- Tools -->
+    <string name="title_tools">Nástroje</string>
+    <string name="title_network">Sieť</string>
+    <string name="network_quality">Kvalita siete</string>
+    <string name="network_quality_url">URL</string>
+    <string name="network_quality_serial">Sériovo</string>
+    <string name="network_quality_http3">HTTP/3</string>
+    <string name="network_quality_max_runtime">Maximálne trvanie</string>
+    <string name="network_quality_max_runtime_30s">30 s</string>
+    <string name="network_quality_max_runtime_60s">60 s</string>
+    <string name="network_quality_start">Spustiť test</string>
+    <string name="network_quality_cancel">Zrušiť test</string>
+    <string name="network_quality_idle_latency">Odozva v nečinnosti</string>
+    <string name="network_quality_download">Sťahovanie</string>
+    <string name="network_quality_upload">Odosielanie</string>
+    <string name="network_quality_download_rpm">RPM sťahovania</string>
+    <string name="network_quality_upload_rpm">RPM odosielania</string>
+    <string name="network_quality_confidence_high">Vysoká spoľahlivosť</string>
+    <string name="network_quality_confidence_medium">Stredná spoľahlivosť</string>
+    <string name="network_quality_confidence_low">Nízka spoľahlivosť</string>
+    <string name="network_quality_metered_title">Merané pripojenie</string>
+    <string name="network_quality_metered_message">Používate merané pripojenie. Tento test spotrebuje značné množstvo dát.</string>
+    <string name="network_quality_metered_continue">Pokračovať</string>
+    <string name="tool_configuration">Konfigurácia</string>
+    <string name="tool_results">Výsledky</string>
+    <string name="tool_outbound">Výstup</string>
+    <string name="tool_default_outbound">Predvolený</string>
+
+    <!-- Tailscale -->
+    <string name="tailscale_endpoints">Koncové body</string>
+
+    <string name="tailscale_status">Stav</string>
+    <string name="tailscale_state">Stav</string>
+    <string name="tailscale_network">Sieť</string>
+    <string name="tailscale_hostname">Názov hostiteľa</string>
+    <string name="tailscale_open_auth_url">Otvoriť overovaciu URL</string>
+    <string name="tailscale_open_auth_url_qr_code">Zobraziť QR kód overovacej URL</string>
+    <string name="tailscale_this_device">Toto zariadenie</string>
+    <string name="tailscale_logout">Odhlásiť sa</string>
+    <string name="tailscale_reauthenticate">Znova overiť</string>
+    <string name="tailscale_connected">Pripojené</string>
+    <string name="tailscale_not_connected">Nepripojené</string>
+    <string name="tailscale_addresses">Adresy Tailscale</string>
+    <string name="tailscale_details">Podrobnosti</string>
+    <string name="tailscale_key_expiry">Platnosť kľúča</string>
+    <string name="tailscale_exit_node">Výstupný uzol</string>
+    <string name="tailscale_active">Aktívne</string>
+    <string name="tailscale_ping">Ping</string>
+    <string name="tailscale_ping_start">Spustiť</string>
+    <string name="tailscale_ping_stop">Zastaviť</string>
+    <string name="tailscale_ping_direct">Priame pripojenie</string>
+    <string name="tailscale_ping_derp">Pripojenie cez relé DERP</string>
+    <string name="tailscale_ping_peer_relay">Pripojenie cez peer relay</string>
+    <string name="tailscale_ping_endpoint">Koncový bod</string>
+    <string name="tailscale_ping_derp_region">Oblasť DERP</string>
+    <string name="tailscale_ping_peer_relay_address">Peer relay</string>
+    <string name="tailscale_ping_connecting">Pripájam…</string>
+    <string name="tailscale_ping_no_data">Žiadne údaje</string>
+    <string name="tailscale_shared_in">Zdieľané</string>
+    <string name="tailscale_expired">Platnosť vypršala</string>
+    <string name="tailscale_expires_relative">Platnosť vyprší %1$s</string>
+    <string name="tailscale_key_expiry_disabled">Vypršanie platnosti kľúča je vypnuté</string>
+    <string name="tailscale_last_seen">Naposledy videné</string>
+    <string name="tailscale_available">K dispozícii</string>
+    <string name="tailscale_yes">Áno</string>
+
+    <!-- Tailscale SSH -->
+    <string name="tailscale_ssh_connect">Pripojiť cez SSH</string>
+    <string name="tailscale_ssh_options">Možnosti SSH</string>
+    <string name="tailscale_ssh_username">Používateľské meno</string>
+    <string name="tailscale_ssh_terminal_type">Typ terminálu</string>
+    <string name="tailscale_ssh_remember_options">Zapamätať si možnosti SSH</string>
+    <string name="tailscale_ssh_quick_connect">Rýchle pripojenie</string>
+    <string name="tailscale_ssh_quick_connect_description">Ak je táto možnosť zapnutá, môžete sa k tomuto zariadeniu rýchlo pripojiť cez kontextovú ponuku (dlhé stlačenie) položky Tailscale v Nástrojoch a položiek v zozname zariadení.\n\nToto zariadenie sa tiež zobrazí v ponuke Nová relácia, keď ste cez SSH pripojení k iným zariadeniam.</string>
+    <string name="tailscale_ssh_terminal_hint">Vzhľad terminálu môžete prispôsobiť v Nastaveniach → Konfigurácia Ghostty.</string>
+    <string name="tailscale_ssh_connect_button">Pripojiť</string>
+    <string name="tailscale_ssh_connecting">Pripájam…</string>
+    <string name="tailscale_ssh_no_sessions">Žiadne aktívne relácie</string>
+    <string name="terminal_session_ended">Relácia skončila</string>
+    <string name="terminal_press_any_key">stlačte ľubovoľný kláves</string>
+    <string name="tailscale_ssh_new_session">Nová relácia</string>
+    <string name="tailscale_ssh_close_session">Zavrieť reláciu</string>
+    <string name="terminal_notification_channel">Upozornenia terminálu</string>
+
+    <!-- Terminal Configuration -->
+    <string name="tailscale_terminal_config">Konfigurácia Ghostty</string>
+    <string name="tailscale_terminal_light_theme">Svetlý motív</string>
+    <string name="tailscale_terminal_dark_theme">Tmavý motív</string>
+    <string name="tailscale_terminal_font_config">Písmo</string>
+    <string name="tailscale_terminal_font">Rodina písma</string>
+    <string name="tailscale_terminal_font_size">Veľkosť písma</string>
+    <string name="tailscale_terminal_font_system">Systémové písma</string>
+    <string name="tailscale_terminal_font_imported">Importované písma</string>
+    <string name="tailscale_terminal_import_font">Importovať zo súboru</string>
+    <string name="tailscale_terminal_manage_fonts">Spravovať importované písma</string>
+    <string name="tailscale_terminal_manage_fonts_done">Hotovo</string>
+    <string name="tailscale_terminal_search_themes">Hľadať motívy</string>
+    <string name="tailscale_terminal_light_config">Svetlá konfigurácia</string>
+    <string name="tailscale_terminal_dark_config">Tmavá konfigurácia</string>
+    <string name="tailscale_terminal_theme">Motív</string>
+    <string name="tailscale_terminal_custom_config">Vlastná konfigurácia</string>
+    <string name="tailscale_terminal_edit_custom_config">Upraviť vlastnú konfiguráciu</string>
+    <string name="tailscale_terminal_light_custom_config">Vlastná svetlá konfigurácia</string>
+    <string name="tailscale_terminal_dark_custom_config">Vlastná tmavá konfigurácia</string>
+    <string name="tailscale_terminal_font_follow_theme">Podľa motívu</string>
+    <string name="tailscale_terminal_import_config">Importovať zo súboru</string>
+
+    <!-- Taildrop -->
+    <plurals name="taildrop_file_count">
+        <item quantity="one">%1$d súbor</item>
+        <item quantity="few">%1$d súbory</item>
+        <item quantity="many">%1$d súboru</item>
+        <item quantity="other">%1$d súborov</item>
+    </plurals>
+    <string name="taildrop_send">Odoslať</string>
+    <string name="taildrop_receive">Prijať</string>
+    <string name="taildrop_files">Súbory</string>
+    <string name="taildrop_to">pre %1$s</string>
+    <string name="taildrop_from">od %1$s</string>
+    <string name="taildrop_save">Uložiť</string>
+    <string name="taildrop_share">Zdieľať</string>
+    <string name="taildrop_delete">Odstrániť</string>
+    <string name="taildrop_drop_zone">Pustite sem súbory na odoslanie alebo klepnutím vyberte</string>
+    <string name="taildrop_done">Hotovo</string>
+    <string name="taildrop_no_targets">Žiadne zariadenia nemôžu prijímať súbory</string>
+    <string name="taildrop_no_files_selected">Nie sú vybrané žiadne súbory</string>
+    <string name="taildrop_connecting">Pripájam…</string>
+    <string name="taildrop_dismiss">Zamietnuť</string>
+    <string name="taildrop_open_app">Otvoriť sing-box</string>
+    <string name="taildrop_notification_title">Odosielajú sa súbory</string>
+
+    <!-- STUN Test -->
+    <string name="stun_test">Test STUN</string>
+    <string name="stun_server">Server</string>
+    <string name="stun_start">Spustiť test</string>
+    <string name="stun_cancel">Zrušiť test</string>
+    <string name="stun_external_address">Externá adresa</string>
+    <string name="stun_latency">Odozva</string>
+    <string name="stun_nat_mapping">Mapovanie NAT</string>
+    <string name="stun_nat_filtering">Filtrovanie NAT</string>
+    <string name="stun_nat_type_detection">Zisťovanie typu NAT</string>
+    <string name="stun_nat_not_supported">Server nepodporuje</string>
+
+    <!-- Shared Report -->
+    <string name="report_empty">Prázdne</string>
+    <string name="report_section_reports">Hlásenia</string>
+    <string name="report_section_files">Súbory</string>
+    <string name="report_delete_all">Odstrániť všetko</string>
+    <string name="report_share">Zdieľať</string>
+    <string name="report_with_config">S konfiguráciou</string>
+    <string name="report_with_log">So záznamom</string>
+    <string name="report_share_privacy_warning">Záznamy a konfiguračné súbory môžu obsahovať súkromné údaje a nemali by sa zverejňovať.</string>
+    <string name="report_share_privacy_warning_config">Konfiguračné súbory môžu obsahovať súkromné údaje a nemali by sa zverejňovať.</string>
+    <string name="report_with_age_encryption">Zašifrovať pomocou age pre Project S</string>
+    <string name="report_age_encryption_description">[age](https://github.com/filosottile/age) je moderný a bezpečný nástroj na asymetrické šifrovanie. Ak je táto možnosť zapnutá, súbor ZIP sa zašifruje verejným kľúčom tohto projektu, takže ho možno zverejniť, napríklad v GitHub issues.</string>
+    <string name="report_metadata">Metadáta</string>
+    <string name="report_configuration">Konfigurácia</string>
+    <string name="service_not_started">Služba nie je spustená</string>
+    <string name="service_reload_required">Ak chcete použiť zmeny, znova načítajte službu</string>
+    <string name="service_restart_required">Ak chcete použiť zmeny, reštartujte službu</string>
+
+    <!-- Crash Report -->
+    <string name="crash_report">Hlásenie o páde</string>
+    <string name="crash_report_go_log">Záznam o páde Go</string>
+    <string name="crash_report_jvm_log">Záznam o páde JVM</string>
+    <string name="crash_report_description">Pri páde aplikácie dostanete hlásenie.</string>
+
+    <!-- OOM Report -->
+    <string name="oom_report">Hlásenie OOM</string>
+    <string name="oom_report_description">Keď je zapnutý limit pamäte, dostanete hlásenie, ak pamäť služby prekročí limit. Zhromaždenie hlásenia môžete spustiť aj ručne.</string>
+    <string name="oom_report_fetch">Získať hlásenie o pamäti</string>
+    <string name="oom_report_enable_memory_limit">Zapnúť limit pamäte</string>
+    <string name="oom_report_enable_memory_limit_description">Nastaví pre službu mäkký limit pamäte. Služba vykoná viacero krokov, aby sa pokúsila v rámci tohto limitu zostať.</string>
+    <string name="oom_report_memory_limit">Limit pamäte</string>
+    <string name="oom_report_kill_connections">Ukončiť pripojenia</string>
+    <string name="oom_report_kill_connections_description">Ak pamäť služby prekročí limit, ukončí všetky pripojenia, aby sa uvoľnila pamäť.</string>
+
+    <!-- Power Report -->
+    <string name="power_report">Hlásenie o spotrebe energie</string>
+    <string name="power_report_enable">Zapnúť hlásenie o spotrebe energie</string>
+    <string name="power_report_enable_description">Pre každý beh služby sa uloží hlásenie</string>
+
+    <!-- Xposed Module -->
+    <string name="xposed_description">Privilegované vylepšenie pre sing-box</string>
+
+    <!-- Privileged Enhancement -->
+    <string name="privilege_module_title">Privilegované moduly</string>
+    <string name="lsposed_module_activated">Modul LSPosed je aktivovaný</string>
+    <string name="lsposed_module_pending_update">Aktualizácia modulu LSPosed čaká na dokončenie</string>
+    <string name="lsposed_module_pending_downgrade">Prechod na staršiu verziu modulu LSPosed čaká na dokončenie</string>
+    <string name="lsposed_module_not_activated">Modul LSPosed nie je aktivovaný</string>
+    <string name="privilege_settings">Privilegované vylepšenie</string>
+    <string name="privilege_settings_hide_title">Nastavenia skrytia</string>
+    <string name="privilege_settings_hide_description">Odolávať detekcii VPN pre vybrané aplikácie</string>
+    <string name="privilege_settings_hide_manage">Spravovať</string>
+    <string name="privilege_settings_hide_test">Spustiť test</string>
+    <string name="privilege_settings_hide_test_result">Výsledok testu</string>
+    <string name="privilege_settings_hide_test_running">Spúšťam testy detekcie…</string>
+    <string name="privilege_settings_hide_test_not_detected">Nezistené</string>
+    <string name="privilege_settings_interface_rename_title">Premenovanie rozhrania</string>
+    <string name="privilege_settings_interface_prefix">Predpona rozhrania</string>
+    <string name="privilege_settings_vpn_detection_title">Detekcia VPN</string>
+    <string name="privilege_settings_view_logs">Zobraziť záznamy</string>
+    <string name="privilege_settings_export_debug">Exportovať ladiace informácie</string>
+    <string name="privilege_settings_hook_logs_empty">Žiadne záznamy</string>
+    <string name="hook_log_error_service_unavailable">Služba pripojenia nie je k dispozícii. Reštartujte zariadenie alebo aktivujte modul LSPosed.</string>
+    <string name="hook_log_error_transaction_failed">Transakcia hooku bola zamietnutá. Reštartujte zariadenie, aby sa načítal modul LSPosed.</string>
+    <string name="hook_log_error_remote">Pri čítaní záznamov sa vyskytla vzdialená chyba.</string>
+    <string name="hook_log_error_protocol">Nezhoda protokolu záznamov. Reštartujte zariadenie, aby sa aktualizoval modul LSPosed.</string>
+    <string name="hook_log_error_unknown">Neznáma chyba.</string>
+    <string name="privilege_settings_export_debug_complete">Export je dokončený</string>
+    <string name="privilege_settings_export_debug_message">Tento súbor obsahuje súkromné údaje a nemal by sa verejne zdieľať. Veľkosť: %s</string>
+    <string name="privilege_settings_export_debug_failed">Ladiace informácie sa nepodarilo exportovať: %s</string>
+    <string name="privilege_settings_risky_app_title">Upozornenie</string>
+    <string name="privilege_settings_risky_vpn_message_single">Táto aplikácia je aplikácia VPN. Odolávanie detekcii VPN môže spôsobiť problémy: %1$s</string>
+    <string name="privilege_settings_risky_vpn_message_multi">Tieto aplikácie sú aplikácie VPN. Odolávanie detekcii VPN môže spôsobiť problémy: %1$s</string>
+    <string name="privilege_settings_risky_management_message_single">Táto aplikácia má povolenia na správu siete. Odolávanie detekcii VPN môže spôsobiť problémy: %1$s</string>
+    <string name="privilege_settings_risky_management_message_multi">Tieto aplikácie majú povolenia na správu siete. Odolávanie detekcii VPN môže spôsobiť problémy: %1$s</string>
+    <string name="privilege_module_restart_action">Reštartovať</string>
+    <string name="privilege_module_restart_failed">Žiadosť o reštart zlyhala: %1$s</string>
+    <string name="privilege_module_restart_notification_title">Vyžaduje sa reštart</string>
+    <string name="privilege_module_restart_notification_message">Modul LSPosed bol aktualizovaný. Ak chcete použiť zmeny, reštartujte zariadenie.</string>
+    <string name="privilege_module_restart_channel">Modul LSPosed</string>
+
+    <!-- Remote Control -->
+    <string name="remote_control">Diaľkové ovládanie</string>
+    <string name="remote_no_servers">Žiadne servery</string>
+    <string name="remote_new_server">Nový server</string>
+    <string name="remote_edit_server">Upraviť server</string>
+    <string name="remote_local_device">Lokálne zariadenie</string>
+    <string name="remote_manage_servers">Spravovať servery…</string>
+    <string name="remote_secret">Tajný kľúč</string>
+    <string name="remote_optional">Voliteľné</string>
+    <string name="remote_connecting">Pripájam…</string>
+    <string name="remote_disconnect">Odpojiť</string>
+    <string name="remote_invalid_url">Neplatná URL servera: %1$s. Očakávaný formát: host:port, http://host:port alebo https://host:port</string>
+    <string name="remote_connect_failed">Nepodarilo sa pripojiť k vzdialenému serveru %1$s</string>
+    <string name="remote_disconnected_from">Odpojené od vzdialeného servera %1$s</string>
+    <string name="remote_checking">Kontrolujem…</string>
+    <string name="remote_available">K dispozícii</string>
+    <string name="remote_unavailable">Nedostupné</string>
+
+    <string name="title_services">Služby</string>
+    <string name="usbip_no_server">Nenašiel sa žiadny usbip-server</string>
+    <string name="usbip_no_devices">Vyberte USB zariadenie, ktoré chcete zdieľať cez tento usbip-server.</string>
+    <string name="usbip_no_usb_devices">Nie sú pripojené žiadne USB zariadenia</string>
+    <string name="usbip_connect_device">Pripojiť USB zariadenie</string>
+    <string name="usbip_detach">Odpojiť</string>
+    <string name="usbip_state_attaching">Pripájam…</string>
+    <string name="usbip_state_ready">Pripravené</string>
+    <string name="usbip_state_error">Chyba</string>
+    <string name="usbip_state_idle">Nečinné</string>
+    <string name="usbip_state_attached">Pripojené</string>
+    <string name="usbip_state_unavailable">Nedostupné</string>
+    <string name="usbip_identity">Identita</string>
+    <string name="usbip_connection">Pripojenie</string>
+    <string name="usbip_class_interfaces">Trieda a rozhrania</string>
+    <string name="usbip_product">Produkt</string>
+    <string name="usbip_serial">Sériové číslo</string>
+    <string name="usbip_version">Verzia</string>
+    <string name="usbip_bus_id">ID zbernice</string>
+    <string name="usbip_backend">Backend</string>
+    <string name="usbip_speed">Rýchlosť</string>
+    <string name="usbip_bus_device">Zbernica / zariadenie</string>
+    <string name="usbip_device_class">Trieda zariadenia</string>
+    <string name="usbip_configuration">Konfigurácia</string>
+    <string name="usbip_interface">Rozhranie %1$d</string>
+    <string name="usbip_notification_title">Zdieľanie USB/IP</string>
+    <plurals name="usbip_notification_text">
+        <item quantity="one">Zdieľa sa %1$d USB zariadenie</item>
+        <item quantity="few">Zdieľajú sa %1$d USB zariadenia</item>
+        <item quantity="many">Zdieľa sa %1$d USB zariadenia</item>
+        <item quantity="other">Zdieľa sa %1$d USB zariadení</item>
+    </plurals>
+
+    <string name="endpoint_status">Stav</string>
+    <string name="endpoint_state">Stav</string>
+    <string name="endpoint_authentication">Overenie</string>
+    <string name="endpoint_open_auth_url">Otvoriť overovaciu URL</string>
+    <string name="endpoint_open_auth_url_qr_code">Zobraziť QR kód overovacej URL</string>
+    <string name="endpoint_server">Server</string>
+    <string name="endpoint_network">Sieť</string>
+    <string name="endpoint_cipher">Šifra</string>
+    <string name="endpoint_flavor">Variant protokolu</string>
+    <string name="endpoint_transport">Transport</string>
+    <string name="endpoint_connected">Pripojené</string>
+    <string name="endpoint_username">Používateľské meno</string>
+    <string name="endpoint_password">Heslo</string>
+    <string name="endpoint_response">Odpoveď</string>
+    <string name="endpoint_submit">Odoslať</string>
+    <string name="endpoint_continue">Pokračovať</string>
+    <string name="endpoint_verifying">Overujem</string>
+    <string name="endpoint_globalprotect_sso_unsupported_android">Overenie GlobalProtect SAML v prehliadači nie je v systéme Android podporované.</string>
+    <string name="endpoint_browser_cookie_missing">Overenie v prehliadači sa dokončilo bez požadovaného súboru cookie VPN.</string>
+    <string name="endpoint_browser_navigation_failed">Navigácia v prehliadači zlyhala: %1$s</string>
+    <string name="endpoint_browser_too_many_windows">Overovacia stránka otvorila príliš veľa okien prehliadača.</string>
+    <string name="endpoint_browser_profile_unavailable">Overenie v prehliadači nie je na tomto zariadení k dispozícii.</string>
+</resources>

@@ -1,0 +1,750 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- App -->
+    <string name="app_version_title">Версія застосунку</string>
+    <string name="badge_new">Нове</string>
+    <string name="language">Мова</string>
+    <string name="system_default">Як у системі</string>
+
+    <!-- Common Actions -->
+    <string name="ok">OK</string>
+    <string name="cancel">Скасувати</string>
+    <string name="save">Зберегти</string>
+    <string name="discard">Відкинути</string>
+    <string name="edit">Редагувати</string>
+    <string name="close">Закрити</string>
+    <string name="dismiss">Закрити</string>
+    <string name="stop">Зупинити</string>
+    <string name="reset">Скинути</string>
+    <string name="destroy">Знищити</string>
+    <string name="clear">Очистити</string>
+    <string name="browse">Переглянути</string>
+    <string name="search">Пошук</string>
+    <string name="action">Дія</string>
+    <string name="action_start">Запустити</string>
+    <string name="action_deselect">Скасувати вибір</string>
+    <string name="action_reload">Перезавантажити</string>
+    <string name="action_restart">Перезапустити</string>
+    <string name="action_toggle">Перемкнути</string>
+    <string name="expand">Розгорнути</string>
+    <string name="collapse">Згорнути</string>
+    <string name="expand_all">Розгорнути все</string>
+    <string name="collapse_all">Згорнути все</string>
+    <string name="previous">Назад</string>
+    <string name="next">Далі</string>
+    <string name="update">Оновлення</string>
+    <string name="read_more">Докладніше</string>
+    <string name="no_thanks">Ні, дякую</string>
+    <string name="more_options">Інші параметри</string>
+
+    <!-- Common States -->
+    <string name="enabled">Увімкнено</string>
+    <string name="disabled">Вимкнено</string>
+    <string name="loading">Завантаження…</string>
+    <string name="calculating">Обчислення…</string>
+    <string name="auto">Авто</string>
+    <string name="success">Успішно</string>
+    <string name="default_text">За замовчуванням</string>
+
+    <!-- Navigation Titles -->
+    <string name="title_dashboard">Панель</string>
+    <string name="title_configuration">Профілі</string>
+    <string name="title_log">Журнали</string>
+    <string name="title_settings">Налаштування</string>
+    <string name="title_app_settings">Застосунок</string>
+    <string name="title_new_profile">Новий профіль</string>
+    <string name="title_edit_profile">Редагувати профіль</string>
+    <string name="title_edit_configuration">Редагувати конфігурацію</string>
+    <string name="title_groups">Групи</string>
+    <string name="title_debug">Налагодження</string>
+    <string name="title_connections">Зʼєднання</string>
+    <string name="title_others">Інше</string>
+    <string name="title_scan_result">Результат сканування</string>
+
+    <!-- Status -->
+    <string name="status_default">Службу не запущено</string>
+    <string name="status_starting">Запуск</string>
+    <string name="status_stopping">Зупинення</string>
+    <string name="status_started">Запущено</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_items">Елементи панелі</string>
+    <string name="memory">Памʼять</string>
+    <string name="goroutines">Горутини</string>
+    <string name="upload">Відвантаження</string>
+    <string name="download">Завантаження</string>
+    <string name="connections_in">Вхідні</string>
+    <string name="connections_out">Вихідні</string>
+    <string name="clash_mode">Режим Clash</string>
+    <string name="mode">Режим</string>
+    <string name="system_proxy">Системний проксі</string>
+    <string name="url_test">Тест</string>
+    <string name="drag_handle_to_reorder">Перетягніть маркер, щоб змінити порядок елементів</string>
+    <string name="drag_to_reorder">Перетягніть, щоб змінити порядок</string>
+    <string name="reset_order">Скинути порядок</string>
+
+    <!-- Connections -->
+    <string name="search_connections">Пошук зʼєднань…</string>
+    <string name="close_connections_confirm">Закрити всі зʼєднання?</string>
+    <string name="connection_state_all">Усі</string>
+    <string name="connection_state_active">Активні</string>
+    <string name="connection_state_closed">Закриті</string>
+    <string name="connection_empty_all">Немає зʼєднань</string>
+    <string name="connection_empty_active">Немає активних зʼєднань</string>
+    <string name="connection_empty_closed">Немає закритих зʼєднань</string>
+    <string name="connection_empty_search">Немає відповідних зʼєднань</string>
+    <string name="connection_sort_date">Дата</string>
+    <string name="connection_sort_traffic">Трафік</string>
+    <string name="connection_sort_traffic_total">Загальний трафік</string>
+    <string name="connection_close">Закрити</string>
+    <string name="connection_close_all">Закрити всі</string>
+    <string name="connection_state">Стан</string>
+    <string name="connection_details">Відомості про зʼєднання</string>
+    <string name="connection_section_basic">Основні відомості</string>
+    <string name="connection_section_metadata">Метадані</string>
+    <string name="connection_section_process">Відомості про процес</string>
+    <string name="connection_created_at">Створено</string>
+    <string name="connection_closed_at">Закрито</string>
+    <string name="connection_duration">Тривалість</string>
+    <string name="connection_uplink">Висхідний канал</string>
+    <string name="connection_downlink">Низхідний канал</string>
+    <string name="connection_inbound">Вхідне</string>
+    <string name="connection_inbound_type">Тип вхідного</string>
+    <string name="connection_outbound">Вихідне</string>
+    <string name="connection_outbound_type">Тип вихідного</string>
+    <string name="connection_ip_version">Версія IP</string>
+    <string name="connection_network">Мережа</string>
+    <string name="connection_source">Джерело</string>
+    <string name="connection_destination">Призначення</string>
+    <string name="connection_domain">Домен</string>
+    <string name="connection_protocol">Протокол</string>
+    <string name="connection_user">Користувач</string>
+    <string name="connection_from_outbound">Від вихідного</string>
+    <string name="connection_match_rule">Відповідне правило</string>
+    <string name="connection_chain">Ланцюжок</string>
+    <string name="connection_process_id">ID процесу</string>
+    <string name="connection_user_id">ID користувача</string>
+    <string name="connection_user_name">Імʼя користувача</string>
+    <string name="connection_process_path">Шлях до процесу</string>
+    <string name="connection_package_name">Назва пакета</string>
+
+    <!-- Profiles -->
+    <string name="no_profiles">Немає налаштованих профілів</string>
+    <string name="add_profile">Додати профіль</string>
+    <string name="update_profile">Оновити профіль</string>
+    <string name="import_remote_profile">Імпортувати віддалений профіль</string>
+    <string name="import_remote_profile_message">Справді імпортувати віддалений профіль %1$s? Для завантаження конфігурації буде встановлено зʼєднання з %2$s.</string>
+    <string name="import_from_file_description">Імпортувати конфігурацію з локального файлу</string>
+    <string name="scan_qr_code_description">Відсканувати QR‑код конфігурації</string>
+    <string name="create_new_profile_description">Створити новий профіль з нуля</string>
+    <string name="icloud_profile_unsupported">Профіль iCloud не підтримується на цій платформі</string>
+    <string name="profile_name">Назва</string>
+    <string name="profile_type">Тип</string>
+    <string name="profile_source">Джерело</string>
+    <string name="profile_import_file">Імпортувати файл</string>
+    <string name="profile_create">Створити</string>
+    <string name="profile_share_url">Поширити URL як QR‑код</string>
+    <string name="profile_input_required">Обовʼязково</string>
+    <string name="profile_update">Оновити</string>
+    <string name="profile_auto_update">Автооновлення</string>
+    <string name="profile_auto_update_interval">Інтервал автооновлення (хвилини)</string>
+    <string name="profile_auto_update_interval_minimum_hint">Мінімальне значення — 15</string>
+    <string name="profile_type_local">Локальний</string>
+    <string name="profile_type_remote">Віддалений</string>
+    <string name="profile_type_remote_updated">Віддалений • %s</string>
+    <string name="profile_source_create_new">Створити новий</string>
+    <string name="profile_source_import">Імпортувати</string>
+    <string name="profile_add_import_file">Імпортувати з файлу</string>
+    <string name="profile_add_scan_qr_code">Сканувати QR‑код</string>
+    <string name="profile_add_create_manually">Створити вручну</string>
+    <string name="profile_override">Перевизначення профілю</string>
+    <string name="basic_information">Основні відомості</string>
+    <string name="remote_configuration">Віддалена конфігурація</string>
+    <string name="last_updated_format">Останнє оновлення: %s</string>
+    <string name="content">Вміст</string>
+    <string name="json_viewer">Переглядач JSON</string>
+    <string name="json_editor">Редактор JSON</string>
+    <string name="view_configuration">Переглянути конфігурацію</string>
+    <string name="save_as_file">Зберегти як файл</string>
+    <string name="share_as_file">Поширити як файл</string>
+    <string name="save_content_json">Зберегти вміст як файл JSON</string>
+    <string name="share_content_json">Поширити вміст як файл JSON</string>
+    <string name="unsaved_changes">Незбережені зміни</string>
+    <string name="unsaved_changes_message">Є незбережені зміни. Відкинути їх?</string>
+    <string name="import_profile_confirm_title">Імпорт профілю</string>
+    <string name="import_profile_confirm_message">Імпортувати профіль «%s»?</string>
+    <string name="import_action">Імпортувати</string>
+
+    <!-- Groups -->
+    <string name="group_selected_title">Вибрано</string>
+
+    <!-- Log -->
+    <string name="log_level">Рівень журналювання</string>
+    <string name="filter_label">Фільтр: %s</string>
+    <string name="clear_filter">Очистити</string>
+    <string name="clear_logs">Очистити журнали</string>
+    <string name="search_logs_placeholder">Пошук у журналах…</string>
+    <string name="logs_copied_to_clipboard">Журнали скопійовано в буфер обміну</string>
+    <string name="no_logs_to_copy">Немає журналів для копіювання</string>
+    <string name="no_logs_to_share">Немає журналів для поширення</string>
+    <string name="intent_share_logs">Поширити журнали</string>
+    <string name="selected_count">Вибрано: %d</string>
+    <string name="not_selected">Не вибрано</string>
+    <string name="save_to_clipboard">У буфер обміну</string>
+    <string name="save_to_file">У файл</string>
+
+    <!-- Settings -->
+    <string name="service">Служба</string>
+    <string name="core">Ядро</string>
+    <string name="core_version_title">Версія ядра</string>
+    <string name="core_data_size">Розмір даних</string>
+    <string name="about">Про застосунок</string>
+    <string name="source_code">Вихідний код</string>
+    <string name="sponsor">Підтримати</string>
+    <string name="working_directory">Робочий каталог</string>
+    <string name="beta_settings">Бета-налаштування</string>
+    <string name="disable_deprecated_warnings">Вимкнути попередження про застарілі функції</string>
+    <string name="cache_size">Розмір кешу</string>
+    <string name="clear_cache">Очистити кеш</string>
+    <string name="notification_settings">Сповіщення</string>
+    <string name="enable_notification">Увімкнути сповіщення</string>
+    <string name="dynamic_notification">Показувати швидкість у реальному часі в сповіщенні</string>
+    <string name="disable_notification_description">Через обмеження Android спочатку потрібно надати дозвіл на сповіщення, а потім вимкнути категорію сповіщень у Налаштуваннях.</string>
+    <string name="disable_notification_description_legacy">Через обмеження Android спочатку потрібно надати дозвіл на сповіщення, а потім вимкнути сповіщення в розділі «Про застосунок».</string>
+    <string name="allow_bypass">Дозволити обхід</string>
+    <string name="allow_bypass_description">Якщо ввімкнено, застосунки можуть обходити це VPN‑зʼєднання й використовувати базову мережу напряму.</string>
+    <string name="android_documentation">Документація Android</string>
+    <string name="auto_redirect">Автоперенаправлення</string>
+    <string name="auto_redirect_description">Потрібен дозвіл ROOT</string>
+    <string name="system_http_proxy">Системний HTTP‑проксі</string>
+    <string name="update_settings">Налаштування оновлень</string>
+
+    <!-- Per-App Proxy -->
+    <string name="per_app_proxy">Проксі для застосунків</string>
+    <string name="per_app_proxy_mode">Режим проксі</string>
+    <string name="per_app_proxy_mode_include">Включити</string>
+    <string name="per_app_proxy_mode_include_description">Лише вибрані застосунки працюватимуть через VPN</string>
+    <string name="per_app_proxy_mode_exclude">Виключити</string>
+    <string name="per_app_proxy_mode_exclude_description">Вибрані застосунки буде виключено з VPN</string>
+    <string name="per_app_proxy_action_copy">Копіювати</string>
+    <string name="per_app_proxy_action_copy_package_name">Назва пакета</string>
+    <string name="per_app_proxy_action_copy_uid">UID</string>
+    <string name="per_app_proxy_sort_mode">Сортування</string>
+    <string name="per_app_proxy_sort_mode_name">За назвою</string>
+    <string name="per_app_proxy_sort_mode_package_name">За назвою пакета</string>
+    <string name="per_app_proxy_sort_mode_uid">За UID</string>
+    <string name="per_app_proxy_sort_mode_install_time">За часом встановлення</string>
+    <string name="per_app_proxy_sort_mode_update_time">За часом оновлення</string>
+    <string name="per_app_proxy_sort_mode_reverse">У зворотному порядку</string>
+    <string name="per_app_proxy_filter">Фільтр</string>
+    <string name="per_app_proxy_hide_system_apps">Приховати системні застосунки</string>
+    <string name="per_app_proxy_hide_offline_apps">Приховати застосунки без доступу до мережі</string>
+    <string name="per_app_proxy_hide_disabled_apps">Приховати вимкнені застосунки</string>
+    <string name="per_app_proxy_select">Вибрати</string>
+    <string name="per_app_proxy_select_all">Вибрати всі</string>
+    <string name="per_app_proxy_select_none">Скасувати вибір усіх</string>
+    <string name="per_app_proxy_backup">Резервна копія</string>
+    <string name="per_app_proxy_import">Імпортувати з буфера обміну</string>
+    <string name="per_app_proxy_export">Експортувати в буфер обміну</string>
+    <string name="per_app_proxy_scan">Сканувати</string>
+    <string name="per_app_proxy_scan_china_apps">Китайські застосунки</string>
+    <string name="per_app_proxy_manage">Керувати</string>
+    <string name="content_description_app_icon">Значок застосунку</string>
+    <string name="per_app_proxy_managed_mode">Керований режим</string>
+    <string name="per_app_proxy_managed_mode_description">Автоматично виключати китайські застосунки</string>
+    <string name="per_app_proxy_package_query_mode">Режим</string>
+    <string name="per_app_proxy_shizuku_required">Якщо застосунок установлено з Play Store, проксі для застосунків потребує Shizuku. Google Play не дозволяє нам використовувати дозвіл QUERY_ALL_PACKAGES, потрібний для отримання списку застосунків (хоча іншим подібним застосункам це не заборонено).</string>
+    <string name="per_app_proxy_root_required">Якщо застосунок установлено з Play Store, проксі для застосунків потребує ROOT. Google Play не дозволяє нам використовувати дозвіл QUERY_ALL_PACKAGES, потрібний для отримання списку застосунків (хоча іншим подібним застосункам це не заборонено).</string>
+    <string name="privileged_access_required">Щоб отримати повний список застосунків, потрібен доступ Root або Shizuku</string>
+
+    <!-- Permissions -->
+    <string name="background_permission">Дозвіл на роботу у фоні</string>
+    <string name="background_permission_description">Надайте необхідні дозволи, щоб VPN працював належним чином.\n\nНа пристроях китайських виробників картка може не зникнути після надання дозволу.</string>
+    <string name="request_background_permission">Ігнорувати оптимізацію батареї</string>
+    <string name="location_permission_title">Дозвіл на доступ до геоданих</string>
+    <string name="location_permission_description">Ваш профіль містить &lt;strong&gt;правила маршрутизації &lt;tt&gt;wifi_ssid&lt;/tt&gt; або &lt;tt&gt;wifi_bssid&lt;/tt&gt;&lt;/strong&gt;. Щоб вони працювали, sing-box використовує дозвіл на &lt;strong&gt;доступ до геоданих&lt;/strong&gt; &lt;strong&gt;у фоновому режимі&lt;/strong&gt; для отримання відомостей про підключену мережу Wi‑Fi. Ці відомості використовуються &lt;strong&gt;лише для маршрутизації&lt;/strong&gt;.</string>
+    <string name="location_permission_background_description">В Android 10 і новіших версіях потрібен дозвіл на &lt;strong&gt;доступ до геоданих у фоновому режимі&lt;/strong&gt;. Щоб надати його, виберіть &lt;strong&gt;Дозволити завжди&lt;/strong&gt;.</string>
+    <string name="local_network_permission_title">Дозвіл на доступ до локальної мережі</string>
+    <string name="local_network_permission_description">Android 17 і новіші версії потребують дозволу на доступ до локальної мережі, щоб підключатися до вашої мережі Wi‑Fi або Ethernet. Android запитує його як дозвіл для пристроїв поблизу.</string>
+    <string name="notification_permission_title">Дозвіл на сповіщення</string>
+    <string name="notification_permission_required_description">Без дозволу на надсилання сповіщень sing-box не може показувати швидкість мережі в реальному часі. Надайте дозвіл або вимкніть сповіщення про швидкість мережі в реальному часі, перш ніж запускати службу.</string>
+    <string name="root_access_required">Потрібен доступ Root</string>
+    <string name="root_access_denied">У доступі Root відмовлено</string>
+
+    <!-- Updates -->
+    <string name="check_update">Перевірити оновлення</string>
+    <string name="check_update_automatic">Автоматична перевірка оновлень</string>
+    <string name="check_update_prompt_play">Увімкнути автоматичну перевірку оновлень через **Play Store**?</string>
+    <string name="check_update_prompt_github">Увімкнути автоматичну перевірку оновлень через **GitHub**?</string>
+    <string name="update_source">Джерело оновлень</string>
+    <string name="update_source_github">GitHub</string>
+    <string name="update_source_fdroid">F-Droid</string>
+    <string name="github_token">Токен GitHub</string>
+    <string name="github_token_description">Отримайте вищі ліміти запитів до GitHub API</string>
+    <string name="update_track">Канал оновлень</string>
+    <string name="update_track_stable">Стабільний</string>
+    <string name="update_track_beta">Бета</string>
+    <string name="update_track_not_supported">Поточний канал поки що не підтримує перевірку оновлень</string>
+    <string name="view_release">Переглянути випуск</string>
+    <string name="downloading">Завантаження…</string>
+    <string name="exporting">Експортування…</string>
+    <string name="no_updates_available">Немає доступних оновлень</string>
+    <string name="new_version_available">Доступна нова версія: %s</string>
+    <string name="auto_update">Автооновлення</string>
+    <string name="auto_update_description">Автоматично завантажувати й установлювати оновлення у фоновому режимі</string>
+    <string name="fdroid_mirror">Дзеркало F-Droid</string>
+    <string name="fdroid_mirror_test_all">Автовибір за затримкою</string>
+    <string name="fdroid_mirror_testing">Тестування…</string>
+    <string name="fdroid_mirror_latency">%d мс</string>
+    <string name="fdroid_mirror_failed">Помилка</string>
+    <string name="fdroid_mirror_add">Додати дзеркало</string>
+    <string name="fdroid_mirror_name_hint">Назва</string>
+    <string name="fdroid_mirror_url_hint">URL</string>
+    <string name="fdroid_mirror_custom">Власне</string>
+    <string name="fdroid_mirror_invalid_url">Недійсна URL‑адреса</string>
+    <string name="fdroid_mirror_add_action">Додати</string>
+    <string name="fdroid_mirror_delete">Видалити</string>
+
+    <!-- Silent Install -->
+    <string name="silent_install">Тихе встановлення</string>
+    <string name="silent_install_description">Встановлювати оновлення без участі користувача</string>
+    <string name="silent_install_method">Спосіб встановлення</string>
+    <string name="silent_install_verify_failed">%s недоступний або дозвіл відхилено</string>
+    <string name="install_method_package_installer">PackageInstaller</string>
+    <string name="install_method_shizuku">Shizuku</string>
+    <string name="install_method_root">ROOT</string>
+    <string name="package_installer_not_available">Дозвіл на встановлення не надано</string>
+    <string name="grant_install_permission">Надати дозвіл на встановлення</string>
+    <string name="grant_install_permission_description">Дозволити встановлення застосунків із цього джерела</string>
+
+    <!-- Shizuku -->
+    <string name="shizuku_not_available">Shizuku не встановлено або не запущено</string>
+    <string name="shizuku_description">Shizuku дає змогу застосункам напряму використовувати системні API з підвищеними привілеями</string>
+    <string name="get_shizuku">Отримати Shizuku</string>
+    <string name="start_shizuku">Запустити Shizuku</string>
+    <string name="request_shizuku">Запитати Shizuku</string>
+
+    <!-- Time -->
+    <string name="time_just_now">Щойно</string>
+    <string name="time_yesterday">Учора</string>
+    <string name="time_now">Зараз</string>
+    <string name="time_yesterday_short">1 д</string>
+    <string name="time_minutes_short">%d хв</string>
+    <string name="time_hours_short">%d год</string>
+    <string name="time_days_short">%d д</string>
+    <plurals name="time_minutes_ago">
+        <item quantity="one">%d хвилину тому</item>
+        <item quantity="few">%d хвилини тому</item>
+        <item quantity="many">%d хвилин тому</item>
+        <item quantity="other">%d хвилини тому</item>
+    </plurals>
+    <plurals name="time_hours_ago">
+        <item quantity="one">%d годину тому</item>
+        <item quantity="few">%d години тому</item>
+        <item quantity="many">%d годин тому</item>
+        <item quantity="other">%d години тому</item>
+    </plurals>
+    <plurals name="time_days_ago">
+        <item quantity="one">%d день тому</item>
+        <item quantity="few">%d дні тому</item>
+        <item quantity="many">%d днів тому</item>
+        <item quantity="other">%d дня тому</item>
+    </plurals>
+
+    <!-- Menu -->
+    <string name="menu_undo">Скасувати</string>
+    <string name="menu_redo">Повторити</string>
+    <string name="menu_format">Форматувати</string>
+    <string name="menu_delete">Видалити</string>
+    <string name="menu_share">Поширити</string>
+
+    <!-- Errors -->
+    <string name="error_title">Помилка</string>
+    <string name="error_missing_vpn_permission">Немає дозволу VPN</string>
+    <string name="error_empty_configuration">Порожня конфігурація</string>
+    <string name="error_empty_file">Порожній файл</string>
+    <string name="error_decode_profile">Не вдалося декодувати профіль: %s</string>
+    <string name="error_invalid_configuration">Недійсна конфігурація sing-box: %s</string>
+    <string name="error_profile_not_found">Профіль не знайдено</string>
+    <string name="error_configuration_file_not_found">Файл конфігурації не знайдено</string>
+    <string name="error_invalid_remote_profile_uri">Недійсний URI віддаленого профілю sing-box</string>
+    <string name="error_parse_profile_link">Не вдалося розібрати посилання на профіль</string>
+    <string name="error_start_command_server">Запуск командного сервера</string>
+    <string name="error_create_service">Створення служби</string>
+    <string name="error_start_service">Запуск служби</string>
+    <string name="error_deprecated_warning">Попередження про застарілі функції</string>
+    <string name="error_deprecated_documentation">Документація</string>
+    <string name="file_manager_missing">На пристрої немає стандартного засобу вибору файлів Android. Установіть його, наприклад Material Files.</string>
+    <string name="no_file_manager">Файловий менеджер не знайдено</string>
+
+    <!-- Failed Operations -->
+    <string name="failed_save_profile">Не вдалося зберегти профіль: %s</string>
+    <string name="failed_save_logs">Не вдалося зберегти журнали: %s</string>
+    <string name="failed_share_logs">Не вдалося поширити журнали: %s</string>
+    <string name="failed_read_configuration">Не вдалося прочитати конфігурацію: %s</string>
+    <string name="failed_export_configuration">Не вдалося експортувати конфігурацію: %s</string>
+    <string name="failed_update_profile">Не вдалося оновити профіль: %s</string>
+
+    <!-- Success Messages -->
+    <string name="success_profile_saved">Профіль збережено</string>
+    <string name="success_logs_saved">Журнали збережено</string>
+    <string name="success_configuration_saved">Конфігурацію збережено</string>
+    <string name="success_configuration_exported">Конфігурацію експортовано</string>
+    <string name="copied_to_clipboard">Скопійовано в буфер обміну</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_clipboard_empty">Буфер обміну порожній</string>
+    <string name="toast_copied_to_clipboard">Експортовано в буфер обміну</string>
+    <string name="toast_imported_from_clipboard">Імпортовано з буфера обміну</string>
+
+    <!-- Scanning -->
+    <string name="profile_add_scan_use_front_camera">Фронтальна камера</string>
+    <string name="profile_add_scan_use_vendor_analyzer">Аналізатор MLKit</string>
+    <string name="profile_add_scan_enable_torch">Ліхтарик</string>
+    <string name="message_scanning">Сканування…</string>
+    <string name="message_scan_app_no_apps_found">Відповідних застосунків не знайдено</string>
+    <string name="message_scan_app_found">Знайдено такі застосунки. Виберіть потрібну дію.</string>
+
+    <!-- Icon Selection -->
+    <string name="icon">Значок</string>
+    <plurals name="icon_count">
+        <item quantity="one">%d значок</item>
+        <item quantity="few">%d значки</item>
+        <item quantity="many">%d значків</item>
+        <item quantity="other">%d значка</item>
+    </plurals>
+    <string name="no_icons_found">Значків не знайдено</string>
+    <string name="no_icons_match">Немає значків, що відповідають «%s»</string>
+    <string name="profile_icon">Значок профілю</string>
+    <string name="select_icon">Вибрати значок</string>
+    <string name="select_profile_icon">Вибрати значок профілю</string>
+    <string name="search_icons_placeholder">Пошук значків…</string>
+    <string name="search_icons">Пошук значків</string>
+    <string name="close_search">Закрити пошук</string>
+    <string name="current_icon_format">Поточний: %s</string>
+    <string name="categories">Категорії</string>
+    <string name="all_icons">Усі значки</string>
+    <string name="back_to_categories">Назад до категорій</string>
+
+    <!-- QR Code -->
+
+    <!-- QR Stream (QRS) -->
+    <string name="share_as_qrs">Поширити як QR‑потік</string>
+    <string name="qrs_fps">FPS</string>
+    <string name="qrs_slice_size">Розмір фрагмента</string>
+    <string name="qrs_what_is_qrs">Що таке QRS?</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">Знайти в документі</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="content_description_back">Назад</string>
+    <string name="content_description_scroll_to_bottom">Прокрутити донизу</string>
+    <string name="content_description_exit_selection_mode">Вийти з режиму вибору</string>
+    <string name="content_description_copy_selected">Копіювати вибране</string>
+    <string name="content_description_clear_search">Очистити пошук</string>
+    <string name="content_description_qr_code">QR‑код</string>
+    <string name="content_description_resume_logs">Відновити журнали</string>
+    <string name="content_description_pause_logs">Призупинити журнали</string>
+    <string name="content_description_collapse_search">Згорнути пошук</string>
+    <string name="content_description_search_logs">Пошук у журналах</string>
+    <string name="content_description_more_options">Інші параметри</string>
+
+    <!-- Tools -->
+    <string name="title_tools">Інструменти</string>
+    <string name="title_network">Мережа</string>
+    <string name="network_quality">Якість мережі</string>
+    <string name="network_quality_url">URL</string>
+    <string name="network_quality_serial">Послідовно</string>
+    <string name="network_quality_http3">HTTP/3</string>
+    <string name="network_quality_max_runtime">Макс. тривалість</string>
+    <string name="network_quality_max_runtime_30s">30 с</string>
+    <string name="network_quality_max_runtime_60s">60 с</string>
+    <string name="network_quality_start">Почати тест</string>
+    <string name="network_quality_cancel">Скасувати тест</string>
+    <string name="network_quality_idle_latency">Затримка в простої</string>
+    <string name="network_quality_download">Завантаження</string>
+    <string name="network_quality_upload">Відвантаження</string>
+    <string name="network_quality_download_rpm">RPM завантаження</string>
+    <string name="network_quality_upload_rpm">RPM відвантаження</string>
+    <string name="network_quality_confidence_high">Висока достовірність</string>
+    <string name="network_quality_confidence_medium">Середня достовірність</string>
+    <string name="network_quality_confidence_low">Низька достовірність</string>
+    <string name="network_quality_metered_title">Лімітне зʼєднання</string>
+    <string name="network_quality_metered_message">Ви використовуєте лімітне зʼєднання. Цей тест витратить значний обсяг даних.</string>
+    <string name="network_quality_metered_continue">Продовжити</string>
+    <string name="tool_configuration">Конфігурація</string>
+    <string name="tool_results">Результати</string>
+    <string name="tool_outbound">Вихідне</string>
+    <string name="tool_default_outbound">За замовчуванням</string>
+
+    <!-- Tailscale -->
+    <string name="tailscale_endpoints">Кінцеві точки</string>
+
+    <string name="tailscale_status">Статус</string>
+    <string name="tailscale_state">Стан</string>
+    <string name="tailscale_network">Мережа</string>
+    <string name="tailscale_hostname">Імʼя хоста</string>
+    <string name="tailscale_open_auth_url">Відкрити URL автентифікації</string>
+    <string name="tailscale_open_auth_url_qr_code">Показати QR‑код URL автентифікації</string>
+    <string name="tailscale_this_device">Цей пристрій</string>
+    <string name="tailscale_logout">Вийти</string>
+    <string name="tailscale_reauthenticate">Пройти автентифікацію повторно</string>
+    <string name="tailscale_connected">Підключено</string>
+    <string name="tailscale_not_connected">Не підключено</string>
+    <string name="tailscale_addresses">Адреси Tailscale</string>
+    <string name="tailscale_details">Подробиці</string>
+    <string name="tailscale_key_expiry">Термін дії ключа</string>
+    <string name="tailscale_exit_node">Вихідний вузол</string>
+    <string name="tailscale_active">Активний</string>
+    <string name="tailscale_ping">Ping</string>
+    <string name="tailscale_ping_start">Почати</string>
+    <string name="tailscale_ping_stop">Зупинити</string>
+    <string name="tailscale_ping_direct">Пряме зʼєднання</string>
+    <string name="tailscale_ping_derp">Зʼєднання через ретранслятор DERP</string>
+    <string name="tailscale_ping_peer_relay">Зʼєднання через ретранслятор вузла</string>
+    <string name="tailscale_ping_endpoint">Кінцева точка</string>
+    <string name="tailscale_ping_derp_region">Регіон DERP</string>
+    <string name="tailscale_ping_peer_relay_address">Ретранслятор вузла</string>
+    <string name="tailscale_ping_connecting">Підключення…</string>
+    <string name="tailscale_ping_no_data">Немає даних</string>
+    <string name="tailscale_shared_in">Спільний</string>
+    <string name="tailscale_expired">Термін дії минув</string>
+    <string name="tailscale_expires_relative">Спливає %1$s</string>
+    <string name="tailscale_key_expiry_disabled">Термін дії ключа вимкнено</string>
+    <string name="tailscale_last_seen">Остання активність</string>
+    <string name="tailscale_available">Доступно</string>
+    <string name="tailscale_yes">Так</string>
+
+    <!-- Tailscale SSH -->
+    <string name="tailscale_ssh_connect">Підключитися через SSH</string>
+    <string name="tailscale_ssh_options">Параметри SSH</string>
+    <string name="tailscale_ssh_username">Імʼя користувача</string>
+    <string name="tailscale_ssh_terminal_type">Тип термінала</string>
+    <string name="tailscale_ssh_remember_options">Запамʼятати параметри SSH</string>
+    <string name="tailscale_ssh_quick_connect">Швидке підключення</string>
+    <string name="tailscale_ssh_quick_connect_description">Якщо ввімкнено, до цього вузла можна швидко підключитися через контекстне меню (довге натискання) запису Tailscale в Інструментах і записів вузлів у списку вузлів.\n\nЦей вузол також зʼявлятиметься в меню «Новий сеанс» під час SSH‑підключення до інших вузлів.</string>
+    <string name="tailscale_ssh_terminal_hint">Зовнішній вигляд термінала можна налаштувати в Налаштування → Конфігурація Ghostty.</string>
+    <string name="tailscale_ssh_connect_button">Підключитися</string>
+    <string name="tailscale_ssh_connecting">Підключення…</string>
+    <string name="tailscale_ssh_no_sessions">Немає активних сеансів</string>
+    <string name="terminal_session_ended">Сеанс завершено</string>
+    <string name="terminal_press_any_key">натисніть будь-яку клавішу</string>
+    <string name="tailscale_ssh_new_session">Новий сеанс</string>
+    <string name="tailscale_ssh_close_session">Закрити сеанс</string>
+    <string name="terminal_notification_channel">Сповіщення термінала</string>
+
+    <!-- Terminal Configuration -->
+    <string name="tailscale_terminal_config">Конфігурація Ghostty</string>
+    <string name="tailscale_terminal_light_theme">Світла тема</string>
+    <string name="tailscale_terminal_dark_theme">Темна тема</string>
+    <string name="tailscale_terminal_font_config">Шрифт</string>
+    <string name="tailscale_terminal_font">Сімейство шрифтів</string>
+    <string name="tailscale_terminal_font_size">Розмір шрифту</string>
+    <string name="tailscale_terminal_font_system">Системні шрифти</string>
+    <string name="tailscale_terminal_font_imported">Імпортовані шрифти</string>
+    <string name="tailscale_terminal_import_font">Імпортувати з файлу</string>
+    <string name="tailscale_terminal_manage_fonts">Керувати імпортованими шрифтами</string>
+    <string name="tailscale_terminal_manage_fonts_done">Готово</string>
+    <string name="tailscale_terminal_search_themes">Пошук тем</string>
+    <string name="tailscale_terminal_light_config">Світла конфігурація</string>
+    <string name="tailscale_terminal_dark_config">Темна конфігурація</string>
+    <string name="tailscale_terminal_theme">Тема</string>
+    <string name="tailscale_terminal_custom_config">Власна конфігурація</string>
+    <string name="tailscale_terminal_edit_custom_config">Редагувати власну конфігурацію</string>
+    <string name="tailscale_terminal_light_custom_config">Власна світла конфігурація</string>
+    <string name="tailscale_terminal_dark_custom_config">Власна темна конфігурація</string>
+    <string name="tailscale_terminal_font_follow_theme">Як у темі</string>
+    <string name="tailscale_terminal_import_config">Імпортувати з файлу</string>
+
+    <!-- Taildrop -->
+    <plurals name="taildrop_file_count">
+        <item quantity="one">%1$d файл</item>
+        <item quantity="few">%1$d файли</item>
+        <item quantity="many">%1$d файлів</item>
+        <item quantity="other">%1$d файлу</item>
+    </plurals>
+    <string name="taildrop_send">Надіслати</string>
+    <string name="taildrop_receive">Отримати</string>
+    <string name="taildrop_files">Файли</string>
+    <string name="taildrop_to">кому: %1$s</string>
+    <string name="taildrop_from">від: %1$s</string>
+    <string name="taildrop_save">Зберегти</string>
+    <string name="taildrop_share">Поширити</string>
+    <string name="taildrop_delete">Видалити</string>
+    <string name="taildrop_drop_zone">Перетягніть файли сюди, щоб надіслати, або торкніться, щоб вибрати</string>
+    <string name="taildrop_done">Готово</string>
+    <string name="taildrop_no_targets">Немає пристроїв, що можуть отримувати файли</string>
+    <string name="taildrop_no_files_selected">Файли не вибрано</string>
+    <string name="taildrop_connecting">Підключення…</string>
+    <string name="taildrop_dismiss">Закрити</string>
+    <string name="taildrop_open_app">Відкрити sing-box</string>
+    <string name="taildrop_notification_title">Надсилання файлів</string>
+
+    <!-- STUN Test -->
+    <string name="stun_test">Тест STUN</string>
+    <string name="stun_server">Сервер</string>
+    <string name="stun_start">Почати тест</string>
+    <string name="stun_cancel">Скасувати тест</string>
+    <string name="stun_external_address">Зовнішня адреса</string>
+    <string name="stun_latency">Затримка</string>
+    <string name="stun_nat_mapping">Зіставлення NAT</string>
+    <string name="stun_nat_filtering">Фільтрування NAT</string>
+    <string name="stun_nat_type_detection">Визначення типу NAT</string>
+    <string name="stun_nat_not_supported">Не підтримується сервером</string>
+
+    <!-- Shared Report -->
+    <string name="report_empty">Порожньо</string>
+    <string name="report_section_reports">Звіти</string>
+    <string name="report_section_files">Файли</string>
+    <string name="report_delete_all">Видалити всі</string>
+    <string name="report_share">Поширити</string>
+    <string name="report_with_config">З конфігурацією</string>
+    <string name="report_with_log">З журналом</string>
+    <string name="report_share_privacy_warning">Журнали й файли конфігурації можуть містити приватні дані, тому їх не слід публікувати.</string>
+    <string name="report_share_privacy_warning_config">Файли конфігурації можуть містити приватні дані, тому їх не слід публікувати.</string>
+    <string name="report_with_age_encryption">Зашифрувати за допомогою age для Project S</string>
+    <string name="report_age_encryption_description">[age](https://github.com/filosottile/age) — сучасний і безпечний інструмент асиметричного шифрування. Якщо ввімкнено, ZIP‑файл шифрується відкритим ключем цього проєкту, тож його можна публікувати відкрито, наприклад у GitHub Issues.</string>
+    <string name="report_metadata">Метадані</string>
+    <string name="report_configuration">Конфігурація</string>
+    <string name="service_not_started">Службу не запущено</string>
+    <string name="service_reload_required">Перезавантажте службу, щоб застосувати зміни</string>
+    <string name="service_restart_required">Перезапустіть службу, щоб застосувати зміни</string>
+
+    <!-- Crash Report -->
+    <string name="crash_report">Звіт про збій</string>
+    <string name="crash_report_go_log">Журнал збою Go</string>
+    <string name="crash_report_jvm_log">Журнал збою JVM</string>
+    <string name="crash_report_description">У разі збою ви отримаєте звіт.</string>
+
+    <!-- OOM Report -->
+    <string name="oom_report">Звіт OOM</string>
+    <string name="oom_report_description">Якщо ліміт памʼяті ввімкнено, ви отримаєте звіт, коли служба перевищить ліміт памʼяті. Також можна запустити збирання звіту вручну.</string>
+    <string name="oom_report_fetch">Отримати звіт про памʼять</string>
+    <string name="oom_report_enable_memory_limit">Увімкнути ліміт памʼяті</string>
+    <string name="oom_report_enable_memory_limit_description">Задає мʼякий ліміт памʼяті для служби. Служба вживатиме різних заходів, щоб не виходити за цей ліміт.</string>
+    <string name="oom_report_memory_limit">Ліміт памʼяті</string>
+    <string name="oom_report_kill_connections">Розривати зʼєднання</string>
+    <string name="oom_report_kill_connections_description">Розривати всі зʼєднання, щоб звільнити памʼять, коли служба перевищує ліміт памʼяті.</string>
+
+    <!-- Power Report -->
+    <string name="power_report">Звіт про енергоспоживання</string>
+    <string name="power_report_enable">Увімкнути звіт про енергоспоживання</string>
+    <string name="power_report_enable_description">Для кожного запуску служби зберігається звіт</string>
+
+    <!-- Xposed Module -->
+    <string name="xposed_description">Привілейоване розширення для sing-box</string>
+
+    <!-- Privileged Enhancement -->
+    <string name="privilege_module_title">Привілейовані модулі</string>
+    <string name="lsposed_module_activated">Модуль LSPosed активовано</string>
+    <string name="lsposed_module_pending_update">Очікується оновлення модуля LSPosed</string>
+    <string name="lsposed_module_pending_downgrade">Очікується відкат модуля LSPosed</string>
+    <string name="lsposed_module_not_activated">Модуль LSPosed не активовано</string>
+    <string name="privilege_settings">Привілейоване розширення</string>
+    <string name="privilege_settings_hide_title">Налаштування приховування</string>
+    <string name="privilege_settings_hide_description">Протидіяти виявленню VPN для вибраних застосунків</string>
+    <string name="privilege_settings_hide_manage">Керувати</string>
+    <string name="privilege_settings_hide_test">Запустити тест</string>
+    <string name="privilege_settings_hide_test_result">Результат тесту</string>
+    <string name="privilege_settings_hide_test_running">Виконуються тести виявлення…</string>
+    <string name="privilege_settings_hide_test_not_detected">Не виявлено</string>
+    <string name="privilege_settings_interface_rename_title">Перейменування інтерфейсу</string>
+    <string name="privilege_settings_interface_prefix">Префікс інтерфейсу</string>
+    <string name="privilege_settings_vpn_detection_title">Виявлення VPN</string>
+    <string name="privilege_settings_view_logs">Переглянути журнали</string>
+    <string name="privilege_settings_export_debug">Експортувати дані налагодження</string>
+    <string name="privilege_settings_hook_logs_empty">Немає журналів</string>
+    <string name="hook_log_error_service_unavailable">Служба підключення недоступна. Перезавантажте пристрій або активуйте модуль LSPosed.</string>
+    <string name="hook_log_error_transaction_failed">Транзакцію хука відхилено. Перезавантажте пристрій, щоб завантажити модуль LSPosed.</string>
+    <string name="hook_log_error_remote">Віддалена помилка під час читання журналів.</string>
+    <string name="hook_log_error_protocol">Невідповідність протоколу журналу. Перезавантажте пристрій, щоб оновити модуль LSPosed.</string>
+    <string name="hook_log_error_unknown">Невідома помилка.</string>
+    <string name="privilege_settings_export_debug_complete">Експорт завершено</string>
+    <string name="privilege_settings_export_debug_message">Цей файл містить приватні дані, тому його не слід поширювати публічно. Розмір: %s</string>
+    <string name="privilege_settings_export_debug_failed">Не вдалося експортувати дані налагодження: %s</string>
+    <string name="privilege_settings_risky_app_title">Попередження</string>
+    <string name="privilege_settings_risky_vpn_message_single">Це VPN‑застосунок. Протидія виявленню VPN може спричинити проблеми: %1$s</string>
+    <string name="privilege_settings_risky_vpn_message_multi">Це VPN‑застосунки. Протидія виявленню VPN може спричинити проблеми: %1$s</string>
+    <string name="privilege_settings_risky_management_message_single">Цей застосунок має дозволи на керування мережею. Протидія виявленню VPN може спричинити проблеми: %1$s</string>
+    <string name="privilege_settings_risky_management_message_multi">Ці застосунки мають дозволи на керування мережею. Протидія виявленню VPN може спричинити проблеми: %1$s</string>
+    <string name="privilege_module_restart_action">Перезавантажити</string>
+    <string name="privilege_module_restart_failed">Не вдалося запитати перезавантаження: %1$s</string>
+    <string name="privilege_module_restart_notification_title">Потрібне перезавантаження</string>
+    <string name="privilege_module_restart_notification_message">Модуль LSPosed оновлено. Перезавантажте пристрій, щоб застосувати зміни.</string>
+    <string name="privilege_module_restart_channel">Модуль LSPosed</string>
+
+    <!-- Remote Control -->
+    <string name="remote_control">Віддалене керування</string>
+    <string name="remote_no_servers">Немає серверів</string>
+    <string name="remote_new_server">Новий сервер</string>
+    <string name="remote_edit_server">Редагувати сервер</string>
+    <string name="remote_local_device">Локальний пристрій</string>
+    <string name="remote_manage_servers">Керувати серверами…</string>
+    <string name="remote_secret">Секрет</string>
+    <string name="remote_optional">Необовʼязково</string>
+    <string name="remote_connecting">Підключення…</string>
+    <string name="remote_disconnect">Відключитися</string>
+    <string name="remote_invalid_url">Недійсна URL‑адреса сервера: %1$s. Очікуваний формат: host:port, http://host:port або https://host:port</string>
+    <string name="remote_connect_failed">Не вдалося підключитися до віддаленого сервера %1$s</string>
+    <string name="remote_disconnected_from">Відключено від віддаленого сервера %1$s</string>
+    <string name="remote_checking">Перевірка…</string>
+    <string name="remote_available">Доступно</string>
+    <string name="remote_unavailable">Недоступно</string>
+
+    <string name="title_services">Служби</string>
+    <string name="usbip_no_server">usbip-server не знайдено</string>
+    <string name="usbip_no_devices">Виберіть USB‑пристрій, щоб надати до нього доступ через цей usbip-server.</string>
+    <string name="usbip_no_usb_devices">Немає підключених USB‑пристроїв</string>
+    <string name="usbip_connect_device">Підключити USB‑пристрій</string>
+    <string name="usbip_detach">Відʼєднати</string>
+    <string name="usbip_state_attaching">Приєднання…</string>
+    <string name="usbip_state_ready">Готово</string>
+    <string name="usbip_state_error">Помилка</string>
+    <string name="usbip_state_idle">Неактивний</string>
+    <string name="usbip_state_attached">Приєднано</string>
+    <string name="usbip_state_unavailable">Недоступний</string>
+    <string name="usbip_identity">Ідентифікація</string>
+    <string name="usbip_connection">Підключення</string>
+    <string name="usbip_class_interfaces">Клас та інтерфейси</string>
+    <string name="usbip_product">Продукт</string>
+    <string name="usbip_serial">Серійний номер</string>
+    <string name="usbip_version">Версія</string>
+    <string name="usbip_bus_id">ID шини</string>
+    <string name="usbip_backend">Бекенд</string>
+    <string name="usbip_speed">Швидкість</string>
+    <string name="usbip_bus_device">Шина / пристрій</string>
+    <string name="usbip_device_class">Клас пристрою</string>
+    <string name="usbip_configuration">Конфігурація</string>
+    <string name="usbip_interface">Інтерфейс %1$d</string>
+    <string name="usbip_notification_title">Спільний доступ USB/IP</string>
+    <plurals name="usbip_notification_text">
+        <item quantity="one">Надається доступ до %1$d USB‑пристрою</item>
+        <item quantity="few">Надається доступ до %1$d USB‑пристроїв</item>
+        <item quantity="many">Надається доступ до %1$d USB‑пристроїв</item>
+        <item quantity="other">Надається доступ до %1$d USB‑пристрою</item>
+    </plurals>
+
+    <string name="endpoint_status">Статус</string>
+    <string name="endpoint_state">Стан</string>
+    <string name="endpoint_authentication">Автентифікація</string>
+    <string name="endpoint_open_auth_url">Відкрити URL автентифікації</string>
+    <string name="endpoint_open_auth_url_qr_code">Показати QR‑код URL автентифікації</string>
+    <string name="endpoint_server">Сервер</string>
+    <string name="endpoint_network">Мережа</string>
+    <string name="endpoint_cipher">Шифр</string>
+    <string name="endpoint_flavor">Варіант</string>
+    <string name="endpoint_transport">Транспорт</string>
+    <string name="endpoint_connected">Підключено</string>
+    <string name="endpoint_username">Імʼя користувача</string>
+    <string name="endpoint_password">Пароль</string>
+    <string name="endpoint_response">Відповідь</string>
+    <string name="endpoint_submit">Надіслати</string>
+    <string name="endpoint_continue">Продовжити</string>
+    <string name="endpoint_verifying">Перевірка</string>
+    <string name="endpoint_globalprotect_sso_unsupported_android">Автентифікація GlobalProtect SAML через браузер не підтримується на Android.</string>
+    <string name="endpoint_browser_cookie_missing">Автентифікацію в браузері завершено без потрібного файлу cookie VPN.</string>
+    <string name="endpoint_browser_navigation_failed">Помилка переходу в браузері: %1$s</string>
+    <string name="endpoint_browser_too_many_windows">Сторінка автентифікації відкрила забагато вікон браузера.</string>
+    <string name="endpoint_browser_profile_unavailable">Автентифікація через браузер недоступна на цьому пристрої.</string>
+</resources>
