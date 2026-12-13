@@ -24,6 +24,7 @@ data class TailscalePingState(
 
 class TailscalePingViewModel : BaseViewModel<TailscalePingState, Nothing>() {
     private val maxHistorySize = 30
+    @Volatile
     private var pingSession: TailscalePingSession? = null
 
     override fun createInitialState() = TailscalePingState()
@@ -40,14 +41,13 @@ class TailscalePingViewModel : BaseViewModel<TailscalePingState, Nothing>() {
 
         viewModelScope.launch(Dispatchers.IO) {
             try {
-                pingSession =
+                val session =
                     CommandTarget.standaloneClient()
                         .startTailscalePing(
                             endpointTag,
                             peerIP,
                             object : TailscalePingHandler {
-                                override fun onPingResult(result: TailscalePingResult?) {
-                                    result ?: return
+                                override fun onPingResult(result: TailscalePingResult) {
                                     viewModelScope.launch {
                                         if (!currentState.isRunning) return@launch
                                         if (result.error.isNotEmpty()) {
@@ -74,31 +74,38 @@ class TailscalePingViewModel : BaseViewModel<TailscalePingState, Nothing>() {
                                     }
                                 }
 
-                                override fun onError(message: String?) {
+                                override fun onError(message: String) {
                                     viewModelScope.launch {
                                         if (!currentState.isRunning) return@launch
                                         updateState { copy(isRunning = false) }
+                                        val current = pingSession
                                         pingSession = null
+                                        runCatching { current?.use { it.goClose() } }
                                     }
                                 }
                             },
                         )
+                if (!currentState.isRunning) {
+                    runCatching { session?.use { it.goClose() } }
+                    return@launch
+                }
+                pingSession = session
             } catch (e: Exception) {
                 withContext(Dispatchers.Main) {
                     if (!currentState.isRunning) return@withContext
                     updateState { copy(isRunning = false) }
+                    val current = pingSession
                     pingSession = null
+                    runCatching { current?.use { it.goClose() } }
                 }
             }
         }
     }
 
     fun stopPing() {
-        try {
-            pingSession?.close()
-        } catch (_: Exception) {
-        }
+        val current = pingSession
         pingSession = null
+        runCatching { current?.use { it.goClose() } }
         updateState { copy(isRunning = false) }
     }
 

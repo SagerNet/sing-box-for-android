@@ -1,9 +1,9 @@
 package io.nekohasekai.sfa.vendor
 
 import android.os.Build
-import io.nekohasekai.libbox.Libbox
+import io.nekohasekai.libbox.compareSemver
+import io.nekohasekai.libbox.newHTTPClient
 import io.nekohasekai.sfa.BuildConfig
-import io.nekohasekai.sfa.ktx.unwrap
 import io.nekohasekai.sfa.update.UpdateInfo
 import io.nekohasekai.sfa.update.UpdateTrack
 import io.nekohasekai.sfa.utils.HTTPClient
@@ -18,7 +18,7 @@ class GitHubUpdateChecker : Closeable {
         private const val METADATA_FILENAME = "SFA-version-metadata.json"
     }
 
-    private val client = Libbox.newHTTPClient().apply {
+    private val client = checkNotNull(newHTTPClient()).apply {
         modernTLS()
         keepAlive()
     }
@@ -26,28 +26,29 @@ class GitHubUpdateChecker : Closeable {
     private val json = Json { ignoreUnknownKeys = true }
 
     fun checkUpdate(track: UpdateTrack, githubToken: String): UpdateInfo? {
-        val request = client.newRequest()
-        request.setURL(
-            when (track) {
-                UpdateTrack.STABLE -> "$RELEASES_URL/latest"
-                UpdateTrack.BETA -> "$RELEASES_URL?per_page=3"
-            },
-        )
-        request.setHeader("Accept", "application/vnd.github+json")
-        val token = githubToken.trim()
-        if (token.isNotEmpty()) {
-            request.setHeader("Authorization", "Bearer $token")
+        val content = checkNotNull(client.newRequest()).use { request ->
+            request.setURL(
+                when (track) {
+                    UpdateTrack.STABLE -> "$RELEASES_URL/latest"
+                    UpdateTrack.BETA -> "$RELEASES_URL?per_page=3"
+                },
+            )
+            request.setHeader("Accept", "application/vnd.github+json")
+            val token = githubToken.trim()
+            if (token.isNotEmpty()) {
+                request.setHeader("Authorization", "Bearer $token")
+            }
+            request.setUserAgent(HTTPClient.userAgent)
+            checkNotNull(request.execute()).use { it.getContent() }
         }
-        request.setUserAgent(HTTPClient.userAgent)
-        val content = request.execute().content.unwrap
         val releases = when (track) {
             UpdateTrack.STABLE -> listOf(json.decodeFromString<GitHubRelease>(content))
             UpdateTrack.BETA -> json.decodeFromString<List<GitHubRelease>>(content)
         }
         val release = releases.filter { !it.draft }.reduceOrNull { best, candidate ->
-            if (Libbox.compareSemver(candidate.version, best.version)) candidate else best
+            if (compareSemver(candidate.version, best.version)) candidate else best
         } ?: return null
-        if (!Libbox.compareSemver(release.version, BuildConfig.VERSION_NAME)) {
+        if (!compareSemver(release.version, BuildConfig.VERSION_NAME)) {
             return null
         }
         val metadata = downloadMetadata(release) ?: return null
@@ -74,18 +75,17 @@ class GitHubUpdateChecker : Closeable {
         val metadataAsset = release.assets.find { it.name == METADATA_FILENAME }
             ?: return null
 
-        val request = client.newRequest()
-        request.setURL(metadataAsset.browserDownloadUrl)
-        request.setUserAgent(HTTPClient.userAgent)
-
-        val response = request.execute()
-        val content = response.content.unwrap
+        val content = checkNotNull(client.newRequest()).use { request ->
+            request.setURL(metadataAsset.browserDownloadUrl)
+            request.setUserAgent(HTTPClient.userAgent)
+            checkNotNull(request.execute()).use { it.getContent() }
+        }
 
         return json.decodeFromString<VersionMetadata>(content)
     }
 
     override fun close() {
-        client.close()
+        client.use { it.goClose() }
     }
 
     @Serializable

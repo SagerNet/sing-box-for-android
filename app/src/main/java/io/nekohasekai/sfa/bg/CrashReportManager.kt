@@ -1,6 +1,8 @@
 package io.nekohasekai.sfa.bg
 
-import io.nekohasekai.libbox.Libbox
+import io.nekohasekai.libbox.createZipArchive as libboxCreateZipArchive
+import io.nekohasekai.libbox.goVersion
+import io.nekohasekai.libbox.version
 import io.nekohasekai.sfa.Application
 import io.nekohasekai.sfa.BuildConfig
 import kotlinx.coroutines.Dispatchers
@@ -84,8 +86,8 @@ object CrashReportManager {
                 put("appVersion", BuildConfig.VERSION_CODE.toString())
                 put("appMarketingVersion", BuildConfig.VERSION_NAME)
                 runCatching {
-                    put("coreVersion", Libbox.version())
-                    put("goVersion", Libbox.goVersion())
+                    put("coreVersion", version())
+                    put("goVersion", goVersion())
                 }
             }
             File(workingDir, PENDING_JVM_METADATA_FILE_NAME).writeText(metadata.toString())
@@ -216,7 +218,7 @@ object CrashReportManager {
             File(strippedDir, GO_LOG_FILE_NAME).delete()
             File(strippedDir, JVM_LOG_FILE_NAME).delete()
         }
-        Libbox.createZipArchive(strippedDir.path, zipFile.path, useAgeEncryption)
+        libboxCreateZipArchive(strippedDir.path, zipFile.path, useAgeEncryption)
         zipFile
     }
 

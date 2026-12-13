@@ -42,8 +42,8 @@ import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.text.input.VisualTransformation
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
-import io.nekohasekai.libbox.Libbox
-import io.nekohasekai.libbox.RemoteConnectionOptions
+import io.nekohasekai.libbox.newRemoteConnectionOptions
+import io.nekohasekai.libbox.newStandaloneRemoteCommandClient
 import io.nekohasekai.sfa.R
 import io.nekohasekai.sfa.compose.theme.LocalStatusColors
 import io.nekohasekai.sfa.compose.topbar.LocalScaffoldPadding
@@ -107,18 +107,21 @@ fun EditRemoteServerScreen(navController: NavController, serverId: Long = -1L) {
             delay(300)
         }
         val reachable = withContext(Dispatchers.IO) {
-            var client: io.nekohasekai.libbox.CommandClient? = null
             try {
-                val options = RemoteConnectionOptions()
-                options.setURL(RemoteServer.connectURL(url))
-                options.secret = secret
-                client = Libbox.newStandaloneRemoteCommandClient(options)
-                client.getStartedAt()
-                true
+                newRemoteConnectionOptions().use { options ->
+                    options.url = RemoteServer.connectURL(url)
+                    options.secret = secret
+                    checkNotNull(newStandaloneRemoteCommandClient(options)).use { client ->
+                        try {
+                            client.getStartedAt()
+                            true
+                        } finally {
+                            runCatching { client.disconnect() }
+                        }
+                    }
+                }
             } catch (_: Exception) {
                 false
-            } finally {
-                runCatching { client?.disconnect() }
             }
         }
         probeState = if (reachable) ProbeState.Available else ProbeState.Unavailable

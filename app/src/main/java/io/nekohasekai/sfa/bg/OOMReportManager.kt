@@ -1,6 +1,6 @@
 package io.nekohasekai.sfa.bg
 
-import io.nekohasekai.libbox.Libbox
+import io.nekohasekai.libbox.createZipArchive as libboxCreateZipArchive
 import io.nekohasekai.sfa.Application
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -157,7 +157,7 @@ object OOMReportManager {
         if (!includeLog) {
             File(strippedDir, GO_LOG_FILE_NAME).delete()
         }
-        Libbox.createZipArchive(strippedDir.path, zipFile.path, useAgeEncryption)
+        libboxCreateZipArchive(strippedDir.path, zipFile.path, useAgeEncryption)
         zipFile
     }
 

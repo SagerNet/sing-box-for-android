@@ -59,8 +59,10 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import io.nekohasekai.libbox.Libbox
-import io.nekohasekai.libbox.ProfileContent
+import io.nekohasekai.libbox.ProfileTypeLocal
+import io.nekohasekai.libbox.ProfileTypeRemote
+import io.nekohasekai.libbox.generateRemoteProfileImportLink
+import io.nekohasekai.libbox.newProfileContent
 import io.nekohasekai.sfa.R
 import io.nekohasekai.sfa.compose.component.qr.QRCodeDialog
 import io.nekohasekai.sfa.compose.component.qr.QRSDialog
@@ -456,7 +458,7 @@ fun ProfilesCard(
     if (showQRCodeDialog && qrCodeProfile != null) {
         val profile = qrCodeProfile!!
         val link = remember(profile) {
-            Libbox.generateRemoteProfileImportLink(
+            generateRemoteProfileImportLink(
                 profile.name,
                 profile.typed.remoteURL,
             )
@@ -617,15 +619,14 @@ fun ProfilesCard(
     }
 }
 
-private suspend fun createProfileContent(profile: Profile): ByteArray {
-    val content = ProfileContent()
+private suspend fun createProfileContent(profile: Profile): ByteArray = newProfileContent().use { content ->
     content.name = profile.name
     when (profile.typed.type) {
         TypedProfile.Type.Local -> {
-            content.type = Libbox.ProfileTypeLocal
+            content.type = ProfileTypeLocal
         }
         TypedProfile.Type.Remote -> {
-            content.type = Libbox.ProfileTypeRemote
+            content.type = ProfileTypeRemote
         }
     }
     content.config = java.io.File(profile.typed.path).readText()
@@ -633,7 +634,7 @@ private suspend fun createProfileContent(profile: Profile): ByteArray {
     content.autoUpdate = profile.typed.autoUpdate
     content.autoUpdateInterval = profile.typed.autoUpdateInterval
     content.lastUpdated = profile.typed.lastUpdated.time
-    return content.encode()
+    content.encode()
 }
 
 @Composable

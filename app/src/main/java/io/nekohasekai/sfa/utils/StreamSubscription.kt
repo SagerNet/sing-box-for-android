@@ -34,10 +34,15 @@ class StreamSubscription<T : Any>(private val closeSession: (T) -> Unit) {
     }
 
     fun discard(token: Long) {
+        val current: T?
         synchronized(access) {
             if (generation != token) return
+            current = session
             session = null
             generation++
+        }
+        if (current is AutoCloseable) {
+            runCatching { current.close() }
         }
     }
 

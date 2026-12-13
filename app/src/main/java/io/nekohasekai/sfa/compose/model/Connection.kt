@@ -1,23 +1,19 @@
 package io.nekohasekai.sfa.compose.model
 
 import androidx.compose.runtime.Immutable
-import io.nekohasekai.sfa.ktx.toList
 import io.nekohasekai.libbox.Connection as LibboxConnection
 import io.nekohasekai.libbox.ProcessInfo as LibboxProcessInfo
 
 @Immutable
 data class ProcessInfo(val processId: Long, val userId: Int, val userName: String, val processPath: String, val packageNames: List<String>) {
     companion object {
-        fun from(processInfo: LibboxProcessInfo?): ProcessInfo? {
-            if (processInfo == null) return null
-            return ProcessInfo(
-                processId = processInfo.processID,
-                userId = processInfo.userID,
-                userName = processInfo.userName ?: "",
-                processPath = processInfo.processPath ?: "",
-                packageNames = processInfo.packageNames()?.toList() ?: emptyList(),
-            )
-        }
+        fun from(processInfo: LibboxProcessInfo): ProcessInfo = ProcessInfo(
+            processId = processInfo.processID,
+            userId = processInfo.userID,
+            userName = processInfo.userName,
+            processPath = processInfo.processPath,
+            packageNames = processInfo.packageNames,
+        )
     }
 }
 
@@ -94,7 +90,7 @@ data class Connection(
             source = connection.source,
             destination = connection.destination,
             domain = connection.domain,
-            displayDestination = connection.displayDestination(),
+            displayDestination = connection.displayDestination,
             protocolName = connection.protocol,
             user = connection.user,
             fromOutbound = connection.fromOutbound,
@@ -107,8 +103,8 @@ data class Connection(
             rule = connection.rule,
             outbound = connection.outbound,
             outboundType = connection.outboundType,
-            chain = connection.chain().toList(),
-            processInfo = ProcessInfo.from(connection.processInfo),
+            chain = connection.chain,
+            processInfo = if (connection.hasProcessInfo) ProcessInfo.from(connection.processInfo) else null,
         )
     }
 }

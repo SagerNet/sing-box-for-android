@@ -56,7 +56,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.core.content.FileProvider
 import androidx.navigation.NavController
-import io.nekohasekai.libbox.Libbox
+import io.nekohasekai.libbox.formatBytes
 import io.nekohasekai.sfa.R
 import io.nekohasekai.sfa.compose.base.GlobalEventBus
 import io.nekohasekai.sfa.compose.base.SelectableMessageDialog
@@ -467,7 +467,7 @@ private fun FileItem(
 
 @Composable
 private fun fileSubtitle(file: TaildropFileData): String {
-    val parts = mutableListOf(Libbox.formatBytes(file.size))
+    val parts = mutableListOf(formatBytes(file.size))
     if (file.senderName.isNotEmpty()) {
         parts.add(stringResource(R.string.taildrop_from, file.senderName))
     }

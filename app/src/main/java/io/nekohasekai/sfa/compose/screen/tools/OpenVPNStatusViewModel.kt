@@ -1,10 +1,10 @@
 package io.nekohasekai.sfa.compose.screen.tools
 
 import androidx.lifecycle.viewModelScope
-import io.nekohasekai.libbox.OpenVPNChallengeResponse
 import io.nekohasekai.libbox.OpenVPNStatusHandler
 import io.nekohasekai.libbox.OpenVPNStatusSubscription
 import io.nekohasekai.libbox.OpenVPNStatusUpdate
+import io.nekohasekai.libbox.newOpenVPNChallengeResponse
 import io.nekohasekai.sfa.compose.base.BaseViewModel
 import io.nekohasekai.sfa.utils.CommandTarget
 import kotlinx.coroutines.Dispatchers
@@ -53,6 +53,7 @@ class OpenVPNStatusViewModel : BaseViewModel<OpenVPNStatusState, Nothing>() {
         private const val MIN_API_VERSION_OPENVPN = 3
     }
 
+    @Volatile
     private var subscription: OpenVPNStatusSubscription? = null
 
     override fun createInitialState() = OpenVPNStatusState()
@@ -71,7 +72,7 @@ class OpenVPNStatusViewModel : BaseViewModel<OpenVPNStatusState, Nothing>() {
                     }
                     return@launch
                 }
-                subscription =
+                val session =
                     client.subscribeOpenVPNStatus(
                         object : OpenVPNStatusHandler {
                             override fun onStatusUpdate(status: OpenVPNStatusUpdate) {
@@ -86,27 +87,34 @@ class OpenVPNStatusViewModel : BaseViewModel<OpenVPNStatusState, Nothing>() {
                                 viewModelScope.launch {
                                     if (!currentState.isSubscribed) return@launch
                                     updateState { copy(endpoints = emptyList(), isSubscribed = false) }
+                                    val current = subscription
                                     subscription = null
+                                    runCatching { current?.use { it.goClose() } }
                                     sendErrorMessage(message)
                                 }
                             }
                         },
                     )
+                if (!currentState.isSubscribed) {
+                    runCatching { session?.use { it.goClose() } }
+                    return@launch
+                }
+                subscription = session
             } catch (_: Exception) {
                 viewModelScope.launch {
                     updateState { copy(endpoints = emptyList(), isSubscribed = false) }
+                    val current = subscription
                     subscription = null
+                    runCatching { current?.use { it.goClose() } }
                 }
             }
         }
     }
 
     fun cancel() {
-        try {
-            subscription?.close()
-        } catch (_: Exception) {
-        }
+        val current = subscription
         subscription = null
+        runCatching { current?.use { it.goClose() } }
         updateState { copy(endpoints = emptyList(), isSubscribed = false) }
     }
 
@@ -120,11 +128,12 @@ class OpenVPNStatusViewModel : BaseViewModel<OpenVPNStatusState, Nothing>() {
         secret: String,
     ): String? = withContext(Dispatchers.IO) {
         try {
-            val response = OpenVPNChallengeResponse()
-            response.username = username
-            response.password = password
-            response.secret = secret
-            CommandTarget.standaloneClient().submitOpenVPNChallengeResponse(endpointTag, challengeID, response)
+            newOpenVPNChallengeResponse().use { response ->
+                response.username = username
+                response.password = password
+                response.secret = secret
+                CommandTarget.standaloneClient().submitOpenVPNChallengeResponse(endpointTag, challengeID, response)
+            }
             null
         } catch (e: Exception) {
             e.message ?: "submit challenge response failed"
@@ -136,29 +145,18 @@ class OpenVPNStatusViewModel : BaseViewModel<OpenVPNStatusState, Nothing>() {
         super.onCleared()
     }
 
-    private fun convertUpdate(status: OpenVPNStatusUpdate): List<OpenVPNEndpointData> {
-        val endpoints = mutableListOf<OpenVPNEndpointData>()
-        val iterator = status.endpoints()
-        while (iterator.hasNext()) {
-            endpoints.add(convertEndpoint(iterator.next()))
-        }
-        return endpoints
-    }
+    private fun convertUpdate(status: OpenVPNStatusUpdate): List<OpenVPNEndpointData> = status.endpoints.map(::convertEndpoint)
 
     private fun convertEndpoint(
         endpoint: io.nekohasekai.libbox.OpenVPNEndpointStatus,
-    ): OpenVPNEndpointData {
-        val challenge = endpoint.challenge
-        val tunnelInfo = endpoint.tunnelInfo
-        return OpenVPNEndpointData(
-            endpointTag = endpoint.endpointTag,
-            state = endpoint.state,
-            stateText = endpoint.stateText,
-            challenge = if (challenge != null) convertChallenge(challenge) else null,
-            error = endpoint.error,
-            tunnelInfo = if (tunnelInfo != null) convertTunnelInfo(tunnelInfo) else null,
-        )
-    }
+    ): OpenVPNEndpointData = OpenVPNEndpointData(
+        endpointTag = endpoint.endpointTag,
+        state = endpoint.state,
+        stateText = endpoint.stateText,
+        challenge = if (endpoint.hasChallenge) convertChallenge(endpoint.challenge) else null,
+        error = endpoint.error,
+        tunnelInfo = if (endpoint.hasTunnelInfo) convertTunnelInfo(endpoint.tunnelInfo) else null,
+    )
 
     private fun convertChallenge(
         challenge: io.nekohasekai.libbox.OpenVPNChallenge,
@@ -180,18 +178,10 @@ class OpenVPNStatusViewModel : BaseViewModel<OpenVPNStatusState, Nothing>() {
         server = info.server,
         network = info.network,
         cipher = info.cipher,
-        ipv4 = info.iPv4().toList(),
-        ipv6 = info.iPv6().toList(),
-        dns = info.dns().toList(),
+        ipv4 = info.iPv4,
+        ipv6 = info.iPv6,
+        dns = info.dns,
         mtu = info.mtu,
         connectedSince = info.connectedSince,
     )
-
-    private fun io.nekohasekai.libbox.StringIterator.toList(): List<String> {
-        val values = mutableListOf<String>()
-        while (hasNext()) {
-            values.add(next())
-        }
-        return values
-    }
 }

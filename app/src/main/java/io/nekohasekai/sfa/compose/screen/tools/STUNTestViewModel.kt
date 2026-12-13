@@ -1,11 +1,13 @@
 package io.nekohasekai.sfa.compose.screen.tools
 
 import androidx.lifecycle.viewModelScope
-import io.nekohasekai.libbox.Libbox
+import io.nekohasekai.libbox.STUNDefaultServer
+import io.nekohasekai.libbox.STUNPhaseDone
 import io.nekohasekai.libbox.STUNTestHandler
 import io.nekohasekai.libbox.STUNTestProgress
 import io.nekohasekai.libbox.STUNTestResult
 import io.nekohasekai.libbox.STUNTestSession
+import io.nekohasekai.libbox.newSTUNTest
 import io.nekohasekai.sfa.compose.base.BaseViewModel
 import io.nekohasekai.sfa.utils.CommandTarget
 import kotlinx.coroutines.Dispatchers
@@ -20,12 +22,14 @@ data class STUNTestState(
     val natFiltering: Int = 0,
     val natTypeSupported: Boolean = false,
     val isRunning: Boolean = false,
-    val server: String = Libbox.STUNDefaultServer,
+    val server: String = STUNDefaultServer,
     val selectedOutbound: String = "",
 )
 
 class STUNTestViewModel : BaseViewModel<STUNTestState, Nothing>() {
+    @Volatile
     private var standaloneTest: io.nekohasekai.libbox.STUNTest? = null
+    @Volatile
     private var stunSession: STUNTestSession? = null
 
     override fun createInitialState() = STUNTestState()
@@ -63,37 +67,48 @@ class STUNTestViewModel : BaseViewModel<STUNTestState, Nothing>() {
         if (vpnRunning) {
             viewModelScope.launch(Dispatchers.IO) {
                 try {
-                    stunSession =
+                    val session =
                         CommandTarget.standaloneClient()
                             .startSTUNTest(server, outboundTag, handler)
+                    if (!currentState.isRunning) {
+                        runCatching { session?.use { it.goClose() } }
+                        return@launch
+                    }
+                    stunSession = session
                 } catch (e: Exception) {
                     withContext(Dispatchers.Main) {
                         if (!currentState.isRunning) return@withContext
                         updateState { copy(isRunning = false) }
+                        val currentSession = stunSession
                         stunSession = null
+                        runCatching { currentSession?.use { it.goClose() } }
                         sendError(e)
                     }
                 }
             }
         } else {
-            val test = Libbox.newSTUNTest()
+            val test = checkNotNull(newSTUNTest())
             standaloneTest = test
             launch {
                 withContext(Dispatchers.IO) {
-                    test.start(server, handler)
+                    if (standaloneTest !== test) return@withContext
+                    try {
+                        test.start(server, handler)
+                    } catch (e: IllegalStateException) {
+                        if (standaloneTest === test) throw e
+                    }
                 }
             }
         }
     }
 
     fun cancelTest() {
-        try {
-            stunSession?.close()
-        } catch (_: Exception) {
-        }
+        val currentSession = stunSession
         stunSession = null
-        standaloneTest?.cancel()
+        runCatching { currentSession?.use { it.goClose() } }
+        val currentTest = standaloneTest
         standaloneTest = null
+        runCatching { currentTest?.use { it.cancel() } }
         updateState { copy(isRunning = false) }
     }
 
@@ -104,49 +119,55 @@ class STUNTestViewModel : BaseViewModel<STUNTestState, Nothing>() {
 
     private fun createHandler(): STUNTestHandler {
         return object : STUNTestHandler {
-            override fun onProgress(progress: STUNTestProgress?) {
-                progress ?: return
+            override fun onProgress(progress: STUNTestProgress) {
                 viewModelScope.launch {
                     if (!currentState.isRunning) return@launch
                     updateState {
                         copy(
-                            phase = progress.phase.toInt(),
+                            phase = progress.phase,
                             externalAddr = progress.externalAddr,
-                            latencyMs = progress.latencyMs.toInt(),
-                            natMapping = progress.natMapping.toInt(),
-                            natFiltering = progress.natFiltering.toInt(),
+                            latencyMs = progress.latencyMs,
+                            natMapping = progress.natMapping,
+                            natFiltering = progress.natFiltering,
                         )
                     }
                 }
             }
 
-            override fun onResult(result: STUNTestResult?) {
-                result ?: return
+            override fun onResult(result: STUNTestResult) {
                 viewModelScope.launch {
                     if (!currentState.isRunning) return@launch
                     updateState {
                         copy(
-                            phase = Libbox.STUNPhaseDone.toInt(),
+                            phase = STUNPhaseDone,
                             isRunning = false,
                             externalAddr = result.externalAddr,
-                            latencyMs = result.latencyMs.toInt(),
-                            natMapping = result.natMapping.toInt(),
-                            natFiltering = result.natFiltering.toInt(),
+                            latencyMs = result.latencyMs,
+                            natMapping = result.natMapping,
+                            natFiltering = result.natFiltering,
                             natTypeSupported = result.natTypeSupported,
                         )
                     }
+                    val currentTest = standaloneTest
                     standaloneTest = null
+                    runCatching { currentTest?.use { it.cancel() } }
+                    val currentSession = stunSession
                     stunSession = null
+                    runCatching { currentSession?.use { it.goClose() } }
                 }
             }
 
-            override fun onError(message: String?) {
+            override fun onError(message: String) {
                 viewModelScope.launch {
                     if (!currentState.isRunning) return@launch
                     updateState { copy(isRunning = false) }
+                    val currentTest = standaloneTest
                     standaloneTest = null
+                    runCatching { currentTest?.use { it.cancel() } }
+                    val currentSession = stunSession
                     stunSession = null
-                    if (message != null) {
+                    runCatching { currentSession?.use { it.goClose() } }
+                    if (message.isNotEmpty()) {
                         sendErrorMessage(message)
                     }
                 }

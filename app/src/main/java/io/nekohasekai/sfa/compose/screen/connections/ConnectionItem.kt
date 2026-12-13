@@ -43,7 +43,7 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import io.nekohasekai.libbox.Libbox
+import io.nekohasekai.libbox.formatBytes
 import io.nekohasekai.sfa.R
 import io.nekohasekai.sfa.compose.model.Connection
 import io.nekohasekai.sfa.utils.RemoteControlManager
@@ -174,7 +174,7 @@ fun ConnectionItem(connection: Connection, onClick: () -> Unit, onClose: () -> U
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
                         Text(
-                            text = "↑ ${Libbox.formatBytes(connection.upload)}/s | ${Libbox.formatBytes(connection.uploadTotal)}",
+                            text = "↑ ${formatBytes(connection.upload)}/s | ${formatBytes(connection.uploadTotal)}",
                             style = MaterialTheme.typography.bodySmall.copy(fontFamily = FontFamily.Monospace),
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                         )
@@ -192,7 +192,7 @@ fun ConnectionItem(connection: Connection, onClick: () -> Unit, onClose: () -> U
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
                         Text(
-                            text = "↓ ${Libbox.formatBytes(connection.download)}/s | ${Libbox.formatBytes(connection.downloadTotal)}",
+                            text = "↓ ${formatBytes(connection.download)}/s | ${formatBytes(connection.downloadTotal)}",
                             style = MaterialTheme.typography.bodySmall.copy(fontFamily = FontFamily.Monospace),
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                         )

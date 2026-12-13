@@ -1,6 +1,6 @@
 package io.nekohasekai.sfa.update
 
-import io.nekohasekai.libbox.Libbox
+import io.nekohasekai.libbox.getFDroidMirrors
 
 data class FDroidMirror(
     val url: String,
@@ -9,12 +9,8 @@ data class FDroidMirror(
 ) {
     companion object {
         val builtin by lazy {
-            buildList {
-                val mirrors = Libbox.getFDroidMirrors()
-                while (mirrors.hasNext()) {
-                    val mirror = mirrors.next()
-                    add(FDroidMirror(mirror.url, mirror.name, mirror.country))
-                }
+            getFDroidMirrors().map { mirror ->
+                FDroidMirror(mirror.url, mirror.name, mirror.country)
             }
         }
 

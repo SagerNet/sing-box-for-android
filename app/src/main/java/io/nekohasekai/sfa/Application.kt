@@ -12,8 +12,11 @@ import android.os.Build
 import android.os.PowerManager
 import android.util.Log
 import androidx.core.content.getSystemService
-import io.nekohasekai.libbox.Libbox
 import io.nekohasekai.libbox.SetupOptions
+import io.nekohasekai.libbox.newSetupOptions
+import io.nekohasekai.libbox.reloadSetupOptions as libboxReloadSetupOptions
+import io.nekohasekai.libbox.setLocale
+import io.nekohasekai.libbox.setup
 import io.nekohasekai.sfa.bg.AppChangeReceiver
 import io.nekohasekai.sfa.bg.CrashReportManager
 import io.nekohasekai.sfa.bg.OOMReportManager
@@ -51,9 +54,8 @@ class Application : Application() {
         super.onCreate()
         AppLifecycleObserver.register(this)
 
-//        Seq.setContext(this)
         runCatching {
-            Libbox.setLocale(Locale.getDefault().toLanguageTag())
+            setLocale(Locale.getDefault().toLanguageTag())
         }.onFailure {
             Log.d("Application", "set locale: ${it.message}")
         }
@@ -103,16 +105,16 @@ class Application : Application() {
     suspend fun setupLibbox() = setupAccess.withLock {
         if (setupCompleted) return@withLock
         val dir = installWorkingDir() ?: error("android: external storage unavailable")
-        Libbox.setup(createSetupOptions(filesDir, dir, cacheDir))
+        createSetupOptions(filesDir, dir, cacheDir).use { setup(it) }
         setupCompleted = true
     }
 
     fun reloadSetupOptions() {
         val dir = getExternalFilesDir(null) ?: return
-        Libbox.reloadSetupOptions(createSetupOptions(filesDir, dir, cacheDir))
+        createSetupOptions(filesDir, dir, cacheDir).use { libboxReloadSetupOptions(it) }
     }
 
-    private fun createSetupOptions(baseDir: File, workingDir: File, tempDir: File): SetupOptions = SetupOptions().also {
+    private fun createSetupOptions(baseDir: File, workingDir: File, tempDir: File): SetupOptions = newSetupOptions().also {
         it.basePath = baseDir.path
         it.workingPath = workingDir.path
         it.tempPath = tempDir.path

@@ -1,10 +1,13 @@
 package io.nekohasekai.sfa.compose.screen.tools
 
 import androidx.lifecycle.viewModelScope
-import io.nekohasekai.libbox.Libbox
 import io.nekohasekai.libbox.OpenConnectStatusHandler
 import io.nekohasekai.libbox.OpenConnectStatusSubscription
 import io.nekohasekai.libbox.OpenConnectStatusUpdate
+import io.nekohasekai.libbox.newOpenConnectAuthFormResponse
+import io.nekohasekai.libbox.newOpenConnectBrowserAuthResponse
+import io.nekohasekai.libbox.newOpenConnectBrowserResult
+import io.nekohasekai.libbox.newOpenConnectFormValues
 import io.nekohasekai.sfa.compose.base.BaseViewModel
 import io.nekohasekai.sfa.utils.CommandTarget
 import kotlinx.coroutines.Dispatchers
@@ -114,6 +117,7 @@ class OpenConnectStatusViewModel : BaseViewModel<OpenConnectStatusState, Nothing
         private const val MIN_API_VERSION_OPENCONNECT = 3
     }
 
+    @Volatile
     private var subscription: OpenConnectStatusSubscription? = null
 
     override fun createInitialState() = OpenConnectStatusState()
@@ -133,7 +137,7 @@ class OpenConnectStatusViewModel : BaseViewModel<OpenConnectStatusState, Nothing
                     }
                     return@launch
                 }
-                subscription =
+                val session =
                     client.subscribeOpenConnectStatus(
                         object : OpenConnectStatusHandler {
                             override fun onStatusUpdate(status: OpenConnectStatusUpdate) {
@@ -148,27 +152,34 @@ class OpenConnectStatusViewModel : BaseViewModel<OpenConnectStatusState, Nothing
                                 viewModelScope.launch {
                                     if (!currentState.isSubscribed) return@launch
                                     updateState { copy(endpoints = emptyList(), isSubscribed = false) }
+                                    val current = subscription
                                     subscription = null
+                                    runCatching { current?.use { it.goClose() } }
                                     sendErrorMessage(message)
                                 }
                             }
                         },
                     )
+                if (!currentState.isSubscribed) {
+                    runCatching { session?.use { it.goClose() } }
+                    return@launch
+                }
+                subscription = session
             } catch (_: Exception) {
                 viewModelScope.launch {
                     updateState { copy(endpoints = emptyList(), isSubscribed = false) }
+                    val current = subscription
                     subscription = null
+                    runCatching { current?.use { it.goClose() } }
                 }
             }
         }
     }
 
     fun cancel() {
-        try {
-            subscription?.close()
-        } catch (_: Exception) {
-        }
+        val current = subscription
         subscription = null
+        runCatching { current?.use { it.goClose() } }
         updateState { copy(endpoints = emptyList(), isSubscribed = false) }
     }
 
@@ -176,12 +187,14 @@ class OpenConnectStatusViewModel : BaseViewModel<OpenConnectStatusState, Nothing
 
     suspend fun submitAuthFormResponse(endpointTag: String, challengeID: String, values: Map<String, String>): String? = withContext(Dispatchers.IO) {
         try {
-            val formValues = Libbox.newOpenConnectFormValues()
-            for ((key, value) in values) {
-                formValues.add(key, value)
+            checkNotNull(newOpenConnectFormValues()).use { formValues ->
+                for ((key, value) in values) {
+                    formValues.add(key, value)
+                }
+                checkNotNull(newOpenConnectAuthFormResponse(formValues)).use { response ->
+                    CommandTarget.standaloneClient().submitOpenConnectAuthResponse(endpointTag, challengeID, response)
+                }
             }
-            val response = Libbox.newOpenConnectAuthFormResponse(formValues)
-            CommandTarget.standaloneClient().submitOpenConnectAuthResponse(endpointTag, challengeID, response)
             null
         } catch (e: Exception) {
             e.message ?: "submit auth form failed"
@@ -191,12 +204,14 @@ class OpenConnectStatusViewModel : BaseViewModel<OpenConnectStatusState, Nothing
     fun submitBrowserResponse(endpointTag: String, challengeID: String, result: OpenConnectBrowserResultData) {
         viewModelScope.launch(Dispatchers.IO) {
             try {
-                val browserResult = Libbox.newOpenConnectBrowserResult(result.finalURL)
-                for (cookie in result.cookies) {
-                    browserResult.addCookie(cookie.name, cookie.value)
+                checkNotNull(newOpenConnectBrowserResult(result.finalURL)).use { browserResult ->
+                    for (cookie in result.cookies) {
+                        browserResult.addCookie(cookie.name, cookie.value)
+                    }
+                    checkNotNull(newOpenConnectBrowserAuthResponse(browserResult)).use { response ->
+                        CommandTarget.standaloneClient().submitOpenConnectAuthResponse(endpointTag, challengeID, response)
+                    }
                 }
-                val response = Libbox.newOpenConnectBrowserAuthResponse(browserResult)
-                CommandTarget.standaloneClient().submitOpenConnectAuthResponse(endpointTag, challengeID, response)
             } catch (exception: Exception) {
                 sendErrorMessage(exception.message ?: "submit browser authentication result failed")
             }
@@ -218,79 +233,59 @@ class OpenConnectStatusViewModel : BaseViewModel<OpenConnectStatusState, Nothing
         super.onCleared()
     }
 
-    private fun convertUpdate(status: OpenConnectStatusUpdate): List<OpenConnectEndpointData> {
-        val endpoints = mutableListOf<OpenConnectEndpointData>()
-        val iterator = status.endpoints()
-        while (iterator.hasNext()) {
-            endpoints.add(convertEndpoint(iterator.next()))
-        }
-        return endpoints
-    }
+    private fun convertUpdate(status: OpenConnectStatusUpdate): List<OpenConnectEndpointData> = status.endpoints.map(::convertEndpoint)
 
     private fun convertEndpoint(
         endpoint: io.nekohasekai.libbox.OpenConnectEndpointStatus,
-    ): OpenConnectEndpointData {
-        val authChallenge = endpoint.authChallenge
-        val tunnelInfo = endpoint.tunnelInfo
-        return OpenConnectEndpointData(
-            endpointTag = endpoint.endpointTag,
-            state = endpoint.state,
-            stateText = endpoint.stateText,
-            authChallenge = if (authChallenge != null) convertAuthChallenge(authChallenge) else null,
-            error = endpoint.error,
-            tunnelInfo = if (tunnelInfo != null) convertTunnelInfo(tunnelInfo) else null,
-        )
-    }
+    ): OpenConnectEndpointData = OpenConnectEndpointData(
+        endpointTag = endpoint.endpointTag,
+        state = endpoint.state,
+        stateText = endpoint.stateText,
+        authChallenge = if (endpoint.hasAuthChallenge) convertAuthChallenge(endpoint.authChallenge) else null,
+        error = endpoint.error,
+        tunnelInfo = if (endpoint.hasTunnelInfo) convertTunnelInfo(endpoint.tunnelInfo) else null,
+    )
 
     private fun convertAuthChallenge(
         challenge: io.nekohasekai.libbox.OpenConnectAuthChallenge,
-    ): OpenConnectAuthChallengeData {
-        val form = challenge.form
-        val fields = mutableListOf<OpenConnectAuthFormFieldData>()
-        if (form != null) {
-            val fieldIterator = form.fields()
-            while (fieldIterator.hasNext()) {
-                val field = fieldIterator.next()
-                val options = mutableListOf<OpenConnectAuthFormChoiceData>()
-                val optionIterator = field.options()
-                while (optionIterator.hasNext()) {
-                    val option = optionIterator.next()
-                    options.add(OpenConnectAuthFormChoiceData(value = option.value, label = option.label))
-                }
-                fields.add(
+    ): OpenConnectAuthChallengeData = OpenConnectAuthChallengeData(
+        id = challenge.id,
+        banner = challenge.banner,
+        message = challenge.message,
+        error = challenge.error,
+        form = if (challenge.hasForm) {
+            OpenConnectAuthFormData(
+                challenge.form.fields.map { field ->
                     OpenConnectAuthFormFieldData(
                         submissionKey = field.submissionKey,
                         name = field.name,
                         label = field.label,
                         kind = field.kind,
                         value = field.value,
-                        options = options,
-                    ),
-                )
-            }
-        }
-        val browser = challenge.browser
-        return OpenConnectAuthChallengeData(
-            id = challenge.id,
-            banner = challenge.banner,
-            message = challenge.message,
-            error = challenge.error,
-            form = if (form != null) OpenConnectAuthFormData(fields) else null,
-            browser = if (browser != null) {
-                OpenConnectBrowserRequestData(
-                    url = browser.url,
-                    finalURL = browser.finalURL,
-                    cacheID = browser.cacheID,
-                    cookieNames = browser.cookieNames().toList(),
-                    earlyCookieNames = browser.earlyCookieNames().toList(),
-                    headerNames = browser.headerNames().toList(),
-                    callbackURLPrefixes = browser.callbackURLPrefixes().toList(),
-                )
-            } else {
-                null
-            },
-        )
-    }
+                        options = field.options.map { option ->
+                            OpenConnectAuthFormChoiceData(value = option.value, label = option.label)
+                        },
+                    )
+                },
+            )
+        } else {
+            null
+        },
+        browser = if (challenge.hasBrowser) {
+            val browser = challenge.browser
+            OpenConnectBrowserRequestData(
+                url = browser.url,
+                finalURL = browser.finalURL,
+                cacheID = browser.cacheID,
+                cookieNames = browser.cookieNames,
+                earlyCookieNames = browser.earlyCookieNames,
+                headerNames = browser.headerNames,
+                callbackURLPrefixes = browser.callbackURLPrefixes,
+            )
+        } else {
+            null
+        },
+    )
 
     private fun convertTunnelInfo(
         info: io.nekohasekai.libbox.OpenConnectTunnelInfo,
@@ -298,18 +293,10 @@ class OpenConnectStatusViewModel : BaseViewModel<OpenConnectStatusState, Nothing
         server = info.server,
         flavor = info.flavor,
         transport = info.transport,
-        ipv4 = info.iPv4().toList(),
-        ipv6 = info.iPv6().toList(),
-        dns = info.dns().toList(),
+        ipv4 = info.iPv4,
+        ipv6 = info.iPv6,
+        dns = info.dns,
         mtu = info.mtu,
         connectedSince = info.connectedSince,
     )
-
-    private fun io.nekohasekai.libbox.StringIterator.toList(): List<String> {
-        val values = mutableListOf<String>()
-        while (hasNext()) {
-            values.add(next())
-        }
-        return values
-    }
 }
