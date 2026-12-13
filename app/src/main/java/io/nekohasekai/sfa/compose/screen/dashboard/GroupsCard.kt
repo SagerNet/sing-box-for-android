@@ -19,6 +19,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
@@ -623,7 +624,14 @@ private fun ProxyChip(
             DropdownMenu(
                 expanded = true,
                 onDismissRequest = { showContextMenu = false },
+                modifier = Modifier.widthIn(max = 280.dp),
             ) {
+                Text(
+                    text = item.tag,
+                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
+                    style = MaterialTheme.typography.labelLarge,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
                 DropdownMenuItem(
                     text = { Text(stringResource(R.string.url_test)) },
                     leadingIcon = {
