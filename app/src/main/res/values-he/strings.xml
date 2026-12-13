@@ -1,0 +1,744 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- App -->
+    <string name="app_version_title">גרסת האפליקציה</string>
+    <string name="badge_new">חדש</string>
+    <string name="language">שפה</string>
+    <string name="system_default">ברירת המחדל של המערכת</string>
+
+    <!-- Common Actions -->
+    <string name="ok">אישור</string>
+    <string name="cancel">ביטול</string>
+    <string name="save">שמירה</string>
+    <string name="discard">מחיקת השינויים</string>
+    <string name="edit">עריכה</string>
+    <string name="close">סגירה</string>
+    <string name="dismiss">התעלמות</string>
+    <string name="stop">עצירה</string>
+    <string name="reset">איפוס</string>
+    <string name="destroy">השמדה</string>
+    <string name="clear">ניקוי</string>
+    <string name="browse">עיון</string>
+    <string name="search">חיפוש</string>
+    <string name="action">פעולה</string>
+    <string name="action_start">התחלה</string>
+    <string name="action_deselect">ביטול הבחירה</string>
+    <string name="action_reload">טעינה מחדש</string>
+    <string name="action_restart">הפעלה מחדש</string>
+    <string name="action_toggle">החלפת מצב</string>
+    <string name="expand">הרחבה</string>
+    <string name="collapse">כיווץ</string>
+    <string name="expand_all">הרחבת הכול</string>
+    <string name="collapse_all">כיווץ הכול</string>
+    <string name="previous">הקודם</string>
+    <string name="next">הבא</string>
+    <string name="update">עדכון</string>
+    <string name="read_more">מידע נוסף</string>
+    <string name="no_thanks">לא, תודה</string>
+    <string name="more_options">אפשרויות נוספות</string>
+
+    <!-- Common States -->
+    <string name="enabled">מופעל</string>
+    <string name="disabled">מושבת</string>
+    <string name="loading">בטעינה…</string>
+    <string name="calculating">מתבצע חישוב…</string>
+    <string name="auto">אוטומטי</string>
+    <string name="success">הצלחה</string>
+    <string name="default_text">ברירת מחדל</string>
+
+    <!-- Navigation Titles -->
+    <string name="title_dashboard">לוח בקרה</string>
+    <string name="title_configuration">פרופילים</string>
+    <string name="title_log">יומנים</string>
+    <string name="title_settings">הגדרות</string>
+    <string name="title_app_settings">אפליקציה</string>
+    <string name="title_new_profile">פרופיל חדש</string>
+    <string name="title_edit_profile">עריכת פרופיל</string>
+    <string name="title_edit_configuration">עריכת תצורה</string>
+    <string name="title_groups">קבוצות</string>
+    <string name="title_debug">ניפוי באגים</string>
+    <string name="title_connections">חיבורים</string>
+    <string name="title_others">אחר</string>
+    <string name="title_scan_result">תוצאת הסריקה</string>
+
+    <!-- Status -->
+    <string name="status_default">השירות לא הופעל</string>
+    <string name="status_starting">בהפעלה</string>
+    <string name="status_stopping">בעצירה</string>
+    <string name="status_started">פועל</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_items">פריטי לוח הבקרה</string>
+    <string name="memory">זיכרון</string>
+    <string name="goroutines">Goroutines</string>
+    <string name="upload">העלאה</string>
+    <string name="download">הורדה</string>
+    <string name="connections_in">נכנסים</string>
+    <string name="connections_out">יוצאים</string>
+    <string name="clash_mode">מצב Clash</string>
+    <string name="mode">מצב</string>
+    <string name="system_proxy">פרוקסי מערכת</string>
+    <string name="url_test">בדיקה</string>
+    <string name="drag_handle_to_reorder">יש לגרור את הידית כדי לשנות את סדר הפריטים</string>
+    <string name="drag_to_reorder">גרירה לשינוי הסדר</string>
+    <string name="reset_order">איפוס הסדר</string>
+
+    <!-- Connections -->
+    <string name="search_connections">חיפוש חיבורים…</string>
+    <string name="close_connections_confirm">לסגור את כל החיבורים?</string>
+    <string name="connection_state_all">הכול</string>
+    <string name="connection_state_active">פעילים</string>
+    <string name="connection_state_closed">סגורים</string>
+    <string name="connection_empty_all">אין חיבורים</string>
+    <string name="connection_empty_active">אין חיבורים פעילים</string>
+    <string name="connection_empty_closed">אין חיבורים סגורים</string>
+    <string name="connection_empty_search">אין חיבורים תואמים</string>
+    <string name="connection_sort_date">תאריך</string>
+    <string name="connection_sort_traffic">תעבורה</string>
+    <string name="connection_sort_traffic_total">סך התעבורה</string>
+    <string name="connection_close">סגירה</string>
+    <string name="connection_close_all">סגירת הכול</string>
+    <string name="connection_state">מצב</string>
+    <string name="connection_details">פרטי החיבור</string>
+    <string name="connection_section_basic">מידע בסיסי</string>
+    <string name="connection_section_metadata">מטא-נתונים</string>
+    <string name="connection_section_process">מידע על התהליך</string>
+    <string name="connection_created_at">זמן יצירה</string>
+    <string name="connection_closed_at">זמן סגירה</string>
+    <string name="connection_duration">משך</string>
+    <string name="connection_uplink">העלאה</string>
+    <string name="connection_downlink">הורדה</string>
+    <string name="connection_inbound">נכנס</string>
+    <string name="connection_inbound_type">סוג הנכנס</string>
+    <string name="connection_outbound">יוצא</string>
+    <string name="connection_outbound_type">סוג היוצא</string>
+    <string name="connection_ip_version">גרסת IP</string>
+    <string name="connection_network">רשת</string>
+    <string name="connection_source">מקור</string>
+    <string name="connection_destination">יעד</string>
+    <string name="connection_domain">דומיין</string>
+    <string name="connection_protocol">פרוטוקול</string>
+    <string name="connection_user">משתמש</string>
+    <string name="connection_from_outbound">מיוצא</string>
+    <string name="connection_match_rule">כלל תואם</string>
+    <string name="connection_chain">שרשרת</string>
+    <string name="connection_process_id">מזהה תהליך</string>
+    <string name="connection_user_id">מזהה משתמש</string>
+    <string name="connection_user_name">שם משתמש</string>
+    <string name="connection_process_path">נתיב התהליך</string>
+    <string name="connection_package_name">שם החבילה</string>
+
+    <!-- Profiles -->
+    <string name="no_profiles">לא הוגדרו פרופילים</string>
+    <string name="add_profile">הוספת פרופיל</string>
+    <string name="update_profile">עדכון הפרופיל</string>
+    <string name="import_remote_profile">ייבוא פרופיל מרוחק</string>
+    <string name="import_remote_profile_message">לייבא את הפרופיל המרוחק %1$s? יתבצע חיבור אל %2$s כדי להוריד את התצורה.</string>
+    <string name="import_from_file_description">ייבוא תצורה מקובץ מקומי</string>
+    <string name="scan_qr_code_description">סריקת קוד QR של תצורה</string>
+    <string name="create_new_profile_description">יצירת פרופיל חדש מאפס</string>
+    <string name="icloud_profile_unsupported">פרופיל iCloud אינו נתמך בפלטפורמה הנוכחית</string>
+    <string name="profile_name">שם</string>
+    <string name="profile_type">סוג</string>
+    <string name="profile_source">מקור</string>
+    <string name="profile_import_file">ייבוא קובץ</string>
+    <string name="profile_create">יצירה</string>
+    <string name="profile_share_url">שיתוף ה-URL כקוד QR</string>
+    <string name="profile_input_required">שדה חובה</string>
+    <string name="profile_update">עדכון</string>
+    <string name="profile_auto_update">עדכון אוטומטי</string>
+    <string name="profile_auto_update_interval">מרווח העדכון האוטומטי (בדקות)</string>
+    <string name="profile_auto_update_interval_minimum_hint">הערך המינימלי הוא 15</string>
+    <string name="profile_type_local">מקומי</string>
+    <string name="profile_type_remote">מרוחק</string>
+    <string name="profile_type_remote_updated">מרוחק • %s</string>
+    <string name="profile_source_create_new">יצירת חדש</string>
+    <string name="profile_source_import">ייבוא</string>
+    <string name="profile_add_import_file">ייבוא מקובץ</string>
+    <string name="profile_add_scan_qr_code">סריקת קוד QR</string>
+    <string name="profile_add_create_manually">יצירה ידנית</string>
+    <string name="profile_override">עקיפת הפרופיל</string>
+    <string name="basic_information">מידע בסיסי</string>
+    <string name="remote_configuration">תצורה מרוחקת</string>
+    <string name="last_updated_format">עדכון אחרון: %s</string>
+    <string name="content">תוכן</string>
+    <string name="json_viewer">מציג JSON</string>
+    <string name="json_editor">עורך JSON</string>
+    <string name="view_configuration">הצגת התצורה</string>
+    <string name="save_as_file">שמירה כקובץ</string>
+    <string name="share_as_file">שיתוף כקובץ</string>
+    <string name="save_content_json">שמירת קובץ ה-JSON של התוכן</string>
+    <string name="share_content_json">שיתוף קובץ ה-JSON של התוכן</string>
+    <string name="unsaved_changes">שינויים שלא נשמרו</string>
+    <string name="unsaved_changes_message">יש שינויים שלא נשמרו. למחוק אותם?</string>
+    <string name="import_profile_confirm_title">ייבוא פרופיל</string>
+    <string name="import_profile_confirm_message">לייבא את הפרופיל ״%s״?</string>
+    <string name="import_action">ייבוא</string>
+
+    <!-- Groups -->
+    <string name="group_selected_title">נבחר</string>
+
+    <!-- Log -->
+    <string name="log_level">רמת היומן</string>
+    <string name="filter_label">מסנן: %s</string>
+    <string name="clear_filter">ניקוי</string>
+    <string name="clear_logs">ניקוי היומנים</string>
+    <string name="search_logs_placeholder">חיפוש ביומנים…</string>
+    <string name="logs_copied_to_clipboard">היומנים הועתקו ללוח</string>
+    <string name="no_logs_to_copy">אין יומנים להעתקה</string>
+    <string name="no_logs_to_share">אין יומנים לשיתוף</string>
+    <string name="intent_share_logs">שיתוף היומנים</string>
+    <string name="selected_count">%d נבחרו</string>
+    <string name="not_selected">לא נבחר</string>
+    <string name="save_to_clipboard">ללוח</string>
+    <string name="save_to_file">לקובץ</string>
+
+    <!-- Settings -->
+    <string name="service">שירות</string>
+    <string name="core">ליבה</string>
+    <string name="core_version_title">גרסת הליבה</string>
+    <string name="core_data_size">גודל הנתונים</string>
+    <string name="about">אודות</string>
+    <string name="source_code">קוד מקור</string>
+    <string name="sponsor">חסות</string>
+    <string name="working_directory">תיקיית עבודה</string>
+    <string name="beta_settings">הגדרות בטא</string>
+    <string name="disable_deprecated_warnings">השבתת אזהרות על תכונות שהוצאו משימוש</string>
+    <string name="cache_size">גודל המטמון</string>
+    <string name="clear_cache">ניקוי המטמון</string>
+    <string name="notification_settings">התראה</string>
+    <string name="enable_notification">הפעלת ההתראה</string>
+    <string name="dynamic_notification">הצגת המהירות בזמן אמת בהתראה</string>
+    <string name="disable_notification_description">בגלל מגבלות Android, יש להעניק תחילה הרשאת התראות ולאחר מכן לעבור להגדרות כדי להשבית את קטגוריית ההתראות.</string>
+    <string name="disable_notification_description_legacy">בגלל מגבלות Android, יש להעניק תחילה הרשאת התראות ולאחר מכן לעבור לפרטי האפליקציה כדי להשבית את ההתראות.</string>
+    <string name="allow_bypass">התרת עקיפה</string>
+    <string name="allow_bypass_description">כשהאפשרות מופעלת, אפליקציות יכולות לעקוף את חיבור ה-VPN הזה ולהשתמש ישירות ברשת הבסיסית.</string>
+    <string name="android_documentation">התיעוד של Android</string>
+    <string name="auto_redirect">הפניה אוטומטית</string>
+    <string name="auto_redirect_description">נדרשת הרשאת ROOT</string>
+    <string name="system_http_proxy">פרוקסי HTTP של המערכת</string>
+    <string name="update_settings">הגדרות עדכון</string>
+
+    <!-- Per-App Proxy -->
+    <string name="per_app_proxy">פרוקסי לפי אפליקציה</string>
+    <string name="per_app_proxy_mode">מצב הפרוקסי</string>
+    <string name="per_app_proxy_mode_include">הכללה</string>
+    <string name="per_app_proxy_mode_include_description">רק האפליקציות שנבחרו יעברו דרך ה-VPN</string>
+    <string name="per_app_proxy_mode_exclude">החרגה</string>
+    <string name="per_app_proxy_mode_exclude_description">האפליקציות שנבחרו יוחרגו מה-VPN</string>
+    <string name="per_app_proxy_action_copy">העתקה</string>
+    <string name="per_app_proxy_action_copy_package_name">שם החבילה</string>
+    <string name="per_app_proxy_action_copy_uid">UID</string>
+    <string name="per_app_proxy_sort_mode">מיון לפי</string>
+    <string name="per_app_proxy_sort_mode_name">לפי שם</string>
+    <string name="per_app_proxy_sort_mode_package_name">לפי שם החבילה</string>
+    <string name="per_app_proxy_sort_mode_uid">לפי UID</string>
+    <string name="per_app_proxy_sort_mode_install_time">לפי זמן ההתקנה</string>
+    <string name="per_app_proxy_sort_mode_update_time">לפי זמן העדכון</string>
+    <string name="per_app_proxy_sort_mode_reverse">סדר הפוך</string>
+    <string name="per_app_proxy_filter">סינון</string>
+    <string name="per_app_proxy_hide_system_apps">הסתרת אפליקציות מערכת</string>
+    <string name="per_app_proxy_hide_offline_apps">הסתרת אפליקציות ללא גישה לרשת</string>
+    <string name="per_app_proxy_hide_disabled_apps">הסתרת אפליקציות מושבתות</string>
+    <string name="per_app_proxy_select">בחירה</string>
+    <string name="per_app_proxy_select_all">בחירת הכול</string>
+    <string name="per_app_proxy_select_none">ביטול בחירת הכול</string>
+    <string name="per_app_proxy_backup">גיבוי</string>
+    <string name="per_app_proxy_import">ייבוא מהלוח</string>
+    <string name="per_app_proxy_export">ייצוא ללוח</string>
+    <string name="per_app_proxy_scan">סריקה</string>
+    <string name="per_app_proxy_scan_china_apps">אפליקציות סיניות</string>
+    <string name="per_app_proxy_manage">ניהול</string>
+    <string name="content_description_app_icon">סמל האפליקציה</string>
+    <string name="per_app_proxy_managed_mode">מצב מנוהל</string>
+    <string name="per_app_proxy_managed_mode_description">החרגה אוטומטית של אפליקציות סיניות</string>
+    <string name="per_app_proxy_package_query_mode">מצב</string>
+    <string name="per_app_proxy_shizuku_required">בהתקנה מ-Play Store, פרוקסי לפי אפליקציה דורש את Shizuku. ‏Google Play מסרבת לאפשר לנו להשתמש בהרשאה QUERY_ALL_PACKAGES (בלי לאסור זאת על אפליקציות דומות אחרות), הנדרשת להצגת רשימת האפליקציות.</string>
+    <string name="per_app_proxy_root_required">בהתקנה מ-Play Store, פרוקסי לפי אפליקציה דורש ROOT. ‏Google Play מסרבת לאפשר לנו להשתמש בהרשאה QUERY_ALL_PACKAGES (בלי לאסור זאת על אפליקציות דומות אחרות), הנדרשת להצגת רשימת האפליקציות.</string>
+    <string name="privileged_access_required">נדרשת גישת Root או Shizuku כדי לקבל את רשימת האפליקציות המלאה</string>
+
+    <!-- Permissions -->
+    <string name="background_permission">הרשאת פעולה ברקע</string>
+    <string name="background_permission_description">יש להעניק את ההרשאות הנחוצות כדי שה-VPN יפעל כראוי.\n\nבמכשיר של חברה סינית, ייתכן שהכרטיס לא ייעלם גם לאחר הענקת ההרשאה.</string>
+    <string name="request_background_permission">התעלמות</string>
+    <string name="location_permission_title">הרשאת מיקום</string>
+    <string name="location_permission_description">הפרופיל מכיל &lt;strong&gt;כללי ניתוב &lt;tt&gt;wifi_ssid&lt;/tt&gt; או &lt;tt&gt;wifi_bssid&lt;/tt&gt;&lt;/strong&gt;. כדי שהם יפעלו, sing-box משתמש בהרשאת &lt;strong&gt;המיקום&lt;/strong&gt; &lt;strong&gt;ברקע&lt;/strong&gt; כדי לקבל מידע על רשת ה-Wi-Fi המחוברת. המידע ישמש &lt;strong&gt;לצורכי ניתוב בלבד&lt;/strong&gt;.</string>
+    <string name="location_permission_background_description">ב-Android 10 ומעלה נדרשת הרשאת &lt;strong&gt;מיקום ברקע&lt;/strong&gt;. יש לבחור &lt;strong&gt;לאפשר כל הזמן&lt;/strong&gt; כדי להעניק את ההרשאה.</string>
+    <string name="local_network_permission_title">הרשאת רשת מקומית</string>
+    <string name="local_network_permission_description">ב-Android 17 ואילך נדרשת הרשאת רשת מקומית כדי לגשת לרשת ה-Wi-Fi או ה-Ethernet. ‏Android מבקשת אותה כהרשאת מכשירים קרובים.</string>
+    <string name="notification_permission_title">הרשאת התראות</string>
+    <string name="notification_permission_required_description">‏sing-box לא יכול להציג מהירויות רשת בזמן אמת ללא הרשאה לשלוח התראות. יש להעניק את ההרשאה או להשבית את התראת מהירות הרשת בזמן אמת לפני הפעלת השירות.</string>
+    <string name="root_access_required">נדרשת גישת Root</string>
+    <string name="root_access_denied">גישת Root נדחתה</string>
+
+    <!-- Updates -->
+    <string name="check_update">בדיקת עדכונים</string>
+    <string name="check_update_automatic">בדיקת עדכונים אוטומטית</string>
+    <string name="check_update_prompt_play">להפעיל בדיקת עדכונים אוטומטית מ-**Play Store**?</string>
+    <string name="check_update_prompt_github">להפעיל בדיקת עדכונים אוטומטית מ-**GitHub**?</string>
+    <string name="update_source">מקור העדכונים</string>
+    <string name="update_source_github">GitHub</string>
+    <string name="update_source_fdroid">F-Droid</string>
+    <string name="github_token">אסימון GitHub</string>
+    <string name="github_token_description">קבלת מגבלות קצב גבוהות יותר ב-GitHub API</string>
+    <string name="update_track">ערוץ העדכונים</string>
+    <string name="update_track_stable">יציב</string>
+    <string name="update_track_beta">בטא</string>
+    <string name="update_track_not_supported">הערוץ הנוכחי עדיין לא תומך בבדיקת עדכונים</string>
+    <string name="view_release">הצגת הגרסה</string>
+    <string name="downloading">בהורדה…</string>
+    <string name="exporting">בייצוא…</string>
+    <string name="no_updates_available">אין עדכונים זמינים</string>
+    <string name="new_version_available">גרסה חדשה זמינה: %s</string>
+    <string name="auto_update">עדכון אוטומטי</string>
+    <string name="auto_update_description">הורדה והתקנה אוטומטית של עדכונים ברקע</string>
+    <string name="fdroid_mirror">שרת מראה של F-Droid</string>
+    <string name="fdroid_mirror_test_all">בחירה אוטומטית לפי זמן תגובה</string>
+    <string name="fdroid_mirror_testing">בבדיקה…</string>
+    <string name="fdroid_mirror_latency">%d אלפיות שנייה</string>
+    <string name="fdroid_mirror_failed">נכשל</string>
+    <string name="fdroid_mirror_add">הוספת שרת מראה</string>
+    <string name="fdroid_mirror_name_hint">שם</string>
+    <string name="fdroid_mirror_url_hint">URL</string>
+    <string name="fdroid_mirror_custom">מותאם אישית</string>
+    <string name="fdroid_mirror_invalid_url">URL לא תקין</string>
+    <string name="fdroid_mirror_add_action">הוספה</string>
+    <string name="fdroid_mirror_delete">מחיקה</string>
+
+    <!-- Silent Install -->
+    <string name="silent_install">התקנה שקטה</string>
+    <string name="silent_install_description">התקנת עדכונים ללא אינטראקציה</string>
+    <string name="silent_install_method">שיטת ההתקנה</string>
+    <string name="silent_install_verify_failed">‏%s לא זמין או שההרשאה נדחתה</string>
+    <string name="install_method_package_installer">PackageInstaller</string>
+    <string name="install_method_shizuku">Shizuku</string>
+    <string name="install_method_root">ROOT</string>
+    <string name="package_installer_not_available">לא הוענקה הרשאת התקנה</string>
+    <string name="grant_install_permission">הענקת הרשאת התקנה</string>
+    <string name="grant_install_permission_description">התרת התקנת אפליקציות מהמקור הזה</string>
+
+    <!-- Shizuku -->
+    <string name="shizuku_not_available">‏Shizuku לא מותקן או לא פועל</string>
+    <string name="shizuku_description">‏Shizuku מאפשר לאפליקציות להשתמש ישירות בממשקי ה-API של המערכת עם הרשאות גבוהות יותר</string>
+    <string name="get_shizuku">הורדת Shizuku</string>
+    <string name="start_shizuku">הפעלת Shizuku</string>
+    <string name="request_shizuku">בקשת Shizuku</string>
+
+    <!-- Time -->
+    <string name="time_just_now">זה עתה</string>
+    <string name="time_yesterday">אתמול</string>
+    <string name="time_now">עכשיו</string>
+    <string name="time_yesterday_short">יום</string>
+    <string name="time_minutes_short">%d ד׳</string>
+    <string name="time_hours_short">%d שע׳</string>
+    <string name="time_days_short">%d ימ׳</string>
+    <plurals name="time_minutes_ago">
+        <item quantity="one">לפני דקה</item>
+        <item quantity="two">לפני שתי דקות</item>
+        <item quantity="other">לפני %d דקות</item>
+    </plurals>
+    <plurals name="time_hours_ago">
+        <item quantity="one">לפני שעה</item>
+        <item quantity="two">לפני שעתיים</item>
+        <item quantity="other">לפני %d שעות</item>
+    </plurals>
+    <plurals name="time_days_ago">
+        <item quantity="one">לפני יום</item>
+        <item quantity="two">לפני יומיים</item>
+        <item quantity="other">לפני %d ימים</item>
+    </plurals>
+
+    <!-- Menu -->
+    <string name="menu_undo">ביטול פעולה</string>
+    <string name="menu_redo">ביצוע מחדש</string>
+    <string name="menu_format">עיצוב</string>
+    <string name="menu_delete">מחיקה</string>
+    <string name="menu_share">שיתוף</string>
+
+    <!-- Errors -->
+    <string name="error_title">שגיאה</string>
+    <string name="error_missing_vpn_permission">חסרה הרשאת VPN</string>
+    <string name="error_empty_configuration">התצורה ריקה</string>
+    <string name="error_empty_file">הקובץ ריק</string>
+    <string name="error_decode_profile">פענוח הפרופיל נכשל: %s</string>
+    <string name="error_invalid_configuration">תצורת sing-box לא תקינה: %s</string>
+    <string name="error_profile_not_found">הפרופיל לא נמצא</string>
+    <string name="error_configuration_file_not_found">קובץ התצורה לא נמצא</string>
+    <string name="error_invalid_remote_profile_uri">זה אינו URI תקין של פרופיל sing-box מרוחק</string>
+    <string name="error_parse_profile_link">ניתוח הקישור לפרופיל נכשל</string>
+    <string name="error_start_command_server">הפעלת שרת הפקודות</string>
+    <string name="error_create_service">יצירת השירות</string>
+    <string name="error_start_service">הפעלת השירות</string>
+    <string name="error_deprecated_warning">אזהרה על תכונה שהוצאה משימוש</string>
+    <string name="error_deprecated_documentation">תיעוד</string>
+    <string name="file_manager_missing">במכשיר חסר בורר קבצים סטנדרטי של Android. יש להתקין אחד, כמו Material Files.</string>
+    <string name="no_file_manager">לא נמצא מנהל קבצים</string>
+
+    <!-- Failed Operations -->
+    <string name="failed_save_profile">שמירת הפרופיל נכשלה: %s</string>
+    <string name="failed_save_logs">שמירת היומנים נכשלה: %s</string>
+    <string name="failed_share_logs">שיתוף היומנים נכשל: %s</string>
+    <string name="failed_read_configuration">קריאת התצורה נכשלה: %s</string>
+    <string name="failed_export_configuration">ייצוא התצורה נכשל: %s</string>
+    <string name="failed_update_profile">עדכון הפרופיל נכשל: %s</string>
+
+    <!-- Success Messages -->
+    <string name="success_profile_saved">הפרופיל נשמר בהצלחה</string>
+    <string name="success_logs_saved">היומנים נשמרו בהצלחה</string>
+    <string name="success_configuration_saved">התצורה נשמרה</string>
+    <string name="success_configuration_exported">התצורה יוצאה בהצלחה</string>
+    <string name="copied_to_clipboard">הועתק ללוח</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_clipboard_empty">הלוח ריק</string>
+    <string name="toast_copied_to_clipboard">יוצא ללוח</string>
+    <string name="toast_imported_from_clipboard">יובא מהלוח</string>
+
+    <!-- Scanning -->
+    <string name="profile_add_scan_use_front_camera">מצלמה קדמית</string>
+    <string name="profile_add_scan_use_vendor_analyzer">מנתח MLKit</string>
+    <string name="profile_add_scan_enable_torch">פנס</string>
+    <string name="message_scanning">בסריקה…</string>
+    <string name="message_scan_app_no_apps_found">לא נמצאו אפליקציות תואמות</string>
+    <string name="message_scan_app_found">נמצאו האפליקציות הבאות. יש לבחור את הפעולה הרצויה.</string>
+
+    <!-- Icon Selection -->
+    <string name="icon">סמל</string>
+    <plurals name="icon_count">
+        <item quantity="one">סמל אחד</item>
+        <item quantity="two">שני סמלים</item>
+        <item quantity="other">%d סמלים</item>
+    </plurals>
+    <string name="no_icons_found">לא נמצאו סמלים</string>
+    <string name="no_icons_match">אין סמלים התואמים ל-״%s״</string>
+    <string name="profile_icon">סמל הפרופיל</string>
+    <string name="select_icon">בחירת סמל</string>
+    <string name="select_profile_icon">בחירת סמל לפרופיל</string>
+    <string name="search_icons_placeholder">חיפוש סמלים…</string>
+    <string name="search_icons">חיפוש סמלים</string>
+    <string name="close_search">סגירת החיפוש</string>
+    <string name="current_icon_format">נוכחי: %s</string>
+    <string name="categories">קטגוריות</string>
+    <string name="all_icons">כל הסמלים</string>
+    <string name="back_to_categories">חזרה לקטגוריות</string>
+
+    <!-- QR Code -->
+
+    <!-- QR Stream (QRS) -->
+    <string name="share_as_qrs">שיתוף כזרם QR</string>
+    <string name="qrs_fps">FPS</string>
+    <string name="qrs_slice_size">גודל מקטע</string>
+    <string name="qrs_what_is_qrs">מה זה QRS</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">חיפוש במסמך</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="content_description_back">חזרה</string>
+    <string name="content_description_scroll_to_bottom">גלילה לסוף</string>
+    <string name="content_description_exit_selection_mode">יציאה ממצב בחירה</string>
+    <string name="content_description_copy_selected">העתקת הפריטים שנבחרו</string>
+    <string name="content_description_clear_search">ניקוי החיפוש</string>
+    <string name="content_description_qr_code">קוד QR</string>
+    <string name="content_description_resume_logs">המשך היומנים</string>
+    <string name="content_description_pause_logs">השהיית היומנים</string>
+    <string name="content_description_collapse_search">כיווץ החיפוש</string>
+    <string name="content_description_search_logs">חיפוש ביומנים</string>
+    <string name="content_description_more_options">אפשרויות נוספות</string>
+
+    <!-- Tools -->
+    <string name="title_tools">כלים</string>
+    <string name="title_network">רשת</string>
+    <string name="network_quality">איכות הרשת</string>
+    <string name="network_quality_url">URL</string>
+    <string name="network_quality_serial">טורי</string>
+    <string name="network_quality_http3">HTTP/3</string>
+    <string name="network_quality_max_runtime">זמן ריצה מרבי</string>
+    <string name="network_quality_max_runtime_30s">30 שנ׳</string>
+    <string name="network_quality_max_runtime_60s">60 שנ׳</string>
+    <string name="network_quality_start">התחלת הבדיקה</string>
+    <string name="network_quality_cancel">ביטול הבדיקה</string>
+    <string name="network_quality_idle_latency">זמן תגובה במנוחה</string>
+    <string name="network_quality_download">הורדה</string>
+    <string name="network_quality_upload">העלאה</string>
+    <string name="network_quality_download_rpm">RPM בהורדה</string>
+    <string name="network_quality_upload_rpm">RPM בהעלאה</string>
+    <string name="network_quality_confidence_high">מהימנות גבוהה</string>
+    <string name="network_quality_confidence_medium">מהימנות בינונית</string>
+    <string name="network_quality_confidence_low">מהימנות נמוכה</string>
+    <string name="network_quality_metered_title">חיבור מוגבל בנתונים</string>
+    <string name="network_quality_metered_message">החיבור הנוכחי מוגבל בנתונים. הבדיקה הזו תצרוך כמות משמעותית של נתונים.</string>
+    <string name="network_quality_metered_continue">המשך</string>
+    <string name="tool_configuration">תצורה</string>
+    <string name="tool_results">תוצאות</string>
+    <string name="tool_outbound">יוצא</string>
+    <string name="tool_default_outbound">ברירת מחדל</string>
+
+    <!-- Tailscale -->
+    <string name="tailscale_endpoints">נקודות קצה</string>
+
+    <string name="tailscale_status">סטטוס</string>
+    <string name="tailscale_state">מצב</string>
+    <string name="tailscale_network">רשת</string>
+    <string name="tailscale_hostname">שם מארח</string>
+    <string name="tailscale_open_auth_url">פתיחת כתובת האימות</string>
+    <string name="tailscale_open_auth_url_qr_code">הצגת קוד QR של כתובת האימות</string>
+    <string name="tailscale_this_device">המכשיר הזה</string>
+    <string name="tailscale_logout">התנתקות</string>
+    <string name="tailscale_reauthenticate">אימות מחדש</string>
+    <string name="tailscale_connected">מחובר</string>
+    <string name="tailscale_not_connected">לא מחובר</string>
+    <string name="tailscale_addresses">כתובות Tailscale</string>
+    <string name="tailscale_details">פרטים</string>
+    <string name="tailscale_key_expiry">תפוגת המפתח</string>
+    <string name="tailscale_exit_node">צומת יציאה</string>
+    <string name="tailscale_active">פעיל</string>
+    <string name="tailscale_ping">Ping</string>
+    <string name="tailscale_ping_start">התחלה</string>
+    <string name="tailscale_ping_stop">עצירה</string>
+    <string name="tailscale_ping_direct">חיבור ישיר</string>
+    <string name="tailscale_ping_derp">חיבור דרך ממסר DERP</string>
+    <string name="tailscale_ping_peer_relay">חיבור דרך ממסר עמית</string>
+    <string name="tailscale_ping_endpoint">נקודת קצה</string>
+    <string name="tailscale_ping_derp_region">אזור DERP</string>
+    <string name="tailscale_ping_peer_relay_address">ממסר עמית</string>
+    <string name="tailscale_ping_connecting">מתבצע חיבור…</string>
+    <string name="tailscale_ping_no_data">אין נתונים</string>
+    <string name="tailscale_shared_in">משותף ב-</string>
+    <string name="tailscale_expired">פג תוקף</string>
+    <string name="tailscale_expires_relative">התוקף יפוג %1$s</string>
+    <string name="tailscale_key_expiry_disabled">תפוגת המפתח מושבתת</string>
+    <string name="tailscale_last_seen">נראה לאחרונה</string>
+    <string name="tailscale_available">זמין</string>
+    <string name="tailscale_yes">כן</string>
+
+    <!-- Tailscale SSH -->
+    <string name="tailscale_ssh_connect">התחברות דרך SSH</string>
+    <string name="tailscale_ssh_options">אפשרויות SSH</string>
+    <string name="tailscale_ssh_username">שם משתמש</string>
+    <string name="tailscale_ssh_terminal_type">סוג המסוף</string>
+    <string name="tailscale_ssh_remember_options">זכירת אפשרויות SSH</string>
+    <string name="tailscale_ssh_quick_connect">חיבור מהיר</string>
+    <string name="tailscale_ssh_quick_connect_description">כשהאפשרות מופעלת, ניתן להתחבר במהירות לעמית הזה דרך תפריט ההקשר (לחיצה ארוכה) על הפריט Tailscale בכלים ועל פריטי העמיתים ברשימת העמיתים.\n\nהעמית הזה יופיע גם בתפריט ״הפעלה חדשה״ בזמן חיבור לעמיתים אחרים דרך SSH.</string>
+    <string name="tailscale_ssh_terminal_hint">ניתן להתאים אישית את מראה המסוף בהגדרות ← תצורת Ghostty.</string>
+    <string name="tailscale_ssh_connect_button">התחברות</string>
+    <string name="tailscale_ssh_connecting">מתבצע חיבור…</string>
+    <string name="tailscale_ssh_no_sessions">אין הפעלות פעילות</string>
+    <string name="terminal_session_ended">ההפעלה הסתיימה</string>
+    <string name="terminal_press_any_key">יש ללחוץ על מקש כלשהו</string>
+    <string name="tailscale_ssh_new_session">הפעלה חדשה</string>
+    <string name="tailscale_ssh_close_session">סגירת ההפעלה</string>
+    <string name="terminal_notification_channel">התראות מסוף</string>
+
+    <!-- Terminal Configuration -->
+    <string name="tailscale_terminal_config">תצורת Ghostty</string>
+    <string name="tailscale_terminal_light_theme">ערכת נושא בהירה</string>
+    <string name="tailscale_terminal_dark_theme">ערכת נושא כהה</string>
+    <string name="tailscale_terminal_font_config">גופן</string>
+    <string name="tailscale_terminal_font">משפחת גופנים</string>
+    <string name="tailscale_terminal_font_size">גודל הגופן</string>
+    <string name="tailscale_terminal_font_system">גופני מערכת</string>
+    <string name="tailscale_terminal_font_imported">גופנים מיובאים</string>
+    <string name="tailscale_terminal_import_font">ייבוא מקובץ</string>
+    <string name="tailscale_terminal_manage_fonts">ניהול גופנים מיובאים</string>
+    <string name="tailscale_terminal_manage_fonts_done">סיום</string>
+    <string name="tailscale_terminal_search_themes">חיפוש ערכות נושא</string>
+    <string name="tailscale_terminal_light_config">תצורה בהירה</string>
+    <string name="tailscale_terminal_dark_config">תצורה כהה</string>
+    <string name="tailscale_terminal_theme">ערכת נושא</string>
+    <string name="tailscale_terminal_custom_config">תצורה מותאמת אישית</string>
+    <string name="tailscale_terminal_edit_custom_config">עריכת התצורה המותאמת אישית</string>
+    <string name="tailscale_terminal_light_custom_config">תצורה בהירה מותאמת אישית</string>
+    <string name="tailscale_terminal_dark_custom_config">תצורה כהה מותאמת אישית</string>
+    <string name="tailscale_terminal_font_follow_theme">לפי ערכת הנושא</string>
+    <string name="tailscale_terminal_import_config">ייבוא מקובץ</string>
+
+    <!-- Taildrop -->
+    <plurals name="taildrop_file_count">
+        <item quantity="one">קובץ אחד</item>
+        <item quantity="two">שני קבצים</item>
+        <item quantity="other">%1$d קבצים</item>
+    </plurals>
+    <string name="taildrop_send">שליחה</string>
+    <string name="taildrop_receive">קבלה</string>
+    <string name="taildrop_files">קבצים</string>
+    <string name="taildrop_to">אל %1$s</string>
+    <string name="taildrop_from">מאת %1$s</string>
+    <string name="taildrop_save">שמירה</string>
+    <string name="taildrop_share">שיתוף</string>
+    <string name="taildrop_delete">מחיקה</string>
+    <string name="taildrop_drop_zone">אפשר לשחרר כאן קבצים לשליחה, או להקיש כדי לבחור</string>
+    <string name="taildrop_done">סיום</string>
+    <string name="taildrop_no_targets">אין מכשירים שיכולים לקבל קבצים</string>
+    <string name="taildrop_no_files_selected">לא נבחרו קבצים</string>
+    <string name="taildrop_connecting">מתבצע חיבור…</string>
+    <string name="taildrop_dismiss">התעלמות</string>
+    <string name="taildrop_open_app">פתיחת sing-box</string>
+    <string name="taildrop_notification_title">שליחת קבצים</string>
+
+    <!-- STUN Test -->
+    <string name="stun_test">בדיקת STUN</string>
+    <string name="stun_server">שרת</string>
+    <string name="stun_start">התחלת הבדיקה</string>
+    <string name="stun_cancel">ביטול הבדיקה</string>
+    <string name="stun_external_address">כתובת חיצונית</string>
+    <string name="stun_latency">זמן תגובה</string>
+    <string name="stun_nat_mapping">מיפוי NAT</string>
+    <string name="stun_nat_filtering">סינון NAT</string>
+    <string name="stun_nat_type_detection">זיהוי סוג ה-NAT</string>
+    <string name="stun_nat_not_supported">לא נתמך על ידי השרת</string>
+
+    <!-- Shared Report -->
+    <string name="report_empty">ריק</string>
+    <string name="report_section_reports">דוחות</string>
+    <string name="report_section_files">קבצים</string>
+    <string name="report_delete_all">מחיקת הכול</string>
+    <string name="report_share">שיתוף</string>
+    <string name="report_with_config">כולל תצורה</string>
+    <string name="report_with_log">כולל יומן</string>
+    <string name="report_share_privacy_warning">יומנים וקובצי תצורה עשויים להכיל תוכן פרטי ואין לפרסם אותם בפומבי.</string>
+    <string name="report_share_privacy_warning_config">קובצי תצורה עשויים להכיל תוכן פרטי ואין לפרסם אותם בפומבי.</string>
+    <string name="report_with_age_encryption">הצפנה עם age עבור Project S</string>
+    <string name="report_age_encryption_description">‏[age](https://github.com/filosottile/age) הוא כלי הצפנה אסימטרית מודרני ומאובטח. כשהאפשרות מופעלת, קובץ ה-zip מוצפן במפתח הציבורי של הפרויקט הזה כך שניתן לפרסם אותו בפומבי, למשל ב-GitHub issues.</string>
+    <string name="report_metadata">מטא-נתונים</string>
+    <string name="report_configuration">תצורה</string>
+    <string name="service_not_started">השירות לא הופעל</string>
+    <string name="service_reload_required">יש לטעון מחדש את השירות כדי להחיל את השינויים</string>
+    <string name="service_restart_required">יש להפעיל מחדש את השירות כדי להחיל את השינויים</string>
+
+    <!-- Crash Report -->
+    <string name="crash_report">דוח קריסה</string>
+    <string name="crash_report_go_log">יומן קריסות Go</string>
+    <string name="crash_report_jvm_log">יומן קריסות JVM</string>
+    <string name="crash_report_description">יתקבל דוח כאשר מתרחשת קריסה.</string>
+
+    <!-- OOM Report -->
+    <string name="oom_report">דוח OOM</string>
+    <string name="oom_report_description">כשמגבלת הזיכרון מופעלת, יתקבל דוח אם זיכרון השירות חורג מהמגבלה. אפשר גם להפעיל איסוף דוח באופן ידני.</string>
+    <string name="oom_report_fetch">קבלת דוח זיכרון</string>
+    <string name="oom_report_enable_memory_limit">הפעלת מגבלת זיכרון</string>
+    <string name="oom_report_enable_memory_limit_description">קביעת מגבלת זיכרון רכה לשירות. השירות יבצע פעולות שונות כדי לנסות להישאר בגבולות מגבלת הזיכרון הזו.</string>
+    <string name="oom_report_memory_limit">מגבלת זיכרון</string>
+    <string name="oom_report_kill_connections">סגירה כפויה של חיבורים</string>
+    <string name="oom_report_kill_connections_description">סגירה כפויה של כל החיבורים כדי לפנות זיכרון כאשר זיכרון השירות חורג מהמגבלה.</string>
+
+    <!-- Power Report -->
+    <string name="power_report">דוח צריכת חשמל</string>
+    <string name="power_report_enable">הפעלת דוח צריכת חשמל</string>
+    <string name="power_report_enable_description">נשמר דוח עבור כל הרצה של השירות</string>
+
+    <!-- Xposed Module -->
+    <string name="xposed_description">שיפור מורשה עבור sing-box</string>
+
+    <!-- Privileged Enhancement -->
+    <string name="privilege_module_title">מודולי הרשאות</string>
+    <string name="lsposed_module_activated">מודול LSPosed הופעל</string>
+    <string name="lsposed_module_pending_update">עדכון מודול LSPosed ממתין</string>
+    <string name="lsposed_module_pending_downgrade">שנמוך מודול LSPosed ממתין</string>
+    <string name="lsposed_module_not_activated">מודול LSPosed לא הופעל</string>
+    <string name="privilege_settings">שיפור מורשה</string>
+    <string name="privilege_settings_hide_title">הגדרות הסתרה</string>
+    <string name="privilege_settings_hide_description">התנגדות לזיהוי VPN עבור האפליקציות שנבחרו</string>
+    <string name="privilege_settings_hide_manage">ניהול</string>
+    <string name="privilege_settings_hide_test">הרצת בדיקה</string>
+    <string name="privilege_settings_hide_test_result">תוצאת הבדיקה</string>
+    <string name="privilege_settings_hide_test_running">מתבצעות בדיקות זיהוי…</string>
+    <string name="privilege_settings_hide_test_not_detected">לא זוהה</string>
+    <string name="privilege_settings_interface_rename_title">שינוי שם הממשק</string>
+    <string name="privilege_settings_interface_prefix">קידומת הממשק</string>
+    <string name="privilege_settings_vpn_detection_title">זיהוי VPN</string>
+    <string name="privilege_settings_view_logs">הצגת היומנים</string>
+    <string name="privilege_settings_export_debug">ייצוא מידע לניפוי באגים</string>
+    <string name="privilege_settings_hook_logs_empty">אין יומנים</string>
+    <string name="hook_log_error_service_unavailable">שירות הקישוריות לא זמין. יש להפעיל מחדש את המכשיר או להפעיל את מודול LSPosed.</string>
+    <string name="hook_log_error_transaction_failed">טרנזקציית ה-hook נדחתה. יש להפעיל מחדש את המכשיר כדי לטעון את מודול LSPosed.</string>
+    <string name="hook_log_error_remote">שגיאה מרוחקת בעת קריאת היומנים.</string>
+    <string name="hook_log_error_protocol">אי-התאמה בפרוטוקול היומן. יש להפעיל מחדש את המכשיר כדי לעדכן את מודול LSPosed.</string>
+    <string name="hook_log_error_unknown">שגיאה לא ידועה.</string>
+    <string name="privilege_settings_export_debug_complete">הייצוא הושלם</string>
+    <string name="privilege_settings_export_debug_message">הקובץ הזה מכיל מידע פרטי ואין לשתף אותו בפומבי. גודל: %s</string>
+    <string name="privilege_settings_export_debug_failed">ייצוא המידע לניפוי באגים נכשל: %s</string>
+    <string name="privilege_settings_risky_app_title">אזהרה</string>
+    <string name="privilege_settings_risky_vpn_message_single">האפליקציה הזו היא אפליקציית VPN. התנגדות לזיהוי VPN עלולה לגרום לבעיות: %1$s</string>
+    <string name="privilege_settings_risky_vpn_message_multi">האפליקציות האלה הן אפליקציות VPN. התנגדות לזיהוי VPN עלולה לגרום לבעיות: %1$s</string>
+    <string name="privilege_settings_risky_management_message_single">לאפליקציה הזו יש הרשאות לניהול רשת. התנגדות לזיהוי VPN עלולה לגרום לבעיות: %1$s</string>
+    <string name="privilege_settings_risky_management_message_multi">לאפליקציות האלה יש הרשאות לניהול רשת. התנגדות לזיהוי VPN עלולה לגרום לבעיות: %1$s</string>
+    <string name="privilege_module_restart_action">הפעלה מחדש</string>
+    <string name="privilege_module_restart_failed">בקשת ההפעלה מחדש נכשלה: %1$s</string>
+    <string name="privilege_module_restart_notification_title">נדרשת הפעלה מחדש</string>
+    <string name="privilege_module_restart_notification_message">מודול LSPosed עודכן. יש להפעיל מחדש את המכשיר כדי להחיל את השינויים.</string>
+    <string name="privilege_module_restart_channel">מודול LSPosed</string>
+
+    <!-- Remote Control -->
+    <string name="remote_control">שליטה מרחוק</string>
+    <string name="remote_no_servers">אין שרתים</string>
+    <string name="remote_new_server">שרת חדש</string>
+    <string name="remote_edit_server">עריכת שרת</string>
+    <string name="remote_local_device">מכשיר מקומי</string>
+    <string name="remote_manage_servers">ניהול שרתים…</string>
+    <string name="remote_secret">סוד</string>
+    <string name="remote_optional">אופציונלי</string>
+    <string name="remote_connecting">מתבצע חיבור…</string>
+    <string name="remote_disconnect">ניתוק</string>
+    <string name="remote_invalid_url">כתובת URL לא תקינה של השרת: %1$s. הפורמט הצפוי הוא host:port,‏ http://host:port או https://host:port</string>
+    <string name="remote_connect_failed">החיבור לשרת המרוחק %1$s נכשל</string>
+    <string name="remote_disconnected_from">החיבור לשרת המרוחק %1$s נותק</string>
+    <string name="remote_checking">בבדיקה…</string>
+    <string name="remote_available">זמין</string>
+    <string name="remote_unavailable">לא זמין</string>
+
+    <string name="title_services">שירותים</string>
+    <string name="usbip_no_server">לא נמצא usbip-server</string>
+    <string name="usbip_no_devices">יש לבחור מכשיר USB כדי לשתף אותו דרך ה-usbip-server הזה.</string>
+    <string name="usbip_no_usb_devices">אין מכשירי USB מחוברים</string>
+    <string name="usbip_connect_device">חיבור מכשיר USB</string>
+    <string name="usbip_detach">ניתוק</string>
+    <string name="usbip_state_attaching">בצירוף…</string>
+    <string name="usbip_state_ready">מוכן</string>
+    <string name="usbip_state_error">שגיאה</string>
+    <string name="usbip_state_idle">במנוחה</string>
+    <string name="usbip_state_attached">מצורף</string>
+    <string name="usbip_state_unavailable">לא זמין</string>
+    <string name="usbip_identity">זהות</string>
+    <string name="usbip_connection">חיבור</string>
+    <string name="usbip_class_interfaces">מחלקה וממשקים</string>
+    <string name="usbip_product">מוצר</string>
+    <string name="usbip_serial">מספר סידורי</string>
+    <string name="usbip_version">גרסה</string>
+    <string name="usbip_bus_id">מזהה אפיק</string>
+    <string name="usbip_backend">צד שרת</string>
+    <string name="usbip_speed">מהירות</string>
+    <string name="usbip_bus_device">אפיק / מכשיר</string>
+    <string name="usbip_device_class">מחלקת המכשיר</string>
+    <string name="usbip_configuration">תצורה</string>
+    <string name="usbip_interface">ממשק %1$d</string>
+    <string name="usbip_notification_title">שיתוף USB/IP</string>
+    <plurals name="usbip_notification_text">
+        <item quantity="one">מתבצע שיתוף של מכשיר USB אחד</item>
+        <item quantity="two">מתבצע שיתוף של שני מכשירי USB</item>
+        <item quantity="other">מתבצע שיתוף של %1$d מכשירי USB</item>
+    </plurals>
+
+    <string name="endpoint_status">סטטוס</string>
+    <string name="endpoint_state">מצב</string>
+    <string name="endpoint_authentication">אימות</string>
+    <string name="endpoint_open_auth_url">פתיחת כתובת האימות</string>
+    <string name="endpoint_open_auth_url_qr_code">הצגת קוד QR של כתובת האימות</string>
+    <string name="endpoint_server">שרת</string>
+    <string name="endpoint_network">רשת</string>
+    <string name="endpoint_cipher">צופן</string>
+    <string name="endpoint_flavor">גרסה</string>
+    <string name="endpoint_transport">תעבורה</string>
+    <string name="endpoint_connected">מחובר</string>
+    <string name="endpoint_username">שם משתמש</string>
+    <string name="endpoint_password">סיסמה</string>
+    <string name="endpoint_response">תגובה</string>
+    <string name="endpoint_submit">שליחה</string>
+    <string name="endpoint_continue">המשך</string>
+    <string name="endpoint_verifying">באימות</string>
+    <string name="endpoint_globalprotect_sso_unsupported_android">אימות GlobalProtect SAML בדפדפן אינו נתמך ב-Android.</string>
+    <string name="endpoint_browser_cookie_missing">האימות בדפדפן הסתיים ללא קובץ ה-cookie הנדרש של ה-VPN.</string>
+    <string name="endpoint_browser_navigation_failed">הניווט בדפדפן נכשל: %1$s</string>
+    <string name="endpoint_browser_too_many_windows">דף האימות פתח יותר מדי חלונות דפדפן.</string>
+    <string name="endpoint_browser_profile_unavailable">אימות בדפדפן אינו זמין במכשיר הזה.</string>
+</resources>

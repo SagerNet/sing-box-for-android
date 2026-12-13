@@ -37,6 +37,7 @@ import io.nekohasekai.sfa.constant.Status
 import io.nekohasekai.sfa.database.ProfileManager
 import io.nekohasekai.sfa.database.Settings
 import io.nekohasekai.sfa.ktx.hasPermission
+import io.nekohasekai.sfa.utils.AppLanguage
 import io.nekohasekai.sfa.vendor.Vendor
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.DelicateCoroutinesApi
@@ -108,6 +109,7 @@ class BoxService(private val service: Service, private val platformInterface: Pl
         }
 
     private fun startCommandServer() {
+        AppLanguage.applyCoreLocale(service)
         promoteOOMDraft()
         discardPowerReportDraft()
         val commandServer = checkNotNull(newCommandServer(this, platformInterface))

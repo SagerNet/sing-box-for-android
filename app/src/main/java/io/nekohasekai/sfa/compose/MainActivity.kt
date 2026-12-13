@@ -85,7 +85,6 @@ import androidx.compose.ui.text.fromHtml
 import androidx.compose.ui.unit.dp
 import androidx.core.app.ActivityCompat
 import androidx.core.content.ContextCompat
-import androidx.core.os.ConfigurationCompat
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.lifecycleScope
@@ -97,7 +96,6 @@ import androidx.navigation.compose.rememberNavController
 import dev.jeziellago.compose.markdowntext.MarkdownText
 import io.nekohasekai.libbox.newStandaloneCommandClient
 import io.nekohasekai.libbox.parseRemoteProfileImportLink
-import io.nekohasekai.libbox.setLocale
 import io.nekohasekai.sfa.Application
 import io.nekohasekai.sfa.BuildConfig
 import io.nekohasekai.sfa.R
@@ -150,6 +148,7 @@ import io.nekohasekai.sfa.database.Settings
 import io.nekohasekai.sfa.ktx.hasPermission
 import io.nekohasekai.sfa.ktx.launchCustomTab
 import io.nekohasekai.sfa.update.UpdateState
+import io.nekohasekai.sfa.utils.AppLanguage
 import io.nekohasekai.sfa.utils.RemoteControlManager
 import io.nekohasekai.sfa.vendor.Vendor
 import kotlinx.coroutines.Dispatchers
@@ -220,13 +219,7 @@ class MainActivity :
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        ConfigurationCompat.getLocales(resources.configuration)[0]?.let { locale ->
-            runCatching {
-                setLocale(locale.toLanguageTag())
-            }.onFailure {
-                Log.d("MainActivity", "set locale: ${it.message}")
-            }
-        }
+        AppLanguage.applyCoreLocale(this)
         enableEdgeToEdge()
 
         if (savedInstanceState == null &&

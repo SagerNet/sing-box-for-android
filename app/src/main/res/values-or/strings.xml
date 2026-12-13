@@ -1,0 +1,738 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- App -->
+    <string name="app_version_title">ଆପ୍ ଭର୍ସନ୍</string>
+    <string name="badge_new">ନୂଆ</string>
+    <string name="language">ଭାଷା</string>
+    <string name="system_default">ସିଷ୍ଟମ୍ ଡିଫଲ୍ଟ</string>
+
+    <!-- Common Actions -->
+    <string name="ok">ଠିକ୍ ଅଛି</string>
+    <string name="cancel">ବାତିଲ୍ କରନ୍ତୁ</string>
+    <string name="save">ସେଭ୍ କରନ୍ତୁ</string>
+    <string name="discard">ପରିତ‍୍ୟାଗ କରନ୍ତୁ</string>
+    <string name="edit">ଏଡିଟ୍ କରନ୍ତୁ</string>
+    <string name="close">ବନ୍ଦ କରନ୍ତୁ</string>
+    <string name="dismiss">ଖାରଜ କରନ୍ତୁ</string>
+    <string name="stop">ବନ୍ଦ କରନ୍ତୁ</string>
+    <string name="reset">ରିସେଟ୍ କରନ୍ତୁ</string>
+    <string name="destroy">ନଷ୍ଟ କରନ୍ତୁ</string>
+    <string name="clear">କ୍ଲିଅର୍ କରନ୍ତୁ</string>
+    <string name="browse">ବ୍ରାଉଜ୍ କରନ୍ତୁ</string>
+    <string name="search">ସନ୍ଧାନ କରନ୍ତୁ</string>
+    <string name="action">କାର୍ଯ‍୍ୟ</string>
+    <string name="action_start">ଆରମ୍ଭ କରନ୍ତୁ</string>
+    <string name="action_deselect">ଚୟନ ହଟାନ୍ତୁ</string>
+    <string name="action_reload">ରିଲୋଡ୍ କରନ୍ତୁ</string>
+    <string name="action_restart">ରିଷ୍ଟାର୍ଟ କରନ୍ତୁ</string>
+    <string name="action_toggle">ଟୋଗଲ୍ କରନ୍ତୁ</string>
+    <string name="expand">ବିସ୍ତାର କରନ୍ତୁ</string>
+    <string name="collapse">ସଂକୁଚିତ କରନ୍ତୁ</string>
+    <string name="expand_all">ସବୁ ବିସ୍ତାର କରନ୍ତୁ</string>
+    <string name="collapse_all">ସବୁ ସଂକୁଚିତ କରନ୍ତୁ</string>
+    <string name="previous">ପୂର୍ବବର୍ତ୍ତୀ</string>
+    <string name="next">ପରବର୍ତ୍ତୀ</string>
+    <string name="update">ଅପ୍‌ଡେଟ୍ କରନ୍ତୁ</string>
+    <string name="read_more">ଅଧିକ ପଢ଼ନ୍ତୁ</string>
+    <string name="no_thanks">ନା, ଧନ‍୍ୟବାଦ</string>
+    <string name="more_options">ଅଧିକ ବିକଳ୍ପ</string>
+
+    <!-- Common States -->
+    <string name="enabled">ସକ୍ଷମ</string>
+    <string name="disabled">ଅକ୍ଷମ</string>
+    <string name="loading">ଲୋଡ୍ ହେଉଛି…</string>
+    <string name="calculating">ଗଣନା କରାଯାଉଛି...</string>
+    <string name="auto">ଅଟୋ</string>
+    <string name="success">ସଫଳ</string>
+    <string name="default_text">ଡିଫଲ୍ଟ</string>
+
+    <!-- Navigation Titles -->
+    <string name="title_dashboard">ଡ‍୍ୟାସ୍‌ବୋର୍ଡ୍</string>
+    <string name="title_configuration">ପ୍ରୋଫାଇଲ୍</string>
+    <string name="title_log">ଲଗ୍</string>
+    <string name="title_settings">ସେଟିଂସ୍</string>
+    <string name="title_app_settings">ଆପ୍</string>
+    <string name="title_new_profile">ନୂଆ ପ୍ରୋଫାଇଲ୍</string>
+    <string name="title_edit_profile">ପ୍ରୋଫାଇଲ୍ ଏଡିଟ୍ କରନ୍ତୁ</string>
+    <string name="title_edit_configuration">କନ୍‌ଫିଗରେସନ୍ ଏଡିଟ୍ କରନ୍ତୁ</string>
+    <string name="title_groups">ଗ୍ରୁପ୍</string>
+    <string name="title_debug">ଡିବଗ୍</string>
+    <string name="title_connections">ସଂଯୋଗ</string>
+    <string name="title_others">ଅନ‍୍ୟାନ‍୍ୟ</string>
+    <string name="title_scan_result">ସ୍କାନ୍ ଫଳାଫଳ</string>
+
+    <!-- Status -->
+    <string name="status_default">ସର୍ଭିସ୍ ଆରମ୍ଭ ହୋଇନାହିଁ</string>
+    <string name="status_starting">ଆରମ୍ଭ ହେଉଛି</string>
+    <string name="status_stopping">ବନ୍ଦ ହେଉଛି</string>
+    <string name="status_started">ଆରମ୍ଭ ହୋଇଛି</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_items">ଡ‍୍ୟାସ୍‌ବୋର୍ଡ୍ ଆଇଟମ୍</string>
+    <string name="memory">ମେମୋରୀ</string>
+    <string name="goroutines">Goroutine</string>
+    <string name="upload">ଅପ୍‌ଲୋଡ୍</string>
+    <string name="download">ଡାଉନ୍‌ଲୋଡ୍</string>
+    <string name="connections_in">ଇନ୍‌ବାଉଣ୍ଡ୍</string>
+    <string name="connections_out">ଆଉଟ୍‌ବାଉଣ୍ଡ୍</string>
+    <string name="clash_mode">Clash ମୋଡ୍</string>
+    <string name="mode">ମୋଡ୍</string>
+    <string name="system_proxy">ସିଷ୍ଟମ୍ ପ୍ରକ୍ସି</string>
+    <string name="url_test">ପରୀକ୍ଷା କରନ୍ତୁ</string>
+    <string name="drag_handle_to_reorder">ଆଇଟମ୍ କ୍ରମ ବଦଳାଇବା ପାଇଁ ହ‍୍ୟାଣ୍ଡଲ୍ ଡ୍ରାଗ୍ କରନ୍ତୁ</string>
+    <string name="drag_to_reorder">କ୍ରମ ବଦଳାଇବା ପାଇଁ ଡ୍ରାଗ୍ କରନ୍ତୁ</string>
+    <string name="reset_order">କ୍ରମ ରିସେଟ୍ କରନ୍ତୁ</string>
+
+    <!-- Connections -->
+    <string name="search_connections">ସଂଯୋଗ ସନ୍ଧାନ କରନ୍ତୁ…</string>
+    <string name="close_connections_confirm">ସମସ୍ତ ସଂଯୋଗ ବନ୍ଦ କରିବେ?</string>
+    <string name="connection_state_all">ସମସ୍ତ</string>
+    <string name="connection_state_active">ସକ୍ରିୟ</string>
+    <string name="connection_state_closed">ବନ୍ଦ</string>
+    <string name="connection_empty_all">କୌଣସି ସଂଯୋଗ ନାହିଁ</string>
+    <string name="connection_empty_active">କୌଣସି ସକ୍ରିୟ ସଂଯୋଗ ନାହିଁ</string>
+    <string name="connection_empty_closed">କୌଣସି ବନ୍ଦ ସଂଯୋଗ ନାହିଁ</string>
+    <string name="connection_empty_search">ମେଳ ଖାଉଥିବା କୌଣସି ସଂଯୋଗ ନାହିଁ</string>
+    <string name="connection_sort_date">ତାରିଖ</string>
+    <string name="connection_sort_traffic">ଟ୍ରାଫିକ୍</string>
+    <string name="connection_sort_traffic_total">ମୋଟ ଟ୍ରାଫିକ୍</string>
+    <string name="connection_close">ବନ୍ଦ କରନ୍ତୁ</string>
+    <string name="connection_close_all">ସବୁ ବନ୍ଦ କରନ୍ତୁ</string>
+    <string name="connection_state">ଅବସ୍ଥା</string>
+    <string name="connection_details">ସଂଯୋଗ ବିବରଣୀ</string>
+    <string name="connection_section_basic">ମୌଳିକ ସୂଚନା</string>
+    <string name="connection_section_metadata">ମେଟାଡାଟା</string>
+    <string name="connection_section_process">ପ୍ରୋସେସ୍ ସୂଚନା</string>
+    <string name="connection_created_at">ସୃଷ୍ଟି ସମୟ</string>
+    <string name="connection_closed_at">ବନ୍ଦ ସମୟ</string>
+    <string name="connection_duration">ଅବଧି</string>
+    <string name="connection_uplink">ଅପ୍‌ଲିଙ୍କ୍</string>
+    <string name="connection_downlink">ଡାଉନ୍‌ଲିଙ୍କ୍</string>
+    <string name="connection_inbound">ଇନ୍‌ବାଉଣ୍ଡ୍</string>
+    <string name="connection_inbound_type">ଇନ୍‌ବାଉଣ୍ଡ୍ ପ୍ରକାର</string>
+    <string name="connection_outbound">ଆଉଟ୍‌ବାଉଣ୍ଡ୍</string>
+    <string name="connection_outbound_type">ଆଉଟ୍‌ବାଉଣ୍ଡ୍ ପ୍ରକାର</string>
+    <string name="connection_ip_version">IP ଭର୍ସନ୍</string>
+    <string name="connection_network">ନେଟ୍‌ୱର୍କ୍</string>
+    <string name="connection_source">ଉତ୍ସ</string>
+    <string name="connection_destination">ଗନ୍ତବ‍୍ୟ</string>
+    <string name="connection_domain">ଡୋମେନ୍</string>
+    <string name="connection_protocol">ପ୍ରୋଟୋକଲ୍</string>
+    <string name="connection_user">ୟୁଜର୍</string>
+    <string name="connection_from_outbound">ଉତ୍ସ ଆଉଟ୍‌ବାଉଣ୍ଡ୍</string>
+    <string name="connection_match_rule">ମେଳ ଖାଉଥିବା ନିୟମ</string>
+    <string name="connection_chain">ଚେନ୍</string>
+    <string name="connection_process_id">ପ୍ରୋସେସ୍ ID</string>
+    <string name="connection_user_id">ୟୁଜର୍ ID</string>
+    <string name="connection_user_name">ୟୁଜର୍ ନାମ</string>
+    <string name="connection_process_path">ପ୍ରୋସେସ୍ ପାଥ୍</string>
+    <string name="connection_package_name">ପ‍୍ୟାକେଜ୍ ନାମ</string>
+
+    <!-- Profiles -->
+    <string name="no_profiles">କୌଣସି ପ୍ରୋଫାଇଲ୍ କନ୍‌ଫିଗର୍ କରାଯାଇନାହିଁ</string>
+    <string name="add_profile">ପ୍ରୋଫାଇଲ୍ ଯୋଡ଼ନ୍ତୁ</string>
+    <string name="update_profile">ପ୍ରୋଫାଇଲ୍ ଅପ୍‌ଡେଟ୍ କରନ୍ତୁ</string>
+    <string name="import_remote_profile">ରିମୋଟ୍ ପ୍ରୋଫାଇଲ୍ ଇମ୍ପୋର୍ଟ କରନ୍ତୁ</string>
+    <string name="import_remote_profile_message">ଆପଣ ନିଶ୍ଚିତ କି ରିମୋଟ୍ ପ୍ରୋଫାଇଲ୍ %1$s ଇମ୍ପୋର୍ଟ କରିବେ? କନ୍‌ଫିଗରେସନ୍ ଡାଉନ୍‌ଲୋଡ୍ କରିବା ପାଇଁ ଆପଣ %2$s ସହ ସଂଯୋଗ କରିବେ।</string>
+    <string name="import_from_file_description">ଲୋକାଲ୍ ଫାଇଲ୍‌ରୁ କନ୍‌ଫିଗରେସନ୍ ଇମ୍ପୋର୍ଟ କରନ୍ତୁ</string>
+    <string name="scan_qr_code_description">କନ୍‌ଫିଗରେସନ୍ QR କୋଡ୍ ସ୍କାନ୍ କରନ୍ତୁ</string>
+    <string name="create_new_profile_description">ଆରମ୍ଭରୁ ନୂଆ ପ୍ରୋଫାଇଲ୍ ତିଆରି କରନ୍ତୁ</string>
+    <string name="icloud_profile_unsupported">ବର୍ତ୍ତମାନର ପ୍ଲାଟ୍‌ଫର୍ମରେ iCloud ପ୍ରୋଫାଇଲ୍ ସମର୍ଥିତ ନୁହେଁ</string>
+    <string name="profile_name">ନାମ</string>
+    <string name="profile_type">ପ୍ରକାର</string>
+    <string name="profile_source">ଉତ୍ସ</string>
+    <string name="profile_import_file">ଫାଇଲ୍ ଇମ୍ପୋର୍ଟ କରନ୍ତୁ</string>
+    <string name="profile_create">ତିଆରି କରନ୍ତୁ</string>
+    <string name="profile_share_url">URL କୁ QR କୋଡ୍ ଭାବେ ସେୟାର୍ କରନ୍ତୁ</string>
+    <string name="profile_input_required">ଆବଶ‍୍ୟକ</string>
+    <string name="profile_update">ଅପ୍‌ଡେଟ୍ କରନ୍ତୁ</string>
+    <string name="profile_auto_update">ଅଟୋ ଅପ୍‌ଡେଟ୍</string>
+    <string name="profile_auto_update_interval">ଅଟୋ ଅପ୍‌ଡେଟ୍ ବ‍୍ୟବଧାନ (ମିନିଟ୍)</string>
+    <string name="profile_auto_update_interval_minimum_hint">ସର୍ବନିମ୍ନ ମୂଲ‍୍ୟ 15</string>
+    <string name="profile_type_local">ଲୋକାଲ୍</string>
+    <string name="profile_type_remote">ରିମୋଟ୍</string>
+    <string name="profile_type_remote_updated">ରିମୋଟ୍ • %s</string>
+    <string name="profile_source_create_new">ନୂଆ ତିଆରି କରନ୍ତୁ</string>
+    <string name="profile_source_import">ଇମ୍ପୋର୍ଟ କରନ୍ତୁ</string>
+    <string name="profile_add_import_file">ଫାଇଲ୍‌ରୁ ଇମ୍ପୋର୍ଟ କରନ୍ତୁ</string>
+    <string name="profile_add_scan_qr_code">QR କୋଡ୍ ସ୍କାନ୍ କରନ୍ତୁ</string>
+    <string name="profile_add_create_manually">ମାନୁଆଲି ତିଆରି କରନ୍ତୁ</string>
+    <string name="profile_override">ପ୍ରୋଫାଇଲ୍ ଓଭରରାଇଡ୍</string>
+    <string name="basic_information">ମୌଳିକ ସୂଚନା</string>
+    <string name="remote_configuration">ରିମୋଟ୍ କନ୍‌ଫିଗରେସନ୍</string>
+    <string name="last_updated_format">ଶେଷ ଅପ୍‌ଡେଟ୍: %s</string>
+    <string name="content">ବିଷୟବସ୍ତୁ</string>
+    <string name="json_viewer">JSON ଭ‍୍ୟୁଅର୍</string>
+    <string name="json_editor">JSON ଏଡିଟର୍</string>
+    <string name="view_configuration">କନ୍‌ଫିଗରେସନ୍ ଦେଖନ୍ତୁ</string>
+    <string name="save_as_file">ଫାଇଲ୍ ଭାବେ ସେଭ୍ କରନ୍ତୁ</string>
+    <string name="share_as_file">ଫାଇଲ୍ ଭାବେ ସେୟାର୍ କରନ୍ତୁ</string>
+    <string name="save_content_json">ବିଷୟବସ୍ତୁ JSON ଫାଇଲ୍ ସେଭ୍ କରନ୍ତୁ</string>
+    <string name="share_content_json">ବିଷୟବସ୍ତୁ JSON ଫାଇଲ୍ ସେୟାର୍ କରନ୍ତୁ</string>
+    <string name="unsaved_changes">ସେଭ୍ ହୋଇନଥିବା ପରିବର୍ତ୍ତନ</string>
+    <string name="unsaved_changes_message">ଆପଣଙ୍କର ସେଭ୍ ହୋଇନଥିବା ପରିବର୍ତ୍ତନ ଅଛି। ଆପଣ ସେଗୁଡ଼ିକୁ ପରିତ‍୍ୟାଗ କରିବାକୁ ଚାହାଁନ୍ତି କି?</string>
+    <string name="import_profile_confirm_title">ପ୍ରୋଫାଇଲ୍ ଇମ୍ପୋର୍ଟ କରନ୍ତୁ</string>
+    <string name="import_profile_confirm_message">“%s” ପ୍ରୋଫାଇଲ୍ ଇମ୍ପୋର୍ଟ କରିବେ?</string>
+    <string name="import_action">ଇମ୍ପୋର୍ଟ କରନ୍ତୁ</string>
+
+    <!-- Groups -->
+    <string name="group_selected_title">ଚୟନିତ</string>
+
+    <!-- Log -->
+    <string name="log_level">ଲଗ୍ ସ୍ତର</string>
+    <string name="filter_label">ଫିଲ୍ଟର୍: %s</string>
+    <string name="clear_filter">କ୍ଲିଅର୍ କରନ୍ତୁ</string>
+    <string name="clear_logs">ଲଗ୍ କ୍ଲିଅର୍ କରନ୍ତୁ</string>
+    <string name="search_logs_placeholder">ଲଗ୍ ସନ୍ଧାନ କରନ୍ତୁ…</string>
+    <string name="logs_copied_to_clipboard">ଲଗ୍ କ୍ଲିପ୍‌ବୋର୍ଡ୍‌କୁ କପି କରାଗଲା</string>
+    <string name="no_logs_to_copy">କପି କରିବା ପାଇଁ କୌଣସି ଲଗ୍ ନାହିଁ</string>
+    <string name="no_logs_to_share">ସେୟାର୍ କରିବା ପାଇଁ କୌଣସି ଲଗ୍ ନାହିଁ</string>
+    <string name="intent_share_logs">ଲଗ୍ ସେୟାର୍ କରନ୍ତୁ</string>
+    <string name="selected_count">%d ଟି ଚୟନିତ</string>
+    <string name="not_selected">ଚୟନ କରାଯାଇନାହିଁ</string>
+    <string name="save_to_clipboard">କ୍ଲିପ୍‌ବୋର୍ଡ୍‌କୁ</string>
+    <string name="save_to_file">ଫାଇଲ୍‌କୁ</string>
+
+    <!-- Settings -->
+    <string name="service">ସର୍ଭିସ୍</string>
+    <string name="core">କୋର୍</string>
+    <string name="core_version_title">କୋର୍ ଭର୍ସନ୍</string>
+    <string name="core_data_size">ଡାଟା ସାଇଜ୍</string>
+    <string name="about">ବିଷୟରେ</string>
+    <string name="source_code">ସୋର୍ସ କୋଡ୍</string>
+    <string name="sponsor">ସ୍ପନ୍ସର୍</string>
+    <string name="working_directory">ୱର୍କିଂ ଡିରେକ୍ଟୋରୀ</string>
+    <string name="beta_settings">ବିଟା ସେଟିଂସ୍</string>
+    <string name="disable_deprecated_warnings">ଅପ୍ରଚଳିତ ଚେତାବନୀ ଅକ୍ଷମ କରନ୍ତୁ</string>
+    <string name="cache_size">କ‍୍ୟାସ୍ ସାଇଜ୍</string>
+    <string name="clear_cache">କ‍୍ୟାସ୍ କ୍ଲିଅର୍ କରନ୍ତୁ</string>
+    <string name="notification_settings">ନୋଟିଫିକେସନ୍</string>
+    <string name="enable_notification">ନୋଟିଫିକେସନ୍ ସକ୍ଷମ କରନ୍ତୁ</string>
+    <string name="dynamic_notification">ନୋଟିଫିକେସନ୍‌ରେ ରିଅଲ୍-ଟାଇମ୍ ସ୍ପିଡ୍ ଦେଖାନ୍ତୁ</string>
+    <string name="disable_notification_description">Android ପ୍ରତିବନ୍ଧକ ଯୋଗୁଁ, ଆପଣଙ୍କୁ ପ୍ରଥମେ ନୋଟିଫିକେସନ୍ ଅନୁମତି ଦେବାକୁ ହେବ, ତା\'ପରେ ନୋଟିଫିକେସନ୍ ବର୍ଗ ଅକ୍ଷମ କରିବା ପାଇଁ ସେଟିଂସ୍‌କୁ ଯାଆନ୍ତୁ।</string>
+    <string name="disable_notification_description_legacy">Android ପ୍ରତିବନ୍ଧକ ଯୋଗୁଁ, ଆପଣଙ୍କୁ ପ୍ରଥମେ ନୋଟିଫିକେସନ୍ ଅନୁମତି ଦେବାକୁ ହେବ, ତା\'ପରେ ନୋଟିଫିକେସନ୍ ଅକ୍ଷମ କରିବା ପାଇଁ ଆପ୍ ସୂଚନାକୁ ଯାଆନ୍ତୁ।</string>
+    <string name="allow_bypass">ବାଇପାସ୍ ଅନୁମତି ଦିଅନ୍ତୁ</string>
+    <string name="allow_bypass_description">ସକ୍ଷମ ହେଲେ, ଆପ୍‌ଗୁଡ଼ିକ ଏହି VPN ସଂଯୋଗକୁ ବାଇପାସ୍ କରି ସିଧାସଳଖ ଅନ୍ତର୍ନିହିତ ନେଟ୍‌ୱର୍କ୍ ବ‍୍ୟବହାର କରିପାରିବେ।</string>
+    <string name="android_documentation">Android ଡକ‍୍ୟୁମେଣ୍ଟେସନ୍</string>
+    <string name="auto_redirect">ଅଟୋ ରିଡାଇରେକ୍ଟ</string>
+    <string name="auto_redirect_description">ROOT ଅନୁମତି ଆବଶ‍୍ୟକ</string>
+    <string name="system_http_proxy">ସିଷ୍ଟମ୍ HTTP ପ୍ରକ୍ସି</string>
+    <string name="update_settings">ଅପ୍‌ଡେଟ୍ ସେଟିଂସ୍</string>
+
+    <!-- Per-App Proxy -->
+    <string name="per_app_proxy">ପ୍ରତି-ଆପ୍ ପ୍ରକ୍ସି</string>
+    <string name="per_app_proxy_mode">ପ୍ରକ୍ସି ମୋଡ୍</string>
+    <string name="per_app_proxy_mode_include">ଅନ୍ତର୍ଭୁକ୍ତ କରନ୍ତୁ</string>
+    <string name="per_app_proxy_mode_include_description">କେବଳ ଚୟନିତ ଆପ୍‌ଗୁଡ଼ିକୁ VPN ଦେଇ ଯିବାକୁ ଅନୁମତି ଦିଆଯାଏ</string>
+    <string name="per_app_proxy_mode_exclude">ବାଦ୍ ଦିଅନ୍ତୁ</string>
+    <string name="per_app_proxy_mode_exclude_description">ଚୟନିତ ଆପ୍‌ଗୁଡ଼ିକୁ VPN ରୁ ବାଦ୍ ଦିଆଯିବ</string>
+    <string name="per_app_proxy_action_copy">କପି କରନ୍ତୁ</string>
+    <string name="per_app_proxy_action_copy_package_name">ପ‍୍ୟାକେଜ୍ ନାମ</string>
+    <string name="per_app_proxy_action_copy_uid">UID</string>
+    <string name="per_app_proxy_sort_mode">ସର୍ଟ କରନ୍ତୁ</string>
+    <string name="per_app_proxy_sort_mode_name">ନାମ ଅନୁସାରେ</string>
+    <string name="per_app_proxy_sort_mode_package_name">ପ‍୍ୟାକେଜ୍ ନାମ ଅନୁସାରେ</string>
+    <string name="per_app_proxy_sort_mode_uid">UID ଅନୁସାରେ</string>
+    <string name="per_app_proxy_sort_mode_install_time">ଇନ୍‌ଷ୍ଟଲ୍ ସମୟ ଅନୁସାରେ</string>
+    <string name="per_app_proxy_sort_mode_update_time">ଅପ୍‌ଡେଟ୍ ସମୟ ଅନୁସାରେ</string>
+    <string name="per_app_proxy_sort_mode_reverse">ଓଲଟା କ୍ରମ</string>
+    <string name="per_app_proxy_filter">ଫିଲ୍ଟର୍</string>
+    <string name="per_app_proxy_hide_system_apps">ସିଷ୍ଟମ୍ ଆପ୍ ଲୁଚାନ୍ତୁ</string>
+    <string name="per_app_proxy_hide_offline_apps">ଅଫ୍‌ଲାଇନ୍ ଆପ୍ ଲୁଚାନ୍ତୁ</string>
+    <string name="per_app_proxy_hide_disabled_apps">ଅକ୍ଷମ ଆପ୍ ଲୁଚାନ୍ତୁ</string>
+    <string name="per_app_proxy_select">ଚୟନ କରନ୍ତୁ</string>
+    <string name="per_app_proxy_select_all">ସବୁ ଚୟନ କରନ୍ତୁ</string>
+    <string name="per_app_proxy_select_none">ସବୁ ଚୟନ ହଟାନ୍ତୁ</string>
+    <string name="per_app_proxy_backup">ବ‍୍ୟାକ୍‌ଅପ୍</string>
+    <string name="per_app_proxy_import">କ୍ଲିପ୍‌ବୋର୍ଡ୍‌ରୁ ଇମ୍ପୋର୍ଟ କରନ୍ତୁ</string>
+    <string name="per_app_proxy_export">କ୍ଲିପ୍‌ବୋର୍ଡ୍‌କୁ ଏକ୍ସପୋର୍ଟ କରନ୍ତୁ</string>
+    <string name="per_app_proxy_scan">ସ୍କାନ୍ କରନ୍ତୁ</string>
+    <string name="per_app_proxy_scan_china_apps">ଚାଇନିଜ୍ ଆପ୍</string>
+    <string name="per_app_proxy_manage">ପରିଚାଳନା କରନ୍ତୁ</string>
+    <string name="content_description_app_icon">ଆପ୍ ଆଇକନ୍</string>
+    <string name="per_app_proxy_managed_mode">ପରିଚାଳିତ ମୋଡ୍</string>
+    <string name="per_app_proxy_managed_mode_description">ଚାଇନିଜ୍ ଆପ୍‌ଗୁଡ଼ିକୁ ସ୍ବତଃ ବାଦ୍ ଦିଅନ୍ତୁ</string>
+    <string name="per_app_proxy_package_query_mode">ମୋଡ୍</string>
+    <string name="per_app_proxy_shizuku_required">Play Store ରୁ ଇନ୍‌ଷ୍ଟଲ୍ କଲେ, ପ୍ରତି-ଆପ୍ ପ୍ରକ୍ସି ପାଇଁ Shizuku ଆବଶ‍୍ୟକ। Google Play ଆମକୁ QUERY_ALL_PACKAGES ଅନୁମତି ବ‍୍ୟବହାର କରିବାକୁ ଦିଏ ନାହିଁ (ଯେତେବେଳେ କି ଅନ‍୍ୟ ସମାନ ଆପ୍‌ଗୁଡ଼ିକୁ ଏହା କରିବାରୁ ବାରଣ କରେ ନାହିଁ), ଯାହା ଆପ୍ ତାଲିକା ଦେଖାଇବା ପାଇଁ ଆବଶ‍୍ୟକ।</string>
+    <string name="per_app_proxy_root_required">Play Store ରୁ ଇନ୍‌ଷ୍ଟଲ୍ କଲେ, ପ୍ରତି-ଆପ୍ ପ୍ରକ୍ସି ପାଇଁ ROOT ଆବଶ‍୍ୟକ। Google Play ଆମକୁ QUERY_ALL_PACKAGES ଅନୁମତି ବ‍୍ୟବହାର କରିବାକୁ ଦିଏ ନାହିଁ (ଯେତେବେଳେ କି ଅନ‍୍ୟ ସମାନ ଆପ୍‌ଗୁଡ଼ିକୁ ଏହା କରିବାରୁ ବାରଣ କରେ ନାହିଁ), ଯାହା ଆପ୍ ତାଲିକା ଦେଖାଇବା ପାଇଁ ଆବଶ‍୍ୟକ।</string>
+    <string name="privileged_access_required">ସମ୍ପୂର୍ଣ୍ଣ ଆପ୍ ତାଲିକା ପାଇବା ପାଇଁ Root କିମ୍ବା Shizuku ଆକ୍ସେସ୍ ଆବଶ‍୍ୟକ</string>
+
+    <!-- Permissions -->
+    <string name="background_permission">ବ‍୍ୟାକ୍‌ଗ୍ରାଉଣ୍ଡ୍ ଅନୁମତି</string>
+    <string name="background_permission_description">VPN ଠିକ୍ ଭାବେ କାମ କରିବା ପାଇଁ ଆବଶ‍୍ୟକ ଅନୁମତି ପାଇଁ ଅନୁରୋଧ କରନ୍ତୁ।\n\nଯଦି ଆପଣ କୌଣସି ଚାଇନିଜ୍ କମ୍ପାନୀ ଦ୍ବାରା ତିଆରି ଡିଭାଇସ୍ ବ‍୍ୟବହାର କରୁଛନ୍ତି, ତେବେ ଅନୁମତି ଦିଆଯିବା ପରେ ମଧ‍୍ୟ ଏହି କାର୍ଡ୍ ହୁଏତ ଅଦୃଶ‍୍ୟ ହେବ ନାହିଁ।</string>
+    <string name="request_background_permission">ଅଣଦେଖା କରନ୍ତୁ</string>
+    <string name="location_permission_title">ଲୋକେସନ୍ ଅନୁମତି</string>
+    <string name="location_permission_description">ଆପଣଙ୍କ ପ୍ରୋଫାଇଲ୍‌ରେ &lt;strong&gt;&lt;tt&gt;wifi_ssid&lt;/tt&gt; କିମ୍ବା &lt;tt&gt;wifi_bssid&lt;/tt&gt; ରାଉଟିଂ ନିୟମ&lt;/strong&gt; ଅଛି। ସେଗୁଡ଼ିକୁ କାମ କରାଇବା ପାଇଁ, ସଂଯୁକ୍ତ Wi-Fi ନେଟ୍‌ୱର୍କ୍ ବିଷୟରେ ସୂଚନା ପାଇବାକୁ sing-box &lt;strong&gt;ବ‍୍ୟାକ୍‌ଗ୍ରାଉଣ୍ଡ୍‌ରେ&lt;/strong&gt; &lt;strong&gt;ଲୋକେସନ୍&lt;/strong&gt; ଅନୁମତି ବ‍୍ୟବହାର କରେ। ଏହି ସୂଚନା &lt;strong&gt;କେବଳ ରାଉଟିଂ ଉଦ୍ଦେଶ‍୍ୟରେ&lt;/strong&gt; ବ‍୍ୟବହାର କରାଯିବ।</string>
+    <string name="location_permission_background_description">Android 10 ଓ ତା\'ଠାରୁ ଉପର ଭର୍ସନ୍‌ରେ &lt;strong&gt;ବ‍୍ୟାକ୍‌ଗ୍ରାଉଣ୍ଡ୍ ଲୋକେସନ୍&lt;/strong&gt; ଅନୁମତି ଆବଶ‍୍ୟକ। ଅନୁମତି ଦେବା ପାଇଁ &lt;strong&gt;ସବୁବେଳେ ଅନୁମତି ଦିଅନ୍ତୁ&lt;/strong&gt; ଚୟନ କରନ୍ତୁ।</string>
+    <string name="local_network_permission_title">ଲୋକାଲ୍ ନେଟ୍‌ୱର୍କ୍ ଅନୁମତି</string>
+    <string name="local_network_permission_description">Android 17 ଓ ପରବର୍ତ୍ତୀ ଭର୍ସନ୍‌ରେ ଆପଣଙ୍କ Wi-Fi କିମ୍ବା ଇଥରନେଟ୍ ନେଟ୍‌ୱର୍କ୍ ଆକ୍ସେସ୍ କରିବା ପାଇଁ ଲୋକାଲ୍ ନେଟ୍‌ୱର୍କ୍ ଅନୁମତି ଆବଶ‍୍ୟକ। Android ଏହାକୁ ନିକଟସ୍ଥ ଡିଭାଇସ୍ ଅନୁମତି ଭାବେ ମାଗେ।</string>
+    <string name="notification_permission_title">ନୋଟିଫିକେସନ୍ ଅନୁମତି</string>
+    <string name="notification_permission_required_description">ନୋଟିଫିକେସନ୍ ପଠାଇବାର ଅନୁମତି ବିନା sing-box ରିଅଲ୍-ଟାଇମ୍ ନେଟ୍‌ୱର୍କ୍ ସ୍ପିଡ୍ ଦେଖାଇପାରିବ ନାହିଁ। ସର୍ଭିସ୍ ଆରମ୍ଭ କରିବା ପୂର୍ବରୁ ଦୟାକରି ଅନୁମତି ଦିଅନ୍ତୁ କିମ୍ବା ରିଅଲ୍-ଟାଇମ୍ ନେଟ୍‌ୱର୍କ୍ ସ୍ପିଡ୍ ନୋଟିଫିକେସନ୍ ଅକ୍ଷମ କରନ୍ତୁ।</string>
+    <string name="root_access_required">Root ଆକ୍ସେସ୍ ଆବଶ‍୍ୟକ</string>
+    <string name="root_access_denied">Root ଆକ୍ସେସ୍ ପ୍ରତ‍୍ୟାଖ‍୍ୟାନ କରାଗଲା</string>
+
+    <!-- Updates -->
+    <string name="check_update">ଅପ୍‌ଡେଟ୍ ଯାଞ୍ଚ କରନ୍ତୁ</string>
+    <string name="check_update_automatic">ସ୍ବତଃ ଅପ୍‌ଡେଟ୍ ଯାଞ୍ଚ</string>
+    <string name="check_update_prompt_play">ଆପଣ **Play Store** ରୁ ସ୍ବତଃ ଅପ୍‌ଡେଟ୍ ଯାଞ୍ଚ ସକ୍ଷମ କରିବାକୁ ଚାହାଁନ୍ତି କି?</string>
+    <string name="check_update_prompt_github">ଆପଣ **GitHub** ରୁ ସ୍ବତଃ ଅପ୍‌ଡେଟ୍ ଯାଞ୍ଚ ସକ୍ଷମ କରିବାକୁ ଚାହାଁନ୍ତି କି?</string>
+    <string name="update_source">ଅପ୍‌ଡେଟ୍ ଉତ୍ସ</string>
+    <string name="update_source_github">GitHub</string>
+    <string name="update_source_fdroid">F-Droid</string>
+    <string name="github_token">GitHub ଟୋକନ୍</string>
+    <string name="github_token_description">ଅଧିକ GitHub API ରେଟ୍ ଲିମିଟ୍ ପାଆନ୍ତୁ</string>
+    <string name="update_track">ଅପ୍‌ଡେଟ୍ ଟ୍ରାକ୍</string>
+    <string name="update_track_stable">ସ୍ଥିର</string>
+    <string name="update_track_beta">ବିଟା</string>
+    <string name="update_track_not_supported">ବର୍ତ୍ତମାନର ଟ୍ରାକ୍ ଏପର୍ଯ‍୍ୟନ୍ତ ଅପ୍‌ଡେଟ୍ ଯାଞ୍ଚକୁ ସମର୍ଥନ କରେ ନାହିଁ</string>
+    <string name="view_release">ରିଲିଜ୍ ଦେଖନ୍ତୁ</string>
+    <string name="downloading">ଡାଉନ୍‌ଲୋଡ୍ ହେଉଛି…</string>
+    <string name="exporting">ଏକ୍ସପୋର୍ଟ ହେଉଛି…</string>
+    <string name="no_updates_available">କୌଣସି ଅପ୍‌ଡେଟ୍ ଉପଲବ୍ଧ ନାହିଁ</string>
+    <string name="new_version_available">ନୂଆ ଭର୍ସନ୍ ଉପଲବ୍ଧ: %s</string>
+    <string name="auto_update">ଅଟୋ ଅପ୍‌ଡେଟ୍</string>
+    <string name="auto_update_description">ବ‍୍ୟାକ୍‌ଗ୍ରାଉଣ୍ଡ୍‌ରେ ସ୍ବତଃ ଅପ୍‌ଡେଟ୍ ଡାଉନ୍‌ଲୋଡ୍ ଓ ଇନ୍‌ଷ୍ଟଲ୍ କରନ୍ତୁ</string>
+    <string name="fdroid_mirror">F-Droid ମିରର୍</string>
+    <string name="fdroid_mirror_test_all">ଲେଟେନ୍ସି ଅନୁସାରେ ସ୍ବତଃ ଚୟନ କରନ୍ତୁ</string>
+    <string name="fdroid_mirror_testing">ପରୀକ୍ଷା ହେଉଛି…</string>
+    <string name="fdroid_mirror_latency">%d ms</string>
+    <string name="fdroid_mirror_failed">ବିଫଳ</string>
+    <string name="fdroid_mirror_add">ମିରର୍ ଯୋଡ଼ନ୍ତୁ</string>
+    <string name="fdroid_mirror_name_hint">ନାମ</string>
+    <string name="fdroid_mirror_url_hint">URL</string>
+    <string name="fdroid_mirror_custom">କଷ୍ଟମ୍</string>
+    <string name="fdroid_mirror_invalid_url">ଅବୈଧ URL</string>
+    <string name="fdroid_mirror_add_action">ଯୋଡ଼ନ୍ତୁ</string>
+    <string name="fdroid_mirror_delete">ଡିଲିଟ୍ କରନ୍ତୁ</string>
+
+    <!-- Silent Install -->
+    <string name="silent_install">ସାଇଲେଣ୍ଟ ଇନ୍‌ଷ୍ଟଲ୍</string>
+    <string name="silent_install_description">କୌଣସି ଇଣ୍ଟରାକ୍ସନ୍ ବିନା ଅପ୍‌ଡେଟ୍ ଇନ୍‌ଷ୍ଟଲ୍ କରନ୍ତୁ</string>
+    <string name="silent_install_method">ଇନ୍‌ଷ୍ଟଲ୍ ପଦ୍ଧତି</string>
+    <string name="silent_install_verify_failed">%s ଉପଲବ୍ଧ ନାହିଁ କିମ୍ବା ଅନୁମତି ପ୍ରତ‍୍ୟାଖ‍୍ୟାନ କରାଗଲା</string>
+    <string name="install_method_package_installer">PackageInstaller</string>
+    <string name="install_method_shizuku">Shizuku</string>
+    <string name="install_method_root">ROOT</string>
+    <string name="package_installer_not_available">ଇନ୍‌ଷ୍ଟଲ୍ ଅନୁମତି ଦିଆଯାଇନାହିଁ</string>
+    <string name="grant_install_permission">ଇନ୍‌ଷ୍ଟଲ୍ ଅନୁମତି ଦିଅନ୍ତୁ</string>
+    <string name="grant_install_permission_description">ଏହି ଉତ୍ସରୁ ଆପ୍ ଇନ୍‌ଷ୍ଟଲ୍ କରିବାକୁ ଅନୁମତି ଦିଅନ୍ତୁ</string>
+
+    <!-- Shizuku -->
+    <string name="shizuku_not_available">Shizuku ଇନ୍‌ଷ୍ଟଲ୍ ହୋଇନାହିଁ କିମ୍ବା ଚାଲୁନାହିଁ</string>
+    <string name="shizuku_description">Shizuku ଆପ୍‌ଗୁଡ଼ିକୁ ଅଧିକ ଅଧିକାର ସହ ସିଧାସଳଖ ସିଷ୍ଟମ୍ API ବ‍୍ୟବହାର କରିବାକୁ ଦିଏ</string>
+    <string name="get_shizuku">Shizuku ପାଆନ୍ତୁ</string>
+    <string name="start_shizuku">Shizuku ଆରମ୍ଭ କରନ୍ତୁ</string>
+    <string name="request_shizuku">Shizuku ପାଇଁ ଅନୁରୋଧ କରନ୍ତୁ</string>
+
+    <!-- Time -->
+    <string name="time_just_now">ବର୍ତ୍ତମାନ ହିଁ</string>
+    <string name="time_yesterday">ଗତକାଲି</string>
+    <string name="time_now">ବର୍ତ୍ତମାନ</string>
+    <string name="time_yesterday_short">1ଦି.</string>
+    <string name="time_minutes_short">%dମି.</string>
+    <string name="time_hours_short">%dଘ.</string>
+    <string name="time_days_short">%dଦି.</string>
+    <plurals name="time_minutes_ago">
+        <item quantity="one">%d ମିନିଟ୍ ପୂର୍ବେ</item>
+        <item quantity="other">%d ମିନିଟ୍ ପୂର୍ବେ</item>
+    </plurals>
+    <plurals name="time_hours_ago">
+        <item quantity="one">%d ଘଣ୍ଟା ପୂର୍ବେ</item>
+        <item quantity="other">%d ଘଣ୍ଟା ପୂର୍ବେ</item>
+    </plurals>
+    <plurals name="time_days_ago">
+        <item quantity="one">%d ଦିନ ପୂର୍ବେ</item>
+        <item quantity="other">%d ଦିନ ପୂର୍ବେ</item>
+    </plurals>
+
+    <!-- Menu -->
+    <string name="menu_undo">ପୂର୍ବାବସ୍ଥାକୁ ଫେରାନ୍ତୁ</string>
+    <string name="menu_redo">ପୁଣି କରନ୍ତୁ</string>
+    <string name="menu_format">ଫର୍ମାଟ୍ କରନ୍ତୁ</string>
+    <string name="menu_delete">ଡିଲିଟ୍ କରନ୍ତୁ</string>
+    <string name="menu_share">ସେୟାର୍ କରନ୍ତୁ</string>
+
+    <!-- Errors -->
+    <string name="error_title">ତ୍ରୁଟି</string>
+    <string name="error_missing_vpn_permission">VPN ଅନୁମତି ନାହିଁ</string>
+    <string name="error_empty_configuration">ଖାଲି କନ୍‌ଫିଗରେସନ୍</string>
+    <string name="error_empty_file">ଖାଲି ଫାଇଲ୍</string>
+    <string name="error_decode_profile">ପ୍ରୋଫାଇଲ୍ ଡିକୋଡ୍ କରିବାରେ ବିଫଳ: %s</string>
+    <string name="error_invalid_configuration">ଅବୈଧ sing-box କନ୍‌ଫିଗରେସନ୍: %s</string>
+    <string name="error_profile_not_found">ପ୍ରୋଫାଇଲ୍ ମିଳିଲା ନାହିଁ</string>
+    <string name="error_configuration_file_not_found">କନ୍‌ଫିଗରେସନ୍ ଫାଇଲ୍ ମିଳିଲା ନାହିଁ</string>
+    <string name="error_invalid_remote_profile_uri">ଏହା ବୈଧ sing-box ରିମୋଟ୍ ପ୍ରୋଫାଇଲ୍ URI ନୁହେଁ</string>
+    <string name="error_parse_profile_link">ପ୍ରୋଫାଇଲ୍ ଲିଙ୍କ୍ ପାର୍ସ କରିବାରେ ବିଫଳ</string>
+    <string name="error_start_command_server">କମାଣ୍ଡ ସର୍ଭର୍ ଆରମ୍ଭ</string>
+    <string name="error_create_service">ସର୍ଭିସ୍ ସୃଷ୍ଟି</string>
+    <string name="error_start_service">ସର୍ଭିସ୍ ଆରମ୍ଭ</string>
+    <string name="error_deprecated_warning">ଅପ୍ରଚଳିତ ଚେତାବନୀ</string>
+    <string name="error_deprecated_documentation">ଡକ‍୍ୟୁମେଣ୍ଟେସନ୍</string>
+    <string name="file_manager_missing">ଆପଣଙ୍କ ଡିଭାଇସ୍‌ରେ Android ମାନକ ଫାଇଲ୍ ସିଲେକ୍ଟର୍ ନାହିଁ, ଦୟାକରି Material Files ଭଳି ଗୋଟିଏ ଇନ୍‌ଷ୍ଟଲ୍ କରନ୍ତୁ।</string>
+    <string name="no_file_manager">କୌଣସି ଫାଇଲ୍ ମ‍୍ୟାନେଜର୍ ମିଳିଲା ନାହିଁ</string>
+
+    <!-- Failed Operations -->
+    <string name="failed_save_profile">ପ୍ରୋଫାଇଲ୍ ସେଭ୍ କରିବାରେ ବିଫଳ: %s</string>
+    <string name="failed_save_logs">ଲଗ୍ ସେଭ୍ କରିବାରେ ବିଫଳ: %s</string>
+    <string name="failed_share_logs">ଲଗ୍ ସେୟାର୍ କରିବାରେ ବିଫଳ: %s</string>
+    <string name="failed_read_configuration">କନ୍‌ଫିଗରେସନ୍ ପଢ଼ିବାରେ ବିଫଳ: %s</string>
+    <string name="failed_export_configuration">କନ୍‌ଫିଗରେସନ୍ ଏକ୍ସପୋର୍ଟ କରିବାରେ ବିଫଳ: %s</string>
+    <string name="failed_update_profile">ପ୍ରୋଫାଇଲ୍ ଅପ୍‌ଡେଟ୍ କରିବାରେ ବିଫଳ: %s</string>
+
+    <!-- Success Messages -->
+    <string name="success_profile_saved">ପ୍ରୋଫାଇଲ୍ ସଫଳତାର ସହ ସେଭ୍ ହେଲା</string>
+    <string name="success_logs_saved">ଲଗ୍ ସଫଳତାର ସହ ସେଭ୍ ହେଲା</string>
+    <string name="success_configuration_saved">କନ୍‌ଫିଗରେସନ୍ ସେଭ୍ ହେଲା</string>
+    <string name="success_configuration_exported">କନ୍‌ଫିଗରେସନ୍ ସଫଳତାର ସହ ଏକ୍ସପୋର୍ଟ ହେଲା</string>
+    <string name="copied_to_clipboard">କ୍ଲିପ୍‌ବୋର୍ଡ୍‌କୁ କପି କରାଗଲା</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_clipboard_empty">କ୍ଲିପ୍‌ବୋର୍ଡ୍ ଖାଲି ଅଛି</string>
+    <string name="toast_copied_to_clipboard">କ୍ଲିପ୍‌ବୋର୍ଡ୍‌କୁ ଏକ୍ସପୋର୍ଟ କରାଗଲା</string>
+    <string name="toast_imported_from_clipboard">କ୍ଲିପ୍‌ବୋର୍ଡ୍‌ରୁ ଇମ୍ପୋର୍ଟ କରାଗଲା</string>
+
+    <!-- Scanning -->
+    <string name="profile_add_scan_use_front_camera">ସାମ୍ନା କ‍୍ୟାମେରା</string>
+    <string name="profile_add_scan_use_vendor_analyzer">MLKit ଆନାଲାଇଜର୍</string>
+    <string name="profile_add_scan_enable_torch">ଟର୍ଚ୍ଚ</string>
+    <string name="message_scanning">ସ୍କାନ୍ ହେଉଛି…</string>
+    <string name="message_scan_app_no_apps_found">ମେଳ ଖାଉଥିବା କୌଣସି ଆପ୍ ମିଳିଲା ନାହିଁ</string>
+    <string name="message_scan_app_found">ନିମ୍ନଲିଖିତ ଆପ୍ ମିଳିଲା, ଦୟାକରି ଆପଣ ଚାହୁଁଥିବା କାର୍ଯ‍୍ୟ ଚୟନ କରନ୍ତୁ।</string>
+
+    <!-- Icon Selection -->
+    <string name="icon">ଆଇକନ୍</string>
+    <plurals name="icon_count">
+        <item quantity="one">%d ଟି ଆଇକନ୍</item>
+        <item quantity="other">%d ଟି ଆଇକନ୍</item>
+    </plurals>
+    <string name="no_icons_found">କୌଣସି ଆଇକନ୍ ମିଳିଲା ନାହିଁ</string>
+    <string name="no_icons_match">“%s” ସହ କୌଣସି ଆଇକନ୍ ମେଳ ଖାଉନାହିଁ</string>
+    <string name="profile_icon">ପ୍ରୋଫାଇଲ୍ ଆଇକନ୍</string>
+    <string name="select_icon">ଆଇକନ୍ ଚୟନ କରନ୍ତୁ</string>
+    <string name="select_profile_icon">ପ୍ରୋଫାଇଲ୍ ଆଇକନ୍ ଚୟନ କରନ୍ତୁ</string>
+    <string name="search_icons_placeholder">ଆଇକନ୍ ସନ୍ଧାନ କରନ୍ତୁ...</string>
+    <string name="search_icons">ଆଇକନ୍ ସନ୍ଧାନ କରନ୍ତୁ</string>
+    <string name="close_search">ସନ୍ଧାନ ବନ୍ଦ କରନ୍ତୁ</string>
+    <string name="current_icon_format">ବର୍ତ୍ତମାନର: %s</string>
+    <string name="categories">ବର୍ଗ</string>
+    <string name="all_icons">ସମସ୍ତ ଆଇକନ୍</string>
+    <string name="back_to_categories">ବର୍ଗକୁ ଫେରନ୍ତୁ</string>
+
+    <!-- QR Code -->
+
+    <!-- QR Stream (QRS) -->
+    <string name="share_as_qrs">QR Stream ଭାବେ ସେୟାର୍ କରନ୍ତୁ</string>
+    <string name="qrs_fps">FPS</string>
+    <string name="qrs_slice_size">ସ୍ଲାଇସ୍ ସାଇଜ୍</string>
+    <string name="qrs_what_is_qrs">QRS କ\'ଣ</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">ଡକ‍୍ୟୁମେଣ୍ଟ୍‌ରେ ଖୋଜନ୍ତୁ</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="content_description_back">ପଛକୁ</string>
+    <string name="content_description_scroll_to_bottom">ତଳକୁ ସ୍କ୍ରୋଲ୍ କରନ୍ତୁ</string>
+    <string name="content_description_exit_selection_mode">ଚୟନ ମୋଡ୍‌ରୁ ବାହାରନ୍ତୁ</string>
+    <string name="content_description_copy_selected">ଚୟନିତ କପି କରନ୍ତୁ</string>
+    <string name="content_description_clear_search">ସନ୍ଧାନ କ୍ଲିଅର୍ କରନ୍ତୁ</string>
+    <string name="content_description_qr_code">QR କୋଡ୍</string>
+    <string name="content_description_resume_logs">ଲଗ୍ ପୁନଃଆରମ୍ଭ କରନ୍ତୁ</string>
+    <string name="content_description_pause_logs">ଲଗ୍ ବିରତ କରନ୍ତୁ</string>
+    <string name="content_description_collapse_search">ସନ୍ଧାନ ସଂକୁଚିତ କରନ୍ତୁ</string>
+    <string name="content_description_search_logs">ଲଗ୍ ସନ୍ଧାନ କରନ୍ତୁ</string>
+    <string name="content_description_more_options">ଅଧିକ ବିକଳ୍ପ</string>
+
+    <!-- Tools -->
+    <string name="title_tools">ଟୁଲ୍</string>
+    <string name="title_network">ନେଟ୍‌ୱର୍କ୍</string>
+    <string name="network_quality">ନେଟ୍‌ୱର୍କ୍ ଗୁଣବତ୍ତା</string>
+    <string name="network_quality_url">URL</string>
+    <string name="network_quality_serial">କ୍ରମିକ</string>
+    <string name="network_quality_http3">HTTP/3</string>
+    <string name="network_quality_max_runtime">ସର୍ବାଧିକ ରନ୍‌ଟାଇମ୍</string>
+    <string name="network_quality_max_runtime_30s">30 ସେ.</string>
+    <string name="network_quality_max_runtime_60s">60 ସେ.</string>
+    <string name="network_quality_start">ପରୀକ୍ଷା ଆରମ୍ଭ କରନ୍ତୁ</string>
+    <string name="network_quality_cancel">ପରୀକ୍ଷା ବାତିଲ୍ କରନ୍ତୁ</string>
+    <string name="network_quality_idle_latency">ନିଷ୍କ୍ରିୟ ଲେଟେନ୍ସି</string>
+    <string name="network_quality_download">ଡାଉନ୍‌ଲୋଡ୍</string>
+    <string name="network_quality_upload">ଅପ୍‌ଲୋଡ୍</string>
+    <string name="network_quality_download_rpm">ଡାଉନ୍‌ଲୋଡ୍ RPM</string>
+    <string name="network_quality_upload_rpm">ଅପ୍‌ଲୋଡ୍ RPM</string>
+    <string name="network_quality_confidence_high">ଉଚ୍ଚ ବିଶ୍ବସନୀୟତା</string>
+    <string name="network_quality_confidence_medium">ମଧ‍୍ୟମ ବିଶ୍ବସନୀୟତା</string>
+    <string name="network_quality_confidence_low">ନିମ୍ନ ବିଶ୍ବସନୀୟତା</string>
+    <string name="network_quality_metered_title">ମିଟର୍ଡ ସଂଯୋଗ</string>
+    <string name="network_quality_metered_message">ଆପଣ ମିଟର୍ଡ ସଂଯୋଗରେ ଅଛନ୍ତି। ଏହି ପରୀକ୍ଷା ବହୁତ ପରିମାଣର ଡାଟା ବ‍୍ୟବହାର କରିବ।</string>
+    <string name="network_quality_metered_continue">ଜାରି ରଖନ୍ତୁ</string>
+    <string name="tool_configuration">କନ୍‌ଫିଗରେସନ୍</string>
+    <string name="tool_results">ଫଳାଫଳ</string>
+    <string name="tool_outbound">ଆଉଟ୍‌ବାଉଣ୍ଡ୍</string>
+    <string name="tool_default_outbound">ଡିଫଲ୍ଟ</string>
+
+    <!-- Tailscale -->
+    <string name="tailscale_endpoints">ଏଣ୍ଡ୍‌ପଏଣ୍ଟ</string>
+
+    <string name="tailscale_status">ସ୍ଥିତି</string>
+    <string name="tailscale_state">ଅବସ୍ଥା</string>
+    <string name="tailscale_network">ନେଟ୍‌ୱର୍କ୍</string>
+    <string name="tailscale_hostname">ହୋଷ୍ଟ ନାମ</string>
+    <string name="tailscale_open_auth_url">ପ୍ରମାଣୀକରଣ URL ଖୋଲନ୍ତୁ</string>
+    <string name="tailscale_open_auth_url_qr_code">ପ୍ରମାଣୀକରଣ URL QR କୋଡ୍ ଦେଖାନ୍ତୁ</string>
+    <string name="tailscale_this_device">ଏହି ଡିଭାଇସ୍</string>
+    <string name="tailscale_logout">ଲଗ୍ ଆଉଟ୍ କରନ୍ତୁ</string>
+    <string name="tailscale_reauthenticate">ପୁଣି ପ୍ରମାଣୀକରଣ କରନ୍ତୁ</string>
+    <string name="tailscale_connected">ସଂଯୁକ୍ତ</string>
+    <string name="tailscale_not_connected">ସଂଯୁକ୍ତ ନୁହେଁ</string>
+    <string name="tailscale_addresses">Tailscale ଠିକଣା</string>
+    <string name="tailscale_details">ବିବରଣୀ</string>
+    <string name="tailscale_key_expiry">କୀ ମିଆଦ</string>
+    <string name="tailscale_exit_node">ଏକ୍ସିଟ୍ ନୋଡ୍</string>
+    <string name="tailscale_active">ସକ୍ରିୟ</string>
+    <string name="tailscale_ping">ପିଂ</string>
+    <string name="tailscale_ping_start">ଆରମ୍ଭ କରନ୍ତୁ</string>
+    <string name="tailscale_ping_stop">ବନ୍ଦ କରନ୍ତୁ</string>
+    <string name="tailscale_ping_direct">ସିଧାସଳଖ ସଂଯୋଗ</string>
+    <string name="tailscale_ping_derp">DERP-ରିଲେ ସଂଯୋଗ</string>
+    <string name="tailscale_ping_peer_relay">ପିଅର୍ ରିଲେ ସଂଯୋଗ</string>
+    <string name="tailscale_ping_endpoint">ଏଣ୍ଡ୍‌ପଏଣ୍ଟ</string>
+    <string name="tailscale_ping_derp_region">DERP ଅଞ୍ଚଳ</string>
+    <string name="tailscale_ping_peer_relay_address">ପିଅର୍ ରିଲେ</string>
+    <string name="tailscale_ping_connecting">ସଂଯୋଗ ହେଉଛି…</string>
+    <string name="tailscale_ping_no_data">କୌଣସି ଡାଟା ନାହିଁ</string>
+    <string name="tailscale_shared_in">ସେୟାର୍ କରାଯାଇଛି</string>
+    <string name="tailscale_expired">ମିଆଦ ସମାପ୍ତ</string>
+    <string name="tailscale_expires_relative">ମିଆଦ ଶେଷ %1$s</string>
+    <string name="tailscale_key_expiry_disabled">କୀ ମିଆଦ ଅକ୍ଷମ</string>
+    <string name="tailscale_last_seen">ଶେଷ ଥର ଦେଖାଯାଇଥିଲା</string>
+    <string name="tailscale_available">ଉପଲବ୍ଧ</string>
+    <string name="tailscale_yes">ହଁ</string>
+
+    <!-- Tailscale SSH -->
+    <string name="tailscale_ssh_connect">SSH ମାଧ‍୍ୟମରେ ସଂଯୋଗ କରନ୍ତୁ</string>
+    <string name="tailscale_ssh_options">SSH ବିକଳ୍ପ</string>
+    <string name="tailscale_ssh_username">ୟୁଜର୍‌ନେମ୍</string>
+    <string name="tailscale_ssh_terminal_type">ଟର୍ମିନାଲ୍ ପ୍ରକାର</string>
+    <string name="tailscale_ssh_remember_options">SSH ବିକଳ୍ପ ମନେରଖନ୍ତୁ</string>
+    <string name="tailscale_ssh_quick_connect">କ୍ବିକ୍ କନେକ୍ଟ</string>
+    <string name="tailscale_ssh_quick_connect_description">ସକ୍ଷମ ହେଲେ, ଆପଣ ଟୁଲ୍‌ରେ ଥିବା Tailscale ଏଣ୍ଟ୍ରି ଏବଂ ପିଅର୍ ତାଲିକାରେ ଥିବା ପିଅର୍ ଏଣ୍ଟ୍ରିର କଣ୍ଟେକ୍ସଟ୍ ମେନୁ (ଦବାଇ ରଖନ୍ତୁ) ମାଧ‍୍ୟମରେ ଏହି ପିଅର୍ ସହ ଶୀଘ୍ର ସଂଯୋଗ କରିପାରିବେ।\n\nSSH ମାଧ‍୍ୟମରେ ଅନ‍୍ୟ ପିଅର୍ ସହ ସଂଯୁକ୍ତ ଥିବାବେଳେ ଏହି ପିଅର୍ ନୂଆ ସେସନ୍ ମେନୁରେ ମଧ‍୍ୟ ଦେଖାଯିବ।</string>
+    <string name="tailscale_ssh_terminal_hint">ଆପଣ ସେଟିଂସ୍ → Ghostty କନ୍‌ଫିଗରେସନ୍‌ରେ ଟର୍ମିନାଲ୍‌ର ରୂପ କଷ୍ଟମାଇଜ୍ କରିପାରିବେ।</string>
+    <string name="tailscale_ssh_connect_button">ସଂଯୋଗ କରନ୍ତୁ</string>
+    <string name="tailscale_ssh_connecting">ସଂଯୋଗ ହେଉଛି…</string>
+    <string name="tailscale_ssh_no_sessions">କୌଣସି ସକ୍ରିୟ ସେସନ୍ ନାହିଁ</string>
+    <string name="terminal_session_ended">ସେସନ୍ ଶେଷ ହେଲା</string>
+    <string name="terminal_press_any_key">ଯେକୌଣସି କୀ ଦବାନ୍ତୁ</string>
+    <string name="tailscale_ssh_new_session">ନୂଆ ସେସନ୍</string>
+    <string name="tailscale_ssh_close_session">ସେସନ୍ ବନ୍ଦ କରନ୍ତୁ</string>
+    <string name="terminal_notification_channel">ଟର୍ମିନାଲ୍ ନୋଟିଫିକେସନ୍</string>
+
+    <!-- Terminal Configuration -->
+    <string name="tailscale_terminal_config">Ghostty କନ୍‌ଫିଗରେସନ୍</string>
+    <string name="tailscale_terminal_light_theme">ଲାଇଟ୍ ଥିମ୍</string>
+    <string name="tailscale_terminal_dark_theme">ଡାର୍କ ଥିମ୍</string>
+    <string name="tailscale_terminal_font_config">ଫଣ୍ଟ</string>
+    <string name="tailscale_terminal_font">ଫଣ୍ଟ ପରିବାର</string>
+    <string name="tailscale_terminal_font_size">ଫଣ୍ଟ ସାଇଜ୍</string>
+    <string name="tailscale_terminal_font_system">ସିଷ୍ଟମ୍ ଫଣ୍ଟ</string>
+    <string name="tailscale_terminal_font_imported">ଇମ୍ପୋର୍ଟ କରାଯାଇଥିବା ଫଣ୍ଟ</string>
+    <string name="tailscale_terminal_import_font">ଫାଇଲ୍‌ରୁ ଇମ୍ପୋର୍ଟ କରନ୍ତୁ</string>
+    <string name="tailscale_terminal_manage_fonts">ଇମ୍ପୋର୍ଟ କରାଯାଇଥିବା ଫଣ୍ଟ ପରିଚାଳନା କରନ୍ତୁ</string>
+    <string name="tailscale_terminal_manage_fonts_done">ହୋଇଗଲା</string>
+    <string name="tailscale_terminal_search_themes">ଥିମ୍ ସନ୍ଧାନ କରନ୍ତୁ</string>
+    <string name="tailscale_terminal_light_config">ଲାଇଟ୍ କନ୍‌ଫିଗରେସନ୍</string>
+    <string name="tailscale_terminal_dark_config">ଡାର୍କ କନ୍‌ଫିଗରେସନ୍</string>
+    <string name="tailscale_terminal_theme">ଥିମ୍</string>
+    <string name="tailscale_terminal_custom_config">କଷ୍ଟମ୍ କନ୍‌ଫିଗରେସନ୍</string>
+    <string name="tailscale_terminal_edit_custom_config">କଷ୍ଟମ୍ କନ୍‌ଫିଗରେସନ୍ ଏଡିଟ୍ କରନ୍ତୁ</string>
+    <string name="tailscale_terminal_light_custom_config">ଲାଇଟ୍ କଷ୍ଟମ୍ କନ୍‌ଫିଗରେସନ୍</string>
+    <string name="tailscale_terminal_dark_custom_config">ଡାର୍କ କଷ୍ଟମ୍ କନ୍‌ଫିଗରେସନ୍</string>
+    <string name="tailscale_terminal_font_follow_theme">ଥିମ୍ ଅନୁସରଣ କରନ୍ତୁ</string>
+    <string name="tailscale_terminal_import_config">ଫାଇଲ୍‌ରୁ ଇମ୍ପୋର୍ଟ କରନ୍ତୁ</string>
+
+    <!-- Taildrop -->
+    <plurals name="taildrop_file_count">
+        <item quantity="one">%1$d ଟି ଫାଇଲ୍</item>
+        <item quantity="other">%1$d ଟି ଫାଇଲ୍</item>
+    </plurals>
+    <string name="taildrop_send">ପଠାନ୍ତୁ</string>
+    <string name="taildrop_receive">ଗ୍ରହଣ କରନ୍ତୁ</string>
+    <string name="taildrop_files">ଫାଇଲ୍</string>
+    <string name="taildrop_to">%1$s କୁ</string>
+    <string name="taildrop_from">%1$s ଠାରୁ</string>
+    <string name="taildrop_save">ସେଭ୍ କରନ୍ତୁ</string>
+    <string name="taildrop_share">ସେୟାର୍ କରନ୍ତୁ</string>
+    <string name="taildrop_delete">ଡିଲିଟ୍ କରନ୍ତୁ</string>
+    <string name="taildrop_drop_zone">ପଠାଇବା ପାଇଁ ଫାଇଲ୍ ଏଠାରେ ଡ୍ରପ୍ କରନ୍ତୁ, କିମ୍ବା ଚୟନ କରିବା ପାଇଁ ଟାପ୍ କରନ୍ତୁ</string>
+    <string name="taildrop_done">ହୋଇଗଲା</string>
+    <string name="taildrop_no_targets">କୌଣସି ଡିଭାଇସ୍ ଫାଇଲ୍ ଗ୍ରହଣ କରିପାରିବ ନାହିଁ</string>
+    <string name="taildrop_no_files_selected">କୌଣସି ଫାଇଲ୍ ଚୟନ କରାଯାଇନାହିଁ</string>
+    <string name="taildrop_connecting">ସଂଯୋଗ ହେଉଛି…</string>
+    <string name="taildrop_dismiss">ଖାରଜ କରନ୍ତୁ</string>
+    <string name="taildrop_open_app">sing-box ଖୋଲନ୍ତୁ</string>
+    <string name="taildrop_notification_title">ଫାଇଲ୍ ପଠାଯାଉଛି</string>
+
+    <!-- STUN Test -->
+    <string name="stun_test">STUN ପରୀକ୍ଷା</string>
+    <string name="stun_server">ସର୍ଭର୍</string>
+    <string name="stun_start">ପରୀକ୍ଷା ଆରମ୍ଭ କରନ୍ତୁ</string>
+    <string name="stun_cancel">ପରୀକ୍ଷା ବାତିଲ୍ କରନ୍ତୁ</string>
+    <string name="stun_external_address">ବାହ‍୍ୟ ଠିକଣା</string>
+    <string name="stun_latency">ଲେଟେନ୍ସି</string>
+    <string name="stun_nat_mapping">NAT ମ‍୍ୟାପିଂ</string>
+    <string name="stun_nat_filtering">NAT ଫିଲ୍ଟରିଂ</string>
+    <string name="stun_nat_type_detection">NAT ପ୍ରକାର ଚିହ୍ନଟ</string>
+    <string name="stun_nat_not_supported">ସର୍ଭର୍ ଦ୍ବାରା ସମର୍ଥିତ ନୁହେଁ</string>
+
+    <!-- Shared Report -->
+    <string name="report_empty">ଖାଲି</string>
+    <string name="report_section_reports">ରିପୋର୍ଟ</string>
+    <string name="report_section_files">ଫାଇଲ୍</string>
+    <string name="report_delete_all">ସବୁ ଡିଲିଟ୍ କରନ୍ତୁ</string>
+    <string name="report_share">ସେୟାର୍ କରନ୍ତୁ</string>
+    <string name="report_with_config">କନ୍‌ଫିଗରେସନ୍ ସହ</string>
+    <string name="report_with_log">ଲଗ୍ ସହ</string>
+    <string name="report_share_privacy_warning">ଲଗ୍ ଓ କନ୍‌ଫିଗରେସନ୍ ଫାଇଲ୍‌ରେ ବ‍୍ୟକ୍ତିଗତ ବିଷୟବସ୍ତୁ ଥାଇପାରେ ଏବଂ ସେଗୁଡ଼ିକୁ ସାର୍ବଜନୀନ କରିବା ଉଚିତ ନୁହେଁ।</string>
+    <string name="report_share_privacy_warning_config">କନ୍‌ଫିଗରେସନ୍ ଫାଇଲ୍‌ରେ ବ‍୍ୟକ୍ତିଗତ ବିଷୟବସ୍ତୁ ଥାଇପାରେ ଏବଂ ସେଗୁଡ଼ିକୁ ସାର୍ବଜନୀନ କରିବା ଉଚିତ ନୁହେଁ।</string>
+    <string name="report_with_age_encryption">Project S ପାଇଁ age ସହ ଏନ୍‌କ୍ରିପ୍ଟ କରନ୍ତୁ</string>
+    <string name="report_age_encryption_description">[age](https://github.com/filosottile/age) ଏକ ଆଧୁନିକ ଓ ସୁରକ୍ଷିତ ଅସମମିତ ଏନ୍‌କ୍ରିପ୍ସନ୍ ଟୁଲ୍। ସକ୍ଷମ ହେଲେ, zip ଫାଇଲ୍‌ଟି ଏହି ପ୍ରୋଜେକ୍ଟର ପବ୍ଲିକ୍ କୀ ସହ ଏନ୍‌କ୍ରିପ୍ଟ କରାଯାଏ, ଯାହାଦ୍ବାରା ଏହାକୁ ସାର୍ବଜନୀନ ଭାବେ ପୋଷ୍ଟ କରାଯାଇପାରିବ, ଯେପରି GitHub issues ରେ।</string>
+    <string name="report_metadata">ମେଟାଡାଟା</string>
+    <string name="report_configuration">କନ୍‌ଫିଗରେସନ୍</string>
+    <string name="service_not_started">ସର୍ଭିସ୍ ଆରମ୍ଭ ହୋଇନାହିଁ</string>
+    <string name="service_reload_required">ପରିବର୍ତ୍ତନ ଲାଗୁ କରିବା ପାଇଁ ସର୍ଭିସ୍ ରିଲୋଡ୍ କରନ୍ତୁ</string>
+    <string name="service_restart_required">ପରିବର୍ତ୍ତନ ଲାଗୁ କରିବା ପାଇଁ ସର୍ଭିସ୍ ରିଷ୍ଟାର୍ଟ କରନ୍ତୁ</string>
+
+    <!-- Crash Report -->
+    <string name="crash_report">କ୍ରାସ୍ ରିପୋର୍ଟ</string>
+    <string name="crash_report_go_log">Go କ୍ରାସ୍ ଲଗ୍</string>
+    <string name="crash_report_jvm_log">JVM କ୍ରାସ୍ ଲଗ୍</string>
+    <string name="crash_report_description">କ୍ରାସ୍ ହେଲେ ଆପଣ ଏକ ରିପୋର୍ଟ ପାଇବେ।</string>
+
+    <!-- OOM Report -->
+    <string name="oom_report">OOM ରିପୋର୍ଟ</string>
+    <string name="oom_report_description">ମେମୋରୀ ସୀମା ସକ୍ଷମ ଥିଲେ, ସର୍ଭିସ୍ ମେମୋରୀ ସୀମା ଅତିକ୍ରମ କଲେ ଆପଣ ଏକ ରିପୋର୍ଟ ପାଇବେ। ଆପଣ ମାନୁଆଲି ମଧ‍୍ୟ ରିପୋର୍ଟ ସଂଗ୍ରହ ଆରମ୍ଭ କରିପାରିବେ।</string>
+    <string name="oom_report_fetch">ମେମୋରୀ ରିପୋର୍ଟ ଆଣନ୍ତୁ</string>
+    <string name="oom_report_enable_memory_limit">ମେମୋରୀ ସୀମା ସକ୍ଷମ କରନ୍ତୁ</string>
+    <string name="oom_report_enable_memory_limit_description">ସର୍ଭିସ୍ ପାଇଁ ଏକ ସଫ୍ଟ ମେମୋରୀ ସୀମା ପ୍ରଦାନ କରନ୍ତୁ। ଏହି ମେମୋରୀ ସୀମା ଭିତରେ ରହିବାକୁ ସର୍ଭିସ୍ ଏକାଧିକ ପ୍ରକ୍ରିୟା କରିବ।</string>
+    <string name="oom_report_memory_limit">ମେମୋରୀ ସୀମା</string>
+    <string name="oom_report_kill_connections">ସଂଯୋଗ ବନ୍ଦ କରନ୍ତୁ</string>
+    <string name="oom_report_kill_connections_description">ସର୍ଭିସ୍ ମେମୋରୀ ସୀମା ଅତିକ୍ରମ କଲେ ମେମୋରୀ ଖାଲି କରିବା ପାଇଁ ସମସ୍ତ ସଂଯୋଗ ବନ୍ଦ କରନ୍ତୁ।</string>
+
+    <!-- Power Report -->
+    <string name="power_report">ପାୱାର୍ ରିପୋର୍ଟ</string>
+    <string name="power_report_enable">ପାୱାର୍ ରିପୋର୍ଟ ସକ୍ଷମ କରନ୍ତୁ</string>
+    <string name="power_report_enable_description">ପ୍ରତ‍୍ୟେକ ସର୍ଭିସ୍ ରନ୍ ପାଇଁ ଏକ ରିପୋର୍ଟ ସେଭ୍ କରାଯାଏ</string>
+
+    <!-- Xposed Module -->
+    <string name="xposed_description">sing-box ପାଇଁ ବିଶେଷାଧିକାର ଉନ୍ନତି</string>
+
+    <!-- Privileged Enhancement -->
+    <string name="privilege_module_title">ବିଶେଷାଧିକାର ମଡ‍୍ୟୁଲ୍</string>
+    <string name="lsposed_module_activated">LSPosed ମଡ‍୍ୟୁଲ୍ ସକ୍ରିୟ ହୋଇଛି</string>
+    <string name="lsposed_module_pending_update">LSPosed ମଡ‍୍ୟୁଲ୍ ଅପ୍‌ଡେଟ୍ ବାକି ଅଛି</string>
+    <string name="lsposed_module_pending_downgrade">LSPosed ମଡ‍୍ୟୁଲ୍ ଡାଉନ୍‌ଗ୍ରେଡ୍ ବାକି ଅଛି</string>
+    <string name="lsposed_module_not_activated">LSPosed ମଡ‍୍ୟୁଲ୍ ସକ୍ରିୟ ହୋଇନାହିଁ</string>
+    <string name="privilege_settings">ବିଶେଷାଧିକାର ଉନ୍ନତି</string>
+    <string name="privilege_settings_hide_title">ଲୁଚାଇବା ସେଟିଂସ୍</string>
+    <string name="privilege_settings_hide_description">ଚୟନିତ ଆପ୍ ପାଇଁ VPN ଚିହ୍ନଟକୁ ପ୍ରତିରୋଧ କରନ୍ତୁ</string>
+    <string name="privilege_settings_hide_manage">ପରିଚାଳନା କରନ୍ତୁ</string>
+    <string name="privilege_settings_hide_test">ପରୀକ୍ଷା ଚଲାନ୍ତୁ</string>
+    <string name="privilege_settings_hide_test_result">ପରୀକ୍ଷା ଫଳାଫଳ</string>
+    <string name="privilege_settings_hide_test_running">ଚିହ୍ନଟ ପରୀକ୍ଷା ଚାଲୁଛି…</string>
+    <string name="privilege_settings_hide_test_not_detected">ଚିହ୍ନଟ ହୋଇନାହିଁ</string>
+    <string name="privilege_settings_interface_rename_title">ଇଣ୍ଟରଫେସ୍ ରିନେମ୍</string>
+    <string name="privilege_settings_interface_prefix">ଇଣ୍ଟରଫେସ୍ ପ୍ରିଫିକ୍ସ</string>
+    <string name="privilege_settings_vpn_detection_title">VPN ଚିହ୍ନଟ</string>
+    <string name="privilege_settings_view_logs">ଲଗ୍ ଦେଖନ୍ତୁ</string>
+    <string name="privilege_settings_export_debug">ଡିବଗ୍ ସୂଚନା ଏକ୍ସପୋର୍ଟ କରନ୍ତୁ</string>
+    <string name="privilege_settings_hook_logs_empty">କୌଣସି ଲଗ୍ ନାହିଁ</string>
+    <string name="hook_log_error_service_unavailable">କନେକ୍ଟିଭିଟି ସର୍ଭିସ୍ ଉପଲବ୍ଧ ନାହିଁ। ରିବୁଟ୍ କରନ୍ତୁ କିମ୍ବା LSPosed ମଡ‍୍ୟୁଲ୍ ସକ୍ରିୟ କରନ୍ତୁ।</string>
+    <string name="hook_log_error_transaction_failed">Hook ଟ୍ରାଞ୍ଜାକ୍ସନ୍ ପ୍ରତ‍୍ୟାଖ‍୍ୟାନ ହେଲା। LSPosed ମଡ‍୍ୟୁଲ୍ ଲୋଡ୍ କରିବା ପାଇଁ ରିବୁଟ୍ କରନ୍ତୁ।</string>
+    <string name="hook_log_error_remote">ଲଗ୍ ପଢ଼ିବା ସମୟରେ ରିମୋଟ୍ ତ୍ରୁଟି।</string>
+    <string name="hook_log_error_protocol">ଲଗ୍ ପ୍ରୋଟୋକଲ୍ ମେଳ ଖାଉନାହିଁ। LSPosed ମଡ‍୍ୟୁଲ୍ ଅପ୍‌ଡେଟ୍ କରିବା ପାଇଁ ରିବୁଟ୍ କରନ୍ତୁ।</string>
+    <string name="hook_log_error_unknown">ଅଜଣା ତ୍ରୁଟି।</string>
+    <string name="privilege_settings_export_debug_complete">ଏକ୍ସପୋର୍ଟ ସମ୍ପୂର୍ଣ୍ଣ ହେଲା</string>
+    <string name="privilege_settings_export_debug_message">ଏହି ଫାଇଲ୍‌ରେ ବ‍୍ୟକ୍ତିଗତ ସୂଚନା ଅଛି ଏବଂ ଏହାକୁ ସାର୍ବଜନୀନ ଭାବେ ସେୟାର୍ କରିବା ଉଚିତ ନୁହେଁ। ସାଇଜ୍: %s</string>
+    <string name="privilege_settings_export_debug_failed">ଡିବଗ୍ ସୂଚନା ଏକ୍ସପୋର୍ଟ କରିବାରେ ବିଫଳ: %s</string>
+    <string name="privilege_settings_risky_app_title">ଚେତାବନୀ</string>
+    <string name="privilege_settings_risky_vpn_message_single">ଏହି ଆପ୍‌ଟି ଏକ VPN ଆପ୍। VPN ଚିହ୍ନଟକୁ ପ୍ରତିରୋଧ କଲେ ସମସ‍୍ୟା ହୋଇପାରେ: %1$s</string>
+    <string name="privilege_settings_risky_vpn_message_multi">ଏହି ଆପ୍‌ଗୁଡ଼ିକ VPN ଆପ୍। VPN ଚିହ୍ନଟକୁ ପ୍ରତିରୋଧ କଲେ ସମସ‍୍ୟା ହୋଇପାରେ: %1$s</string>
+    <string name="privilege_settings_risky_management_message_single">ଏହି ଆପ୍‌ର ନେଟ୍‌ୱର୍କ୍ ପରିଚାଳନା ଅନୁମତି ଅଛି। VPN ଚିହ୍ନଟକୁ ପ୍ରତିରୋଧ କଲେ ସମସ‍୍ୟା ହୋଇପାରେ: %1$s</string>
+    <string name="privilege_settings_risky_management_message_multi">ଏହି ଆପ୍‌ଗୁଡ଼ିକର ନେଟ୍‌ୱର୍କ୍ ପରିଚାଳନା ଅନୁମତି ଅଛି। VPN ଚିହ୍ନଟକୁ ପ୍ରତିରୋଧ କଲେ ସମସ‍୍ୟା ହୋଇପାରେ: %1$s</string>
+    <string name="privilege_module_restart_action">ରିଷ୍ଟାର୍ଟ କରନ୍ତୁ</string>
+    <string name="privilege_module_restart_failed">ରିବୁଟ୍ ଅନୁରୋଧ କରିବାରେ ବିଫଳ: %1$s</string>
+    <string name="privilege_module_restart_notification_title">ରିବୁଟ୍ ଆବଶ‍୍ୟକ</string>
+    <string name="privilege_module_restart_notification_message">LSPosed ମଡ‍୍ୟୁଲ୍ ଅପ୍‌ଡେଟ୍ ହେଲା। ପରିବର୍ତ୍ତନ ଲାଗୁ କରିବା ପାଇଁ ରିବୁଟ୍ କରନ୍ତୁ।</string>
+    <string name="privilege_module_restart_channel">LSPosed ମଡ‍୍ୟୁଲ୍</string>
+
+    <!-- Remote Control -->
+    <string name="remote_control">ରିମୋଟ୍ କଣ୍ଟ୍ରୋଲ୍</string>
+    <string name="remote_no_servers">କୌଣସି ସର୍ଭର୍ ନାହିଁ</string>
+    <string name="remote_new_server">ନୂଆ ସର୍ଭର୍</string>
+    <string name="remote_edit_server">ସର୍ଭର୍ ଏଡିଟ୍ କରନ୍ତୁ</string>
+    <string name="remote_local_device">ଲୋକାଲ୍ ଡିଭାଇସ୍</string>
+    <string name="remote_manage_servers">ସର୍ଭର୍ ପରିଚାଳନା କରନ୍ତୁ…</string>
+    <string name="remote_secret">ସିକ୍ରେଟ୍</string>
+    <string name="remote_optional">ଇଚ୍ଛାଧୀନ</string>
+    <string name="remote_connecting">ସଂଯୋଗ ହେଉଛି…</string>
+    <string name="remote_disconnect">ବିଚ୍ଛିନ୍ନ କରନ୍ତୁ</string>
+    <string name="remote_invalid_url">ଅବୈଧ ସର୍ଭର୍ URL: %1$s, host:port, http://host:port କିମ୍ବା https://host:port ଆଶା କରାଯାଉଥିଲା</string>
+    <string name="remote_connect_failed">ରିମୋଟ୍ ସର୍ଭର୍ %1$s ସହ ସଂଯୋଗ କରିବାରେ ବିଫଳ</string>
+    <string name="remote_disconnected_from">ରିମୋଟ୍ ସର୍ଭର୍ %1$s ରୁ ବିଚ୍ଛିନ୍ନ ହେଲା</string>
+    <string name="remote_checking">ଯାଞ୍ଚ ହେଉଛି…</string>
+    <string name="remote_available">ଉପଲବ୍ଧ</string>
+    <string name="remote_unavailable">ଉପଲବ୍ଧ ନାହିଁ</string>
+
+    <string name="title_services">ସର୍ଭିସ୍</string>
+    <string name="usbip_no_server">କୌଣସି usbip-server ମିଳିଲା ନାହିଁ</string>
+    <string name="usbip_no_devices">ଏହି usbip-server ମାଧ‍୍ୟମରେ ସେୟାର୍ କରିବା ପାଇଁ ଏକ USB ଡିଭାଇସ୍ ବାଛନ୍ତୁ।</string>
+    <string name="usbip_no_usb_devices">କୌଣସି USB ଡିଭାଇସ୍ ସଂଯୁକ୍ତ ନାହିଁ</string>
+    <string name="usbip_connect_device">USB ଡିଭାଇସ୍ ସଂଯୋଗ କରନ୍ତୁ</string>
+    <string name="usbip_detach">ବିଚ୍ଛିନ୍ନ କରନ୍ତୁ</string>
+    <string name="usbip_state_attaching">ସଂଲଗ୍ନ ହେଉଛି…</string>
+    <string name="usbip_state_ready">ପ୍ରସ୍ତୁତ</string>
+    <string name="usbip_state_error">ତ୍ରୁଟି</string>
+    <string name="usbip_state_idle">ନିଷ୍କ୍ରିୟ</string>
+    <string name="usbip_state_attached">ସଂଲଗ୍ନ</string>
+    <string name="usbip_state_unavailable">ଉପଲବ୍ଧ ନାହିଁ</string>
+    <string name="usbip_identity">ପରିଚୟ</string>
+    <string name="usbip_connection">ସଂଯୋଗ</string>
+    <string name="usbip_class_interfaces">କ୍ଲାସ୍ ଓ ଇଣ୍ଟରଫେସ୍</string>
+    <string name="usbip_product">ପ୍ରଡକ୍ଟ</string>
+    <string name="usbip_serial">କ୍ରମିକ ସଂଖ‍୍ୟା</string>
+    <string name="usbip_version">ଭର୍ସନ୍</string>
+    <string name="usbip_bus_id">ବସ୍ ID</string>
+    <string name="usbip_backend">ବ‍୍ୟାକ୍‌ଏଣ୍ଡ</string>
+    <string name="usbip_speed">ସ୍ପିଡ୍</string>
+    <string name="usbip_bus_device">ବସ୍ / ଡିଭାଇସ୍</string>
+    <string name="usbip_device_class">ଡିଭାଇସ୍ କ୍ଲାସ୍</string>
+    <string name="usbip_configuration">କନ୍‌ଫିଗରେସନ୍</string>
+    <string name="usbip_interface">ଇଣ୍ଟରଫେସ୍ %1$d</string>
+    <string name="usbip_notification_title">USB/IP ସେୟାରିଂ</string>
+    <plurals name="usbip_notification_text">
+        <item quantity="one">%1$d ଟି USB ଡିଭାଇସ୍ ସେୟାର୍ କରାଯାଉଛି</item>
+        <item quantity="other">%1$d ଟି USB ଡିଭାଇସ୍ ସେୟାର୍ କରାଯାଉଛି</item>
+    </plurals>
+
+    <string name="endpoint_status">ସ୍ଥିତି</string>
+    <string name="endpoint_state">ଅବସ୍ଥା</string>
+    <string name="endpoint_authentication">ପ୍ରମାଣୀକରଣ</string>
+    <string name="endpoint_open_auth_url">ପ୍ରମାଣୀକରଣ URL ଖୋଲନ୍ତୁ</string>
+    <string name="endpoint_open_auth_url_qr_code">ପ୍ରମାଣୀକରଣ URL QR କୋଡ୍ ଦେଖାନ୍ତୁ</string>
+    <string name="endpoint_server">ସର୍ଭର୍</string>
+    <string name="endpoint_network">ନେଟ୍‌ୱର୍କ୍</string>
+    <string name="endpoint_cipher">ସାଇଫର୍</string>
+    <string name="endpoint_flavor">ଫ୍ଲେଭର୍</string>
+    <string name="endpoint_transport">ଟ୍ରାନ୍ସପୋର୍ଟ</string>
+    <string name="endpoint_connected">ସଂଯୁକ୍ତ</string>
+    <string name="endpoint_username">ୟୁଜର୍‌ନେମ୍</string>
+    <string name="endpoint_password">ପାସ୍‌ୱର୍ଡ</string>
+    <string name="endpoint_response">ଉତ୍ତର</string>
+    <string name="endpoint_submit">ଦାଖଲ କରନ୍ତୁ</string>
+    <string name="endpoint_continue">ଜାରି ରଖନ୍ତୁ</string>
+    <string name="endpoint_verifying">ଯାଞ୍ଚ ହେଉଛି</string>
+    <string name="endpoint_globalprotect_sso_unsupported_android">Android ରେ GlobalProtect SAML ବ୍ରାଉଜର୍ ପ୍ରମାଣୀକରଣ ସମର୍ଥିତ ନୁହେଁ।</string>
+    <string name="endpoint_browser_cookie_missing">ଆବଶ‍୍ୟକ VPN କୁକି ବିନା ବ୍ରାଉଜର୍ ପ୍ରମାଣୀକରଣ ସମ୍ପୂର୍ଣ୍ଣ ହେଲା।</string>
+    <string name="endpoint_browser_navigation_failed">ବ୍ରାଉଜର୍ ନେଭିଗେସନ୍ ବିଫଳ: %1$s</string>
+    <string name="endpoint_browser_too_many_windows">ପ୍ରମାଣୀକରଣ ପୃଷ୍ଠା ଅତ‍୍ୟଧିକ ବ୍ରାଉଜର୍ ୱିଣ୍ଡୋ ଖୋଲିଲା।</string>
+    <string name="endpoint_browser_profile_unavailable">ଏହି ଡିଭାଇସ୍‌ରେ ବ୍ରାଉଜର୍ ପ୍ରମାଣୀକରଣ ଉପଲବ୍ଧ ନାହିଁ।</string>
+</resources>

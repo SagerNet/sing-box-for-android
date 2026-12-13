@@ -1,0 +1,738 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- App -->
+    <string name="app_version_title">Έκδοση εφαρμογής</string>
+    <string name="badge_new">Νέο</string>
+    <string name="language">Γλώσσα</string>
+    <string name="system_default">Προεπιλογή συστήματος</string>
+
+    <!-- Common Actions -->
+    <string name="ok">OK</string>
+    <string name="cancel">Ακύρωση</string>
+    <string name="save">Αποθήκευση</string>
+    <string name="discard">Απόρριψη</string>
+    <string name="edit">Επεξεργασία</string>
+    <string name="close">Κλείσιμο</string>
+    <string name="dismiss">Παράβλεψη</string>
+    <string name="stop">Διακοπή</string>
+    <string name="reset">Επαναφορά</string>
+    <string name="destroy">Καταστροφή</string>
+    <string name="clear">Εκκαθάριση</string>
+    <string name="browse">Περιήγηση</string>
+    <string name="search">Αναζήτηση</string>
+    <string name="action">Ενέργεια</string>
+    <string name="action_start">Έναρξη</string>
+    <string name="action_deselect">Αποεπιλογή</string>
+    <string name="action_reload">Επαναφόρτωση</string>
+    <string name="action_restart">Επανεκκίνηση</string>
+    <string name="action_toggle">Εναλλαγή</string>
+    <string name="expand">Ανάπτυξη</string>
+    <string name="collapse">Σύμπτυξη</string>
+    <string name="expand_all">Ανάπτυξη όλων</string>
+    <string name="collapse_all">Σύμπτυξη όλων</string>
+    <string name="previous">Προηγούμενο</string>
+    <string name="next">Επόμενο</string>
+    <string name="update">Ενημέρωση</string>
+    <string name="read_more">Περισσότερα</string>
+    <string name="no_thanks">Όχι, ευχαριστώ</string>
+    <string name="more_options">Περισσότερες επιλογές</string>
+
+    <!-- Common States -->
+    <string name="enabled">Ενεργό</string>
+    <string name="disabled">Ανενεργό</string>
+    <string name="loading">Φόρτωση…</string>
+    <string name="calculating">Υπολογισμός…</string>
+    <string name="auto">Αυτόματο</string>
+    <string name="success">Επιτυχία</string>
+    <string name="default_text">Προεπιλογή</string>
+
+    <!-- Navigation Titles -->
+    <string name="title_dashboard">Πίνακας ελέγχου</string>
+    <string name="title_configuration">Προφίλ</string>
+    <string name="title_log">Αρχεία καταγραφής</string>
+    <string name="title_settings">Ρυθμίσεις</string>
+    <string name="title_app_settings">Εφαρμογή</string>
+    <string name="title_new_profile">Νέο προφίλ</string>
+    <string name="title_edit_profile">Επεξεργασία προφίλ</string>
+    <string name="title_edit_configuration">Επεξεργασία διαμόρφωσης</string>
+    <string name="title_groups">Ομάδες</string>
+    <string name="title_debug">Εντοπισμός σφαλμάτων</string>
+    <string name="title_connections">Συνδέσεις</string>
+    <string name="title_others">Άλλα</string>
+    <string name="title_scan_result">Αποτέλεσμα σάρωσης</string>
+
+    <!-- Status -->
+    <string name="status_default">Η υπηρεσία δεν έχει ξεκινήσει</string>
+    <string name="status_starting">Εκκίνηση</string>
+    <string name="status_stopping">Διακοπή</string>
+    <string name="status_started">Σε λειτουργία</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_items">Στοιχεία πίνακα ελέγχου</string>
+    <string name="memory">Μνήμη</string>
+    <string name="goroutines">Goroutines</string>
+    <string name="upload">Αποστολή</string>
+    <string name="download">Λήψη</string>
+    <string name="connections_in">Εισερχόμενες</string>
+    <string name="connections_out">Εξερχόμενες</string>
+    <string name="clash_mode">Λειτουργία Clash</string>
+    <string name="mode">Λειτουργία</string>
+    <string name="system_proxy">Διακομιστής μεσολάβησης συστήματος</string>
+    <string name="url_test">Δοκιμή</string>
+    <string name="drag_handle_to_reorder">Σύρετε τη λαβή για αναδιάταξη των στοιχείων</string>
+    <string name="drag_to_reorder">Σύρετε για αναδιάταξη</string>
+    <string name="reset_order">Επαναφορά σειράς</string>
+
+    <!-- Connections -->
+    <string name="search_connections">Αναζήτηση συνδέσεων…</string>
+    <string name="close_connections_confirm">Κλείσιμο όλων των συνδέσεων;</string>
+    <string name="connection_state_all">Όλες</string>
+    <string name="connection_state_active">Ενεργές</string>
+    <string name="connection_state_closed">Κλειστές</string>
+    <string name="connection_empty_all">Δεν υπάρχουν συνδέσεις</string>
+    <string name="connection_empty_active">Δεν υπάρχουν ενεργές συνδέσεις</string>
+    <string name="connection_empty_closed">Δεν υπάρχουν κλειστές συνδέσεις</string>
+    <string name="connection_empty_search">Δεν υπάρχουν αντίστοιχες συνδέσεις</string>
+    <string name="connection_sort_date">Ημερομηνία</string>
+    <string name="connection_sort_traffic">Κίνηση</string>
+    <string name="connection_sort_traffic_total">Συνολική κίνηση</string>
+    <string name="connection_close">Κλείσιμο</string>
+    <string name="connection_close_all">Κλείσιμο όλων</string>
+    <string name="connection_state">Κατάσταση</string>
+    <string name="connection_details">Λεπτομέρειες σύνδεσης</string>
+    <string name="connection_section_basic">Βασικές πληροφορίες</string>
+    <string name="connection_section_metadata">Μεταδεδομένα</string>
+    <string name="connection_section_process">Πληροφορίες διεργασίας</string>
+    <string name="connection_created_at">Δημιουργήθηκε</string>
+    <string name="connection_closed_at">Έκλεισε</string>
+    <string name="connection_duration">Διάρκεια</string>
+    <string name="connection_uplink">Αποστολή</string>
+    <string name="connection_downlink">Λήψη</string>
+    <string name="connection_inbound">Εισερχόμενο</string>
+    <string name="connection_inbound_type">Τύπος εισερχομένου</string>
+    <string name="connection_outbound">Εξερχόμενο</string>
+    <string name="connection_outbound_type">Τύπος εξερχομένου</string>
+    <string name="connection_ip_version">Έκδοση IP</string>
+    <string name="connection_network">Δίκτυο</string>
+    <string name="connection_source">Προέλευση</string>
+    <string name="connection_destination">Προορισμός</string>
+    <string name="connection_domain">Τομέας</string>
+    <string name="connection_protocol">Πρωτόκολλο</string>
+    <string name="connection_user">Χρήστης</string>
+    <string name="connection_from_outbound">Από εξερχόμενο</string>
+    <string name="connection_match_rule">Κανόνας αντιστοίχισης</string>
+    <string name="connection_chain">Αλυσίδα</string>
+    <string name="connection_process_id">ID διεργασίας</string>
+    <string name="connection_user_id">ID χρήστη</string>
+    <string name="connection_user_name">Όνομα χρήστη</string>
+    <string name="connection_process_path">Διαδρομή διεργασίας</string>
+    <string name="connection_package_name">Όνομα πακέτου</string>
+
+    <!-- Profiles -->
+    <string name="no_profiles">Δεν έχουν διαμορφωθεί προφίλ</string>
+    <string name="add_profile">Προσθήκη προφίλ</string>
+    <string name="update_profile">Ενημέρωση προφίλ</string>
+    <string name="import_remote_profile">Εισαγωγή απομακρυσμένου προφίλ</string>
+    <string name="import_remote_profile_message">Θέλετε σίγουρα να εισαγάγετε το απομακρυσμένο προφίλ %1$s; Θα συνδεθείτε στο %2$s για λήψη της διαμόρφωσης.</string>
+    <string name="import_from_file_description">Εισαγωγή διαμόρφωσης από τοπικό αρχείο</string>
+    <string name="scan_qr_code_description">Σάρωση κωδικού QR διαμόρφωσης</string>
+    <string name="create_new_profile_description">Δημιουργία νέου προφίλ από την αρχή</string>
+    <string name="icloud_profile_unsupported">Τα προφίλ iCloud δεν υποστηρίζονται σε αυτή την πλατφόρμα</string>
+    <string name="profile_name">Όνομα</string>
+    <string name="profile_type">Τύπος</string>
+    <string name="profile_source">Προέλευση</string>
+    <string name="profile_import_file">Εισαγωγή αρχείου</string>
+    <string name="profile_create">Δημιουργία</string>
+    <string name="profile_share_url">Κοινή χρήση URL ως κωδικού QR</string>
+    <string name="profile_input_required">Υποχρεωτικό</string>
+    <string name="profile_update">Ενημέρωση</string>
+    <string name="profile_auto_update">Αυτόματη ενημέρωση</string>
+    <string name="profile_auto_update_interval">Διάστημα αυτόματης ενημέρωσης (λεπτά)</string>
+    <string name="profile_auto_update_interval_minimum_hint">Η ελάχιστη τιμή είναι 15</string>
+    <string name="profile_type_local">Τοπικό</string>
+    <string name="profile_type_remote">Απομακρυσμένο</string>
+    <string name="profile_type_remote_updated">Απομακρυσμένο • %s</string>
+    <string name="profile_source_create_new">Δημιουργία νέου</string>
+    <string name="profile_source_import">Εισαγωγή</string>
+    <string name="profile_add_import_file">Εισαγωγή από αρχείο</string>
+    <string name="profile_add_scan_qr_code">Σάρωση κωδικού QR</string>
+    <string name="profile_add_create_manually">Μη αυτόματη δημιουργία</string>
+    <string name="profile_override">Παράκαμψη προφίλ</string>
+    <string name="basic_information">Βασικές πληροφορίες</string>
+    <string name="remote_configuration">Απομακρυσμένη διαμόρφωση</string>
+    <string name="last_updated_format">Τελευταία ενημέρωση: %s</string>
+    <string name="content">Περιεχόμενο</string>
+    <string name="json_viewer">Προβολή JSON</string>
+    <string name="json_editor">Επεξεργαστής JSON</string>
+    <string name="view_configuration">Προβολή διαμόρφωσης</string>
+    <string name="save_as_file">Αποθήκευση ως αρχείου</string>
+    <string name="share_as_file">Κοινή χρήση ως αρχείου</string>
+    <string name="save_content_json">Αποθήκευση αρχείου JSON περιεχομένου</string>
+    <string name="share_content_json">Κοινή χρήση αρχείου JSON περιεχομένου</string>
+    <string name="unsaved_changes">Μη αποθηκευμένες αλλαγές</string>
+    <string name="unsaved_changes_message">Έχετε μη αποθηκευμένες αλλαγές. Θέλετε να τις απορρίψετε;</string>
+    <string name="import_profile_confirm_title">Εισαγωγή προφίλ</string>
+    <string name="import_profile_confirm_message">Εισαγωγή του προφίλ «%s»;</string>
+    <string name="import_action">Εισαγωγή</string>
+
+    <!-- Groups -->
+    <string name="group_selected_title">Επιλεγμένο</string>
+
+    <!-- Log -->
+    <string name="log_level">Επίπεδο καταγραφής</string>
+    <string name="filter_label">Φίλτρο: %s</string>
+    <string name="clear_filter">Εκκαθάριση</string>
+    <string name="clear_logs">Εκκαθάριση αρχείων καταγραφής</string>
+    <string name="search_logs_placeholder">Αναζήτηση στα αρχεία καταγραφής…</string>
+    <string name="logs_copied_to_clipboard">Τα αρχεία καταγραφής αντιγράφηκαν στο πρόχειρο</string>
+    <string name="no_logs_to_copy">Δεν υπάρχουν αρχεία καταγραφής για αντιγραφή</string>
+    <string name="no_logs_to_share">Δεν υπάρχουν αρχεία καταγραφής για κοινή χρήση</string>
+    <string name="intent_share_logs">Κοινή χρήση αρχείων καταγραφής</string>
+    <string name="selected_count">Επιλεγμένα: %d</string>
+    <string name="not_selected">Δεν έχει επιλεγεί</string>
+    <string name="save_to_clipboard">Στο πρόχειρο</string>
+    <string name="save_to_file">Σε αρχείο</string>
+
+    <!-- Settings -->
+    <string name="service">Υπηρεσία</string>
+    <string name="core">Πυρήνας</string>
+    <string name="core_version_title">Έκδοση πυρήνα</string>
+    <string name="core_data_size">Μέγεθος δεδομένων</string>
+    <string name="about">Πληροφορίες</string>
+    <string name="source_code">Πηγαίος κώδικας</string>
+    <string name="sponsor">Χορηγία</string>
+    <string name="working_directory">Κατάλογος εργασίας</string>
+    <string name="beta_settings">Ρυθμίσεις beta</string>
+    <string name="disable_deprecated_warnings">Απενεργοποίηση προειδοποιήσεων παρωχημένων λειτουργιών</string>
+    <string name="cache_size">Μέγεθος κρυφής μνήμης</string>
+    <string name="clear_cache">Εκκαθάριση κρυφής μνήμης</string>
+    <string name="notification_settings">Ειδοποίηση</string>
+    <string name="enable_notification">Ενεργοποίηση ειδοποίησης</string>
+    <string name="dynamic_notification">Εμφάνιση ταχύτητας σε πραγματικό χρόνο στην ειδοποίηση</string>
+    <string name="disable_notification_description">Λόγω περιορισμών του Android, πρέπει πρώτα να εκχωρήσετε την άδεια ειδοποιήσεων και, στη συνέχεια, να μεταβείτε στις Ρυθμίσεις για να απενεργοποιήσετε την κατηγορία ειδοποιήσεων.</string>
+    <string name="disable_notification_description_legacy">Λόγω περιορισμών του Android, πρέπει πρώτα να εκχωρήσετε την άδεια ειδοποιήσεων και, στη συνέχεια, να μεταβείτε στις Πληροφορίες εφαρμογής για να απενεργοποιήσετε τις ειδοποιήσεις.</string>
+    <string name="allow_bypass">Να επιτρέπεται η παράκαμψη</string>
+    <string name="allow_bypass_description">Αν ενεργοποιηθεί, οι εφαρμογές μπορούν να παρακάμπτουν αυτή τη σύνδεση VPN και να χρησιμοποιούν απευθείας το υποκείμενο δίκτυο.</string>
+    <string name="android_documentation">Τεκμηρίωση Android</string>
+    <string name="auto_redirect">Αυτόματη ανακατεύθυνση</string>
+    <string name="auto_redirect_description">Απαιτείται άδεια ROOT</string>
+    <string name="system_http_proxy">Διακομιστής μεσολάβησης HTTP συστήματος</string>
+    <string name="update_settings">Ρυθμίσεις ενημέρωσης</string>
+
+    <!-- Per-App Proxy -->
+    <string name="per_app_proxy">Διακομιστής μεσολάβησης ανά εφαρμογή</string>
+    <string name="per_app_proxy_mode">Λειτουργία μεσολάβησης</string>
+    <string name="per_app_proxy_mode_include">Συμπερίληψη</string>
+    <string name="per_app_proxy_mode_include_description">Μόνο οι επιλεγμένες εφαρμογές περνούν μέσω του VPN</string>
+    <string name="per_app_proxy_mode_exclude">Εξαίρεση</string>
+    <string name="per_app_proxy_mode_exclude_description">Οι επιλεγμένες εφαρμογές θα εξαιρεθούν από το VPN</string>
+    <string name="per_app_proxy_action_copy">Αντιγραφή</string>
+    <string name="per_app_proxy_action_copy_package_name">Όνομα πακέτου</string>
+    <string name="per_app_proxy_action_copy_uid">UID</string>
+    <string name="per_app_proxy_sort_mode">Ταξινόμηση κατά</string>
+    <string name="per_app_proxy_sort_mode_name">Κατά όνομα</string>
+    <string name="per_app_proxy_sort_mode_package_name">Κατά όνομα πακέτου</string>
+    <string name="per_app_proxy_sort_mode_uid">Κατά UID</string>
+    <string name="per_app_proxy_sort_mode_install_time">Κατά χρόνο εγκατάστασης</string>
+    <string name="per_app_proxy_sort_mode_update_time">Κατά χρόνο ενημέρωσης</string>
+    <string name="per_app_proxy_sort_mode_reverse">Αντίστροφα</string>
+    <string name="per_app_proxy_filter">Φίλτρο</string>
+    <string name="per_app_proxy_hide_system_apps">Απόκρυψη εφαρμογών συστήματος</string>
+    <string name="per_app_proxy_hide_offline_apps">Απόκρυψη εφαρμογών εκτός σύνδεσης</string>
+    <string name="per_app_proxy_hide_disabled_apps">Απόκρυψη απενεργοποιημένων εφαρμογών</string>
+    <string name="per_app_proxy_select">Επιλογή</string>
+    <string name="per_app_proxy_select_all">Επιλογή όλων</string>
+    <string name="per_app_proxy_select_none">Αποεπιλογή όλων</string>
+    <string name="per_app_proxy_backup">Αντίγραφο ασφαλείας</string>
+    <string name="per_app_proxy_import">Εισαγωγή από το πρόχειρο</string>
+    <string name="per_app_proxy_export">Εξαγωγή στο πρόχειρο</string>
+    <string name="per_app_proxy_scan">Σάρωση</string>
+    <string name="per_app_proxy_scan_china_apps">Κινεζικές εφαρμογές</string>
+    <string name="per_app_proxy_manage">Διαχείριση</string>
+    <string name="content_description_app_icon">Εικονίδιο εφαρμογής</string>
+    <string name="per_app_proxy_managed_mode">Διαχειριζόμενη λειτουργία</string>
+    <string name="per_app_proxy_managed_mode_description">Αυτόματη εξαίρεση κινεζικών εφαρμογών</string>
+    <string name="per_app_proxy_package_query_mode">Λειτουργία</string>
+    <string name="per_app_proxy_shizuku_required">Όταν η εγκατάσταση γίνεται από το Play Store, ο διακομιστής μεσολάβησης ανά εφαρμογή απαιτεί το Shizuku. Το Google Play αρνείται να μας επιτρέψει τη χρήση της άδειας QUERY_ALL_PACKAGES (χωρίς να το απαγορεύει σε άλλες παρόμοιες εφαρμογές), η οποία απαιτείται για την εμφάνιση της λίστας εφαρμογών.</string>
+    <string name="per_app_proxy_root_required">Όταν η εγκατάσταση γίνεται από το Play Store, ο διακομιστής μεσολάβησης ανά εφαρμογή απαιτεί ROOT. Το Google Play αρνείται να μας επιτρέψει τη χρήση της άδειας QUERY_ALL_PACKAGES (χωρίς να το απαγορεύει σε άλλες παρόμοιες εφαρμογές), η οποία απαιτείται για την εμφάνιση της λίστας εφαρμογών.</string>
+    <string name="privileged_access_required">Απαιτείται πρόσβαση Root ή Shizuku για τη λήψη της πλήρους λίστας εφαρμογών</string>
+
+    <!-- Permissions -->
+    <string name="background_permission">Άδεια παρασκηνίου</string>
+    <string name="background_permission_description">Εκχωρήστε τις απαραίτητες άδειες για να λειτουργεί σωστά το VPN.\n\nΑν χρησιμοποιείτε συσκευή κινεζικής εταιρείας, η κάρτα ενδέχεται να μην εξαφανιστεί μετά την εκχώρηση της άδειας.</string>
+    <string name="request_background_permission">Παράβλεψη</string>
+    <string name="location_permission_title">Άδεια τοποθεσίας</string>
+    <string name="location_permission_description">Το προφίλ σας περιέχει &lt;strong&gt;κανόνες δρομολόγησης &lt;tt&gt;wifi_ssid&lt;/tt&gt; ή &lt;tt&gt;wifi_bssid&lt;/tt&gt;&lt;/strong&gt;. Για να λειτουργήσουν, το sing-box χρησιμοποιεί την άδεια &lt;strong&gt;τοποθεσίας&lt;/strong&gt; &lt;strong&gt;στο παρασκήνιο&lt;/strong&gt; για να λαμβάνει πληροφορίες σχετικά με το συνδεδεμένο δίκτυο Wi-Fi. Οι πληροφορίες θα χρησιμοποιούνται &lt;strong&gt;μόνο για σκοπούς δρομολόγησης&lt;/strong&gt;.</string>
+    <string name="location_permission_background_description">Στο Android 10 και νεότερες εκδόσεις, απαιτείται η άδεια &lt;strong&gt;τοποθεσίας στο παρασκήνιο&lt;/strong&gt;. Επιλέξτε &lt;strong&gt;Να επιτρέπεται πάντα&lt;/strong&gt; για να εκχωρήσετε την άδεια.</string>
+    <string name="local_network_permission_title">Άδεια τοπικού δικτύου</string>
+    <string name="local_network_permission_description">Το Android 17 και οι νεότερες εκδόσεις απαιτούν την άδεια τοπικού δικτύου για πρόσβαση στο δίκτυο Wi-Fi ή Ethernet. Το Android τη ζητά ως άδεια συσκευών σε κοντινή απόσταση.</string>
+    <string name="notification_permission_title">Άδεια ειδοποιήσεων</string>
+    <string name="notification_permission_required_description">Το sing-box δεν μπορεί να εμφανίζει τις ταχύτητες δικτύου σε πραγματικό χρόνο χωρίς την άδεια αποστολής ειδοποιήσεων. Εκχωρήστε την άδεια ή απενεργοποιήστε την ειδοποίηση ταχύτητας δικτύου σε πραγματικό χρόνο πριν από την εκκίνηση της υπηρεσίας.</string>
+    <string name="root_access_required">Απαιτείται πρόσβαση Root</string>
+    <string name="root_access_denied">Η πρόσβαση Root απορρίφθηκε</string>
+
+    <!-- Updates -->
+    <string name="check_update">Έλεγχος για ενημέρωση</string>
+    <string name="check_update_automatic">Αυτόματος έλεγχος ενημερώσεων</string>
+    <string name="check_update_prompt_play">Θέλετε να ενεργοποιήσετε τον αυτόματο έλεγχο ενημερώσεων από το **Play Store**;</string>
+    <string name="check_update_prompt_github">Θέλετε να ενεργοποιήσετε τον αυτόματο έλεγχο ενημερώσεων από το **GitHub**;</string>
+    <string name="update_source">Πηγή ενημερώσεων</string>
+    <string name="update_source_github">GitHub</string>
+    <string name="update_source_fdroid">F-Droid</string>
+    <string name="github_token">Διακριτικό GitHub</string>
+    <string name="github_token_description">Λήψη υψηλότερων ορίων ρυθμού για το GitHub API</string>
+    <string name="update_track">Κανάλι ενημερώσεων</string>
+    <string name="update_track_stable">Σταθερό</string>
+    <string name="update_track_beta">Beta</string>
+    <string name="update_track_not_supported">Το τρέχον κανάλι δεν υποστηρίζει ακόμη έλεγχο ενημερώσεων</string>
+    <string name="view_release">Προβολή έκδοσης</string>
+    <string name="downloading">Λήψη…</string>
+    <string name="exporting">Εξαγωγή…</string>
+    <string name="no_updates_available">Δεν υπάρχουν διαθέσιμες ενημερώσεις</string>
+    <string name="new_version_available">Νέα έκδοση διαθέσιμη: %s</string>
+    <string name="auto_update">Αυτόματη ενημέρωση</string>
+    <string name="auto_update_description">Αυτόματη λήψη και εγκατάσταση ενημερώσεων στο παρασκήνιο</string>
+    <string name="fdroid_mirror">Κατοπτρικός διακομιστής F-Droid</string>
+    <string name="fdroid_mirror_test_all">Αυτόματη επιλογή βάσει καθυστέρησης</string>
+    <string name="fdroid_mirror_testing">Δοκιμή…</string>
+    <string name="fdroid_mirror_latency">%d ms</string>
+    <string name="fdroid_mirror_failed">Απέτυχε</string>
+    <string name="fdroid_mirror_add">Προσθήκη κατοπτρικού διακομιστή</string>
+    <string name="fdroid_mirror_name_hint">Όνομα</string>
+    <string name="fdroid_mirror_url_hint">URL</string>
+    <string name="fdroid_mirror_custom">Προσαρμοσμένο</string>
+    <string name="fdroid_mirror_invalid_url">Μη έγκυρο URL</string>
+    <string name="fdroid_mirror_add_action">Προσθήκη</string>
+    <string name="fdroid_mirror_delete">Διαγραφή</string>
+
+    <!-- Silent Install -->
+    <string name="silent_install">Σιωπηλή εγκατάσταση</string>
+    <string name="silent_install_description">Εγκατάσταση ενημερώσεων χωρίς αλληλεπίδραση</string>
+    <string name="silent_install_method">Μέθοδος εγκατάστασης</string>
+    <string name="silent_install_verify_failed">Το %s δεν είναι διαθέσιμο ή η άδεια απορρίφθηκε</string>
+    <string name="install_method_package_installer">PackageInstaller</string>
+    <string name="install_method_shizuku">Shizuku</string>
+    <string name="install_method_root">ROOT</string>
+    <string name="package_installer_not_available">Η άδεια εγκατάστασης δεν έχει εκχωρηθεί</string>
+    <string name="grant_install_permission">Εκχώρηση άδειας εγκατάστασης</string>
+    <string name="grant_install_permission_description">Να επιτρέπεται η εγκατάσταση εφαρμογών από αυτή την πηγή</string>
+
+    <!-- Shizuku -->
+    <string name="shizuku_not_available">Το Shizuku δεν είναι εγκατεστημένο ή δεν εκτελείται</string>
+    <string name="shizuku_description">Το Shizuku επιτρέπει στις εφαρμογές να χρησιμοποιούν απευθείας τα API του συστήματος με αυξημένα δικαιώματα</string>
+    <string name="get_shizuku">Λήψη Shizuku</string>
+    <string name="start_shizuku">Εκκίνηση Shizuku</string>
+    <string name="request_shizuku">Αίτημα Shizuku</string>
+
+    <!-- Time -->
+    <string name="time_just_now">Μόλις τώρα</string>
+    <string name="time_yesterday">Χθες</string>
+    <string name="time_now">Τώρα</string>
+    <string name="time_yesterday_short">1 ημ.</string>
+    <string name="time_minutes_short">%d λ.</string>
+    <string name="time_hours_short">%d ώ.</string>
+    <string name="time_days_short">%d ημ.</string>
+    <plurals name="time_minutes_ago">
+        <item quantity="one">πριν από %d λεπτό</item>
+        <item quantity="other">πριν από %d λεπτά</item>
+    </plurals>
+    <plurals name="time_hours_ago">
+        <item quantity="one">πριν από %d ώρα</item>
+        <item quantity="other">πριν από %d ώρες</item>
+    </plurals>
+    <plurals name="time_days_ago">
+        <item quantity="one">πριν από %d ημέρα</item>
+        <item quantity="other">πριν από %d ημέρες</item>
+    </plurals>
+
+    <!-- Menu -->
+    <string name="menu_undo">Αναίρεση</string>
+    <string name="menu_redo">Επανάληψη</string>
+    <string name="menu_format">Μορφοποίηση</string>
+    <string name="menu_delete">Διαγραφή</string>
+    <string name="menu_share">Κοινή χρήση</string>
+
+    <!-- Errors -->
+    <string name="error_title">Σφάλμα</string>
+    <string name="error_missing_vpn_permission">Λείπει η άδεια VPN</string>
+    <string name="error_empty_configuration">Κενή διαμόρφωση</string>
+    <string name="error_empty_file">Κενό αρχείο</string>
+    <string name="error_decode_profile">Αποτυχία αποκωδικοποίησης προφίλ: %s</string>
+    <string name="error_invalid_configuration">Μη έγκυρη διαμόρφωση sing-box: %s</string>
+    <string name="error_profile_not_found">Το προφίλ δεν βρέθηκε</string>
+    <string name="error_configuration_file_not_found">Το αρχείο διαμόρφωσης δεν βρέθηκε</string>
+    <string name="error_invalid_remote_profile_uri">Μη έγκυρο URI απομακρυσμένου προφίλ sing-box</string>
+    <string name="error_parse_profile_link">Αποτυχία ανάλυσης του συνδέσμου προφίλ</string>
+    <string name="error_start_command_server">Εκκίνηση διακομιστή εντολών</string>
+    <string name="error_create_service">Δημιουργία υπηρεσίας</string>
+    <string name="error_start_service">Εκκίνηση υπηρεσίας</string>
+    <string name="error_deprecated_warning">Προειδοποίηση παρωχημένης λειτουργίας</string>
+    <string name="error_deprecated_documentation">Τεκμηρίωση</string>
+    <string name="file_manager_missing">Η συσκευή σας δεν διαθέτει τυπικό επιλογέα αρχείων Android. Εγκαταστήστε έναν, όπως το Material Files.</string>
+    <string name="no_file_manager">Δεν βρέθηκε διαχείριση αρχείων</string>
+
+    <!-- Failed Operations -->
+    <string name="failed_save_profile">Αποτυχία αποθήκευσης προφίλ: %s</string>
+    <string name="failed_save_logs">Αποτυχία αποθήκευσης αρχείων καταγραφής: %s</string>
+    <string name="failed_share_logs">Αποτυχία κοινής χρήσης αρχείων καταγραφής: %s</string>
+    <string name="failed_read_configuration">Αποτυχία ανάγνωσης διαμόρφωσης: %s</string>
+    <string name="failed_export_configuration">Αποτυχία εξαγωγής διαμόρφωσης: %s</string>
+    <string name="failed_update_profile">Αποτυχία ενημέρωσης προφίλ: %s</string>
+
+    <!-- Success Messages -->
+    <string name="success_profile_saved">Το προφίλ αποθηκεύτηκε επιτυχώς</string>
+    <string name="success_logs_saved">Τα αρχεία καταγραφής αποθηκεύτηκαν επιτυχώς</string>
+    <string name="success_configuration_saved">Η διαμόρφωση αποθηκεύτηκε</string>
+    <string name="success_configuration_exported">Η διαμόρφωση εξήχθη επιτυχώς</string>
+    <string name="copied_to_clipboard">Αντιγράφηκε στο πρόχειρο</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_clipboard_empty">Το πρόχειρο είναι κενό</string>
+    <string name="toast_copied_to_clipboard">Εξήχθη στο πρόχειρο</string>
+    <string name="toast_imported_from_clipboard">Εισήχθη από το πρόχειρο</string>
+
+    <!-- Scanning -->
+    <string name="profile_add_scan_use_front_camera">Μπροστινή κάμερα</string>
+    <string name="profile_add_scan_use_vendor_analyzer">Αναλυτής MLKit</string>
+    <string name="profile_add_scan_enable_torch">Φακός</string>
+    <string name="message_scanning">Σάρωση…</string>
+    <string name="message_scan_app_no_apps_found">Δεν βρέθηκαν αντίστοιχες εφαρμογές</string>
+    <string name="message_scan_app_found">Βρέθηκαν οι παρακάτω εφαρμογές. Επιλέξτε την ενέργεια που θέλετε.</string>
+
+    <!-- Icon Selection -->
+    <string name="icon">Εικονίδιο</string>
+    <plurals name="icon_count">
+        <item quantity="one">%d εικονίδιο</item>
+        <item quantity="other">%d εικονίδια</item>
+    </plurals>
+    <string name="no_icons_found">Δεν βρέθηκαν εικονίδια</string>
+    <string name="no_icons_match">Κανένα εικονίδιο δεν αντιστοιχεί σε «%s»</string>
+    <string name="profile_icon">Εικονίδιο προφίλ</string>
+    <string name="select_icon">Επιλογή εικονιδίου</string>
+    <string name="select_profile_icon">Επιλογή εικονιδίου προφίλ</string>
+    <string name="search_icons_placeholder">Αναζήτηση εικονιδίων…</string>
+    <string name="search_icons">Αναζήτηση εικονιδίων</string>
+    <string name="close_search">Κλείσιμο αναζήτησης</string>
+    <string name="current_icon_format">Τρέχον: %s</string>
+    <string name="categories">Κατηγορίες</string>
+    <string name="all_icons">Όλα τα εικονίδια</string>
+    <string name="back_to_categories">Επιστροφή στις κατηγορίες</string>
+
+    <!-- QR Code -->
+
+    <!-- QR Stream (QRS) -->
+    <string name="share_as_qrs">Κοινή χρήση ως ροής QR</string>
+    <string name="qrs_fps">FPS</string>
+    <string name="qrs_slice_size">Μέγεθος τμήματος</string>
+    <string name="qrs_what_is_qrs">Τι είναι το QRS</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">Εύρεση στο έγγραφο</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="content_description_back">Πίσω</string>
+    <string name="content_description_scroll_to_bottom">Κύλιση στο τέλος</string>
+    <string name="content_description_exit_selection_mode">Έξοδος από τη λειτουργία επιλογής</string>
+    <string name="content_description_copy_selected">Αντιγραφή επιλεγμένων</string>
+    <string name="content_description_clear_search">Εκκαθάριση αναζήτησης</string>
+    <string name="content_description_qr_code">Κωδικός QR</string>
+    <string name="content_description_resume_logs">Συνέχιση αρχείων καταγραφής</string>
+    <string name="content_description_pause_logs">Παύση αρχείων καταγραφής</string>
+    <string name="content_description_collapse_search">Σύμπτυξη αναζήτησης</string>
+    <string name="content_description_search_logs">Αναζήτηση στα αρχεία καταγραφής</string>
+    <string name="content_description_more_options">Περισσότερες επιλογές</string>
+
+    <!-- Tools -->
+    <string name="title_tools">Εργαλεία</string>
+    <string name="title_network">Δίκτυο</string>
+    <string name="network_quality">Ποιότητα δικτύου</string>
+    <string name="network_quality_url">URL</string>
+    <string name="network_quality_serial">Σειριακά</string>
+    <string name="network_quality_http3">HTTP/3</string>
+    <string name="network_quality_max_runtime">Μέγιστος χρόνος εκτέλεσης</string>
+    <string name="network_quality_max_runtime_30s">30 δ.</string>
+    <string name="network_quality_max_runtime_60s">60 δ.</string>
+    <string name="network_quality_start">Έναρξη δοκιμής</string>
+    <string name="network_quality_cancel">Ακύρωση δοκιμής</string>
+    <string name="network_quality_idle_latency">Καθυστέρηση σε αδράνεια</string>
+    <string name="network_quality_download">Λήψη</string>
+    <string name="network_quality_upload">Αποστολή</string>
+    <string name="network_quality_download_rpm">RPM λήψης</string>
+    <string name="network_quality_upload_rpm">RPM αποστολής</string>
+    <string name="network_quality_confidence_high">Υψηλή αξιοπιστία</string>
+    <string name="network_quality_confidence_medium">Μέτρια αξιοπιστία</string>
+    <string name="network_quality_confidence_low">Χαμηλή αξιοπιστία</string>
+    <string name="network_quality_metered_title">Σύνδεση με χρέωση δεδομένων</string>
+    <string name="network_quality_metered_message">Χρησιμοποιείτε σύνδεση με χρέωση δεδομένων. Αυτή η δοκιμή θα καταναλώσει σημαντικό όγκο δεδομένων.</string>
+    <string name="network_quality_metered_continue">Συνέχεια</string>
+    <string name="tool_configuration">Διαμόρφωση</string>
+    <string name="tool_results">Αποτελέσματα</string>
+    <string name="tool_outbound">Εξερχόμενο</string>
+    <string name="tool_default_outbound">Προεπιλογή</string>
+
+    <!-- Tailscale -->
+    <string name="tailscale_endpoints">Τελικά σημεία</string>
+
+    <string name="tailscale_status">Κατάσταση</string>
+    <string name="tailscale_state">Κατάσταση</string>
+    <string name="tailscale_network">Δίκτυο</string>
+    <string name="tailscale_hostname">Όνομα κεντρικού υπολογιστή</string>
+    <string name="tailscale_open_auth_url">Άνοιγμα URL ελέγχου ταυτότητας</string>
+    <string name="tailscale_open_auth_url_qr_code">Εμφάνιση κωδικού QR του URL ελέγχου ταυτότητας</string>
+    <string name="tailscale_this_device">Αυτή η συσκευή</string>
+    <string name="tailscale_logout">Αποσύνδεση</string>
+    <string name="tailscale_reauthenticate">Επανέλεγχος ταυτότητας</string>
+    <string name="tailscale_connected">Συνδεδεμένο</string>
+    <string name="tailscale_not_connected">Μη συνδεδεμένο</string>
+    <string name="tailscale_addresses">Διευθύνσεις Tailscale</string>
+    <string name="tailscale_details">Λεπτομέρειες</string>
+    <string name="tailscale_key_expiry">Λήξη κλειδιού</string>
+    <string name="tailscale_exit_node">Κόμβος εξόδου</string>
+    <string name="tailscale_active">Ενεργός</string>
+    <string name="tailscale_ping">Ping</string>
+    <string name="tailscale_ping_start">Έναρξη</string>
+    <string name="tailscale_ping_stop">Διακοπή</string>
+    <string name="tailscale_ping_direct">Απευθείας σύνδεση</string>
+    <string name="tailscale_ping_derp">Σύνδεση μέσω αναμεταδότη DERP</string>
+    <string name="tailscale_ping_peer_relay">Σύνδεση μέσω αναμεταδότη ομότιμου</string>
+    <string name="tailscale_ping_endpoint">Τελικό σημείο</string>
+    <string name="tailscale_ping_derp_region">Περιοχή DERP</string>
+    <string name="tailscale_ping_peer_relay_address">Αναμεταδότης ομότιμου</string>
+    <string name="tailscale_ping_connecting">Σύνδεση…</string>
+    <string name="tailscale_ping_no_data">Δεν υπάρχουν δεδομένα</string>
+    <string name="tailscale_shared_in">Κοινόχρηστο σε</string>
+    <string name="tailscale_expired">Έληξε</string>
+    <string name="tailscale_expires_relative">Λήγει %1$s</string>
+    <string name="tailscale_key_expiry_disabled">Η λήξη κλειδιού είναι απενεργοποιημένη</string>
+    <string name="tailscale_last_seen">Τελευταία εμφάνιση</string>
+    <string name="tailscale_available">Διαθέσιμο</string>
+    <string name="tailscale_yes">Ναι</string>
+
+    <!-- Tailscale SSH -->
+    <string name="tailscale_ssh_connect">Σύνδεση μέσω SSH</string>
+    <string name="tailscale_ssh_options">Επιλογές SSH</string>
+    <string name="tailscale_ssh_username">Όνομα χρήστη</string>
+    <string name="tailscale_ssh_terminal_type">Τύπος τερματικού</string>
+    <string name="tailscale_ssh_remember_options">Απομνημόνευση επιλογών SSH</string>
+    <string name="tailscale_ssh_quick_connect">Γρήγορη σύνδεση</string>
+    <string name="tailscale_ssh_quick_connect_description">Αν ενεργοποιηθεί, μπορείτε να συνδέεστε γρήγορα σε αυτόν τον ομότιμο μέσω του μενού περιβάλλοντος (παρατεταμένο πάτημα) στην καταχώριση Tailscale στα Εργαλεία και στις καταχωρίσεις της λίστας ομότιμων.\n\nΑυτός ο ομότιμος θα εμφανίζεται επίσης στο μενού «Νέα συνεδρία» όταν είστε συνδεδεμένοι σε άλλους ομότιμους μέσω SSH.</string>
+    <string name="tailscale_ssh_terminal_hint">Μπορείτε να προσαρμόσετε την εμφάνιση του τερματικού στις Ρυθμίσεις → Διαμόρφωση Ghostty.</string>
+    <string name="tailscale_ssh_connect_button">Σύνδεση</string>
+    <string name="tailscale_ssh_connecting">Σύνδεση…</string>
+    <string name="tailscale_ssh_no_sessions">Δεν υπάρχουν ενεργές συνεδρίες</string>
+    <string name="terminal_session_ended">Η συνεδρία τερματίστηκε</string>
+    <string name="terminal_press_any_key">πατήστε οποιοδήποτε πλήκτρο</string>
+    <string name="tailscale_ssh_new_session">Νέα συνεδρία</string>
+    <string name="tailscale_ssh_close_session">Κλείσιμο συνεδρίας</string>
+    <string name="terminal_notification_channel">Ειδοποιήσεις τερματικού</string>
+
+    <!-- Terminal Configuration -->
+    <string name="tailscale_terminal_config">Διαμόρφωση Ghostty</string>
+    <string name="tailscale_terminal_light_theme">Ανοιχτόχρωμο θέμα</string>
+    <string name="tailscale_terminal_dark_theme">Σκουρόχρωμο θέμα</string>
+    <string name="tailscale_terminal_font_config">Γραμματοσειρά</string>
+    <string name="tailscale_terminal_font">Οικογένεια γραμματοσειράς</string>
+    <string name="tailscale_terminal_font_size">Μέγεθος γραμματοσειράς</string>
+    <string name="tailscale_terminal_font_system">Γραμματοσειρές συστήματος</string>
+    <string name="tailscale_terminal_font_imported">Εισαγόμενες γραμματοσειρές</string>
+    <string name="tailscale_terminal_import_font">Εισαγωγή από αρχείο</string>
+    <string name="tailscale_terminal_manage_fonts">Διαχείριση εισαγόμενων γραμματοσειρών</string>
+    <string name="tailscale_terminal_manage_fonts_done">Τέλος</string>
+    <string name="tailscale_terminal_search_themes">Αναζήτηση θεμάτων</string>
+    <string name="tailscale_terminal_light_config">Ανοιχτόχρωμη διαμόρφωση</string>
+    <string name="tailscale_terminal_dark_config">Σκουρόχρωμη διαμόρφωση</string>
+    <string name="tailscale_terminal_theme">Θέμα</string>
+    <string name="tailscale_terminal_custom_config">Προσαρμοσμένη διαμόρφωση</string>
+    <string name="tailscale_terminal_edit_custom_config">Επεξεργασία προσαρμοσμένης διαμόρφωσης</string>
+    <string name="tailscale_terminal_light_custom_config">Ανοιχτόχρωμη προσαρμοσμένη διαμόρφωση</string>
+    <string name="tailscale_terminal_dark_custom_config">Σκουρόχρωμη προσαρμοσμένη διαμόρφωση</string>
+    <string name="tailscale_terminal_font_follow_theme">Σύμφωνα με το θέμα</string>
+    <string name="tailscale_terminal_import_config">Εισαγωγή από αρχείο</string>
+
+    <!-- Taildrop -->
+    <plurals name="taildrop_file_count">
+        <item quantity="one">%1$d αρχείο</item>
+        <item quantity="other">%1$d αρχεία</item>
+    </plurals>
+    <string name="taildrop_send">Αποστολή</string>
+    <string name="taildrop_receive">Λήψη</string>
+    <string name="taildrop_files">Αρχεία</string>
+    <string name="taildrop_to">προς %1$s</string>
+    <string name="taildrop_from">από %1$s</string>
+    <string name="taildrop_save">Αποθήκευση</string>
+    <string name="taildrop_share">Κοινή χρήση</string>
+    <string name="taildrop_delete">Διαγραφή</string>
+    <string name="taildrop_drop_zone">Αποθέστε αρχεία εδώ για αποστολή ή αγγίξτε για επιλογή</string>
+    <string name="taildrop_done">Τέλος</string>
+    <string name="taildrop_no_targets">Καμία συσκευή δεν μπορεί να λάβει αρχεία</string>
+    <string name="taildrop_no_files_selected">Δεν έχουν επιλεγεί αρχεία</string>
+    <string name="taildrop_connecting">Σύνδεση…</string>
+    <string name="taildrop_dismiss">Παράβλεψη</string>
+    <string name="taildrop_open_app">Άνοιγμα sing-box</string>
+    <string name="taildrop_notification_title">Αποστολή αρχείων</string>
+
+    <!-- STUN Test -->
+    <string name="stun_test">Δοκιμή STUN</string>
+    <string name="stun_server">Διακομιστής</string>
+    <string name="stun_start">Έναρξη δοκιμής</string>
+    <string name="stun_cancel">Ακύρωση δοκιμής</string>
+    <string name="stun_external_address">Εξωτερική διεύθυνση</string>
+    <string name="stun_latency">Καθυστέρηση</string>
+    <string name="stun_nat_mapping">Αντιστοίχιση NAT</string>
+    <string name="stun_nat_filtering">Φιλτράρισμα NAT</string>
+    <string name="stun_nat_type_detection">Ανίχνευση τύπου NAT</string>
+    <string name="stun_nat_not_supported">Δεν υποστηρίζεται από τον διακομιστή</string>
+
+    <!-- Shared Report -->
+    <string name="report_empty">Κενό</string>
+    <string name="report_section_reports">Αναφορές</string>
+    <string name="report_section_files">Αρχεία</string>
+    <string name="report_delete_all">Διαγραφή όλων</string>
+    <string name="report_share">Κοινή χρήση</string>
+    <string name="report_with_config">Με διαμόρφωση</string>
+    <string name="report_with_log">Με αρχείο καταγραφής</string>
+    <string name="report_share_privacy_warning">Τα αρχεία καταγραφής και διαμόρφωσης ενδέχεται να περιέχουν ιδιωτικό περιεχόμενο και δεν πρέπει να δημοσιοποιούνται.</string>
+    <string name="report_share_privacy_warning_config">Τα αρχεία διαμόρφωσης ενδέχεται να περιέχουν ιδιωτικό περιεχόμενο και δεν πρέπει να δημοσιοποιούνται.</string>
+    <string name="report_with_age_encryption">Κρυπτογράφηση με age για το Project S</string>
+    <string name="report_age_encryption_description">Το [age](https://github.com/filosottile/age) είναι ένα σύγχρονο και ασφαλές εργαλείο ασύμμετρης κρυπτογράφησης. Όταν είναι ενεργό, το αρχείο zip κρυπτογραφείται με το δημόσιο κλειδί αυτού του έργου, ώστε να μπορεί να δημοσιευτεί, π.χ. σε issues του GitHub.</string>
+    <string name="report_metadata">Μεταδεδομένα</string>
+    <string name="report_configuration">Διαμόρφωση</string>
+    <string name="service_not_started">Η υπηρεσία δεν έχει ξεκινήσει</string>
+    <string name="service_reload_required">Επαναφορτώστε την υπηρεσία για να εφαρμοστούν οι αλλαγές</string>
+    <string name="service_restart_required">Επανεκκινήστε την υπηρεσία για να εφαρμοστούν οι αλλαγές</string>
+
+    <!-- Crash Report -->
+    <string name="crash_report">Αναφορά σφαλμάτων</string>
+    <string name="crash_report_go_log">Αρχείο καταγραφής σφαλμάτων Go</string>
+    <string name="crash_report_jvm_log">Αρχείο καταγραφής σφαλμάτων JVM</string>
+    <string name="crash_report_description">Θα λαμβάνετε αναφορά όταν προκύπτει κατάρρευση.</string>
+
+    <!-- OOM Report -->
+    <string name="oom_report">Αναφορά OOM</string>
+    <string name="oom_report_description">Όταν είναι ενεργό το όριο μνήμης, θα λαμβάνετε αναφορά αν η μνήμη της υπηρεσίας υπερβεί το όριο. Μπορείτε επίσης να ενεργοποιήσετε μη αυτόματα τη συλλογή αναφοράς.</string>
+    <string name="oom_report_fetch">Λήψη αναφοράς μνήμης</string>
+    <string name="oom_report_enable_memory_limit">Ενεργοποίηση ορίου μνήμης</string>
+    <string name="oom_report_enable_memory_limit_description">Ορίζει ένα ελαστικό όριο μνήμης για την υπηρεσία. Η υπηρεσία θα εκτελεί διάφορες διεργασίες για να προσπαθεί να παραμένει εντός αυτού του ορίου.</string>
+    <string name="oom_report_memory_limit">Όριο μνήμης</string>
+    <string name="oom_report_kill_connections">Τερματισμός συνδέσεων</string>
+    <string name="oom_report_kill_connections_description">Τερματισμός όλων των συνδέσεων για απελευθέρωση μνήμης όταν η μνήμη της υπηρεσίας υπερβαίνει το όριο.</string>
+
+    <!-- Power Report -->
+    <string name="power_report">Αναφορά ενέργειας</string>
+    <string name="power_report_enable">Ενεργοποίηση αναφοράς ενέργειας</string>
+    <string name="power_report_enable_description">Αποθηκεύεται μια αναφορά για κάθε εκτέλεση της υπηρεσίας</string>
+
+    <!-- Xposed Module -->
+    <string name="xposed_description">Προνομιακή βελτίωση για το sing-box</string>
+
+    <!-- Privileged Enhancement -->
+    <string name="privilege_module_title">Προνομιακές μονάδες</string>
+    <string name="lsposed_module_activated">Η μονάδα LSPosed ενεργοποιήθηκε</string>
+    <string name="lsposed_module_pending_update">Εκκρεμεί ενημέρωση της μονάδας LSPosed</string>
+    <string name="lsposed_module_pending_downgrade">Εκκρεμεί υποβάθμιση της μονάδας LSPosed</string>
+    <string name="lsposed_module_not_activated">Η μονάδα LSPosed δεν είναι ενεργοποιημένη</string>
+    <string name="privilege_settings">Προνομιακή βελτίωση</string>
+    <string name="privilege_settings_hide_title">Ρυθμίσεις απόκρυψης</string>
+    <string name="privilege_settings_hide_description">Αντίσταση στον εντοπισμό VPN για τις επιλεγμένες εφαρμογές</string>
+    <string name="privilege_settings_hide_manage">Διαχείριση</string>
+    <string name="privilege_settings_hide_test">Εκτέλεση δοκιμής</string>
+    <string name="privilege_settings_hide_test_result">Αποτέλεσμα δοκιμής</string>
+    <string name="privilege_settings_hide_test_running">Εκτέλεση δοκιμών εντοπισμού…</string>
+    <string name="privilege_settings_hide_test_not_detected">Δεν εντοπίστηκε</string>
+    <string name="privilege_settings_interface_rename_title">Μετονομασία διεπαφής</string>
+    <string name="privilege_settings_interface_prefix">Πρόθεμα διεπαφής</string>
+    <string name="privilege_settings_vpn_detection_title">Εντοπισμός VPN</string>
+    <string name="privilege_settings_view_logs">Προβολή αρχείων καταγραφής</string>
+    <string name="privilege_settings_export_debug">Εξαγωγή πληροφοριών εντοπισμού σφαλμάτων</string>
+    <string name="privilege_settings_hook_logs_empty">Δεν υπάρχουν αρχεία καταγραφής</string>
+    <string name="hook_log_error_service_unavailable">Η υπηρεσία συνδεσιμότητας δεν είναι διαθέσιμη. Κάντε επανεκκίνηση ή ενεργοποιήστε τη μονάδα LSPosed.</string>
+    <string name="hook_log_error_transaction_failed">Η συναλλαγή hook απορρίφθηκε. Κάντε επανεκκίνηση για να φορτωθεί η μονάδα LSPosed.</string>
+    <string name="hook_log_error_remote">Απομακρυσμένο σφάλμα κατά την ανάγνωση των αρχείων καταγραφής.</string>
+    <string name="hook_log_error_protocol">Αναντιστοιχία πρωτοκόλλου καταγραφής. Κάντε επανεκκίνηση για να ενημερωθεί η μονάδα LSPosed.</string>
+    <string name="hook_log_error_unknown">Άγνωστο σφάλμα.</string>
+    <string name="privilege_settings_export_debug_complete">Η εξαγωγή ολοκληρώθηκε</string>
+    <string name="privilege_settings_export_debug_message">Αυτό το αρχείο περιέχει ιδιωτικές πληροφορίες και δεν πρέπει να κοινοποιείται δημόσια. Μέγεθος: %s</string>
+    <string name="privilege_settings_export_debug_failed">Αποτυχία εξαγωγής πληροφοριών εντοπισμού σφαλμάτων: %s</string>
+    <string name="privilege_settings_risky_app_title">Προειδοποίηση</string>
+    <string name="privilege_settings_risky_vpn_message_single">Αυτή η εφαρμογή είναι εφαρμογή VPN. Η αντίσταση στον εντοπισμό VPN ενδέχεται να προκαλέσει προβλήματα: %1$s</string>
+    <string name="privilege_settings_risky_vpn_message_multi">Αυτές οι εφαρμογές είναι εφαρμογές VPN. Η αντίσταση στον εντοπισμό VPN ενδέχεται να προκαλέσει προβλήματα: %1$s</string>
+    <string name="privilege_settings_risky_management_message_single">Αυτή η εφαρμογή έχει άδειες διαχείρισης δικτύου. Η αντίσταση στον εντοπισμό VPN ενδέχεται να προκαλέσει προβλήματα: %1$s</string>
+    <string name="privilege_settings_risky_management_message_multi">Αυτές οι εφαρμογές έχουν άδειες διαχείρισης δικτύου. Η αντίσταση στον εντοπισμό VPN ενδέχεται να προκαλέσει προβλήματα: %1$s</string>
+    <string name="privilege_module_restart_action">Επανεκκίνηση</string>
+    <string name="privilege_module_restart_failed">Αποτυχία αιτήματος επανεκκίνησης: %1$s</string>
+    <string name="privilege_module_restart_notification_title">Απαιτείται επανεκκίνηση</string>
+    <string name="privilege_module_restart_notification_message">Η μονάδα LSPosed ενημερώθηκε. Κάντε επανεκκίνηση για να εφαρμοστούν οι αλλαγές.</string>
+    <string name="privilege_module_restart_channel">Μονάδα LSPosed</string>
+
+    <!-- Remote Control -->
+    <string name="remote_control">Απομακρυσμένος έλεγχος</string>
+    <string name="remote_no_servers">Δεν υπάρχουν διακομιστές</string>
+    <string name="remote_new_server">Νέος διακομιστής</string>
+    <string name="remote_edit_server">Επεξεργασία διακομιστή</string>
+    <string name="remote_local_device">Τοπική συσκευή</string>
+    <string name="remote_manage_servers">Διαχείριση διακομιστών…</string>
+    <string name="remote_secret">Μυστικό</string>
+    <string name="remote_optional">Προαιρετικό</string>
+    <string name="remote_connecting">Σύνδεση…</string>
+    <string name="remote_disconnect">Αποσύνδεση</string>
+    <string name="remote_invalid_url">Μη έγκυρο URL διακομιστή: %1$s. Αναμενόταν host:port, http://host:port ή https://host:port</string>
+    <string name="remote_connect_failed">Αποτυχία σύνδεσης στον απομακρυσμένο διακομιστή %1$s</string>
+    <string name="remote_disconnected_from">Αποσυνδεθήκατε από τον απομακρυσμένο διακομιστή %1$s</string>
+    <string name="remote_checking">Έλεγχος…</string>
+    <string name="remote_available">Διαθέσιμος</string>
+    <string name="remote_unavailable">Μη διαθέσιμος</string>
+
+    <string name="title_services">Υπηρεσίες</string>
+    <string name="usbip_no_server">Δεν βρέθηκε usbip-server</string>
+    <string name="usbip_no_devices">Επιλέξτε μια συσκευή USB για κοινή χρήση μέσω αυτού του usbip-server.</string>
+    <string name="usbip_no_usb_devices">Δεν υπάρχουν συνδεδεμένες συσκευές USB</string>
+    <string name="usbip_connect_device">Σύνδεση συσκευής USB</string>
+    <string name="usbip_detach">Αποσύνδεση</string>
+    <string name="usbip_state_attaching">Προσάρτηση…</string>
+    <string name="usbip_state_ready">Έτοιμο</string>
+    <string name="usbip_state_error">Σφάλμα</string>
+    <string name="usbip_state_idle">Αδρανές</string>
+    <string name="usbip_state_attached">Προσαρτημένο</string>
+    <string name="usbip_state_unavailable">Μη διαθέσιμο</string>
+    <string name="usbip_identity">Ταυτότητα</string>
+    <string name="usbip_connection">Σύνδεση</string>
+    <string name="usbip_class_interfaces">Κλάση και διεπαφές</string>
+    <string name="usbip_product">Προϊόν</string>
+    <string name="usbip_serial">Σειριακός αριθμός</string>
+    <string name="usbip_version">Έκδοση</string>
+    <string name="usbip_bus_id">ID διαύλου</string>
+    <string name="usbip_backend">Σύστημα υποστήριξης</string>
+    <string name="usbip_speed">Ταχύτητα</string>
+    <string name="usbip_bus_device">Δίαυλος / συσκευή</string>
+    <string name="usbip_device_class">Κλάση συσκευής</string>
+    <string name="usbip_configuration">Διαμόρφωση</string>
+    <string name="usbip_interface">Διεπαφή %1$d</string>
+    <string name="usbip_notification_title">Κοινή χρήση USB/IP</string>
+    <plurals name="usbip_notification_text">
+        <item quantity="one">Κοινή χρήση %1$d συσκευής USB</item>
+        <item quantity="other">Κοινή χρήση %1$d συσκευών USB</item>
+    </plurals>
+
+    <string name="endpoint_status">Κατάσταση</string>
+    <string name="endpoint_state">Κατάσταση</string>
+    <string name="endpoint_authentication">Έλεγχος ταυτότητας</string>
+    <string name="endpoint_open_auth_url">Άνοιγμα URL ελέγχου ταυτότητας</string>
+    <string name="endpoint_open_auth_url_qr_code">Εμφάνιση κωδικού QR του URL ελέγχου ταυτότητας</string>
+    <string name="endpoint_server">Διακομιστής</string>
+    <string name="endpoint_network">Δίκτυο</string>
+    <string name="endpoint_cipher">Κρυπτογράφηση</string>
+    <string name="endpoint_flavor">Παραλλαγή</string>
+    <string name="endpoint_transport">Μεταφορά</string>
+    <string name="endpoint_connected">Συνδεδεμένο</string>
+    <string name="endpoint_username">Όνομα χρήστη</string>
+    <string name="endpoint_password">Συνθηματικό</string>
+    <string name="endpoint_response">Απόκριση</string>
+    <string name="endpoint_submit">Υποβολή</string>
+    <string name="endpoint_continue">Συνέχεια</string>
+    <string name="endpoint_verifying">Επαλήθευση</string>
+    <string name="endpoint_globalprotect_sso_unsupported_android">Ο έλεγχος ταυτότητας GlobalProtect SAML μέσω προγράμματος περιήγησης δεν υποστηρίζεται στο Android.</string>
+    <string name="endpoint_browser_cookie_missing">Ο έλεγχος ταυτότητας μέσω προγράμματος περιήγησης ολοκληρώθηκε χωρίς το απαιτούμενο cookie VPN.</string>
+    <string name="endpoint_browser_navigation_failed">Αποτυχία πλοήγησης στο πρόγραμμα περιήγησης: %1$s</string>
+    <string name="endpoint_browser_too_many_windows">Η σελίδα ελέγχου ταυτότητας άνοιξε πάρα πολλά παράθυρα του προγράμματος περιήγησης.</string>
+    <string name="endpoint_browser_profile_unavailable">Ο έλεγχος ταυτότητας μέσω προγράμματος περιήγησης δεν είναι διαθέσιμος σε αυτή τη συσκευή.</string>
+</resources>

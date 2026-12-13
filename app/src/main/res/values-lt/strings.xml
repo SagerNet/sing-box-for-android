@@ -1,0 +1,750 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- App -->
+    <string name="app_version_title">Programos versija</string>
+    <string name="badge_new">Nauja</string>
+    <string name="language">Kalba</string>
+    <string name="system_default">Sistemos numatytoji</string>
+
+    <!-- Common Actions -->
+    <string name="ok">Gerai</string>
+    <string name="cancel">Atšaukti</string>
+    <string name="save">Įrašyti</string>
+    <string name="discard">Atmesti</string>
+    <string name="edit">Redaguoti</string>
+    <string name="close">Uždaryti</string>
+    <string name="dismiss">Paslėpti</string>
+    <string name="stop">Stabdyti</string>
+    <string name="reset">Atkurti</string>
+    <string name="destroy">Ištrinti</string>
+    <string name="clear">Išvalyti</string>
+    <string name="browse">Naršyti</string>
+    <string name="search">Ieškoti</string>
+    <string name="action">Veiksmas</string>
+    <string name="action_start">Paleisti</string>
+    <string name="action_deselect">Atžymėti</string>
+    <string name="action_reload">Įkelti iš naujo</string>
+    <string name="action_restart">Paleisti iš naujo</string>
+    <string name="action_toggle">Perjungti</string>
+    <string name="expand">Išskleisti</string>
+    <string name="collapse">Suskleisti</string>
+    <string name="expand_all">Išskleisti viską</string>
+    <string name="collapse_all">Suskleisti viską</string>
+    <string name="previous">Ankstesnis</string>
+    <string name="next">Kitas</string>
+    <string name="update">Atnaujinti</string>
+    <string name="read_more">Skaityti daugiau</string>
+    <string name="no_thanks">Ne, ačiū</string>
+    <string name="more_options">Daugiau parinkčių</string>
+
+    <!-- Common States -->
+    <string name="enabled">Įjungta</string>
+    <string name="disabled">Išjungta</string>
+    <string name="loading">Įkeliama…</string>
+    <string name="calculating">Skaičiuojama…</string>
+    <string name="auto">Automatiškai</string>
+    <string name="success">Pavyko</string>
+    <string name="default_text">Numatytasis</string>
+
+    <!-- Navigation Titles -->
+    <string name="title_dashboard">Skydelis</string>
+    <string name="title_configuration">Profiliai</string>
+    <string name="title_log">Žurnalai</string>
+    <string name="title_settings">Nustatymai</string>
+    <string name="title_app_settings">Programa</string>
+    <string name="title_new_profile">Naujas profilis</string>
+    <string name="title_edit_profile">Profilio redagavimas</string>
+    <string name="title_edit_configuration">Konfigūracijos redagavimas</string>
+    <string name="title_groups">Grupės</string>
+    <string name="title_debug">Derinimas</string>
+    <string name="title_connections">Ryšiai</string>
+    <string name="title_others">Kita</string>
+    <string name="title_scan_result">Nuskaitymo rezultatas</string>
+
+    <!-- Status -->
+    <string name="status_default">Paslauga nepaleista</string>
+    <string name="status_starting">Paleidžiama</string>
+    <string name="status_stopping">Stabdoma</string>
+    <string name="status_started">Paleista</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_items">Skydelio elementai</string>
+    <string name="memory">Atmintis</string>
+    <string name="goroutines">Gorutinos</string>
+    <string name="upload">Išsiuntimas</string>
+    <string name="download">Atsisiuntimas</string>
+    <string name="connections_in">Įeinantys</string>
+    <string name="connections_out">Išeinantys</string>
+    <string name="clash_mode">Clash režimas</string>
+    <string name="mode">Režimas</string>
+    <string name="system_proxy">Sistemos tarpinis serveris</string>
+    <string name="url_test">Tikrinti</string>
+    <string name="drag_handle_to_reorder">Vilkite rankenėlę, kad pakeistumėte elementų tvarką</string>
+    <string name="drag_to_reorder">Vilkite, kad pakeistumėte tvarką</string>
+    <string name="reset_order">Atkurti tvarką</string>
+
+    <!-- Connections -->
+    <string name="search_connections">Ieškoti ryšių…</string>
+    <string name="close_connections_confirm">Uždaryti visus ryšius?</string>
+    <string name="connection_state_all">Visi</string>
+    <string name="connection_state_active">Aktyvūs</string>
+    <string name="connection_state_closed">Uždaryti</string>
+    <string name="connection_empty_all">Ryšių nėra</string>
+    <string name="connection_empty_active">Aktyvių ryšių nėra</string>
+    <string name="connection_empty_closed">Uždarytų ryšių nėra</string>
+    <string name="connection_empty_search">Atitinkančių ryšių nėra</string>
+    <string name="connection_sort_date">Data</string>
+    <string name="connection_sort_traffic">Srautas</string>
+    <string name="connection_sort_traffic_total">Bendras srautas</string>
+    <string name="connection_close">Uždaryti</string>
+    <string name="connection_close_all">Uždaryti visus</string>
+    <string name="connection_state">Būsena</string>
+    <string name="connection_details">Ryšio informacija</string>
+    <string name="connection_section_basic">Pagrindinė informacija</string>
+    <string name="connection_section_metadata">Metaduomenys</string>
+    <string name="connection_section_process">Proceso informacija</string>
+    <string name="connection_created_at">Sukurta</string>
+    <string name="connection_closed_at">Uždaryta</string>
+    <string name="connection_duration">Trukmė</string>
+    <string name="connection_uplink">Išsiuntimas</string>
+    <string name="connection_downlink">Atsisiuntimas</string>
+    <string name="connection_inbound">Įeinantis</string>
+    <string name="connection_inbound_type">Įeinančiojo tipas</string>
+    <string name="connection_outbound">Išeinantis</string>
+    <string name="connection_outbound_type">Išeinančiojo tipas</string>
+    <string name="connection_ip_version">IP versija</string>
+    <string name="connection_network">Tinklas</string>
+    <string name="connection_source">Šaltinis</string>
+    <string name="connection_destination">Paskirtis</string>
+    <string name="connection_domain">Domenas</string>
+    <string name="connection_protocol">Protokolas</string>
+    <string name="connection_user">Naudotojas</string>
+    <string name="connection_from_outbound">Iš išeinančiojo</string>
+    <string name="connection_match_rule">Atitikusi taisyklė</string>
+    <string name="connection_chain">Grandinė</string>
+    <string name="connection_process_id">Proceso ID</string>
+    <string name="connection_user_id">Naudotojo ID</string>
+    <string name="connection_user_name">Naudotojo vardas</string>
+    <string name="connection_process_path">Proceso kelias</string>
+    <string name="connection_package_name">Paketo pavadinimas</string>
+
+    <!-- Profiles -->
+    <string name="no_profiles">Nėra sukonfigūruotų profilių</string>
+    <string name="add_profile">Pridėti profilį</string>
+    <string name="update_profile">Atnaujinti profilį</string>
+    <string name="import_remote_profile">Importuoti nuotolinį profilį</string>
+    <string name="import_remote_profile_message">Ar tikrai importuoti nuotolinį profilį %1$s? Konfigūracijai atsisiųsti bus jungiamasi prie %2$s.</string>
+    <string name="import_from_file_description">Importuoti konfigūraciją iš vietinio failo</string>
+    <string name="scan_qr_code_description">Nuskaityti konfigūracijos QR kodą</string>
+    <string name="create_new_profile_description">Sukurti naują profilį nuo nulio</string>
+    <string name="icloud_profile_unsupported">iCloud profiliai šioje platformoje nepalaikomi</string>
+    <string name="profile_name">Pavadinimas</string>
+    <string name="profile_type">Tipas</string>
+    <string name="profile_source">Šaltinis</string>
+    <string name="profile_import_file">Importuoti failą</string>
+    <string name="profile_create">Sukurti</string>
+    <string name="profile_share_url">Bendrinti URL kaip QR kodą</string>
+    <string name="profile_input_required">Privaloma</string>
+    <string name="profile_update">Atnaujinti</string>
+    <string name="profile_auto_update">Automatinis atnaujinimas</string>
+    <string name="profile_auto_update_interval">Automatinio atnaujinimo intervalas (minutėmis)</string>
+    <string name="profile_auto_update_interval_minimum_hint">Mažiausia reikšmė – 15</string>
+    <string name="profile_type_local">Vietinis</string>
+    <string name="profile_type_remote">Nuotolinis</string>
+    <string name="profile_type_remote_updated">Nuotolinis • %s</string>
+    <string name="profile_source_create_new">Sukurti naują</string>
+    <string name="profile_source_import">Importuoti</string>
+    <string name="profile_add_import_file">Importuoti iš failo</string>
+    <string name="profile_add_scan_qr_code">Nuskaityti QR kodą</string>
+    <string name="profile_add_create_manually">Sukurti rankiniu būdu</string>
+    <string name="profile_override">Profilio perrašymas</string>
+    <string name="basic_information">Pagrindinė informacija</string>
+    <string name="remote_configuration">Nuotolinė konfigūracija</string>
+    <string name="last_updated_format">Paskutinį kartą atnaujinta: %s</string>
+    <string name="content">Turinys</string>
+    <string name="json_viewer">JSON peržiūra</string>
+    <string name="json_editor">JSON redaktorius</string>
+    <string name="view_configuration">Peržiūrėti konfigūraciją</string>
+    <string name="save_as_file">Įrašyti kaip failą</string>
+    <string name="share_as_file">Bendrinti kaip failą</string>
+    <string name="save_content_json">Įrašyti turinio JSON failą</string>
+    <string name="share_content_json">Bendrinti turinio JSON failą</string>
+    <string name="unsaved_changes">Neįrašyti pakeitimai</string>
+    <string name="unsaved_changes_message">Turite neįrašytų pakeitimų. Ar norite juos atmesti?</string>
+    <string name="import_profile_confirm_title">Profilio importavimas</string>
+    <string name="import_profile_confirm_message">Importuoti profilį „%s”?</string>
+    <string name="import_action">Importuoti</string>
+
+    <!-- Groups -->
+    <string name="group_selected_title">Pasirinkta</string>
+
+    <!-- Log -->
+    <string name="log_level">Žurnalo lygis</string>
+    <string name="filter_label">Filtras: %s</string>
+    <string name="clear_filter">Išvalyti</string>
+    <string name="clear_logs">Išvalyti žurnalus</string>
+    <string name="search_logs_placeholder">Ieškoti žurnaluose…</string>
+    <string name="logs_copied_to_clipboard">Žurnalai nukopijuoti į iškarpinę</string>
+    <string name="no_logs_to_copy">Nėra žurnalų, kuriuos būtų galima kopijuoti</string>
+    <string name="no_logs_to_share">Nėra žurnalų, kuriuos būtų galima bendrinti</string>
+    <string name="intent_share_logs">Bendrinti žurnalus</string>
+    <string name="selected_count">Pasirinkta: %d</string>
+    <string name="not_selected">Nepasirinkta</string>
+    <string name="save_to_clipboard">Į iškarpinę</string>
+    <string name="save_to_file">Į failą</string>
+
+    <!-- Settings -->
+    <string name="service">Paslauga</string>
+    <string name="core">Branduolys</string>
+    <string name="core_version_title">Branduolio versija</string>
+    <string name="core_data_size">Duomenų dydis</string>
+    <string name="about">Apie</string>
+    <string name="source_code">Šaltinio kodas</string>
+    <string name="sponsor">Remti</string>
+    <string name="working_directory">Darbinis katalogas</string>
+    <string name="beta_settings">Beta nustatymai</string>
+    <string name="disable_deprecated_warnings">Išjungti pasenusių funkcijų įspėjimus</string>
+    <string name="cache_size">Podėlio dydis</string>
+    <string name="clear_cache">Išvalyti podėlį</string>
+    <string name="notification_settings">Pranešimai</string>
+    <string name="enable_notification">Įjungti pranešimus</string>
+    <string name="dynamic_notification">Rodyti realaus laiko greitį pranešime</string>
+    <string name="disable_notification_description">Dėl Android apribojimų pirmiausia turite suteikti leidimą rodyti pranešimus, tada nustatymuose išjungti pranešimų kategoriją.</string>
+    <string name="disable_notification_description_legacy">Dėl Android apribojimų pirmiausia turite suteikti leidimą rodyti pranešimus, tada programos informacijoje išjungti pranešimus.</string>
+    <string name="allow_bypass">Leisti apeiti</string>
+    <string name="allow_bypass_description">Įjungus programos gali apeiti šį VPN ryšį ir tiesiogiai naudoti pagrindinį tinklą.</string>
+    <string name="android_documentation">Android dokumentacija</string>
+    <string name="auto_redirect">Automatinis peradresavimas</string>
+    <string name="auto_redirect_description">Reikia ROOT leidimo</string>
+    <string name="system_http_proxy">Sistemos HTTP tarpinis serveris</string>
+    <string name="update_settings">Atnaujinimo nustatymai</string>
+
+    <!-- Per-App Proxy -->
+    <string name="per_app_proxy">Tarpinis serveris pagal programas</string>
+    <string name="per_app_proxy_mode">Tarpinio serverio režimas</string>
+    <string name="per_app_proxy_mode_include">Įtraukti</string>
+    <string name="per_app_proxy_mode_include_description">Per VPN leidžiamos tik pasirinktos programos</string>
+    <string name="per_app_proxy_mode_exclude">Neįtraukti</string>
+    <string name="per_app_proxy_mode_exclude_description">Pasirinktoms programoms VPN nebus taikomas</string>
+    <string name="per_app_proxy_action_copy">Kopijuoti</string>
+    <string name="per_app_proxy_action_copy_package_name">Paketo pavadinimas</string>
+    <string name="per_app_proxy_action_copy_uid">UID</string>
+    <string name="per_app_proxy_sort_mode">Rūšiuoti</string>
+    <string name="per_app_proxy_sort_mode_name">Pagal pavadinimą</string>
+    <string name="per_app_proxy_sort_mode_package_name">Pagal paketo pavadinimą</string>
+    <string name="per_app_proxy_sort_mode_uid">Pagal UID</string>
+    <string name="per_app_proxy_sort_mode_install_time">Pagal įdiegimo laiką</string>
+    <string name="per_app_proxy_sort_mode_update_time">Pagal atnaujinimo laiką</string>
+    <string name="per_app_proxy_sort_mode_reverse">Atvirkštine tvarka</string>
+    <string name="per_app_proxy_filter">Filtras</string>
+    <string name="per_app_proxy_hide_system_apps">Slėpti sistemos programas</string>
+    <string name="per_app_proxy_hide_offline_apps">Slėpti neprisijungusias programas</string>
+    <string name="per_app_proxy_hide_disabled_apps">Slėpti išjungtas programas</string>
+    <string name="per_app_proxy_select">Pasirinkti</string>
+    <string name="per_app_proxy_select_all">Pasirinkti viską</string>
+    <string name="per_app_proxy_select_none">Atžymėti viską</string>
+    <string name="per_app_proxy_backup">Atsarginė kopija</string>
+    <string name="per_app_proxy_import">Importuoti iš iškarpinės</string>
+    <string name="per_app_proxy_export">Eksportuoti į iškarpinę</string>
+    <string name="per_app_proxy_scan">Nuskaityti</string>
+    <string name="per_app_proxy_scan_china_apps">Kinijos programos</string>
+    <string name="per_app_proxy_manage">Tvarkyti</string>
+    <string name="content_description_app_icon">Programos piktograma</string>
+    <string name="per_app_proxy_managed_mode">Valdomas režimas</string>
+    <string name="per_app_proxy_managed_mode_description">Automatiškai neįtraukti Kinijos programų</string>
+    <string name="per_app_proxy_package_query_mode">Režimas</string>
+    <string name="per_app_proxy_shizuku_required">Įdiegus iš Play Store, tarpiniam serveriui pagal programas reikia Shizuku. Google Play neleidžia mums naudoti leidimo QUERY_ALL_PACKAGES (nors kitoms panašioms programoms to nedraudžia), o jis būtinas programų sąrašui gauti.</string>
+    <string name="per_app_proxy_root_required">Įdiegus iš Play Store, tarpiniam serveriui pagal programas reikia ROOT. Google Play neleidžia mums naudoti leidimo QUERY_ALL_PACKAGES (nors kitoms panašioms programoms to nedraudžia), o jis būtinas programų sąrašui gauti.</string>
+    <string name="privileged_access_required">Norint gauti visą programų sąrašą, reikia Root arba Shizuku prieigos</string>
+
+    <!-- Permissions -->
+    <string name="background_permission">Leidimas veikti fone</string>
+    <string name="background_permission_description">Suteikite reikiamus leidimus, kad VPN veiktų tinkamai.\n\nJei naudojate Kinijos bendrovės pagamintą įrenginį, suteikus leidimą ši kortelė gali neišnykti.</string>
+    <string name="request_background_permission">Ignoruoti akumuliatoriaus optimizavimą</string>
+    <string name="location_permission_title">Vietovės leidimas</string>
+    <string name="location_permission_description">Jūsų profilyje yra &lt;strong&gt;&lt;tt&gt;wifi_ssid&lt;/tt&gt; arba &lt;tt&gt;wifi_bssid&lt;/tt&gt; maršruto parinkimo taisyklių&lt;/strong&gt;. Kad jos veiktų, sing-box &lt;strong&gt;fone&lt;/strong&gt; naudoja &lt;strong&gt;vietovės&lt;/strong&gt; leidimą informacijai apie prijungtą Wi-Fi tinklą gauti. Ši informacija bus naudojama &lt;strong&gt;tik maršrutui parinkti&lt;/strong&gt;.</string>
+    <string name="location_permission_background_description">Android 10 ir naujesnėse versijose reikia &lt;strong&gt;vietovės fone&lt;/strong&gt; leidimo. Norėdami jį suteikti, pasirinkite &lt;strong&gt;Leisti visada&lt;/strong&gt;.</string>
+    <string name="local_network_permission_title">Vietinio tinklo leidimas</string>
+    <string name="local_network_permission_description">Android 17 ir naujesnėse versijose reikia vietinio tinklo leidimo, kad būtų galima pasiekti jūsų Wi-Fi arba eterneto tinklą. Android jo prašo kaip leidimo „Netoliese esantys įrenginiai”.</string>
+    <string name="notification_permission_title">Pranešimų leidimas</string>
+    <string name="notification_permission_required_description">Be leidimo siųsti pranešimus sing-box negali rodyti tinklo greičio realiuoju laiku. Prieš paleisdami paslaugą, suteikite leidimą arba išjunkite tinklo greičio realiuoju laiku pranešimą.</string>
+    <string name="root_access_required">Reikia Root prieigos</string>
+    <string name="root_access_denied">Root prieiga atmesta</string>
+
+    <!-- Updates -->
+    <string name="check_update">Tikrinti naujinius</string>
+    <string name="check_update_automatic">Automatinis naujinių tikrinimas</string>
+    <string name="check_update_prompt_play">Ar norite įjungti automatinį naujinių tikrinimą per **Play Store**?</string>
+    <string name="check_update_prompt_github">Ar norite įjungti automatinį naujinių tikrinimą per **GitHub**?</string>
+    <string name="update_source">Naujinių šaltinis</string>
+    <string name="update_source_github">GitHub</string>
+    <string name="update_source_fdroid">F-Droid</string>
+    <string name="github_token">GitHub prieigos raktas</string>
+    <string name="github_token_description">Gauti didesnius GitHub API užklausų limitus</string>
+    <string name="update_track">Naujinių kanalas</string>
+    <string name="update_track_stable">Stabilus</string>
+    <string name="update_track_beta">Beta</string>
+    <string name="update_track_not_supported">Dabartinis kanalas kol kas nepalaiko naujinių tikrinimo</string>
+    <string name="view_release">Peržiūrėti leidimą</string>
+    <string name="downloading">Atsisiunčiama…</string>
+    <string name="exporting">Eksportuojama…</string>
+    <string name="no_updates_available">Naujinių nėra</string>
+    <string name="new_version_available">Yra nauja versija: %s</string>
+    <string name="auto_update">Automatinis atnaujinimas</string>
+    <string name="auto_update_description">Automatiškai atsisiųsti ir įdiegti naujinius fone</string>
+    <string name="fdroid_mirror">F-Droid veidrodis</string>
+    <string name="fdroid_mirror_test_all">Pasirinkti automatiškai pagal delsą</string>
+    <string name="fdroid_mirror_testing">Tikrinama…</string>
+    <string name="fdroid_mirror_latency">%d ms</string>
+    <string name="fdroid_mirror_failed">Nepavyko</string>
+    <string name="fdroid_mirror_add">Pridėti veidrodį</string>
+    <string name="fdroid_mirror_name_hint">Pavadinimas</string>
+    <string name="fdroid_mirror_url_hint">URL</string>
+    <string name="fdroid_mirror_custom">Pasirinktinis</string>
+    <string name="fdroid_mirror_invalid_url">Netinkamas URL</string>
+    <string name="fdroid_mirror_add_action">Pridėti</string>
+    <string name="fdroid_mirror_delete">Ištrinti</string>
+
+    <!-- Silent Install -->
+    <string name="silent_install">Tylusis diegimas</string>
+    <string name="silent_install_description">Diegti naujinius be naudotojo veiksmų</string>
+    <string name="silent_install_method">Diegimo būdas</string>
+    <string name="silent_install_verify_failed">%s nepasiekiamas arba leidimas atmestas</string>
+    <string name="install_method_package_installer">PackageInstaller</string>
+    <string name="install_method_shizuku">Shizuku</string>
+    <string name="install_method_root">ROOT</string>
+    <string name="package_installer_not_available">Diegimo leidimas nesuteiktas</string>
+    <string name="grant_install_permission">Suteikti diegimo leidimą</string>
+    <string name="grant_install_permission_description">Leisti diegti programas iš šio šaltinio</string>
+
+    <!-- Shizuku -->
+    <string name="shizuku_not_available">Shizuku neįdiegta arba neveikia</string>
+    <string name="shizuku_description">Shizuku leidžia programoms tiesiogiai naudoti sistemos API su didesnėmis teisėmis</string>
+    <string name="get_shizuku">Gauti Shizuku</string>
+    <string name="start_shizuku">Paleisti Shizuku</string>
+    <string name="request_shizuku">Prašyti Shizuku leidimo</string>
+
+    <!-- Time -->
+    <string name="time_just_now">Ką tik</string>
+    <string name="time_yesterday">Vakar</string>
+    <string name="time_now">Dabar</string>
+    <string name="time_yesterday_short">1 d.</string>
+    <string name="time_minutes_short">%d min.</string>
+    <string name="time_hours_short">%d val.</string>
+    <string name="time_days_short">%d d.</string>
+    <plurals name="time_minutes_ago">
+        <item quantity="one">prieš %d minutę</item>
+        <item quantity="few">prieš %d minutes</item>
+        <item quantity="many">prieš %d minutės</item>
+        <item quantity="other">prieš %d minučių</item>
+    </plurals>
+    <plurals name="time_hours_ago">
+        <item quantity="one">prieš %d valandą</item>
+        <item quantity="few">prieš %d valandas</item>
+        <item quantity="many">prieš %d valandos</item>
+        <item quantity="other">prieš %d valandų</item>
+    </plurals>
+    <plurals name="time_days_ago">
+        <item quantity="one">prieš %d dieną</item>
+        <item quantity="few">prieš %d dienas</item>
+        <item quantity="many">prieš %d dienos</item>
+        <item quantity="other">prieš %d dienų</item>
+    </plurals>
+
+    <!-- Menu -->
+    <string name="menu_undo">Anuliuoti</string>
+    <string name="menu_redo">Perdaryti</string>
+    <string name="menu_format">Formatuoti</string>
+    <string name="menu_delete">Ištrinti</string>
+    <string name="menu_share">Bendrinti</string>
+
+    <!-- Errors -->
+    <string name="error_title">Klaida</string>
+    <string name="error_missing_vpn_permission">Trūksta VPN leidimo</string>
+    <string name="error_empty_configuration">Tuščia konfigūracija</string>
+    <string name="error_empty_file">Tuščias failas</string>
+    <string name="error_decode_profile">Nepavyko iškoduoti profilio: %s</string>
+    <string name="error_invalid_configuration">Netinkama sing-box konfigūracija: %s</string>
+    <string name="error_profile_not_found">Profilis nerastas</string>
+    <string name="error_configuration_file_not_found">Konfigūracijos failas nerastas</string>
+    <string name="error_invalid_remote_profile_uri">Netinkamas sing-box nuotolinio profilio URI</string>
+    <string name="error_parse_profile_link">Nepavyko išanalizuoti profilio nuorodos</string>
+    <string name="error_start_command_server">Komandų serverio paleidimas</string>
+    <string name="error_create_service">Paslaugos kūrimas</string>
+    <string name="error_start_service">Paslaugos paleidimas</string>
+    <string name="error_deprecated_warning">Pasenusios funkcijos įspėjimas</string>
+    <string name="error_deprecated_documentation">Dokumentacija</string>
+    <string name="file_manager_missing">Jūsų įrenginyje nėra standartinio Android failų parinkiklio. Įdiekite jį, pvz., Material Files.</string>
+    <string name="no_file_manager">Failų tvarkytuvė nerasta</string>
+
+    <!-- Failed Operations -->
+    <string name="failed_save_profile">Nepavyko įrašyti profilio: %s</string>
+    <string name="failed_save_logs">Nepavyko įrašyti žurnalų: %s</string>
+    <string name="failed_share_logs">Nepavyko bendrinti žurnalų: %s</string>
+    <string name="failed_read_configuration">Nepavyko perskaityti konfigūracijos: %s</string>
+    <string name="failed_export_configuration">Nepavyko eksportuoti konfigūracijos: %s</string>
+    <string name="failed_update_profile">Nepavyko atnaujinti profilio: %s</string>
+
+    <!-- Success Messages -->
+    <string name="success_profile_saved">Profilis sėkmingai įrašytas</string>
+    <string name="success_logs_saved">Žurnalai sėkmingai įrašyti</string>
+    <string name="success_configuration_saved">Konfigūracija įrašyta</string>
+    <string name="success_configuration_exported">Konfigūracija sėkmingai eksportuota</string>
+    <string name="copied_to_clipboard">Nukopijuota į iškarpinę</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_clipboard_empty">Iškarpinė tuščia</string>
+    <string name="toast_copied_to_clipboard">Eksportuota į iškarpinę</string>
+    <string name="toast_imported_from_clipboard">Importuota iš iškarpinės</string>
+
+    <!-- Scanning -->
+    <string name="profile_add_scan_use_front_camera">Priekinė kamera</string>
+    <string name="profile_add_scan_use_vendor_analyzer">MLKit analizatorius</string>
+    <string name="profile_add_scan_enable_torch">Žibintuvėlis</string>
+    <string name="message_scanning">Nuskaitoma…</string>
+    <string name="message_scan_app_no_apps_found">Atitinkančių programų nerasta</string>
+    <string name="message_scan_app_found">Rastos šios programos. Pasirinkite norimą veiksmą.</string>
+
+    <!-- Icon Selection -->
+    <string name="icon">Piktograma</string>
+    <plurals name="icon_count">
+        <item quantity="one">%d piktograma</item>
+        <item quantity="few">%d piktogramos</item>
+        <item quantity="many">%d piktogramos</item>
+        <item quantity="other">%d piktogramų</item>
+    </plurals>
+    <string name="no_icons_found">Piktogramų nerasta</string>
+    <string name="no_icons_match">Nėra piktogramų, atitinkančių „%s”</string>
+    <string name="profile_icon">Profilio piktograma</string>
+    <string name="select_icon">Pasirinkti piktogramą</string>
+    <string name="select_profile_icon">Pasirinkti profilio piktogramą</string>
+    <string name="search_icons_placeholder">Ieškoti piktogramų…</string>
+    <string name="search_icons">Ieškoti piktogramų</string>
+    <string name="close_search">Uždaryti paiešką</string>
+    <string name="current_icon_format">Dabartinė: %s</string>
+    <string name="categories">Kategorijos</string>
+    <string name="all_icons">Visos piktogramos</string>
+    <string name="back_to_categories">Atgal į kategorijas</string>
+
+    <!-- QR Code -->
+
+    <!-- QR Stream (QRS) -->
+    <string name="share_as_qrs">Bendrinti kaip QR srautą</string>
+    <string name="qrs_fps">kadr./s</string>
+    <string name="qrs_slice_size">Dalies dydis</string>
+    <string name="qrs_what_is_qrs">Kas yra QRS</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">Ieškoti dokumente</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="content_description_back">Atgal</string>
+    <string name="content_description_scroll_to_bottom">Slinkti į apačią</string>
+    <string name="content_description_exit_selection_mode">Išeiti iš žymėjimo režimo</string>
+    <string name="content_description_copy_selected">Kopijuoti pažymėtus</string>
+    <string name="content_description_clear_search">Išvalyti paiešką</string>
+    <string name="content_description_qr_code">QR kodas</string>
+    <string name="content_description_resume_logs">Tęsti žurnalų rodymą</string>
+    <string name="content_description_pause_logs">Pristabdyti žurnalų rodymą</string>
+    <string name="content_description_collapse_search">Suskleisti paiešką</string>
+    <string name="content_description_search_logs">Ieškoti žurnaluose</string>
+    <string name="content_description_more_options">Daugiau parinkčių</string>
+
+    <!-- Tools -->
+    <string name="title_tools">Įrankiai</string>
+    <string name="title_network">Tinklas</string>
+    <string name="network_quality">Tinklo kokybė</string>
+    <string name="network_quality_url">URL</string>
+    <string name="network_quality_serial">Nuosekliai</string>
+    <string name="network_quality_http3">HTTP/3</string>
+    <string name="network_quality_max_runtime">Didžiausia trukmė</string>
+    <string name="network_quality_max_runtime_30s">30 s</string>
+    <string name="network_quality_max_runtime_60s">60 s</string>
+    <string name="network_quality_start">Pradėti testą</string>
+    <string name="network_quality_cancel">Atšaukti testą</string>
+    <string name="network_quality_idle_latency">Delsa neveikos metu</string>
+    <string name="network_quality_download">Atsisiuntimas</string>
+    <string name="network_quality_upload">Išsiuntimas</string>
+    <string name="network_quality_download_rpm">Atsisiuntimo RPM</string>
+    <string name="network_quality_upload_rpm">Išsiuntimo RPM</string>
+    <string name="network_quality_confidence_high">Patikimumas: aukštas</string>
+    <string name="network_quality_confidence_medium">Patikimumas: vidutinis</string>
+    <string name="network_quality_confidence_low">Patikimumas: žemas</string>
+    <string name="network_quality_metered_title">Matuojamas ryšys</string>
+    <string name="network_quality_metered_message">Naudojate matuojamą ryšį. Šis testas sunaudos daug duomenų.</string>
+    <string name="network_quality_metered_continue">Tęsti</string>
+    <string name="tool_configuration">Konfigūracija</string>
+    <string name="tool_results">Rezultatai</string>
+    <string name="tool_outbound">Išeinantis</string>
+    <string name="tool_default_outbound">Numatytasis</string>
+
+    <!-- Tailscale -->
+    <string name="tailscale_endpoints">Galiniai taškai</string>
+
+    <string name="tailscale_status">Būklė</string>
+    <string name="tailscale_state">Būsena</string>
+    <string name="tailscale_network">Tinklas</string>
+    <string name="tailscale_hostname">Kompiuterio vardas</string>
+    <string name="tailscale_open_auth_url">Atidaryti autentifikavimo URL</string>
+    <string name="tailscale_open_auth_url_qr_code">Rodyti autentifikavimo URL QR kodą</string>
+    <string name="tailscale_this_device">Šis įrenginys</string>
+    <string name="tailscale_logout">Atsijungti</string>
+    <string name="tailscale_reauthenticate">Autentifikuoti iš naujo</string>
+    <string name="tailscale_connected">Prisijungta</string>
+    <string name="tailscale_not_connected">Neprisijungta</string>
+    <string name="tailscale_addresses">Tailscale adresai</string>
+    <string name="tailscale_details">Išsami informacija</string>
+    <string name="tailscale_key_expiry">Rakto galiojimo pabaiga</string>
+    <string name="tailscale_exit_node">Išėjimo mazgas</string>
+    <string name="tailscale_active">Aktyvus</string>
+    <string name="tailscale_ping">Ping</string>
+    <string name="tailscale_ping_start">Pradėti</string>
+    <string name="tailscale_ping_stop">Stabdyti</string>
+    <string name="tailscale_ping_direct">Tiesioginis ryšys</string>
+    <string name="tailscale_ping_derp">Ryšys per DERP retransliatorių</string>
+    <string name="tailscale_ping_peer_relay">Ryšys per mazgo retransliatorių</string>
+    <string name="tailscale_ping_endpoint">Galinis taškas</string>
+    <string name="tailscale_ping_derp_region">DERP regionas</string>
+    <string name="tailscale_ping_peer_relay_address">Mazgo retransliatorius</string>
+    <string name="tailscale_ping_connecting">Jungiamasi…</string>
+    <string name="tailscale_ping_no_data">Duomenų nėra</string>
+    <string name="tailscale_shared_in">Bendrinamas</string>
+    <string name="tailscale_expired">Nebegalioja</string>
+    <string name="tailscale_expires_relative">Nustoja galioti %1$s</string>
+    <string name="tailscale_key_expiry_disabled">Rakto galiojimo pabaiga išjungta</string>
+    <string name="tailscale_last_seen">Paskutinį kartą matytas</string>
+    <string name="tailscale_available">Pasiekiama</string>
+    <string name="tailscale_yes">Taip</string>
+
+    <!-- Tailscale SSH -->
+    <string name="tailscale_ssh_connect">Prisijungti per SSH</string>
+    <string name="tailscale_ssh_options">SSH parinktys</string>
+    <string name="tailscale_ssh_username">Naudotojo vardas</string>
+    <string name="tailscale_ssh_terminal_type">Terminalo tipas</string>
+    <string name="tailscale_ssh_remember_options">Įsiminti SSH parinktis</string>
+    <string name="tailscale_ssh_quick_connect">Greitasis prisijungimas</string>
+    <string name="tailscale_ssh_quick_connect_description">Įjungę galėsite greitai prisijungti prie šio mazgo per kontekstinį meniu (ilgai paspaudę) Tailscale įraše skiltyje „Įrankiai” ir mazgų sąrašo įrašuose.\n\nŠis mazgas taip pat bus rodomas meniu „Nauja sesija”, kai būsite prisijungę prie kitų mazgų per SSH.</string>
+    <string name="tailscale_ssh_terminal_hint">Terminalo išvaizdą galite tinkinti skiltyje „Nustatymai” → „Ghostty konfigūracija”.</string>
+    <string name="tailscale_ssh_connect_button">Prisijungti</string>
+    <string name="tailscale_ssh_connecting">Jungiamasi…</string>
+    <string name="tailscale_ssh_no_sessions">Aktyvių sesijų nėra</string>
+    <string name="terminal_session_ended">Sesija baigta</string>
+    <string name="terminal_press_any_key">paspauskite bet kurį klavišą</string>
+    <string name="tailscale_ssh_new_session">Nauja sesija</string>
+    <string name="tailscale_ssh_close_session">Uždaryti sesiją</string>
+    <string name="terminal_notification_channel">Terminalo pranešimai</string>
+
+    <!-- Terminal Configuration -->
+    <string name="tailscale_terminal_config">Ghostty konfigūracija</string>
+    <string name="tailscale_terminal_light_theme">Šviesi tema</string>
+    <string name="tailscale_terminal_dark_theme">Tamsi tema</string>
+    <string name="tailscale_terminal_font_config">Šriftas</string>
+    <string name="tailscale_terminal_font">Šriftų šeima</string>
+    <string name="tailscale_terminal_font_size">Šrifto dydis</string>
+    <string name="tailscale_terminal_font_system">Sistemos šriftai</string>
+    <string name="tailscale_terminal_font_imported">Importuoti šriftai</string>
+    <string name="tailscale_terminal_import_font">Importuoti iš failo</string>
+    <string name="tailscale_terminal_manage_fonts">Tvarkyti importuotus šriftus</string>
+    <string name="tailscale_terminal_manage_fonts_done">Atlikta</string>
+    <string name="tailscale_terminal_search_themes">Ieškoti temų</string>
+    <string name="tailscale_terminal_light_config">Šviesi konfigūracija</string>
+    <string name="tailscale_terminal_dark_config">Tamsi konfigūracija</string>
+    <string name="tailscale_terminal_theme">Tema</string>
+    <string name="tailscale_terminal_custom_config">Pasirinktinė konfigūracija</string>
+    <string name="tailscale_terminal_edit_custom_config">Redaguoti pasirinktinę konfigūraciją</string>
+    <string name="tailscale_terminal_light_custom_config">Šviesi pasirinktinė konfigūracija</string>
+    <string name="tailscale_terminal_dark_custom_config">Tamsi pasirinktinė konfigūracija</string>
+    <string name="tailscale_terminal_font_follow_theme">Pagal temą</string>
+    <string name="tailscale_terminal_import_config">Importuoti iš failo</string>
+
+    <!-- Taildrop -->
+    <plurals name="taildrop_file_count">
+        <item quantity="one">%1$d failas</item>
+        <item quantity="few">%1$d failai</item>
+        <item quantity="many">%1$d failo</item>
+        <item quantity="other">%1$d failų</item>
+    </plurals>
+    <string name="taildrop_send">Siųsti</string>
+    <string name="taildrop_receive">Gauti</string>
+    <string name="taildrop_files">Failai</string>
+    <string name="taildrop_to">gavėjas: %1$s</string>
+    <string name="taildrop_from">siuntėjas: %1$s</string>
+    <string name="taildrop_save">Įrašyti</string>
+    <string name="taildrop_share">Bendrinti</string>
+    <string name="taildrop_delete">Ištrinti</string>
+    <string name="taildrop_drop_zone">Nuvilkite failus čia, kad juos išsiųstumėte, arba palieskite, kad pasirinktumėte</string>
+    <string name="taildrop_done">Atlikta</string>
+    <string name="taildrop_no_targets">Nėra įrenginių, galinčių gauti failus</string>
+    <string name="taildrop_no_files_selected">Nepasirinkta jokių failų</string>
+    <string name="taildrop_connecting">Jungiamasi…</string>
+    <string name="taildrop_dismiss">Paslėpti</string>
+    <string name="taildrop_open_app">Atidaryti sing-box</string>
+    <string name="taildrop_notification_title">Siunčiami failai</string>
+
+    <!-- STUN Test -->
+    <string name="stun_test">STUN testas</string>
+    <string name="stun_server">Serveris</string>
+    <string name="stun_start">Pradėti testą</string>
+    <string name="stun_cancel">Atšaukti testą</string>
+    <string name="stun_external_address">Išorinis adresas</string>
+    <string name="stun_latency">Delsa</string>
+    <string name="stun_nat_mapping">NAT susiejimas</string>
+    <string name="stun_nat_filtering">NAT filtravimas</string>
+    <string name="stun_nat_type_detection">NAT tipo nustatymas</string>
+    <string name="stun_nat_not_supported">Serveris nepalaiko</string>
+
+    <!-- Shared Report -->
+    <string name="report_empty">Tuščia</string>
+    <string name="report_section_reports">Ataskaitos</string>
+    <string name="report_section_files">Failai</string>
+    <string name="report_delete_all">Ištrinti viską</string>
+    <string name="report_share">Bendrinti</string>
+    <string name="report_with_config">Su konfigūracija</string>
+    <string name="report_with_log">Su žurnalu</string>
+    <string name="report_share_privacy_warning">Žurnaluose ir konfigūracijos failuose gali būti privačios informacijos, todėl jų nereikėtų skelbti viešai.</string>
+    <string name="report_share_privacy_warning_config">Konfigūracijos failuose gali būti privačios informacijos, todėl jų nereikėtų skelbti viešai.</string>
+    <string name="report_with_age_encryption">Šifruoti su age projektui Project S</string>
+    <string name="report_age_encryption_description">[age](https://github.com/filosottile/age) – modernus ir saugus asimetrinio šifravimo įrankis. Įjungus ZIP failas šifruojamas šio projekto viešuoju raktu, todėl jį galima skelbti viešai, pvz., GitHub problemų pranešimuose.</string>
+    <string name="report_metadata">Metaduomenys</string>
+    <string name="report_configuration">Konfigūracija</string>
+    <string name="service_not_started">Paslauga nepaleista</string>
+    <string name="service_reload_required">Įkelkite paslaugą iš naujo, kad pakeitimai būtų pritaikyti</string>
+    <string name="service_restart_required">Paleiskite paslaugą iš naujo, kad pakeitimai būtų pritaikyti</string>
+
+    <!-- Crash Report -->
+    <string name="crash_report">Strigčių ataskaita</string>
+    <string name="crash_report_go_log">Go strigties žurnalas</string>
+    <string name="crash_report_jvm_log">JVM strigties žurnalas</string>
+    <string name="crash_report_description">Įvykus strigčiai gausite ataskaitą.</string>
+
+    <!-- OOM Report -->
+    <string name="oom_report">OOM ataskaita</string>
+    <string name="oom_report_description">Kai įjungtas atminties limitas, gausite ataskaitą, jei paslaugos naudojama atmintis viršys limitą. Ataskaitos rinkimą taip pat galite paleisti rankiniu būdu.</string>
+    <string name="oom_report_fetch">Gauti atminties ataskaitą</string>
+    <string name="oom_report_enable_memory_limit">Įjungti atminties limitą</string>
+    <string name="oom_report_enable_memory_limit_description">Nustatyti paslaugai minkštąjį atminties limitą. Paslauga atliks įvairius veiksmus, kad neviršytų šio limito.</string>
+    <string name="oom_report_memory_limit">Atminties limitas</string>
+    <string name="oom_report_kill_connections">Nutraukti ryšius</string>
+    <string name="oom_report_kill_connections_description">Kai paslaugos naudojama atmintis viršija limitą, nutraukti visus ryšius atminčiai atlaisvinti.</string>
+
+    <!-- Power Report -->
+    <string name="power_report">Energijos ataskaita</string>
+    <string name="power_report_enable">Įjungti energijos ataskaitą</string>
+    <string name="power_report_enable_description">Kiekvieną kartą paleidus paslaugą įrašoma ataskaita</string>
+
+    <!-- Xposed Module -->
+    <string name="xposed_description">Privilegijuoti sing-box patobulinimai</string>
+
+    <!-- Privileged Enhancement -->
+    <string name="privilege_module_title">Privilegijų moduliai</string>
+    <string name="lsposed_module_activated">LSPosed modulis aktyvuotas</string>
+    <string name="lsposed_module_pending_update">Laukiama LSPosed modulio atnaujinimo</string>
+    <string name="lsposed_module_pending_downgrade">Laukiama LSPosed modulio senesnės versijos įdiegimo</string>
+    <string name="lsposed_module_not_activated">LSPosed modulis neaktyvuotas</string>
+    <string name="privilege_settings">Privilegijuoti patobulinimai</string>
+    <string name="privilege_settings_hide_title">Slėpimas</string>
+    <string name="privilege_settings_hide_description">Neleisti pasirinktoms programoms aptikti VPN</string>
+    <string name="privilege_settings_hide_manage">Tvarkyti</string>
+    <string name="privilege_settings_hide_test">Vykdyti testą</string>
+    <string name="privilege_settings_hide_test_result">Testo rezultatas</string>
+    <string name="privilege_settings_hide_test_running">Vykdomi aptikimo testai…</string>
+    <string name="privilege_settings_hide_test_not_detected">Neaptikta</string>
+    <string name="privilege_settings_interface_rename_title">Sąsajos pervadinimas</string>
+    <string name="privilege_settings_interface_prefix">Sąsajos priešdėlis</string>
+    <string name="privilege_settings_vpn_detection_title">VPN aptikimas</string>
+    <string name="privilege_settings_view_logs">Peržiūrėti žurnalus</string>
+    <string name="privilege_settings_export_debug">Eksportuoti derinimo informaciją</string>
+    <string name="privilege_settings_hook_logs_empty">Žurnalų nėra</string>
+    <string name="hook_log_error_service_unavailable">Ryšio paslauga nepasiekiama. Paleiskite įrenginį iš naujo arba aktyvuokite LSPosed modulį.</string>
+    <string name="hook_log_error_transaction_failed">Hook operacija atmesta. Paleiskite įrenginį iš naujo, kad būtų įkeltas LSPosed modulis.</string>
+    <string name="hook_log_error_remote">Nuotolinė klaida skaitant žurnalus.</string>
+    <string name="hook_log_error_protocol">Žurnalų protokolas nesutampa. Paleiskite įrenginį iš naujo, kad būtų atnaujintas LSPosed modulis.</string>
+    <string name="hook_log_error_unknown">Nežinoma klaida.</string>
+    <string name="privilege_settings_export_debug_complete">Eksportavimas baigtas</string>
+    <string name="privilege_settings_export_debug_message">Šiame faile yra privačios informacijos, todėl jo nereikėtų bendrinti viešai. Dydis: %s</string>
+    <string name="privilege_settings_export_debug_failed">Nepavyko eksportuoti derinimo informacijos: %s</string>
+    <string name="privilege_settings_risky_app_title">Įspėjimas</string>
+    <string name="privilege_settings_risky_vpn_message_single">Ši programa yra VPN programa. Slepiant VPN nuo aptikimo gali kilti problemų: %1$s</string>
+    <string name="privilege_settings_risky_vpn_message_multi">Šios programos yra VPN programos. Slepiant VPN nuo aptikimo gali kilti problemų: %1$s</string>
+    <string name="privilege_settings_risky_management_message_single">Ši programa turi tinklo valdymo leidimus. Slepiant VPN nuo aptikimo gali kilti problemų: %1$s</string>
+    <string name="privilege_settings_risky_management_message_multi">Šios programos turi tinklo valdymo leidimus. Slepiant VPN nuo aptikimo gali kilti problemų: %1$s</string>
+    <string name="privilege_module_restart_action">Paleisti iš naujo</string>
+    <string name="privilege_module_restart_failed">Nepavyko paprašyti paleisti iš naujo: %1$s</string>
+    <string name="privilege_module_restart_notification_title">Reikia paleisti iš naujo</string>
+    <string name="privilege_module_restart_notification_message">LSPosed modulis atnaujintas. Paleiskite įrenginį iš naujo, kad pakeitimai būtų pritaikyti.</string>
+    <string name="privilege_module_restart_channel">LSPosed modulis</string>
+
+    <!-- Remote Control -->
+    <string name="remote_control">Nuotolinis valdymas</string>
+    <string name="remote_no_servers">Serverių nėra</string>
+    <string name="remote_new_server">Naujas serveris</string>
+    <string name="remote_edit_server">Serverio redagavimas</string>
+    <string name="remote_local_device">Vietinis įrenginys</string>
+    <string name="remote_manage_servers">Tvarkyti serverius…</string>
+    <string name="remote_secret">Slaptas raktas</string>
+    <string name="remote_optional">Neprivaloma</string>
+    <string name="remote_connecting">Jungiamasi…</string>
+    <string name="remote_disconnect">Atsijungti</string>
+    <string name="remote_invalid_url">Netinkamas serverio URL: %1$s. Tikimasi host:port, http://host:port arba https://host:port</string>
+    <string name="remote_connect_failed">Nepavyko prisijungti prie nuotolinio serverio %1$s</string>
+    <string name="remote_disconnected_from">Atsijungta nuo nuotolinio serverio %1$s</string>
+    <string name="remote_checking">Tikrinama…</string>
+    <string name="remote_available">Pasiekiamas</string>
+    <string name="remote_unavailable">Nepasiekiamas</string>
+
+    <string name="title_services">Paslaugos</string>
+    <string name="usbip_no_server">usbip-server nerastas</string>
+    <string name="usbip_no_devices">Pasirinkite USB įrenginį, kurį norite bendrinti per šį usbip-server.</string>
+    <string name="usbip_no_usb_devices">Neprijungta jokių USB įrenginių</string>
+    <string name="usbip_connect_device">Prijungti USB įrenginį</string>
+    <string name="usbip_detach">Atjungti</string>
+    <string name="usbip_state_attaching">Prijungiama…</string>
+    <string name="usbip_state_ready">Parengta</string>
+    <string name="usbip_state_error">Klaida</string>
+    <string name="usbip_state_idle">Neaktyvus</string>
+    <string name="usbip_state_attached">Prijungta</string>
+    <string name="usbip_state_unavailable">Nepasiekiama</string>
+    <string name="usbip_identity">Tapatybė</string>
+    <string name="usbip_connection">Ryšys</string>
+    <string name="usbip_class_interfaces">Klasė ir sąsajos</string>
+    <string name="usbip_product">Produktas</string>
+    <string name="usbip_serial">Serijos numeris</string>
+    <string name="usbip_version">Versija</string>
+    <string name="usbip_bus_id">Magistralės ID</string>
+    <string name="usbip_backend">Vidinė sistema</string>
+    <string name="usbip_speed">Greitis</string>
+    <string name="usbip_bus_device">Magistralė / įrenginys</string>
+    <string name="usbip_device_class">Įrenginio klasė</string>
+    <string name="usbip_configuration">Konfigūracija</string>
+    <string name="usbip_interface">Sąsaja %1$d</string>
+    <string name="usbip_notification_title">USB/IP bendrinimas</string>
+    <plurals name="usbip_notification_text">
+        <item quantity="one">Bendrinamas %1$d USB įrenginys</item>
+        <item quantity="few">Bendrinami %1$d USB įrenginiai</item>
+        <item quantity="many">Bendrinama %1$d USB įrenginio</item>
+        <item quantity="other">Bendrinama %1$d USB įrenginių</item>
+    </plurals>
+
+    <string name="endpoint_status">Būklė</string>
+    <string name="endpoint_state">Būsena</string>
+    <string name="endpoint_authentication">Autentifikavimas</string>
+    <string name="endpoint_open_auth_url">Atidaryti autentifikavimo URL</string>
+    <string name="endpoint_open_auth_url_qr_code">Rodyti autentifikavimo URL QR kodą</string>
+    <string name="endpoint_server">Serveris</string>
+    <string name="endpoint_network">Tinklas</string>
+    <string name="endpoint_cipher">Šifras</string>
+    <string name="endpoint_flavor">Variantas</string>
+    <string name="endpoint_transport">Transportas</string>
+    <string name="endpoint_connected">Prisijungta</string>
+    <string name="endpoint_username">Naudotojo vardas</string>
+    <string name="endpoint_password">Slaptažodis</string>
+    <string name="endpoint_response">Atsakymas</string>
+    <string name="endpoint_submit">Pateikti</string>
+    <string name="endpoint_continue">Tęsti</string>
+    <string name="endpoint_verifying">Tikrinama</string>
+    <string name="endpoint_globalprotect_sso_unsupported_android">GlobalProtect SAML autentifikavimas naršyklėje Android sistemoje nepalaikomas.</string>
+    <string name="endpoint_browser_cookie_missing">Autentifikavimas naršyklėje baigtas, bet reikiamas VPN slapukas negautas.</string>
+    <string name="endpoint_browser_navigation_failed">Nepavyko įkelti puslapio naršyklėje: %1$s</string>
+    <string name="endpoint_browser_too_many_windows">Autentifikavimo puslapis atidarė per daug naršyklės langų.</string>
+    <string name="endpoint_browser_profile_unavailable">Autentifikavimas naršyklėje šiame įrenginyje nepasiekiamas.</string>
+</resources>

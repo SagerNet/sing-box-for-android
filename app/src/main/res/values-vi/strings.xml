@@ -1,0 +1,732 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- App -->
+    <string name="app_version_title">Phiên bản ứng dụng</string>
+    <string name="badge_new">Mới</string>
+    <string name="language">Ngôn ngữ</string>
+    <string name="system_default">Mặc định hệ thống</string>
+
+    <!-- Common Actions -->
+    <string name="ok">OK</string>
+    <string name="cancel">Hủy</string>
+    <string name="save">Lưu</string>
+    <string name="discard">Hủy bỏ</string>
+    <string name="edit">Sửa</string>
+    <string name="close">Đóng</string>
+    <string name="dismiss">Bỏ qua</string>
+    <string name="stop">Dừng</string>
+    <string name="reset">Đặt lại</string>
+    <string name="destroy">Hủy</string>
+    <string name="clear">Xóa</string>
+    <string name="browse">Duyệt</string>
+    <string name="search">Tìm kiếm</string>
+    <string name="action">Hành động</string>
+    <string name="action_start">Bắt đầu</string>
+    <string name="action_deselect">Bỏ chọn</string>
+    <string name="action_reload">Tải lại</string>
+    <string name="action_restart">Khởi động lại</string>
+    <string name="action_toggle">Bật/tắt</string>
+    <string name="expand">Mở rộng</string>
+    <string name="collapse">Thu gọn</string>
+    <string name="expand_all">Mở rộng tất cả</string>
+    <string name="collapse_all">Thu gọn tất cả</string>
+    <string name="previous">Trước</string>
+    <string name="next">Tiếp</string>
+    <string name="update">Cập nhật</string>
+    <string name="read_more">Đọc thêm</string>
+    <string name="no_thanks">Không, cảm ơn</string>
+    <string name="more_options">Tùy chọn khác</string>
+
+    <!-- Common States -->
+    <string name="enabled">Đã bật</string>
+    <string name="disabled">Đã tắt</string>
+    <string name="loading">Đang tải…</string>
+    <string name="calculating">Đang tính toán...</string>
+    <string name="auto">Tự động</string>
+    <string name="success">Thành công</string>
+    <string name="default_text">Mặc định</string>
+
+    <!-- Navigation Titles -->
+    <string name="title_dashboard">Bảng điều khiển</string>
+    <string name="title_configuration">Hồ sơ</string>
+    <string name="title_log">Nhật ký</string>
+    <string name="title_settings">Cài đặt</string>
+    <string name="title_app_settings">Ứng dụng</string>
+    <string name="title_new_profile">Hồ sơ mới</string>
+    <string name="title_edit_profile">Sửa hồ sơ</string>
+    <string name="title_edit_configuration">Sửa cấu hình</string>
+    <string name="title_groups">Nhóm</string>
+    <string name="title_debug">Gỡ lỗi</string>
+    <string name="title_connections">Kết nối</string>
+    <string name="title_others">Khác</string>
+    <string name="title_scan_result">Kết quả quét</string>
+
+    <!-- Status -->
+    <string name="status_default">Dịch vụ chưa khởi động</string>
+    <string name="status_starting">Đang khởi động</string>
+    <string name="status_stopping">Đang dừng</string>
+    <string name="status_started">Đã khởi động</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_items">Mục bảng điều khiển</string>
+    <string name="memory">Bộ nhớ</string>
+    <string name="goroutines">Goroutine</string>
+    <string name="upload">Tải lên</string>
+    <string name="download">Tải xuống</string>
+    <string name="connections_in">Vào</string>
+    <string name="connections_out">Ra</string>
+    <string name="clash_mode">Chế độ Clash</string>
+    <string name="mode">Chế độ</string>
+    <string name="system_proxy">Proxy hệ thống</string>
+    <string name="url_test">Kiểm tra</string>
+    <string name="drag_handle_to_reorder">Kéo tay cầm để sắp xếp lại các mục</string>
+    <string name="drag_to_reorder">Kéo để sắp xếp lại</string>
+    <string name="reset_order">Đặt lại thứ tự</string>
+
+    <!-- Connections -->
+    <string name="search_connections">Tìm kiếm kết nối…</string>
+    <string name="close_connections_confirm">Đóng tất cả kết nối?</string>
+    <string name="connection_state_all">Tất cả</string>
+    <string name="connection_state_active">Đang hoạt động</string>
+    <string name="connection_state_closed">Đã đóng</string>
+    <string name="connection_empty_all">Không có kết nối</string>
+    <string name="connection_empty_active">Không có kết nối đang hoạt động</string>
+    <string name="connection_empty_closed">Không có kết nối đã đóng</string>
+    <string name="connection_empty_search">Không có kết nối phù hợp</string>
+    <string name="connection_sort_date">Ngày</string>
+    <string name="connection_sort_traffic">Lưu lượng</string>
+    <string name="connection_sort_traffic_total">Tổng lưu lượng</string>
+    <string name="connection_close">Đóng</string>
+    <string name="connection_close_all">Đóng tất cả</string>
+    <string name="connection_state">Trạng thái</string>
+    <string name="connection_details">Chi tiết kết nối</string>
+    <string name="connection_section_basic">Thông tin cơ bản</string>
+    <string name="connection_section_metadata">Siêu dữ liệu</string>
+    <string name="connection_section_process">Thông tin tiến trình</string>
+    <string name="connection_created_at">Thời điểm tạo</string>
+    <string name="connection_closed_at">Thời điểm đóng</string>
+    <string name="connection_duration">Thời lượng</string>
+    <string name="connection_uplink">Đường lên</string>
+    <string name="connection_downlink">Đường xuống</string>
+    <string name="connection_inbound">Inbound</string>
+    <string name="connection_inbound_type">Loại inbound</string>
+    <string name="connection_outbound">Outbound</string>
+    <string name="connection_outbound_type">Loại outbound</string>
+    <string name="connection_ip_version">Phiên bản IP</string>
+    <string name="connection_network">Mạng</string>
+    <string name="connection_source">Nguồn</string>
+    <string name="connection_destination">Đích</string>
+    <string name="connection_domain">Tên miền</string>
+    <string name="connection_protocol">Giao thức</string>
+    <string name="connection_user">Người dùng</string>
+    <string name="connection_from_outbound">Từ outbound</string>
+    <string name="connection_match_rule">Quy tắc khớp</string>
+    <string name="connection_chain">Chuỗi</string>
+    <string name="connection_process_id">ID tiến trình</string>
+    <string name="connection_user_id">ID người dùng</string>
+    <string name="connection_user_name">Tên người dùng</string>
+    <string name="connection_process_path">Đường dẫn tiến trình</string>
+    <string name="connection_package_name">Tên gói</string>
+
+    <!-- Profiles -->
+    <string name="no_profiles">Chưa có hồ sơ nào được cấu hình</string>
+    <string name="add_profile">Thêm hồ sơ</string>
+    <string name="update_profile">Cập nhật hồ sơ</string>
+    <string name="import_remote_profile">Nhập hồ sơ từ xa</string>
+    <string name="import_remote_profile_message">Bạn có chắc chắn muốn nhập hồ sơ từ xa %1$s không? Bạn sẽ kết nối tới %2$s để tải xuống cấu hình.</string>
+    <string name="import_from_file_description">Nhập cấu hình từ tệp cục bộ</string>
+    <string name="scan_qr_code_description">Quét mã QR cấu hình</string>
+    <string name="create_new_profile_description">Tạo hồ sơ mới từ đầu</string>
+    <string name="icloud_profile_unsupported">Hồ sơ iCloud không được hỗ trợ trên nền tảng hiện tại</string>
+    <string name="profile_name">Tên</string>
+    <string name="profile_type">Loại</string>
+    <string name="profile_source">Nguồn</string>
+    <string name="profile_import_file">Nhập tệp</string>
+    <string name="profile_create">Tạo</string>
+    <string name="profile_share_url">Chia sẻ URL dưới dạng mã QR</string>
+    <string name="profile_input_required">Bắt buộc</string>
+    <string name="profile_update">Cập nhật</string>
+    <string name="profile_auto_update">Tự động cập nhật</string>
+    <string name="profile_auto_update_interval">Chu kỳ tự động cập nhật (phút)</string>
+    <string name="profile_auto_update_interval_minimum_hint">Giá trị tối thiểu là 15</string>
+    <string name="profile_type_local">Cục bộ</string>
+    <string name="profile_type_remote">Từ xa</string>
+    <string name="profile_type_remote_updated">Từ xa • %s</string>
+    <string name="profile_source_create_new">Tạo mới</string>
+    <string name="profile_source_import">Nhập</string>
+    <string name="profile_add_import_file">Nhập từ tệp</string>
+    <string name="profile_add_scan_qr_code">Quét mã QR</string>
+    <string name="profile_add_create_manually">Tạo thủ công</string>
+    <string name="profile_override">Ghi đè hồ sơ</string>
+    <string name="basic_information">Thông tin cơ bản</string>
+    <string name="remote_configuration">Cấu hình từ xa</string>
+    <string name="last_updated_format">Cập nhật lần cuối: %s</string>
+    <string name="content">Nội dung</string>
+    <string name="json_viewer">Trình xem JSON</string>
+    <string name="json_editor">Trình chỉnh sửa JSON</string>
+    <string name="view_configuration">Xem cấu hình</string>
+    <string name="save_as_file">Lưu thành tệp</string>
+    <string name="share_as_file">Chia sẻ dưới dạng tệp</string>
+    <string name="save_content_json">Lưu tệp JSON nội dung</string>
+    <string name="share_content_json">Chia sẻ tệp JSON nội dung</string>
+    <string name="unsaved_changes">Thay đổi chưa lưu</string>
+    <string name="unsaved_changes_message">Bạn có thay đổi chưa lưu. Bạn có muốn hủy bỏ chúng không?</string>
+    <string name="import_profile_confirm_title">Nhập hồ sơ</string>
+    <string name="import_profile_confirm_message">Nhập hồ sơ \"%s\"?</string>
+    <string name="import_action">Nhập</string>
+
+    <!-- Groups -->
+    <string name="group_selected_title">Đã chọn</string>
+
+    <!-- Log -->
+    <string name="log_level">Mức nhật ký</string>
+    <string name="filter_label">Bộ lọc: %s</string>
+    <string name="clear_filter">Xóa</string>
+    <string name="clear_logs">Xóa nhật ký</string>
+    <string name="search_logs_placeholder">Tìm kiếm nhật ký…</string>
+    <string name="logs_copied_to_clipboard">Đã sao chép nhật ký vào bảng nhớ tạm</string>
+    <string name="no_logs_to_copy">Không có nhật ký để sao chép</string>
+    <string name="no_logs_to_share">Không có nhật ký để chia sẻ</string>
+    <string name="intent_share_logs">Chia sẻ nhật ký</string>
+    <string name="selected_count">Đã chọn %d</string>
+    <string name="not_selected">Chưa chọn</string>
+    <string name="save_to_clipboard">Vào bảng nhớ tạm</string>
+    <string name="save_to_file">Vào tệp</string>
+
+    <!-- Settings -->
+    <string name="service">Dịch vụ</string>
+    <string name="core">Lõi</string>
+    <string name="core_version_title">Phiên bản lõi</string>
+    <string name="core_data_size">Kích thước dữ liệu</string>
+    <string name="about">Giới thiệu</string>
+    <string name="source_code">Mã nguồn</string>
+    <string name="sponsor">Tài trợ</string>
+    <string name="working_directory">Thư mục làm việc</string>
+    <string name="beta_settings">Cài đặt beta</string>
+    <string name="disable_deprecated_warnings">Tắt cảnh báo lỗi thời</string>
+    <string name="cache_size">Kích thước bộ nhớ đệm</string>
+    <string name="clear_cache">Xóa bộ nhớ đệm</string>
+    <string name="notification_settings">Thông báo</string>
+    <string name="enable_notification">Bật thông báo</string>
+    <string name="dynamic_notification">Hiển thị tốc độ theo thời gian thực trong thông báo</string>
+    <string name="disable_notification_description">Do hạn chế của Android, trước tiên bạn phải cấp quyền thông báo, sau đó vào Cài đặt để tắt danh mục thông báo.</string>
+    <string name="disable_notification_description_legacy">Do hạn chế của Android, trước tiên bạn phải cấp quyền thông báo, sau đó vào Thông tin ứng dụng để tắt thông báo.</string>
+    <string name="allow_bypass">Cho phép bỏ qua</string>
+    <string name="allow_bypass_description">Nếu bật, các ứng dụng có thể bỏ qua kết nối VPN này và sử dụng trực tiếp mạng bên dưới.</string>
+    <string name="android_documentation">Tài liệu Android</string>
+    <string name="auto_redirect">Tự động chuyển hướng</string>
+    <string name="auto_redirect_description">Yêu cầu quyền ROOT</string>
+    <string name="system_http_proxy">Proxy HTTP hệ thống</string>
+    <string name="update_settings">Cài đặt cập nhật</string>
+
+    <!-- Per-App Proxy -->
+    <string name="per_app_proxy">Proxy theo ứng dụng</string>
+    <string name="per_app_proxy_mode">Chế độ proxy</string>
+    <string name="per_app_proxy_mode_include">Bao gồm</string>
+    <string name="per_app_proxy_mode_include_description">Chỉ các ứng dụng đã chọn được đi qua VPN</string>
+    <string name="per_app_proxy_mode_exclude">Loại trừ</string>
+    <string name="per_app_proxy_mode_exclude_description">Các ứng dụng đã chọn sẽ bị loại trừ khỏi VPN</string>
+    <string name="per_app_proxy_action_copy">Sao chép</string>
+    <string name="per_app_proxy_action_copy_package_name">Tên gói</string>
+    <string name="per_app_proxy_action_copy_uid">UID</string>
+    <string name="per_app_proxy_sort_mode">Sắp xếp theo</string>
+    <string name="per_app_proxy_sort_mode_name">Theo tên</string>
+    <string name="per_app_proxy_sort_mode_package_name">Theo tên gói</string>
+    <string name="per_app_proxy_sort_mode_uid">Theo UID</string>
+    <string name="per_app_proxy_sort_mode_install_time">Theo thời gian cài đặt</string>
+    <string name="per_app_proxy_sort_mode_update_time">Theo thời gian cập nhật</string>
+    <string name="per_app_proxy_sort_mode_reverse">Đảo ngược</string>
+    <string name="per_app_proxy_filter">Bộ lọc</string>
+    <string name="per_app_proxy_hide_system_apps">Ẩn ứng dụng hệ thống</string>
+    <string name="per_app_proxy_hide_offline_apps">Ẩn ứng dụng ngoại tuyến</string>
+    <string name="per_app_proxy_hide_disabled_apps">Ẩn ứng dụng đã tắt</string>
+    <string name="per_app_proxy_select">Chọn</string>
+    <string name="per_app_proxy_select_all">Chọn tất cả</string>
+    <string name="per_app_proxy_select_none">Bỏ chọn tất cả</string>
+    <string name="per_app_proxy_backup">Sao lưu</string>
+    <string name="per_app_proxy_import">Nhập từ bảng nhớ tạm</string>
+    <string name="per_app_proxy_export">Xuất vào bảng nhớ tạm</string>
+    <string name="per_app_proxy_scan">Quét</string>
+    <string name="per_app_proxy_scan_china_apps">Ứng dụng Trung Quốc</string>
+    <string name="per_app_proxy_manage">Quản lý</string>
+    <string name="content_description_app_icon">Biểu tượng ứng dụng</string>
+    <string name="per_app_proxy_managed_mode">Chế độ được quản lý</string>
+    <string name="per_app_proxy_managed_mode_description">Tự động loại trừ ứng dụng Trung Quốc</string>
+    <string name="per_app_proxy_package_query_mode">Chế độ</string>
+    <string name="per_app_proxy_shizuku_required">Khi được cài đặt từ Play Store, proxy theo ứng dụng yêu cầu Shizuku. Google Play từ chối cho phép chúng tôi sử dụng quyền QUERY_ALL_PACKAGES (trong khi không cấm các ứng dụng tương tự khác làm vậy), là quyền cần thiết để liệt kê ứng dụng.</string>
+    <string name="per_app_proxy_root_required">Khi được cài đặt từ Play Store, proxy theo ứng dụng yêu cầu ROOT. Google Play từ chối cho phép chúng tôi sử dụng quyền QUERY_ALL_PACKAGES (trong khi không cấm các ứng dụng tương tự khác làm vậy), là quyền cần thiết để liệt kê ứng dụng.</string>
+    <string name="privileged_access_required">Cần quyền Root hoặc Shizuku để lấy danh sách ứng dụng đầy đủ</string>
+
+    <!-- Permissions -->
+    <string name="background_permission">Quyền chạy nền</string>
+    <string name="background_permission_description">Hãy cấp các quyền cần thiết để VPN hoạt động bình thường.\n\nNếu bạn đang dùng thiết bị của một công ty Trung Quốc, thẻ này có thể không biến mất sau khi đã cấp quyền.</string>
+    <string name="request_background_permission">Bỏ qua tối ưu hóa pin</string>
+    <string name="location_permission_title">Quyền vị trí</string>
+    <string name="location_permission_description">Hồ sơ của bạn chứa &lt;strong&gt;quy tắc định tuyến &lt;tt&gt;wifi_ssid&lt;/tt&gt; hoặc &lt;tt&gt;wifi_bssid&lt;/tt&gt;&lt;/strong&gt;. Để các quy tắc này hoạt động, sing-box sử dụng quyền &lt;strong&gt;vị trí&lt;/strong&gt; &lt;strong&gt;trong nền&lt;/strong&gt; để lấy thông tin về mạng Wi-Fi đang kết nối. Thông tin này sẽ &lt;strong&gt;chỉ được dùng cho mục đích định tuyến&lt;/strong&gt;.</string>
+    <string name="location_permission_background_description">Trên Android 10 trở lên, cần có quyền &lt;strong&gt;vị trí trong nền&lt;/strong&gt;. Chọn &lt;strong&gt;Luôn cho phép&lt;/strong&gt; để cấp quyền.</string>
+    <string name="local_network_permission_title">Quyền mạng cục bộ</string>
+    <string name="local_network_permission_description">Android 17 trở lên yêu cầu quyền mạng cục bộ để truy cập mạng Wi-Fi hoặc Ethernet của bạn. Android yêu cầu quyền này dưới dạng thiết bị lân cận.</string>
+    <string name="notification_permission_title">Quyền thông báo</string>
+    <string name="notification_permission_required_description">sing-box không thể hiển thị tốc độ mạng theo thời gian thực khi chưa có quyền gửi thông báo. Vui lòng cấp quyền hoặc tắt thông báo tốc độ mạng theo thời gian thực trước khi khởi động dịch vụ.</string>
+    <string name="root_access_required">Cần quyền root</string>
+    <string name="root_access_denied">Quyền root bị từ chối</string>
+
+    <!-- Updates -->
+    <string name="check_update">Kiểm tra cập nhật</string>
+    <string name="check_update_automatic">Tự động kiểm tra cập nhật</string>
+    <string name="check_update_prompt_play">Bạn có muốn bật tính năng tự động kiểm tra cập nhật từ **Play Store** không?</string>
+    <string name="check_update_prompt_github">Bạn có muốn bật tính năng tự động kiểm tra cập nhật từ **GitHub** không?</string>
+    <string name="update_source">Nguồn cập nhật</string>
+    <string name="update_source_github">GitHub</string>
+    <string name="update_source_fdroid">F-Droid</string>
+    <string name="github_token">Token GitHub</string>
+    <string name="github_token_description">Nhận giới hạn tốc độ GitHub API cao hơn</string>
+    <string name="update_track">Kênh cập nhật</string>
+    <string name="update_track_stable">Ổn định</string>
+    <string name="update_track_beta">Beta</string>
+    <string name="update_track_not_supported">Kênh hiện tại chưa hỗ trợ kiểm tra cập nhật</string>
+    <string name="view_release">Xem bản phát hành</string>
+    <string name="downloading">Đang tải xuống…</string>
+    <string name="exporting">Đang xuất…</string>
+    <string name="no_updates_available">Không có bản cập nhật</string>
+    <string name="new_version_available">Đã có phiên bản mới: %s</string>
+    <string name="auto_update">Tự động cập nhật</string>
+    <string name="auto_update_description">Tự động tải xuống và cài đặt bản cập nhật trong nền</string>
+    <string name="fdroid_mirror">Máy chủ gương F-Droid</string>
+    <string name="fdroid_mirror_test_all">Tự động chọn theo độ trễ</string>
+    <string name="fdroid_mirror_testing">Đang kiểm tra…</string>
+    <string name="fdroid_mirror_latency">%d ms</string>
+    <string name="fdroid_mirror_failed">Thất bại</string>
+    <string name="fdroid_mirror_add">Thêm máy chủ gương</string>
+    <string name="fdroid_mirror_name_hint">Tên</string>
+    <string name="fdroid_mirror_url_hint">URL</string>
+    <string name="fdroid_mirror_custom">Tùy chỉnh</string>
+    <string name="fdroid_mirror_invalid_url">URL không hợp lệ</string>
+    <string name="fdroid_mirror_add_action">Thêm</string>
+    <string name="fdroid_mirror_delete">Xóa</string>
+
+    <!-- Silent Install -->
+    <string name="silent_install">Cài đặt im lặng</string>
+    <string name="silent_install_description">Cài đặt bản cập nhật mà không cần thao tác</string>
+    <string name="silent_install_method">Phương thức cài đặt</string>
+    <string name="silent_install_verify_failed">%s không khả dụng hoặc bị từ chối quyền</string>
+    <string name="install_method_package_installer">PackageInstaller</string>
+    <string name="install_method_shizuku">Shizuku</string>
+    <string name="install_method_root">ROOT</string>
+    <string name="package_installer_not_available">Chưa được cấp quyền cài đặt</string>
+    <string name="grant_install_permission">Cấp quyền cài đặt</string>
+    <string name="grant_install_permission_description">Cho phép cài đặt ứng dụng từ nguồn này</string>
+
+    <!-- Shizuku -->
+    <string name="shizuku_not_available">Shizuku chưa được cài đặt hoặc không chạy</string>
+    <string name="shizuku_description">Shizuku cho phép ứng dụng sử dụng trực tiếp API hệ thống với đặc quyền cao hơn</string>
+    <string name="get_shizuku">Tải Shizuku</string>
+    <string name="start_shizuku">Khởi động Shizuku</string>
+    <string name="request_shizuku">Yêu cầu Shizuku</string>
+
+    <!-- Time -->
+    <string name="time_just_now">Vừa xong</string>
+    <string name="time_yesterday">Hôm qua</string>
+    <string name="time_now">Bây giờ</string>
+    <string name="time_yesterday_short">1 ngày</string>
+    <string name="time_minutes_short">%d phút</string>
+    <string name="time_hours_short">%d giờ</string>
+    <string name="time_days_short">%d ngày</string>
+    <plurals name="time_minutes_ago">
+        <item quantity="other">%d phút trước</item>
+    </plurals>
+    <plurals name="time_hours_ago">
+        <item quantity="other">%d giờ trước</item>
+    </plurals>
+    <plurals name="time_days_ago">
+        <item quantity="other">%d ngày trước</item>
+    </plurals>
+
+    <!-- Menu -->
+    <string name="menu_undo">Hoàn tác</string>
+    <string name="menu_redo">Làm lại</string>
+    <string name="menu_format">Định dạng</string>
+    <string name="menu_delete">Xóa</string>
+    <string name="menu_share">Chia sẻ</string>
+
+    <!-- Errors -->
+    <string name="error_title">Lỗi</string>
+    <string name="error_missing_vpn_permission">Thiếu quyền VPN</string>
+    <string name="error_empty_configuration">Cấu hình trống</string>
+    <string name="error_empty_file">Tệp trống</string>
+    <string name="error_decode_profile">Không thể giải mã hồ sơ: %s</string>
+    <string name="error_invalid_configuration">Cấu hình sing-box không hợp lệ: %s</string>
+    <string name="error_profile_not_found">Không tìm thấy hồ sơ</string>
+    <string name="error_configuration_file_not_found">Không tìm thấy tệp cấu hình</string>
+    <string name="error_invalid_remote_profile_uri">Không phải URI hồ sơ từ xa sing-box hợp lệ</string>
+    <string name="error_parse_profile_link">Không thể phân tích liên kết hồ sơ</string>
+    <string name="error_start_command_server">Khởi động máy chủ lệnh</string>
+    <string name="error_create_service">Tạo dịch vụ</string>
+    <string name="error_start_service">Khởi động dịch vụ</string>
+    <string name="error_deprecated_warning">Cảnh báo lỗi thời</string>
+    <string name="error_deprecated_documentation">Tài liệu</string>
+    <string name="file_manager_missing">Thiết bị của bạn thiếu trình chọn tệp tiêu chuẩn của Android, vui lòng cài đặt một trình chọn tệp, chẳng hạn như Material Files.</string>
+    <string name="no_file_manager">Không tìm thấy trình quản lý tệp</string>
+
+    <!-- Failed Operations -->
+    <string name="failed_save_profile">Không thể lưu hồ sơ: %s</string>
+    <string name="failed_save_logs">Không thể lưu nhật ký: %s</string>
+    <string name="failed_share_logs">Không thể chia sẻ nhật ký: %s</string>
+    <string name="failed_read_configuration">Không thể đọc cấu hình: %s</string>
+    <string name="failed_export_configuration">Không thể xuất cấu hình: %s</string>
+    <string name="failed_update_profile">Không thể cập nhật hồ sơ: %s</string>
+
+    <!-- Success Messages -->
+    <string name="success_profile_saved">Đã lưu hồ sơ thành công</string>
+    <string name="success_logs_saved">Đã lưu nhật ký thành công</string>
+    <string name="success_configuration_saved">Đã lưu cấu hình</string>
+    <string name="success_configuration_exported">Đã xuất cấu hình thành công</string>
+    <string name="copied_to_clipboard">Đã sao chép vào bảng nhớ tạm</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_clipboard_empty">Bảng nhớ tạm trống</string>
+    <string name="toast_copied_to_clipboard">Đã xuất vào bảng nhớ tạm</string>
+    <string name="toast_imported_from_clipboard">Đã nhập từ bảng nhớ tạm</string>
+
+    <!-- Scanning -->
+    <string name="profile_add_scan_use_front_camera">Camera trước</string>
+    <string name="profile_add_scan_use_vendor_analyzer">Trình phân tích MLKit</string>
+    <string name="profile_add_scan_enable_torch">Đèn pin</string>
+    <string name="message_scanning">Đang quét…</string>
+    <string name="message_scan_app_no_apps_found">Không tìm thấy ứng dụng phù hợp</string>
+    <string name="message_scan_app_found">Đã tìm thấy các ứng dụng sau, vui lòng chọn hành động bạn muốn.</string>
+
+    <!-- Icon Selection -->
+    <string name="icon">Biểu tượng</string>
+    <plurals name="icon_count">
+        <item quantity="other">%d biểu tượng</item>
+    </plurals>
+    <string name="no_icons_found">Không tìm thấy biểu tượng</string>
+    <string name="no_icons_match">Không có biểu tượng nào khớp với \"%s\"</string>
+    <string name="profile_icon">Biểu tượng hồ sơ</string>
+    <string name="select_icon">Chọn biểu tượng</string>
+    <string name="select_profile_icon">Chọn biểu tượng hồ sơ</string>
+    <string name="search_icons_placeholder">Tìm kiếm biểu tượng...</string>
+    <string name="search_icons">Tìm kiếm biểu tượng</string>
+    <string name="close_search">Đóng tìm kiếm</string>
+    <string name="current_icon_format">Hiện tại: %s</string>
+    <string name="categories">Danh mục</string>
+    <string name="all_icons">Tất cả biểu tượng</string>
+    <string name="back_to_categories">Quay lại danh mục</string>
+
+    <!-- QR Code -->
+
+    <!-- QR Stream (QRS) -->
+    <string name="share_as_qrs">Chia sẻ dưới dạng luồng QR</string>
+    <string name="qrs_fps">FPS</string>
+    <string name="qrs_slice_size">Kích thước phân đoạn</string>
+    <string name="qrs_what_is_qrs">QRS là gì</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">Tìm trong tài liệu</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="content_description_back">Quay lại</string>
+    <string name="content_description_scroll_to_bottom">Cuộn xuống cuối</string>
+    <string name="content_description_exit_selection_mode">Thoát chế độ chọn</string>
+    <string name="content_description_copy_selected">Sao chép mục đã chọn</string>
+    <string name="content_description_clear_search">Xóa tìm kiếm</string>
+    <string name="content_description_qr_code">Mã QR</string>
+    <string name="content_description_resume_logs">Tiếp tục nhật ký</string>
+    <string name="content_description_pause_logs">Tạm dừng nhật ký</string>
+    <string name="content_description_collapse_search">Thu gọn tìm kiếm</string>
+    <string name="content_description_search_logs">Tìm kiếm nhật ký</string>
+    <string name="content_description_more_options">Tùy chọn khác</string>
+
+    <!-- Tools -->
+    <string name="title_tools">Công cụ</string>
+    <string name="title_network">Mạng</string>
+    <string name="network_quality">Chất lượng mạng</string>
+    <string name="network_quality_url">URL</string>
+    <string name="network_quality_serial">Tuần tự</string>
+    <string name="network_quality_http3">HTTP/3</string>
+    <string name="network_quality_max_runtime">Thời gian chạy tối đa</string>
+    <string name="network_quality_max_runtime_30s">30 giây</string>
+    <string name="network_quality_max_runtime_60s">60 giây</string>
+    <string name="network_quality_start">Bắt đầu kiểm tra</string>
+    <string name="network_quality_cancel">Hủy kiểm tra</string>
+    <string name="network_quality_idle_latency">Độ trễ khi rảnh</string>
+    <string name="network_quality_download">Tải xuống</string>
+    <string name="network_quality_upload">Tải lên</string>
+    <string name="network_quality_download_rpm">RPM tải xuống</string>
+    <string name="network_quality_upload_rpm">RPM tải lên</string>
+    <string name="network_quality_confidence_high">Độ tin cậy cao</string>
+    <string name="network_quality_confidence_medium">Độ tin cậy trung bình</string>
+    <string name="network_quality_confidence_low">Độ tin cậy thấp</string>
+    <string name="network_quality_metered_title">Kết nối có đo lưu lượng</string>
+    <string name="network_quality_metered_message">Bạn đang dùng kết nối có đo lưu lượng. Bài kiểm tra này sẽ sử dụng một lượng dữ liệu đáng kể.</string>
+    <string name="network_quality_metered_continue">Tiếp tục</string>
+    <string name="tool_configuration">Cấu hình</string>
+    <string name="tool_results">Kết quả</string>
+    <string name="tool_outbound">Outbound</string>
+    <string name="tool_default_outbound">Mặc định</string>
+
+    <!-- Tailscale -->
+    <string name="tailscale_endpoints">Endpoint</string>
+
+    <string name="tailscale_status">Trạng thái</string>
+    <string name="tailscale_state">Tình trạng</string>
+    <string name="tailscale_network">Mạng</string>
+    <string name="tailscale_hostname">Tên máy chủ</string>
+    <string name="tailscale_open_auth_url">Mở URL xác thực</string>
+    <string name="tailscale_open_auth_url_qr_code">Hiển thị mã QR của URL xác thực</string>
+    <string name="tailscale_this_device">Thiết bị này</string>
+    <string name="tailscale_logout">Đăng xuất</string>
+    <string name="tailscale_reauthenticate">Xác thực lại</string>
+    <string name="tailscale_connected">Đã kết nối</string>
+    <string name="tailscale_not_connected">Chưa kết nối</string>
+    <string name="tailscale_addresses">Địa chỉ Tailscale</string>
+    <string name="tailscale_details">Chi tiết</string>
+    <string name="tailscale_key_expiry">Hạn khóa</string>
+    <string name="tailscale_exit_node">Nút thoát</string>
+    <string name="tailscale_active">Đang hoạt động</string>
+    <string name="tailscale_ping">Ping</string>
+    <string name="tailscale_ping_start">Bắt đầu</string>
+    <string name="tailscale_ping_stop">Dừng</string>
+    <string name="tailscale_ping_direct">Kết nối trực tiếp</string>
+    <string name="tailscale_ping_derp">Kết nối chuyển tiếp qua DERP</string>
+    <string name="tailscale_ping_peer_relay">Kết nối chuyển tiếp qua peer</string>
+    <string name="tailscale_ping_endpoint">Endpoint</string>
+    <string name="tailscale_ping_derp_region">Vùng DERP</string>
+    <string name="tailscale_ping_peer_relay_address">Peer chuyển tiếp</string>
+    <string name="tailscale_ping_connecting">Đang kết nối…</string>
+    <string name="tailscale_ping_no_data">Không có dữ liệu</string>
+    <string name="tailscale_shared_in">Được chia sẻ vào</string>
+    <string name="tailscale_expired">Đã hết hạn</string>
+    <string name="tailscale_expires_relative">Hết hạn %1$s</string>
+    <string name="tailscale_key_expiry_disabled">Đã tắt hết hạn khóa</string>
+    <string name="tailscale_last_seen">Lần cuối trực tuyến</string>
+    <string name="tailscale_available">Khả dụng</string>
+    <string name="tailscale_yes">Có</string>
+
+    <!-- Tailscale SSH -->
+    <string name="tailscale_ssh_connect">Kết nối qua SSH</string>
+    <string name="tailscale_ssh_options">Tùy chọn SSH</string>
+    <string name="tailscale_ssh_username">Tên người dùng</string>
+    <string name="tailscale_ssh_terminal_type">Loại terminal</string>
+    <string name="tailscale_ssh_remember_options">Ghi nhớ tùy chọn SSH</string>
+    <string name="tailscale_ssh_quick_connect">Kết nối nhanh</string>
+    <string name="tailscale_ssh_quick_connect_description">Nếu bật, bạn có thể kết nối nhanh tới peer này qua menu ngữ cảnh (nhấn giữ) trên mục Tailscale trong Công cụ và trên các mục peer trong danh sách peer.\n\nPeer này cũng sẽ xuất hiện trong menu Phiên mới khi đang kết nối tới các peer khác qua SSH.</string>
+    <string name="tailscale_ssh_terminal_hint">Bạn có thể tùy chỉnh giao diện terminal trong Cài đặt → Cấu hình Ghostty.</string>
+    <string name="tailscale_ssh_connect_button">Kết nối</string>
+    <string name="tailscale_ssh_connecting">Đang kết nối…</string>
+    <string name="tailscale_ssh_no_sessions">Không có phiên đang hoạt động</string>
+    <string name="terminal_session_ended">Phiên đã kết thúc</string>
+    <string name="terminal_press_any_key">nhấn phím bất kỳ</string>
+    <string name="tailscale_ssh_new_session">Phiên mới</string>
+    <string name="tailscale_ssh_close_session">Đóng phiên</string>
+    <string name="terminal_notification_channel">Thông báo terminal</string>
+
+    <!-- Terminal Configuration -->
+    <string name="tailscale_terminal_config">Cấu hình Ghostty</string>
+    <string name="tailscale_terminal_light_theme">Chủ đề sáng</string>
+    <string name="tailscale_terminal_dark_theme">Chủ đề tối</string>
+    <string name="tailscale_terminal_font_config">Phông chữ</string>
+    <string name="tailscale_terminal_font">Họ phông chữ</string>
+    <string name="tailscale_terminal_font_size">Cỡ chữ</string>
+    <string name="tailscale_terminal_font_system">Phông chữ hệ thống</string>
+    <string name="tailscale_terminal_font_imported">Phông chữ đã nhập</string>
+    <string name="tailscale_terminal_import_font">Nhập từ tệp</string>
+    <string name="tailscale_terminal_manage_fonts">Quản lý phông chữ đã nhập</string>
+    <string name="tailscale_terminal_manage_fonts_done">Xong</string>
+    <string name="tailscale_terminal_search_themes">Tìm kiếm chủ đề</string>
+    <string name="tailscale_terminal_light_config">Cấu hình sáng</string>
+    <string name="tailscale_terminal_dark_config">Cấu hình tối</string>
+    <string name="tailscale_terminal_theme">Chủ đề</string>
+    <string name="tailscale_terminal_custom_config">Cấu hình tùy chỉnh</string>
+    <string name="tailscale_terminal_edit_custom_config">Sửa cấu hình tùy chỉnh</string>
+    <string name="tailscale_terminal_light_custom_config">Cấu hình tùy chỉnh sáng</string>
+    <string name="tailscale_terminal_dark_custom_config">Cấu hình tùy chỉnh tối</string>
+    <string name="tailscale_terminal_font_follow_theme">Theo chủ đề</string>
+    <string name="tailscale_terminal_import_config">Nhập từ tệp</string>
+
+    <!-- Taildrop -->
+    <plurals name="taildrop_file_count">
+        <item quantity="other">%1$d tệp</item>
+    </plurals>
+    <string name="taildrop_send">Gửi</string>
+    <string name="taildrop_receive">Nhận</string>
+    <string name="taildrop_files">Tệp</string>
+    <string name="taildrop_to">tới %1$s</string>
+    <string name="taildrop_from">từ %1$s</string>
+    <string name="taildrop_save">Lưu</string>
+    <string name="taildrop_share">Chia sẻ</string>
+    <string name="taildrop_delete">Xóa</string>
+    <string name="taildrop_drop_zone">Thả tệp vào đây để gửi hoặc nhấn để chọn</string>
+    <string name="taildrop_done">Xong</string>
+    <string name="taildrop_no_targets">Không có thiết bị nào có thể nhận tệp</string>
+    <string name="taildrop_no_files_selected">Chưa chọn tệp nào</string>
+    <string name="taildrop_connecting">Đang kết nối…</string>
+    <string name="taildrop_dismiss">Bỏ qua</string>
+    <string name="taildrop_open_app">Mở sing-box</string>
+    <string name="taildrop_notification_title">Đang gửi tệp</string>
+
+    <!-- STUN Test -->
+    <string name="stun_test">Kiểm tra STUN</string>
+    <string name="stun_server">Máy chủ</string>
+    <string name="stun_start">Bắt đầu kiểm tra</string>
+    <string name="stun_cancel">Hủy kiểm tra</string>
+    <string name="stun_external_address">Địa chỉ bên ngoài</string>
+    <string name="stun_latency">Độ trễ</string>
+    <string name="stun_nat_mapping">Ánh xạ NAT</string>
+    <string name="stun_nat_filtering">Lọc NAT</string>
+    <string name="stun_nat_type_detection">Phát hiện loại NAT</string>
+    <string name="stun_nat_not_supported">Máy chủ không hỗ trợ</string>
+
+    <!-- Shared Report -->
+    <string name="report_empty">Trống</string>
+    <string name="report_section_reports">Báo cáo</string>
+    <string name="report_section_files">Tệp</string>
+    <string name="report_delete_all">Xóa tất cả</string>
+    <string name="report_share">Chia sẻ</string>
+    <string name="report_with_config">Kèm cấu hình</string>
+    <string name="report_with_log">Kèm nhật ký</string>
+    <string name="report_share_privacy_warning">Nhật ký và tệp cấu hình có thể chứa nội dung riêng tư và không nên công khai.</string>
+    <string name="report_share_privacy_warning_config">Tệp cấu hình có thể chứa nội dung riêng tư và không nên công khai.</string>
+    <string name="report_with_age_encryption">Mã hóa bằng age cho Project S</string>
+    <string name="report_age_encryption_description">[age](https://github.com/filosottile/age) là công cụ mã hóa bất đối xứng hiện đại và an toàn. Khi bật, tệp zip sẽ được mã hóa bằng khóa công khai của dự án này để có thể đăng công khai, ví dụ trong GitHub Issues.</string>
+    <string name="report_metadata">Siêu dữ liệu</string>
+    <string name="report_configuration">Cấu hình</string>
+    <string name="service_not_started">Dịch vụ chưa khởi động</string>
+    <string name="service_reload_required">Tải lại dịch vụ để áp dụng thay đổi</string>
+    <string name="service_restart_required">Khởi động lại dịch vụ để áp dụng thay đổi</string>
+
+    <!-- Crash Report -->
+    <string name="crash_report">Báo cáo sự cố</string>
+    <string name="crash_report_go_log">Nhật ký sự cố Go</string>
+    <string name="crash_report_jvm_log">Nhật ký sự cố JVM</string>
+    <string name="crash_report_description">Bạn sẽ nhận được báo cáo khi xảy ra sự cố.</string>
+
+    <!-- OOM Report -->
+    <string name="oom_report">Báo cáo OOM</string>
+    <string name="oom_report_description">Khi bật giới hạn bộ nhớ, bạn sẽ nhận được báo cáo nếu bộ nhớ của dịch vụ vượt quá giới hạn. Bạn cũng có thể kích hoạt thu thập báo cáo thủ công.</string>
+    <string name="oom_report_fetch">Lấy báo cáo bộ nhớ</string>
+    <string name="oom_report_enable_memory_limit">Bật giới hạn bộ nhớ</string>
+    <string name="oom_report_enable_memory_limit_description">Đặt giới hạn bộ nhớ mềm cho dịch vụ. Dịch vụ sẽ thực hiện nhiều biện pháp để cố gắng duy trì trong giới hạn bộ nhớ này.</string>
+    <string name="oom_report_memory_limit">Giới hạn bộ nhớ</string>
+    <string name="oom_report_kill_connections">Ngắt kết nối</string>
+    <string name="oom_report_kill_connections_description">Ngắt tất cả kết nối để giải phóng bộ nhớ khi bộ nhớ của dịch vụ vượt quá giới hạn.</string>
+
+    <!-- Power Report -->
+    <string name="power_report">Báo cáo năng lượng</string>
+    <string name="power_report_enable">Bật báo cáo năng lượng</string>
+    <string name="power_report_enable_description">Mỗi lần chạy dịch vụ sẽ lưu một báo cáo</string>
+
+    <!-- Xposed Module -->
+    <string name="xposed_description">Tăng cường đặc quyền cho sing-box</string>
+
+    <!-- Privileged Enhancement -->
+    <string name="privilege_module_title">Mô-đun đặc quyền</string>
+    <string name="lsposed_module_activated">Mô-đun LSPosed đã được kích hoạt</string>
+    <string name="lsposed_module_pending_update">Mô-đun LSPosed đang chờ cập nhật</string>
+    <string name="lsposed_module_pending_downgrade">Mô-đun LSPosed đang chờ hạ cấp</string>
+    <string name="lsposed_module_not_activated">Mô-đun LSPosed chưa được kích hoạt</string>
+    <string name="privilege_settings">Tăng cường đặc quyền</string>
+    <string name="privilege_settings_hide_title">Cài đặt ẩn</string>
+    <string name="privilege_settings_hide_description">Chống phát hiện VPN cho các ứng dụng đã chọn</string>
+    <string name="privilege_settings_hide_manage">Quản lý</string>
+    <string name="privilege_settings_hide_test">Chạy kiểm tra</string>
+    <string name="privilege_settings_hide_test_result">Kết quả kiểm tra</string>
+    <string name="privilege_settings_hide_test_running">Đang chạy kiểm tra phát hiện…</string>
+    <string name="privilege_settings_hide_test_not_detected">Không bị phát hiện</string>
+    <string name="privilege_settings_interface_rename_title">Đổi tên giao diện mạng</string>
+    <string name="privilege_settings_interface_prefix">Tiền tố giao diện mạng</string>
+    <string name="privilege_settings_vpn_detection_title">Phát hiện VPN</string>
+    <string name="privilege_settings_view_logs">Xem nhật ký</string>
+    <string name="privilege_settings_export_debug">Xuất thông tin gỡ lỗi</string>
+    <string name="privilege_settings_hook_logs_empty">Không có nhật ký</string>
+    <string name="hook_log_error_service_unavailable">Dịch vụ kết nối không khả dụng. Hãy khởi động lại thiết bị hoặc kích hoạt mô-đun LSPosed.</string>
+    <string name="hook_log_error_transaction_failed">Giao dịch hook bị từ chối. Hãy khởi động lại thiết bị để tải mô-đun LSPosed.</string>
+    <string name="hook_log_error_remote">Lỗi từ xa khi đọc nhật ký.</string>
+    <string name="hook_log_error_protocol">Giao thức nhật ký không khớp. Hãy khởi động lại thiết bị để cập nhật mô-đun LSPosed.</string>
+    <string name="hook_log_error_unknown">Lỗi không xác định.</string>
+    <string name="privilege_settings_export_debug_complete">Đã xuất xong</string>
+    <string name="privilege_settings_export_debug_message">Tệp này chứa thông tin riêng tư và không nên chia sẻ công khai. Kích thước: %s</string>
+    <string name="privilege_settings_export_debug_failed">Không thể xuất thông tin gỡ lỗi: %s</string>
+    <string name="privilege_settings_risky_app_title">Cảnh báo</string>
+    <string name="privilege_settings_risky_vpn_message_single">Ứng dụng này là ứng dụng VPN. Chống phát hiện VPN có thể gây ra sự cố: %1$s</string>
+    <string name="privilege_settings_risky_vpn_message_multi">Các ứng dụng này là ứng dụng VPN. Chống phát hiện VPN có thể gây ra sự cố: %1$s</string>
+    <string name="privilege_settings_risky_management_message_single">Ứng dụng này có quyền quản lý mạng. Chống phát hiện VPN có thể gây ra sự cố: %1$s</string>
+    <string name="privilege_settings_risky_management_message_multi">Các ứng dụng này có quyền quản lý mạng. Chống phát hiện VPN có thể gây ra sự cố: %1$s</string>
+    <string name="privilege_module_restart_action">Khởi động lại</string>
+    <string name="privilege_module_restart_failed">Không thể yêu cầu khởi động lại: %1$s</string>
+    <string name="privilege_module_restart_notification_title">Cần khởi động lại</string>
+    <string name="privilege_module_restart_notification_message">Mô-đun LSPosed đã được cập nhật. Hãy khởi động lại thiết bị để áp dụng thay đổi.</string>
+    <string name="privilege_module_restart_channel">Mô-đun LSPosed</string>
+
+    <!-- Remote Control -->
+    <string name="remote_control">Điều khiển từ xa</string>
+    <string name="remote_no_servers">Không có máy chủ</string>
+    <string name="remote_new_server">Máy chủ mới</string>
+    <string name="remote_edit_server">Sửa máy chủ</string>
+    <string name="remote_local_device">Thiết bị cục bộ</string>
+    <string name="remote_manage_servers">Quản lý máy chủ…</string>
+    <string name="remote_secret">Khóa bí mật</string>
+    <string name="remote_optional">Tùy chọn</string>
+    <string name="remote_connecting">Đang kết nối…</string>
+    <string name="remote_disconnect">Ngắt kết nối</string>
+    <string name="remote_invalid_url">URL máy chủ không hợp lệ: %1$s, cần có dạng host:port, http://host:port hoặc https://host:port</string>
+    <string name="remote_connect_failed">Không thể kết nối tới máy chủ từ xa %1$s</string>
+    <string name="remote_disconnected_from">Đã ngắt kết nối khỏi máy chủ từ xa %1$s</string>
+    <string name="remote_checking">Đang kiểm tra…</string>
+    <string name="remote_available">Khả dụng</string>
+    <string name="remote_unavailable">Không khả dụng</string>
+
+    <string name="title_services">Dịch vụ</string>
+    <string name="usbip_no_server">Không tìm thấy usbip-server</string>
+    <string name="usbip_no_devices">Chọn một thiết bị USB để chia sẻ qua usbip-server này.</string>
+    <string name="usbip_no_usb_devices">Không có thiết bị USB nào được kết nối</string>
+    <string name="usbip_connect_device">Kết nối thiết bị USB</string>
+    <string name="usbip_detach">Tách</string>
+    <string name="usbip_state_attaching">Đang gắn…</string>
+    <string name="usbip_state_ready">Sẵn sàng</string>
+    <string name="usbip_state_error">Lỗi</string>
+    <string name="usbip_state_idle">Rảnh</string>
+    <string name="usbip_state_attached">Đã gắn</string>
+    <string name="usbip_state_unavailable">Không khả dụng</string>
+    <string name="usbip_identity">Nhận dạng</string>
+    <string name="usbip_connection">Kết nối</string>
+    <string name="usbip_class_interfaces">Lớp &amp; giao diện</string>
+    <string name="usbip_product">Sản phẩm</string>
+    <string name="usbip_serial">Số sê-ri</string>
+    <string name="usbip_version">Phiên bản</string>
+    <string name="usbip_bus_id">ID bus</string>
+    <string name="usbip_backend">Backend</string>
+    <string name="usbip_speed">Tốc độ</string>
+    <string name="usbip_bus_device">Bus / Thiết bị</string>
+    <string name="usbip_device_class">Lớp thiết bị</string>
+    <string name="usbip_configuration">Cấu hình</string>
+    <string name="usbip_interface">Giao diện %1$d</string>
+    <string name="usbip_notification_title">Chia sẻ USB/IP</string>
+    <plurals name="usbip_notification_text">
+        <item quantity="other">Đang chia sẻ %1$d thiết bị USB</item>
+    </plurals>
+
+    <string name="endpoint_status">Trạng thái</string>
+    <string name="endpoint_state">Tình trạng</string>
+    <string name="endpoint_authentication">Xác thực</string>
+    <string name="endpoint_open_auth_url">Mở URL xác thực</string>
+    <string name="endpoint_open_auth_url_qr_code">Hiển thị mã QR của URL xác thực</string>
+    <string name="endpoint_server">Máy chủ</string>
+    <string name="endpoint_network">Mạng</string>
+    <string name="endpoint_cipher">Thuật toán mã hóa</string>
+    <string name="endpoint_flavor">Loại giao thức</string>
+    <string name="endpoint_transport">Truyền tải</string>
+    <string name="endpoint_connected">Đã kết nối</string>
+    <string name="endpoint_username">Tên người dùng</string>
+    <string name="endpoint_password">Mật khẩu</string>
+    <string name="endpoint_response">Phản hồi</string>
+    <string name="endpoint_submit">Gửi</string>
+    <string name="endpoint_continue">Tiếp tục</string>
+    <string name="endpoint_verifying">Đang xác minh</string>
+    <string name="endpoint_globalprotect_sso_unsupported_android">Xác thực SAML GlobalProtect qua trình duyệt không được hỗ trợ trên Android.</string>
+    <string name="endpoint_browser_cookie_missing">Xác thực qua trình duyệt đã hoàn tất nhưng thiếu cookie VPN cần thiết.</string>
+    <string name="endpoint_browser_navigation_failed">Điều hướng trình duyệt thất bại: %1$s</string>
+    <string name="endpoint_browser_too_many_windows">Trang xác thực đã mở quá nhiều cửa sổ trình duyệt.</string>
+    <string name="endpoint_browser_profile_unavailable">Xác thực qua trình duyệt không khả dụng trên thiết bị này.</string>
+</resources>

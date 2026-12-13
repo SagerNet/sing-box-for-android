@@ -1,0 +1,732 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- App -->
+    <string name="app_version_title">應用程式版本</string>
+    <string name="badge_new">新</string>
+    <string name="language">語言</string>
+    <string name="system_default">系統預設</string>
+
+    <!-- Common Actions -->
+    <string name="ok">好</string>
+    <string name="cancel">取消</string>
+    <string name="save">儲存</string>
+    <string name="discard">捨棄</string>
+    <string name="edit">編輯</string>
+    <string name="close">關閉</string>
+    <string name="dismiss">關閉</string>
+    <string name="stop">停止</string>
+    <string name="reset">重設</string>
+    <string name="destroy">銷毀</string>
+    <string name="clear">清除</string>
+    <string name="browse">瀏覽</string>
+    <string name="search">搜尋</string>
+    <string name="action">操作</string>
+    <string name="action_start">啟動</string>
+    <string name="action_deselect">取消選取</string>
+    <string name="action_reload">重新載入</string>
+    <string name="action_restart">重新啟動</string>
+    <string name="action_toggle">切換</string>
+    <string name="expand">展開</string>
+    <string name="collapse">收合</string>
+    <string name="expand_all">全部展開</string>
+    <string name="collapse_all">全部收合</string>
+    <string name="previous">上一個</string>
+    <string name="next">下一個</string>
+    <string name="update">更新</string>
+    <string name="read_more">閱讀更多</string>
+    <string name="no_thanks">不用了，謝謝</string>
+    <string name="more_options">更多選項</string>
+
+    <!-- Common States -->
+    <string name="enabled">已啟用</string>
+    <string name="disabled">已停用</string>
+    <string name="loading">載入中⋯</string>
+    <string name="calculating">計算中⋯</string>
+    <string name="auto">自動</string>
+    <string name="success">成功</string>
+    <string name="default_text">預設</string>
+
+    <!-- Navigation Titles -->
+    <string name="title_dashboard">儀表板</string>
+    <string name="title_configuration">設定檔</string>
+    <string name="title_log">記錄</string>
+    <string name="title_settings">設定</string>
+    <string name="title_app_settings">應用程式</string>
+    <string name="title_new_profile">新增設定檔</string>
+    <string name="title_edit_profile">編輯設定檔</string>
+    <string name="title_edit_configuration">編輯配置</string>
+    <string name="title_groups">群組</string>
+    <string name="title_debug">除錯</string>
+    <string name="title_connections">連線</string>
+    <string name="title_others">其他</string>
+    <string name="title_scan_result">掃描結果</string>
+
+    <!-- Status -->
+    <string name="status_default">服務未啟動</string>
+    <string name="status_starting">正在啟動</string>
+    <string name="status_stopping">正在停止</string>
+    <string name="status_started">已啟動</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_items">儀表板項目</string>
+    <string name="memory">記憶體</string>
+    <string name="goroutines">Goroutine</string>
+    <string name="upload">上載</string>
+    <string name="download">下載</string>
+    <string name="connections_in">入站</string>
+    <string name="connections_out">出站</string>
+    <string name="clash_mode">Clash 模式</string>
+    <string name="mode">模式</string>
+    <string name="system_proxy">系統代理</string>
+    <string name="url_test">測試</string>
+    <string name="drag_handle_to_reorder">拖移控點以重新排列項目</string>
+    <string name="drag_to_reorder">拖移以重新排列</string>
+    <string name="reset_order">重設排列次序</string>
+
+    <!-- Connections -->
+    <string name="search_connections">搜尋連線⋯</string>
+    <string name="close_connections_confirm">要關閉所有連線嗎？</string>
+    <string name="connection_state_all">全部</string>
+    <string name="connection_state_active">使用中</string>
+    <string name="connection_state_closed">已關閉</string>
+    <string name="connection_empty_all">沒有連線</string>
+    <string name="connection_empty_active">沒有使用中的連線</string>
+    <string name="connection_empty_closed">沒有已關閉的連線</string>
+    <string name="connection_empty_search">沒有相符的連線</string>
+    <string name="connection_sort_date">日期</string>
+    <string name="connection_sort_traffic">流量</string>
+    <string name="connection_sort_traffic_total">總流量</string>
+    <string name="connection_close">關閉</string>
+    <string name="connection_close_all">全部關閉</string>
+    <string name="connection_state">狀態</string>
+    <string name="connection_details">連線詳細資料</string>
+    <string name="connection_section_basic">基本資料</string>
+    <string name="connection_section_metadata">元數據</string>
+    <string name="connection_section_process">程序資料</string>
+    <string name="connection_created_at">建立時間</string>
+    <string name="connection_closed_at">關閉時間</string>
+    <string name="connection_duration">持續時間</string>
+    <string name="connection_uplink">上行</string>
+    <string name="connection_downlink">下行</string>
+    <string name="connection_inbound">入站</string>
+    <string name="connection_inbound_type">入站類型</string>
+    <string name="connection_outbound">出站</string>
+    <string name="connection_outbound_type">出站類型</string>
+    <string name="connection_ip_version">IP 版本</string>
+    <string name="connection_network">網絡</string>
+    <string name="connection_source">來源</string>
+    <string name="connection_destination">目的地</string>
+    <string name="connection_domain">網域</string>
+    <string name="connection_protocol">通訊協定</string>
+    <string name="connection_user">用戶</string>
+    <string name="connection_from_outbound">來自出站</string>
+    <string name="connection_match_rule">相符規則</string>
+    <string name="connection_chain">鏈</string>
+    <string name="connection_process_id">程序 ID</string>
+    <string name="connection_user_id">用戶 ID</string>
+    <string name="connection_user_name">用戶名稱</string>
+    <string name="connection_process_path">程序路徑</string>
+    <string name="connection_package_name">套件名稱</string>
+
+    <!-- Profiles -->
+    <string name="no_profiles">尚未設定任何設定檔</string>
+    <string name="add_profile">加入設定檔</string>
+    <string name="update_profile">更新設定檔</string>
+    <string name="import_remote_profile">輸入遠端設定檔</string>
+    <string name="import_remote_profile_message">確定要輸入遠端設定檔 %1$s 嗎？系統會連接 %2$s 以下載配置。</string>
+    <string name="import_from_file_description">從本機檔案輸入配置</string>
+    <string name="scan_qr_code_description">掃描配置 QR 碼</string>
+    <string name="create_new_profile_description">從頭建立新設定檔</string>
+    <string name="icloud_profile_unsupported">目前平台不支援 iCloud 設定檔</string>
+    <string name="profile_name">名稱</string>
+    <string name="profile_type">類型</string>
+    <string name="profile_source">來源</string>
+    <string name="profile_import_file">輸入檔案</string>
+    <string name="profile_create">建立</string>
+    <string name="profile_share_url">以 QR 碼分享 URL</string>
+    <string name="profile_input_required">必填</string>
+    <string name="profile_update">更新</string>
+    <string name="profile_auto_update">自動更新</string>
+    <string name="profile_auto_update_interval">自動更新間隔（分鐘）</string>
+    <string name="profile_auto_update_interval_minimum_hint">最小值為 15</string>
+    <string name="profile_type_local">本機</string>
+    <string name="profile_type_remote">遠端</string>
+    <string name="profile_type_remote_updated">遠端 • %s</string>
+    <string name="profile_source_create_new">新建</string>
+    <string name="profile_source_import">輸入</string>
+    <string name="profile_add_import_file">從檔案輸入</string>
+    <string name="profile_add_scan_qr_code">掃描 QR 碼</string>
+    <string name="profile_add_create_manually">手動建立</string>
+    <string name="profile_override">設定檔覆寫</string>
+    <string name="basic_information">基本資料</string>
+    <string name="remote_configuration">遠端配置</string>
+    <string name="last_updated_format">上次更新：%s</string>
+    <string name="content">內容</string>
+    <string name="json_viewer">JSON 檢視器</string>
+    <string name="json_editor">JSON 編輯器</string>
+    <string name="view_configuration">檢視配置</string>
+    <string name="save_as_file">儲存為檔案</string>
+    <string name="share_as_file">以檔案分享</string>
+    <string name="save_content_json">儲存內容 JSON 檔案</string>
+    <string name="share_content_json">分享內容 JSON 檔案</string>
+    <string name="unsaved_changes">未儲存的更改</string>
+    <string name="unsaved_changes_message">你有未儲存的更改。要捨棄這些更改嗎？</string>
+    <string name="import_profile_confirm_title">輸入設定檔</string>
+    <string name="import_profile_confirm_message">要輸入設定檔「%s」嗎？</string>
+    <string name="import_action">輸入</string>
+
+    <!-- Groups -->
+    <string name="group_selected_title">已選取</string>
+
+    <!-- Log -->
+    <string name="log_level">記錄層級</string>
+    <string name="filter_label">篩選：%s</string>
+    <string name="clear_filter">清除</string>
+    <string name="clear_logs">清除記錄</string>
+    <string name="search_logs_placeholder">搜尋記錄⋯</string>
+    <string name="logs_copied_to_clipboard">已將記錄複製到剪貼簿</string>
+    <string name="no_logs_to_copy">沒有可複製的記錄</string>
+    <string name="no_logs_to_share">沒有可分享的記錄</string>
+    <string name="intent_share_logs">分享記錄</string>
+    <string name="selected_count">已選取 %d 項</string>
+    <string name="not_selected">未選取</string>
+    <string name="save_to_clipboard">至剪貼簿</string>
+    <string name="save_to_file">至檔案</string>
+
+    <!-- Settings -->
+    <string name="service">服務</string>
+    <string name="core">核心</string>
+    <string name="core_version_title">核心版本</string>
+    <string name="core_data_size">資料大小</string>
+    <string name="about">關於</string>
+    <string name="source_code">原始碼</string>
+    <string name="sponsor">贊助</string>
+    <string name="working_directory">工作目錄</string>
+    <string name="beta_settings">Beta 版設定</string>
+    <string name="disable_deprecated_warnings">停用已棄用警告</string>
+    <string name="cache_size">快取大小</string>
+    <string name="clear_cache">清除快取</string>
+    <string name="notification_settings">通知</string>
+    <string name="enable_notification">啟用通知</string>
+    <string name="dynamic_notification">在通知中顯示即時速度</string>
+    <string name="disable_notification_description">由於 Android 的限制，你必須先授予通知權限，然後前往「設定」停用此通知類別。</string>
+    <string name="disable_notification_description_legacy">由於 Android 的限制，你必須先授予通知權限，然後前往「應用程式資料」停用通知。</string>
+    <string name="allow_bypass">允許繞過</string>
+    <string name="allow_bypass_description">啟用後，應用程式可以繞過此 VPN 連線，直接使用底層網絡。</string>
+    <string name="android_documentation">Android 說明文件</string>
+    <string name="auto_redirect">自動重新導向</string>
+    <string name="auto_redirect_description">需要 ROOT 權限</string>
+    <string name="system_http_proxy">系統 HTTP 代理</string>
+    <string name="update_settings">更新設定</string>
+
+    <!-- Per-App Proxy -->
+    <string name="per_app_proxy">個別應用程式代理</string>
+    <string name="per_app_proxy_mode">代理模式</string>
+    <string name="per_app_proxy_mode_include">包括</string>
+    <string name="per_app_proxy_mode_include_description">只允許已選取的應用程式經過 VPN</string>
+    <string name="per_app_proxy_mode_exclude">排除</string>
+    <string name="per_app_proxy_mode_exclude_description">已選取的應用程式會從 VPN 中排除</string>
+    <string name="per_app_proxy_action_copy">複製</string>
+    <string name="per_app_proxy_action_copy_package_name">套件名稱</string>
+    <string name="per_app_proxy_action_copy_uid">UID</string>
+    <string name="per_app_proxy_sort_mode">排序方式</string>
+    <string name="per_app_proxy_sort_mode_name">按名稱</string>
+    <string name="per_app_proxy_sort_mode_package_name">按套件名稱</string>
+    <string name="per_app_proxy_sort_mode_uid">按 UID</string>
+    <string name="per_app_proxy_sort_mode_install_time">按安裝時間</string>
+    <string name="per_app_proxy_sort_mode_update_time">按更新時間</string>
+    <string name="per_app_proxy_sort_mode_reverse">反向</string>
+    <string name="per_app_proxy_filter">篩選</string>
+    <string name="per_app_proxy_hide_system_apps">隱藏系統應用程式</string>
+    <string name="per_app_proxy_hide_offline_apps">隱藏離線應用程式</string>
+    <string name="per_app_proxy_hide_disabled_apps">隱藏已停用的應用程式</string>
+    <string name="per_app_proxy_select">選取</string>
+    <string name="per_app_proxy_select_all">全選</string>
+    <string name="per_app_proxy_select_none">取消全選</string>
+    <string name="per_app_proxy_backup">備份</string>
+    <string name="per_app_proxy_import">從剪貼簿輸入</string>
+    <string name="per_app_proxy_export">輸出至剪貼簿</string>
+    <string name="per_app_proxy_scan">掃描</string>
+    <string name="per_app_proxy_scan_china_apps">中國應用程式</string>
+    <string name="per_app_proxy_manage">管理</string>
+    <string name="content_description_app_icon">應用程式圖示</string>
+    <string name="per_app_proxy_managed_mode">受管理模式</string>
+    <string name="per_app_proxy_managed_mode_description">自動排除中國應用程式</string>
+    <string name="per_app_proxy_package_query_mode">模式</string>
+    <string name="per_app_proxy_shizuku_required">從 Play Store 安裝時，個別應用程式代理需要 Shizuku。Google Play 拒絕讓我們使用列出應用程式所需的 QUERY_ALL_PACKAGES 權限（但並未禁止其他同類應用程式使用）。</string>
+    <string name="per_app_proxy_root_required">從 Play Store 安裝時，個別應用程式代理需要 ROOT。Google Play 拒絕讓我們使用列出應用程式所需的 QUERY_ALL_PACKAGES 權限（但並未禁止其他同類應用程式使用）。</string>
+    <string name="privileged_access_required">需要 Root 或 Shizuku 權限才能取得完整應用程式列表</string>
+
+    <!-- Permissions -->
+    <string name="background_permission">背景權限</string>
+    <string name="background_permission_description">請申請必要的權限，讓 VPN 正常運作。\n\n如果你使用中國公司製造的裝置，授予權限後此卡片可能不會消失。</string>
+    <string name="request_background_permission">忽略電池優化</string>
+    <string name="location_permission_title">位置權限</string>
+    <string name="location_permission_description">你的設定檔包含 &lt;strong&gt;&lt;tt&gt;wifi_ssid&lt;/tt&gt; 或 &lt;tt&gt;wifi_bssid&lt;/tt&gt; 路由規則&lt;/strong&gt;。為使這些規則生效，sing-box 會&lt;strong&gt;在背景&lt;/strong&gt;使用&lt;strong&gt;位置&lt;/strong&gt;權限取得已連接 Wi-Fi 網絡的資料。這些資料&lt;strong&gt;只會用於路由&lt;/strong&gt;。</string>
+    <string name="location_permission_background_description">在 Android 10 或以上版本，需要&lt;strong&gt;背景位置&lt;/strong&gt;權限。請選擇&lt;strong&gt;一律允許&lt;/strong&gt;以授予權限。</string>
+    <string name="local_network_permission_title">區域網絡權限</string>
+    <string name="local_network_permission_description">Android 17 或以上版本需要區域網絡權限才能存取你的 Wi-Fi 或以太網絡。Android 會以「附近的裝置」名義要求此權限。</string>
+    <string name="notification_permission_title">通知權限</string>
+    <string name="notification_permission_required_description">如未獲傳送通知的權限，sing-box 無法顯示即時網絡速度。請在啟動服務前授予權限，或停用即時網絡速度通知。</string>
+    <string name="root_access_required">需要 Root 權限</string>
+    <string name="root_access_denied">Root 權限被拒</string>
+
+    <!-- Updates -->
+    <string name="check_update">檢查更新</string>
+    <string name="check_update_automatic">自動檢查更新</string>
+    <string name="check_update_prompt_play">要啟用從 **Play Store** 自動檢查更新嗎？</string>
+    <string name="check_update_prompt_github">要啟用從 **GitHub** 自動檢查更新嗎？</string>
+    <string name="update_source">更新來源</string>
+    <string name="update_source_github">GitHub</string>
+    <string name="update_source_fdroid">F-Droid</string>
+    <string name="github_token">GitHub 權杖</string>
+    <string name="github_token_description">取得更高的 GitHub API 速率限制</string>
+    <string name="update_track">更新渠道</string>
+    <string name="update_track_stable">穩定版</string>
+    <string name="update_track_beta">Beta 版</string>
+    <string name="update_track_not_supported">目前的渠道暫不支援檢查更新</string>
+    <string name="view_release">檢視發佈版本</string>
+    <string name="downloading">正在下載⋯</string>
+    <string name="exporting">正在輸出⋯</string>
+    <string name="no_updates_available">沒有可用的更新</string>
+    <string name="new_version_available">有新版本可用：%s</string>
+    <string name="auto_update">自動更新</string>
+    <string name="auto_update_description">在背景自動下載並安裝更新</string>
+    <string name="fdroid_mirror">F-Droid 鏡像</string>
+    <string name="fdroid_mirror_test_all">按延遲自動選擇</string>
+    <string name="fdroid_mirror_testing">正在測試⋯</string>
+    <string name="fdroid_mirror_latency">%d 毫秒</string>
+    <string name="fdroid_mirror_failed">失敗</string>
+    <string name="fdroid_mirror_add">加入鏡像</string>
+    <string name="fdroid_mirror_name_hint">名稱</string>
+    <string name="fdroid_mirror_url_hint">URL</string>
+    <string name="fdroid_mirror_custom">自訂</string>
+    <string name="fdroid_mirror_invalid_url">無效的 URL</string>
+    <string name="fdroid_mirror_add_action">加入</string>
+    <string name="fdroid_mirror_delete">刪除</string>
+
+    <!-- Silent Install -->
+    <string name="silent_install">靜默安裝</string>
+    <string name="silent_install_description">無需操作即可安裝更新</string>
+    <string name="silent_install_method">安裝方式</string>
+    <string name="silent_install_verify_failed">%s 無法使用或權限被拒</string>
+    <string name="install_method_package_installer">PackageInstaller</string>
+    <string name="install_method_shizuku">Shizuku</string>
+    <string name="install_method_root">ROOT</string>
+    <string name="package_installer_not_available">未授予安裝權限</string>
+    <string name="grant_install_permission">授予安裝權限</string>
+    <string name="grant_install_permission_description">允許從此來源安裝應用程式</string>
+
+    <!-- Shizuku -->
+    <string name="shizuku_not_available">Shizuku 未安裝或未執行</string>
+    <string name="shizuku_description">Shizuku 讓應用程式以更高權限直接使用系統 API</string>
+    <string name="get_shizuku">取得 Shizuku</string>
+    <string name="start_shizuku">啟動 Shizuku</string>
+    <string name="request_shizuku">要求 Shizuku 權限</string>
+
+    <!-- Time -->
+    <string name="time_just_now">剛剛</string>
+    <string name="time_yesterday">昨天</string>
+    <string name="time_now">現在</string>
+    <string name="time_yesterday_short">1日</string>
+    <string name="time_minutes_short">%d分</string>
+    <string name="time_hours_short">%d時</string>
+    <string name="time_days_short">%d日</string>
+    <plurals name="time_minutes_ago">
+        <item quantity="other">%d 分鐘前</item>
+    </plurals>
+    <plurals name="time_hours_ago">
+        <item quantity="other">%d 小時前</item>
+    </plurals>
+    <plurals name="time_days_ago">
+        <item quantity="other">%d 日前</item>
+    </plurals>
+
+    <!-- Menu -->
+    <string name="menu_undo">還原</string>
+    <string name="menu_redo">重做</string>
+    <string name="menu_format">格式化</string>
+    <string name="menu_delete">刪除</string>
+    <string name="menu_share">分享</string>
+
+    <!-- Errors -->
+    <string name="error_title">錯誤</string>
+    <string name="error_missing_vpn_permission">缺少 VPN 權限</string>
+    <string name="error_empty_configuration">配置為空</string>
+    <string name="error_empty_file">檔案為空</string>
+    <string name="error_decode_profile">無法解碼設定檔：%s</string>
+    <string name="error_invalid_configuration">無效的 sing-box 配置：%s</string>
+    <string name="error_profile_not_found">找不到設定檔</string>
+    <string name="error_configuration_file_not_found">找不到配置檔案</string>
+    <string name="error_invalid_remote_profile_uri">不是有效的 sing-box 遠端設定檔 URI</string>
+    <string name="error_parse_profile_link">無法解析設定檔連結</string>
+    <string name="error_start_command_server">啟動指令伺服器</string>
+    <string name="error_create_service">建立服務</string>
+    <string name="error_start_service">啟動服務</string>
+    <string name="error_deprecated_warning">已棄用警告</string>
+    <string name="error_deprecated_documentation">說明文件</string>
+    <string name="file_manager_missing">你的裝置缺少 Android 標準檔案選擇器，請安裝一個，例如 Material Files。</string>
+    <string name="no_file_manager">找不到檔案管理器</string>
+
+    <!-- Failed Operations -->
+    <string name="failed_save_profile">無法儲存設定檔：%s</string>
+    <string name="failed_save_logs">無法儲存記錄：%s</string>
+    <string name="failed_share_logs">無法分享記錄：%s</string>
+    <string name="failed_read_configuration">無法讀取配置：%s</string>
+    <string name="failed_export_configuration">無法輸出配置：%s</string>
+    <string name="failed_update_profile">無法更新設定檔：%s</string>
+
+    <!-- Success Messages -->
+    <string name="success_profile_saved">已成功儲存設定檔</string>
+    <string name="success_logs_saved">已成功儲存記錄</string>
+    <string name="success_configuration_saved">已儲存配置</string>
+    <string name="success_configuration_exported">已成功輸出配置</string>
+    <string name="copied_to_clipboard">已複製到剪貼簿</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_clipboard_empty">剪貼簿是空的</string>
+    <string name="toast_copied_to_clipboard">已輸出至剪貼簿</string>
+    <string name="toast_imported_from_clipboard">已從剪貼簿輸入</string>
+
+    <!-- Scanning -->
+    <string name="profile_add_scan_use_front_camera">前置相機</string>
+    <string name="profile_add_scan_use_vendor_analyzer">MLKit 分析器</string>
+    <string name="profile_add_scan_enable_torch">電筒</string>
+    <string name="message_scanning">正在掃描⋯</string>
+    <string name="message_scan_app_no_apps_found">找不到相符的應用程式</string>
+    <string name="message_scan_app_found">找到以下應用程式，請選擇要執行的操作。</string>
+
+    <!-- Icon Selection -->
+    <string name="icon">圖示</string>
+    <plurals name="icon_count">
+        <item quantity="other">%d 個圖示</item>
+    </plurals>
+    <string name="no_icons_found">找不到圖示</string>
+    <string name="no_icons_match">沒有與「%s」相符的圖示</string>
+    <string name="profile_icon">設定檔圖示</string>
+    <string name="select_icon">選擇圖示</string>
+    <string name="select_profile_icon">選擇設定檔圖示</string>
+    <string name="search_icons_placeholder">搜尋圖示⋯</string>
+    <string name="search_icons">搜尋圖示</string>
+    <string name="close_search">關閉搜尋</string>
+    <string name="current_icon_format">目前：%s</string>
+    <string name="categories">類別</string>
+    <string name="all_icons">所有圖示</string>
+    <string name="back_to_categories">返回類別</string>
+
+    <!-- QR Code -->
+
+    <!-- QR Stream (QRS) -->
+    <string name="share_as_qrs">以 QR 碼串流分享</string>
+    <string name="qrs_fps">幀率</string>
+    <string name="qrs_slice_size">分片大小</string>
+    <string name="qrs_what_is_qrs">甚麼是 QRS</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">在文件中尋找</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="content_description_back">返回</string>
+    <string name="content_description_scroll_to_bottom">捲動至底部</string>
+    <string name="content_description_exit_selection_mode">退出選取模式</string>
+    <string name="content_description_copy_selected">複製已選取項目</string>
+    <string name="content_description_clear_search">清除搜尋</string>
+    <string name="content_description_qr_code">QR 碼</string>
+    <string name="content_description_resume_logs">繼續記錄</string>
+    <string name="content_description_pause_logs">暫停記錄</string>
+    <string name="content_description_collapse_search">收合搜尋</string>
+    <string name="content_description_search_logs">搜尋記錄</string>
+    <string name="content_description_more_options">更多選項</string>
+
+    <!-- Tools -->
+    <string name="title_tools">工具</string>
+    <string name="title_network">網絡</string>
+    <string name="network_quality">網絡質素</string>
+    <string name="network_quality_url">URL</string>
+    <string name="network_quality_serial">依次測試</string>
+    <string name="network_quality_http3">HTTP/3</string>
+    <string name="network_quality_max_runtime">最長執行時間</string>
+    <string name="network_quality_max_runtime_30s">30 秒</string>
+    <string name="network_quality_max_runtime_60s">60 秒</string>
+    <string name="network_quality_start">開始測試</string>
+    <string name="network_quality_cancel">取消測試</string>
+    <string name="network_quality_idle_latency">閒置延遲</string>
+    <string name="network_quality_download">下載</string>
+    <string name="network_quality_upload">上載</string>
+    <string name="network_quality_download_rpm">下載 RPM</string>
+    <string name="network_quality_upload_rpm">上載 RPM</string>
+    <string name="network_quality_confidence_high">可信度高</string>
+    <string name="network_quality_confidence_medium">可信度中</string>
+    <string name="network_quality_confidence_low">可信度低</string>
+    <string name="network_quality_metered_title">按用量收費的連線</string>
+    <string name="network_quality_metered_message">你正在使用按用量收費的連線。此測試會使用大量數據。</string>
+    <string name="network_quality_metered_continue">繼續</string>
+    <string name="tool_configuration">配置</string>
+    <string name="tool_results">結果</string>
+    <string name="tool_outbound">出站</string>
+    <string name="tool_default_outbound">預設</string>
+
+    <!-- Tailscale -->
+    <string name="tailscale_endpoints">端點</string>
+
+    <string name="tailscale_status">狀態</string>
+    <string name="tailscale_state">狀態</string>
+    <string name="tailscale_network">網絡</string>
+    <string name="tailscale_hostname">主機名稱</string>
+    <string name="tailscale_open_auth_url">開啟認證網址</string>
+    <string name="tailscale_open_auth_url_qr_code">顯示認證網址 QR 碼</string>
+    <string name="tailscale_this_device">此裝置</string>
+    <string name="tailscale_logout">登出</string>
+    <string name="tailscale_reauthenticate">重新認證</string>
+    <string name="tailscale_connected">已連線</string>
+    <string name="tailscale_not_connected">未連線</string>
+    <string name="tailscale_addresses">Tailscale 位址</string>
+    <string name="tailscale_details">詳細資料</string>
+    <string name="tailscale_key_expiry">密鑰到期</string>
+    <string name="tailscale_exit_node">出口節點</string>
+    <string name="tailscale_active">使用中</string>
+    <string name="tailscale_ping">Ping</string>
+    <string name="tailscale_ping_start">開始</string>
+    <string name="tailscale_ping_stop">停止</string>
+    <string name="tailscale_ping_direct">直接連線</string>
+    <string name="tailscale_ping_derp">DERP 中繼連線</string>
+    <string name="tailscale_ping_peer_relay">節點中繼連線</string>
+    <string name="tailscale_ping_endpoint">端點</string>
+    <string name="tailscale_ping_derp_region">DERP 區域</string>
+    <string name="tailscale_ping_peer_relay_address">節點中繼</string>
+    <string name="tailscale_ping_connecting">正在連線⋯</string>
+    <string name="tailscale_ping_no_data">沒有數據</string>
+    <string name="tailscale_shared_in">共享加入</string>
+    <string name="tailscale_expired">已過期</string>
+    <string name="tailscale_expires_relative">%1$s到期</string>
+    <string name="tailscale_key_expiry_disabled">已停用密鑰到期</string>
+    <string name="tailscale_last_seen">最後上線</string>
+    <string name="tailscale_available">可用</string>
+    <string name="tailscale_yes">是</string>
+
+    <!-- Tailscale SSH -->
+    <string name="tailscale_ssh_connect">透過 SSH 連線</string>
+    <string name="tailscale_ssh_options">SSH 選項</string>
+    <string name="tailscale_ssh_username">用戶名稱</string>
+    <string name="tailscale_ssh_terminal_type">終端機類型</string>
+    <string name="tailscale_ssh_remember_options">記住 SSH 選項</string>
+    <string name="tailscale_ssh_quick_connect">快速連線</string>
+    <string name="tailscale_ssh_quick_connect_description">啟用後，你可以在「工具」中的 Tailscale 項目及節點列表中的節點項目上，透過內容選單（長按）快速連線至此節點。\n\n透過 SSH 連線至其他節點時，此節點亦會出現在「新增工作階段」選單中。</string>
+    <string name="tailscale_ssh_terminal_hint">你可以在「設定」→「Ghostty 配置」中自訂終端機外觀。</string>
+    <string name="tailscale_ssh_connect_button">連線</string>
+    <string name="tailscale_ssh_connecting">正在連線⋯</string>
+    <string name="tailscale_ssh_no_sessions">沒有使用中的工作階段</string>
+    <string name="terminal_session_ended">工作階段已結束</string>
+    <string name="terminal_press_any_key">按任何鍵</string>
+    <string name="tailscale_ssh_new_session">新增工作階段</string>
+    <string name="tailscale_ssh_close_session">關閉工作階段</string>
+    <string name="terminal_notification_channel">終端機通知</string>
+
+    <!-- Terminal Configuration -->
+    <string name="tailscale_terminal_config">Ghostty 配置</string>
+    <string name="tailscale_terminal_light_theme">淺色主題</string>
+    <string name="tailscale_terminal_dark_theme">深色主題</string>
+    <string name="tailscale_terminal_font_config">字體</string>
+    <string name="tailscale_terminal_font">字體系列</string>
+    <string name="tailscale_terminal_font_size">字體大小</string>
+    <string name="tailscale_terminal_font_system">系統字體</string>
+    <string name="tailscale_terminal_font_imported">已輸入的字體</string>
+    <string name="tailscale_terminal_import_font">從檔案輸入</string>
+    <string name="tailscale_terminal_manage_fonts">管理已輸入的字體</string>
+    <string name="tailscale_terminal_manage_fonts_done">完成</string>
+    <string name="tailscale_terminal_search_themes">搜尋主題</string>
+    <string name="tailscale_terminal_light_config">淺色配置</string>
+    <string name="tailscale_terminal_dark_config">深色配置</string>
+    <string name="tailscale_terminal_theme">主題</string>
+    <string name="tailscale_terminal_custom_config">自訂配置</string>
+    <string name="tailscale_terminal_edit_custom_config">編輯自訂配置</string>
+    <string name="tailscale_terminal_light_custom_config">淺色自訂配置</string>
+    <string name="tailscale_terminal_dark_custom_config">深色自訂配置</string>
+    <string name="tailscale_terminal_font_follow_theme">跟隨主題</string>
+    <string name="tailscale_terminal_import_config">從檔案輸入</string>
+
+    <!-- Taildrop -->
+    <plurals name="taildrop_file_count">
+        <item quantity="other">%1$d 個檔案</item>
+    </plurals>
+    <string name="taildrop_send">傳送</string>
+    <string name="taildrop_receive">接收</string>
+    <string name="taildrop_files">檔案</string>
+    <string name="taildrop_to">傳送至 %1$s</string>
+    <string name="taildrop_from">來自 %1$s</string>
+    <string name="taildrop_save">儲存</string>
+    <string name="taildrop_share">分享</string>
+    <string name="taildrop_delete">刪除</string>
+    <string name="taildrop_drop_zone">將檔案拖放至此處傳送，或點一下選擇</string>
+    <string name="taildrop_done">完成</string>
+    <string name="taildrop_no_targets">沒有可接收檔案的裝置</string>
+    <string name="taildrop_no_files_selected">未選取檔案</string>
+    <string name="taildrop_connecting">正在連線⋯</string>
+    <string name="taildrop_dismiss">關閉</string>
+    <string name="taildrop_open_app">開啟 sing-box</string>
+    <string name="taildrop_notification_title">正在傳送檔案</string>
+
+    <!-- STUN Test -->
+    <string name="stun_test">STUN 測試</string>
+    <string name="stun_server">伺服器</string>
+    <string name="stun_start">開始測試</string>
+    <string name="stun_cancel">取消測試</string>
+    <string name="stun_external_address">外部位址</string>
+    <string name="stun_latency">延遲</string>
+    <string name="stun_nat_mapping">NAT 映射</string>
+    <string name="stun_nat_filtering">NAT 過濾</string>
+    <string name="stun_nat_type_detection">NAT 類型偵測</string>
+    <string name="stun_nat_not_supported">伺服器不支援</string>
+
+    <!-- Shared Report -->
+    <string name="report_empty">空白</string>
+    <string name="report_section_reports">報告</string>
+    <string name="report_section_files">檔案</string>
+    <string name="report_delete_all">全部刪除</string>
+    <string name="report_share">分享</string>
+    <string name="report_with_config">包括配置</string>
+    <string name="report_with_log">包括記錄</string>
+    <string name="report_share_privacy_warning">記錄和配置檔案可能包含私人內容，請勿公開。</string>
+    <string name="report_share_privacy_warning_config">配置檔案可能包含私人內容，請勿公開。</string>
+    <string name="report_with_age_encryption">使用 age 為 Project S 加密</string>
+    <string name="report_age_encryption_description">[age](https://github.com/filosottile/age) 是一款現代且安全的非對稱加密工具。啟用後，zip 檔案會以本項目的公開密鑰加密，因此可以公開發佈，例如發佈在 GitHub issue 中。</string>
+    <string name="report_metadata">元數據</string>
+    <string name="report_configuration">配置</string>
+    <string name="service_not_started">服務未啟動</string>
+    <string name="service_reload_required">重新載入服務以套用更改</string>
+    <string name="service_restart_required">重新啟動服務以套用更改</string>
+
+    <!-- Crash Report -->
+    <string name="crash_report">當機報告</string>
+    <string name="crash_report_go_log">Go 當機記錄</string>
+    <string name="crash_report_jvm_log">JVM 當機記錄</string>
+    <string name="crash_report_description">發生當機時，你會收到報告。</string>
+
+    <!-- OOM Report -->
+    <string name="oom_report">記憶體不足報告</string>
+    <string name="oom_report_description">啟用記憶體限制後，如服務記憶體超出限制，你會收到報告。你亦可以手動觸發收集報告。</string>
+    <string name="oom_report_fetch">取得記憶體報告</string>
+    <string name="oom_report_enable_memory_limit">啟用記憶體限制</string>
+    <string name="oom_report_enable_memory_limit_description">為服務設定軟性記憶體限制。服務會執行多項處理，盡量將記憶體用量維持在此限制內。</string>
+    <string name="oom_report_memory_limit">記憶體限制</string>
+    <string name="oom_report_kill_connections">終止連線</string>
+    <string name="oom_report_kill_connections_description">服務記憶體超出限制時，終止所有連線以釋放記憶體。</string>
+
+    <!-- Power Report -->
+    <string name="power_report">電量報告</string>
+    <string name="power_report_enable">啟用電量報告</string>
+    <string name="power_report_enable_description">每次執行服務都會儲存一份報告</string>
+
+    <!-- Xposed Module -->
+    <string name="xposed_description">sing-box 特權增強功能</string>
+
+    <!-- Privileged Enhancement -->
+    <string name="privilege_module_title">特權模組</string>
+    <string name="lsposed_module_activated">LSPosed 模組已啟用</string>
+    <string name="lsposed_module_pending_update">LSPosed 模組有待更新</string>
+    <string name="lsposed_module_pending_downgrade">LSPosed 模組有待降級</string>
+    <string name="lsposed_module_not_activated">LSPosed 模組未啟用</string>
+    <string name="privilege_settings">特權增強功能</string>
+    <string name="privilege_settings_hide_title">隱藏設定</string>
+    <string name="privilege_settings_hide_description">為已選取的應用程式抵禦 VPN 偵測</string>
+    <string name="privilege_settings_hide_manage">管理</string>
+    <string name="privilege_settings_hide_test">執行測試</string>
+    <string name="privilege_settings_hide_test_result">測試結果</string>
+    <string name="privilege_settings_hide_test_running">正在執行偵測測試⋯</string>
+    <string name="privilege_settings_hide_test_not_detected">未偵測到</string>
+    <string name="privilege_settings_interface_rename_title">介面重新命名</string>
+    <string name="privilege_settings_interface_prefix">介面前綴</string>
+    <string name="privilege_settings_vpn_detection_title">VPN 偵測</string>
+    <string name="privilege_settings_view_logs">檢視記錄</string>
+    <string name="privilege_settings_export_debug">輸出除錯資料</string>
+    <string name="privilege_settings_hook_logs_empty">沒有記錄</string>
+    <string name="hook_log_error_service_unavailable">無法使用連線服務。請重新開機或啟用 LSPosed 模組。</string>
+    <string name="hook_log_error_transaction_failed">Hook 交易被拒。請重新開機以載入 LSPosed 模組。</string>
+    <string name="hook_log_error_remote">讀取記錄時發生遠端錯誤。</string>
+    <string name="hook_log_error_protocol">記錄通訊協定不符。請重新開機以更新 LSPosed 模組。</string>
+    <string name="hook_log_error_unknown">不明錯誤。</string>
+    <string name="privilege_settings_export_debug_complete">輸出完成</string>
+    <string name="privilege_settings_export_debug_message">此檔案包含私人資料，請勿公開分享。大小：%s</string>
+    <string name="privilege_settings_export_debug_failed">無法輸出除錯資料：%s</string>
+    <string name="privilege_settings_risky_app_title">警告</string>
+    <string name="privilege_settings_risky_vpn_message_single">此應用程式是 VPN 應用程式。抵禦 VPN 偵測可能會導致問題：%1$s</string>
+    <string name="privilege_settings_risky_vpn_message_multi">這些應用程式是 VPN 應用程式。抵禦 VPN 偵測可能會導致問題：%1$s</string>
+    <string name="privilege_settings_risky_management_message_single">此應用程式具有網絡管理權限。抵禦 VPN 偵測可能會導致問題：%1$s</string>
+    <string name="privilege_settings_risky_management_message_multi">這些應用程式具有網絡管理權限。抵禦 VPN 偵測可能會導致問題：%1$s</string>
+    <string name="privilege_module_restart_action">重新開機</string>
+    <string name="privilege_module_restart_failed">無法要求重新開機：%1$s</string>
+    <string name="privilege_module_restart_notification_title">需要重新開機</string>
+    <string name="privilege_module_restart_notification_message">LSPosed 模組已更新。請重新開機以套用更改。</string>
+    <string name="privilege_module_restart_channel">LSPosed 模組</string>
+
+    <!-- Remote Control -->
+    <string name="remote_control">遙距控制</string>
+    <string name="remote_no_servers">沒有伺服器</string>
+    <string name="remote_new_server">新增伺服器</string>
+    <string name="remote_edit_server">編輯伺服器</string>
+    <string name="remote_local_device">本機裝置</string>
+    <string name="remote_manage_servers">管理伺服器⋯</string>
+    <string name="remote_secret">密鑰</string>
+    <string name="remote_optional">選填</string>
+    <string name="remote_connecting">正在連線⋯</string>
+    <string name="remote_disconnect">中斷連線</string>
+    <string name="remote_invalid_url">無效的伺服器 URL：%1$s，應為 host:port、http://host:port 或 https://host:port</string>
+    <string name="remote_connect_failed">無法連接遠端伺服器 %1$s</string>
+    <string name="remote_disconnected_from">已與遠端伺服器 %1$s 中斷連線</string>
+    <string name="remote_checking">正在檢查⋯</string>
+    <string name="remote_available">可用</string>
+    <string name="remote_unavailable">無法使用</string>
+
+    <string name="title_services">服務</string>
+    <string name="usbip_no_server">找不到 usbip-server</string>
+    <string name="usbip_no_devices">選擇 USB 裝置，透過此 usbip-server 共享。</string>
+    <string name="usbip_no_usb_devices">沒有已連接的 USB 裝置</string>
+    <string name="usbip_connect_device">連接 USB 裝置</string>
+    <string name="usbip_detach">分離</string>
+    <string name="usbip_state_attaching">正在連接⋯</string>
+    <string name="usbip_state_ready">就緒</string>
+    <string name="usbip_state_error">錯誤</string>
+    <string name="usbip_state_idle">閒置</string>
+    <string name="usbip_state_attached">已連接</string>
+    <string name="usbip_state_unavailable">無法使用</string>
+    <string name="usbip_identity">識別資料</string>
+    <string name="usbip_connection">連線</string>
+    <string name="usbip_class_interfaces">類別與介面</string>
+    <string name="usbip_product">產品</string>
+    <string name="usbip_serial">序號</string>
+    <string name="usbip_version">版本</string>
+    <string name="usbip_bus_id">匯流排 ID</string>
+    <string name="usbip_backend">後端</string>
+    <string name="usbip_speed">速度</string>
+    <string name="usbip_bus_device">匯流排 / 裝置</string>
+    <string name="usbip_device_class">裝置類別</string>
+    <string name="usbip_configuration">配置</string>
+    <string name="usbip_interface">介面 %1$d</string>
+    <string name="usbip_notification_title">USB/IP 共享</string>
+    <plurals name="usbip_notification_text">
+        <item quantity="other">正在共享 %1$d 個 USB 裝置</item>
+    </plurals>
+
+    <string name="endpoint_status">狀態</string>
+    <string name="endpoint_state">狀態</string>
+    <string name="endpoint_authentication">認證</string>
+    <string name="endpoint_open_auth_url">開啟認證網址</string>
+    <string name="endpoint_open_auth_url_qr_code">顯示認證網址 QR 碼</string>
+    <string name="endpoint_server">伺服器</string>
+    <string name="endpoint_network">網絡</string>
+    <string name="endpoint_cipher">加密演算法</string>
+    <string name="endpoint_flavor">協定類型</string>
+    <string name="endpoint_transport">傳輸</string>
+    <string name="endpoint_connected">已連線</string>
+    <string name="endpoint_username">用戶名稱</string>
+    <string name="endpoint_password">密碼</string>
+    <string name="endpoint_response">回應</string>
+    <string name="endpoint_submit">提交</string>
+    <string name="endpoint_continue">繼續</string>
+    <string name="endpoint_verifying">正在驗證</string>
+    <string name="endpoint_globalprotect_sso_unsupported_android">Android 不支援 GlobalProtect SAML 瀏覽器認證。</string>
+    <string name="endpoint_browser_cookie_missing">瀏覽器認證已完成，但未取得所需的 VPN Cookie。</string>
+    <string name="endpoint_browser_navigation_failed">瀏覽器導覽失敗：%1$s</string>
+    <string name="endpoint_browser_too_many_windows">認證頁面開啟了太多瀏覽器視窗。</string>
+    <string name="endpoint_browser_profile_unavailable">此裝置無法使用瀏覽器認證。</string>
+</resources>
