@@ -24,6 +24,7 @@ data class TailscalePingState(
 
 class TailscalePingViewModel : BaseViewModel<TailscalePingState, Nothing>() {
     private val maxHistorySize = 30
+
     @Volatile
     private var pingSession: TailscalePingSession? = null
 

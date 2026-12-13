@@ -7,9 +7,10 @@ import android.os.ParcelFileDescriptor
 import android.provider.OpenableColumns
 import androidx.core.content.ContextCompat
 import io.nekohasekai.libbox.TaildropChunkSize
+import io.nekohasekai.libbox.TaildropOutgoingFile
 import io.nekohasekai.libbox.TaildropSendHandler
+import io.nekohasekai.libbox.TaildropSendOptions
 import io.nekohasekai.libbox.TaildropSendSession
-import io.nekohasekai.libbox.newTaildropSendOptions
 import io.nekohasekai.sfa.Application
 import io.nekohasekai.sfa.bg.TaildropSendService
 import io.nekohasekai.sfa.utils.CommandTarget
@@ -185,31 +186,29 @@ object TaildropSendManager {
     ) {
         try {
             val finish = CompletableDeferred<String>()
-            val session = checkNotNull(newTaildropSendOptions()).use { options ->
-                options.endpointTag = endpointTag
-                options.peerStableID = peerStableID
-                for (file in files) {
-                    options.addFile(file.name, file.size)
-                }
-                checkNotNull(
-                    CommandTarget.standaloneClient().sendTaildropFiles(
-                        options,
-                        object : TaildropSendHandler {
-                            override fun onProgress(fileIndex: Int, sentBytes: Long) {
-                                updateFile(id, fileIndex) { copy(sentBytes = sentBytes) }
-                            }
+            val options = TaildropSendOptions(
+                endpointTag = endpointTag,
+                peerStableID = peerStableID,
+                files = files.map { TaildropOutgoingFile(it.name, it.size) },
+            )
+            val session = checkNotNull(
+                CommandTarget.standaloneClient().sendTaildropFiles(
+                    options,
+                    object : TaildropSendHandler {
+                        override fun onProgress(fileIndex: Int, sentBytes: Long) {
+                            updateFile(id, fileIndex) { copy(sentBytes = sentBytes) }
+                        }
 
-                            override fun onFileCompleted(fileIndex: Int, sentBytes: Long) {
-                                updateFile(id, fileIndex) { copy(size = sentBytes, sentBytes = sentBytes, completed = true) }
-                            }
+                        override fun onFileCompleted(fileIndex: Int, sentBytes: Long) {
+                            updateFile(id, fileIndex) { copy(size = sentBytes, sentBytes = sentBytes, completed = true) }
+                        }
 
-                            override fun onFinish(errorMessage: String) {
-                                finish.complete(errorMessage)
-                            }
-                        },
-                    ),
-                )
-            }
+                        override fun onFinish(errorMessage: String) {
+                            finish.complete(errorMessage)
+                        }
+                    },
+                ),
+            )
             holder.set(session)
 
             var readFailure: IOException? = null

@@ -1,8 +1,8 @@
 package io.nekohasekai.sfa.update
 
 import android.content.Context
-import io.nekohasekai.libbox.checkFDroidUpdate as libboxCheckFDroidUpdate
 import io.nekohasekai.sfa.database.Settings
+import io.nekohasekai.libbox.checkFDroidUpdate as libboxCheckFDroidUpdate
 
 fun checkFDroidUpdate(context: Context): UpdateInfo? {
     val packageName = context.packageName

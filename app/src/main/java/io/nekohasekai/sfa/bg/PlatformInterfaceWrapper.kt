@@ -29,7 +29,6 @@ import io.nekohasekai.libbox.ShellSession
 import io.nekohasekai.libbox.ShellSessionRef
 import io.nekohasekai.libbox.TunOptionsRef
 import io.nekohasekai.libbox.WIFIState
-import io.nekohasekai.libbox.findConnectionOwner as libboxFindConnectionOwner
 import io.nekohasekai.libbox.newConnectionOwner
 import io.nekohasekai.libbox.newPlatformUser
 import io.nekohasekai.libbox.newWIFIState
@@ -50,6 +49,7 @@ import kotlin.io.encoding.Base64
 import kotlin.io.encoding.ExperimentalEncodingApi
 import io.nekohasekai.libbox.NeighborEntry as LibboxNeighborEntry
 import io.nekohasekai.libbox.NetworkInterface as LibboxNetworkInterface
+import io.nekohasekai.libbox.findConnectionOwner as libboxFindConnectionOwner
 
 private val neighborLock = Any()
 private var neighborCallback: NeighborTableCallback? = null

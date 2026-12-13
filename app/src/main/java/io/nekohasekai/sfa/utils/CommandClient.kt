@@ -3,6 +3,7 @@ package io.nekohasekai.sfa.utils
 import android.util.Log
 import io.nekohasekai.libbox.CommandClashMode
 import io.nekohasekai.libbox.CommandClientHandler
+import io.nekohasekai.libbox.CommandClientOptions
 import io.nekohasekai.libbox.CommandConnections
 import io.nekohasekai.libbox.CommandGroup
 import io.nekohasekai.libbox.CommandLog
@@ -14,7 +15,6 @@ import io.nekohasekai.libbox.OutboundGroup
 import io.nekohasekai.libbox.OutboundGroupItem
 import io.nekohasekai.libbox.StatusMessage
 import io.nekohasekai.libbox.newCommandClient
-import io.nekohasekai.libbox.newCommandClientOptions
 import io.nekohasekai.libbox.newRemoteCommandClient
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.DelicateCoroutinesApi
@@ -126,34 +126,32 @@ open class CommandClient(
             val remoteServer = if (localOnly) null else CommandTarget.remoteServer
             val newClient: io.nekohasekai.libbox.CommandClient
             try {
+                val options = CommandClientOptions(
+                    commands = connectionTypes.map { connectionType ->
+                        when (connectionType) {
+                            ConnectionType.Status -> CommandStatus
+                            ConnectionType.Groups -> CommandGroup
+                            ConnectionType.Log -> CommandLog
+                            ConnectionType.ClashMode -> CommandClashMode
+                            ConnectionType.Connections -> CommandConnections
+                            ConnectionType.Outbounds -> CommandOutbounds
+                        }
+                    },
+                    statusInterval = 1L * 1000 * 1000 * 1000,
+                )
                 newClient =
-                    newCommandClientOptions().use { options ->
-                        connectionTypes.forEach { connectionType ->
-                            val command =
-                                when (connectionType) {
-                                    ConnectionType.Status -> CommandStatus
-                                    ConnectionType.Groups -> CommandGroup
-                                    ConnectionType.Log -> CommandLog
-                                    ConnectionType.ClashMode -> CommandClashMode
-                                    ConnectionType.Connections -> CommandConnections
-                                    ConnectionType.Outbounds -> CommandOutbounds
-                                }
-                            options.addCommand(command)
+                    if (remoteServer != null) {
+                        CommandTarget.libboxOptions(remoteServer).use { remoteOptions ->
+                            checkNotNull(
+                                newRemoteCommandClient(
+                                    ClientHandler(epoch),
+                                    options,
+                                    remoteOptions,
+                                ),
+                            )
                         }
-                        options.statusInterval = 1 * 1000 * 1000 * 1000
-                        if (remoteServer != null) {
-                            CommandTarget.libboxOptions(remoteServer).use { remoteOptions ->
-                                checkNotNull(
-                                    newRemoteCommandClient(
-                                        ClientHandler(epoch),
-                                        options,
-                                        remoteOptions,
-                                    ),
-                                )
-                            }
-                        } else {
-                            checkNotNull(newCommandClient(ClientHandler(epoch), options))
-                        }
+                    } else {
+                        checkNotNull(newCommandClient(ClientHandler(epoch), options))
                     }
                 try {
                     newClient.connect()

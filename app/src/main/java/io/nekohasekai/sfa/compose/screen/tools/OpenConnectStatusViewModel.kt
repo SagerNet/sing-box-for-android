@@ -1,13 +1,12 @@
 package io.nekohasekai.sfa.compose.screen.tools
 
 import androidx.lifecycle.viewModelScope
+import io.nekohasekai.libbox.OpenConnectBrowserCookie
+import io.nekohasekai.libbox.OpenConnectBrowserResult
+import io.nekohasekai.libbox.OpenConnectFormValue
 import io.nekohasekai.libbox.OpenConnectStatusHandler
 import io.nekohasekai.libbox.OpenConnectStatusSubscription
 import io.nekohasekai.libbox.OpenConnectStatusUpdate
-import io.nekohasekai.libbox.newOpenConnectAuthFormResponse
-import io.nekohasekai.libbox.newOpenConnectBrowserAuthResponse
-import io.nekohasekai.libbox.newOpenConnectBrowserResult
-import io.nekohasekai.libbox.newOpenConnectFormValues
 import io.nekohasekai.sfa.compose.base.BaseViewModel
 import io.nekohasekai.sfa.utils.CommandTarget
 import kotlinx.coroutines.Dispatchers
@@ -187,14 +186,11 @@ class OpenConnectStatusViewModel : BaseViewModel<OpenConnectStatusState, Nothing
 
     suspend fun submitAuthFormResponse(endpointTag: String, challengeID: String, values: Map<String, String>): String? = withContext(Dispatchers.IO) {
         try {
-            checkNotNull(newOpenConnectFormValues()).use { formValues ->
-                for ((key, value) in values) {
-                    formValues.add(key, value)
-                }
-                checkNotNull(newOpenConnectAuthFormResponse(formValues)).use { response ->
-                    CommandTarget.standaloneClient().submitOpenConnectAuthResponse(endpointTag, challengeID, response)
-                }
-            }
+            CommandTarget.standaloneClient().submitOpenConnectAuthFormResponse(
+                endpointTag,
+                challengeID,
+                values.map { (key, value) -> OpenConnectFormValue(key, value) },
+            )
             null
         } catch (e: Exception) {
             e.message ?: "submit auth form failed"
@@ -204,14 +200,15 @@ class OpenConnectStatusViewModel : BaseViewModel<OpenConnectStatusState, Nothing
     fun submitBrowserResponse(endpointTag: String, challengeID: String, result: OpenConnectBrowserResultData) {
         viewModelScope.launch(Dispatchers.IO) {
             try {
-                checkNotNull(newOpenConnectBrowserResult(result.finalURL)).use { browserResult ->
-                    for (cookie in result.cookies) {
-                        browserResult.addCookie(cookie.name, cookie.value)
-                    }
-                    checkNotNull(newOpenConnectBrowserAuthResponse(browserResult)).use { response ->
-                        CommandTarget.standaloneClient().submitOpenConnectAuthResponse(endpointTag, challengeID, response)
-                    }
-                }
+                CommandTarget.standaloneClient().submitOpenConnectBrowserAuthResponse(
+                    endpointTag,
+                    challengeID,
+                    OpenConnectBrowserResult(
+                        finalURL = result.finalURL,
+                        cookies = result.cookies.map { OpenConnectBrowserCookie(it.name, it.value) },
+                        headers = emptyList(),
+                    ),
+                )
             } catch (exception: Exception) {
                 sendErrorMessage(exception.message ?: "submit browser authentication result failed")
             }
