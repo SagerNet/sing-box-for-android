@@ -85,22 +85,20 @@ object USBIPManager {
             val manager = context.getSystemService(Context.USB_SERVICE) as UsbManager
             val (bridge, descriptor) =
                 UsbDeviceBridge.open(deviceId, serverTag, manager, device) { response -> sendResponse(session, response) }
-            descriptor.use {
-                val kept =
-                    synchronized(access) {
-                        if (session.devices.containsKey(deviceId)) {
-                            session.bridges[deviceId] = bridge
-                            true
-                        } else {
-                            false
-                        }
+            val kept =
+                synchronized(access) {
+                    if (session.devices.containsKey(deviceId)) {
+                        session.bridges[deviceId] = bridge
+                        true
+                    } else {
+                        false
                     }
-                if (!kept) {
-                    bridge.close()
-                    return
                 }
-                session.session.attachDevice(it)
+            if (!kept) {
+                bridge.close()
+                return
             }
+            session.session.attachDevice(descriptor)
         } catch (e: Throwable) {
             markError(serverTag, deviceId, e.message ?: "attach failed")
         }

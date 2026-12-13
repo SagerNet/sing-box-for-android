@@ -29,6 +29,7 @@ data class STUNTestState(
 class STUNTestViewModel : BaseViewModel<STUNTestState, Nothing>() {
     @Volatile
     private var standaloneTest: io.nekohasekai.libbox.STUNTest? = null
+
     @Volatile
     private var stunSession: STUNTestSession? = null
 
