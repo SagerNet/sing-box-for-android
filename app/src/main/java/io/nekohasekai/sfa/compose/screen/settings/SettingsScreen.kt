@@ -50,6 +50,7 @@ import io.nekohasekai.sfa.compose.topbar.LocalScaffoldPadding
 import io.nekohasekai.sfa.compose.topbar.OverrideTopBar
 import io.nekohasekai.sfa.database.Settings
 import io.nekohasekai.sfa.update.UpdateState
+import io.nekohasekai.sfa.utils.AppLanguage
 import io.nekohasekai.sfa.utils.HookModuleUpdateNotifier
 import io.nekohasekai.sfa.utils.HookStatusClient
 
@@ -294,7 +295,8 @@ fun SettingsScreen(navController: NavController) {
                         .clip(RoundedCornerShape(topStart = 12.dp, topEnd = 12.dp))
                         .clickable {
                             val intent = android.content.Intent(android.content.Intent.ACTION_VIEW)
-                            intent.data = android.net.Uri.parse("https://sing-box.sagernet.org/")
+                            val language = AppLanguage.documentationLanguage(context)
+                            intent.data = android.net.Uri.parse("https://sing-box.sagernet.org/$language/docs/")
                             context.startActivity(intent)
                         },
                     colors =

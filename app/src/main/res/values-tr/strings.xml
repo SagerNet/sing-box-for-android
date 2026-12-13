@@ -1,0 +1,738 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- App -->
+    <string name="app_version_title">Uygulama Sürümü</string>
+    <string name="badge_new">Yeni</string>
+    <string name="language">Dil</string>
+    <string name="system_default">Sistem varsayılanı</string>
+
+    <!-- Common Actions -->
+    <string name="ok">Tamam</string>
+    <string name="cancel">İptal</string>
+    <string name="save">Kaydet</string>
+    <string name="discard">Vazgeç</string>
+    <string name="edit">Düzenle</string>
+    <string name="close">Kapat</string>
+    <string name="dismiss">Kapat</string>
+    <string name="stop">Durdur</string>
+    <string name="reset">Sıfırla</string>
+    <string name="destroy">Yok Et</string>
+    <string name="clear">Temizle</string>
+    <string name="browse">Göz At</string>
+    <string name="search">Ara</string>
+    <string name="action">Eylem</string>
+    <string name="action_start">Başlat</string>
+    <string name="action_deselect">Seçimi Kaldır</string>
+    <string name="action_reload">Yeniden Yükle</string>
+    <string name="action_restart">Yeniden Başlat</string>
+    <string name="action_toggle">Aç/Kapat</string>
+    <string name="expand">Genişlet</string>
+    <string name="collapse">Daralt</string>
+    <string name="expand_all">Tümünü Genişlet</string>
+    <string name="collapse_all">Tümünü Daralt</string>
+    <string name="previous">Önceki</string>
+    <string name="next">Sonraki</string>
+    <string name="update">Güncelleme</string>
+    <string name="read_more">Devamını Oku</string>
+    <string name="no_thanks">Hayır, teşekkürler</string>
+    <string name="more_options">Diğer seçenekler</string>
+
+    <!-- Common States -->
+    <string name="enabled">Etkin</string>
+    <string name="disabled">Devre dışı</string>
+    <string name="loading">Yükleniyor…</string>
+    <string name="calculating">Hesaplanıyor…</string>
+    <string name="auto">Otomatik</string>
+    <string name="success">Başarılı</string>
+    <string name="default_text">Varsayılan</string>
+
+    <!-- Navigation Titles -->
+    <string name="title_dashboard">Pano</string>
+    <string name="title_configuration">Profiller</string>
+    <string name="title_log">Günlükler</string>
+    <string name="title_settings">Ayarlar</string>
+    <string name="title_app_settings">Uygulama</string>
+    <string name="title_new_profile">Yeni Profil</string>
+    <string name="title_edit_profile">Profili Düzenle</string>
+    <string name="title_edit_configuration">Yapılandırmayı Düzenle</string>
+    <string name="title_groups">Gruplar</string>
+    <string name="title_debug">Hata Ayıklama</string>
+    <string name="title_connections">Bağlantılar</string>
+    <string name="title_others">Diğer</string>
+    <string name="title_scan_result">Tarama Sonucu</string>
+
+    <!-- Status -->
+    <string name="status_default">Hizmet başlatılmadı</string>
+    <string name="status_starting">Başlatılıyor</string>
+    <string name="status_stopping">Durduruluyor</string>
+    <string name="status_started">Başlatıldı</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_items">Pano Öğeleri</string>
+    <string name="memory">Bellek</string>
+    <string name="goroutines">Goroutine’ler</string>
+    <string name="upload">Yükleme</string>
+    <string name="download">İndirme</string>
+    <string name="connections_in">Gelen</string>
+    <string name="connections_out">Giden</string>
+    <string name="clash_mode">Clash Modu</string>
+    <string name="mode">Mod</string>
+    <string name="system_proxy">Sistem Proxy’si</string>
+    <string name="url_test">Test Et</string>
+    <string name="drag_handle_to_reorder">Öğeleri yeniden sıralamak için tutamacı sürükleyin</string>
+    <string name="drag_to_reorder">Yeniden sıralamak için sürükleyin</string>
+    <string name="reset_order">Sıralamayı sıfırla</string>
+
+    <!-- Connections -->
+    <string name="search_connections">Bağlantılarda ara…</string>
+    <string name="close_connections_confirm">Tüm bağlantılar kapatılsın mı?</string>
+    <string name="connection_state_all">Tümü</string>
+    <string name="connection_state_active">Etkin</string>
+    <string name="connection_state_closed">Kapalı</string>
+    <string name="connection_empty_all">Bağlantı yok</string>
+    <string name="connection_empty_active">Etkin bağlantı yok</string>
+    <string name="connection_empty_closed">Kapalı bağlantı yok</string>
+    <string name="connection_empty_search">Eşleşen bağlantı yok</string>
+    <string name="connection_sort_date">Tarih</string>
+    <string name="connection_sort_traffic">Trafik</string>
+    <string name="connection_sort_traffic_total">Toplam Trafik</string>
+    <string name="connection_close">Kapat</string>
+    <string name="connection_close_all">Tümünü Kapat</string>
+    <string name="connection_state">Durum</string>
+    <string name="connection_details">Bağlantı Ayrıntıları</string>
+    <string name="connection_section_basic">Temel Bilgiler</string>
+    <string name="connection_section_metadata">Meta Veriler</string>
+    <string name="connection_section_process">İşlem Bilgileri</string>
+    <string name="connection_created_at">Oluşturulma Zamanı</string>
+    <string name="connection_closed_at">Kapanma Zamanı</string>
+    <string name="connection_duration">Süre</string>
+    <string name="connection_uplink">Yukarı Bağlantı</string>
+    <string name="connection_downlink">Aşağı Bağlantı</string>
+    <string name="connection_inbound">Gelen</string>
+    <string name="connection_inbound_type">Gelen Türü</string>
+    <string name="connection_outbound">Giden</string>
+    <string name="connection_outbound_type">Giden Türü</string>
+    <string name="connection_ip_version">IP Sürümü</string>
+    <string name="connection_network">Ağ</string>
+    <string name="connection_source">Kaynak</string>
+    <string name="connection_destination">Hedef</string>
+    <string name="connection_domain">Alan Adı</string>
+    <string name="connection_protocol">Protokol</string>
+    <string name="connection_user">Kullanıcı</string>
+    <string name="connection_from_outbound">Kaynak Giden</string>
+    <string name="connection_match_rule">Eşleşen Kural</string>
+    <string name="connection_chain">Zincir</string>
+    <string name="connection_process_id">İşlem Kimliği</string>
+    <string name="connection_user_id">Kullanıcı Kimliği</string>
+    <string name="connection_user_name">Kullanıcı Adı</string>
+    <string name="connection_process_path">İşlem Yolu</string>
+    <string name="connection_package_name">Paket Adı</string>
+
+    <!-- Profiles -->
+    <string name="no_profiles">Yapılandırılmış profil yok</string>
+    <string name="add_profile">Profil Ekle</string>
+    <string name="update_profile">Profili güncelle</string>
+    <string name="import_remote_profile">Uzak profili içe aktar</string>
+    <string name="import_remote_profile_message">%1$s uzak profili içe aktarılsın mı? Yapılandırmayı indirmek için %2$s adresine bağlanılacak.</string>
+    <string name="import_from_file_description">Yapılandırmayı yerel bir dosyadan içe aktarın</string>
+    <string name="scan_qr_code_description">Yapılandırma QR kodunu tarayın</string>
+    <string name="create_new_profile_description">Sıfırdan yeni bir profil oluşturun</string>
+    <string name="icloud_profile_unsupported">iCloud profili bu platformda desteklenmiyor</string>
+    <string name="profile_name">Ad</string>
+    <string name="profile_type">Tür</string>
+    <string name="profile_source">Kaynak</string>
+    <string name="profile_import_file">Dosya İçe Aktar</string>
+    <string name="profile_create">Oluştur</string>
+    <string name="profile_share_url">URL’yi QR Kodu Olarak Paylaş</string>
+    <string name="profile_input_required">Zorunlu</string>
+    <string name="profile_update">Güncelle</string>
+    <string name="profile_auto_update">Otomatik Güncelleme</string>
+    <string name="profile_auto_update_interval">Otomatik Güncelleme Aralığı (Dakika)</string>
+    <string name="profile_auto_update_interval_minimum_hint">En küçük değer 15’tir</string>
+    <string name="profile_type_local">Yerel</string>
+    <string name="profile_type_remote">Uzak</string>
+    <string name="profile_type_remote_updated">Uzak • %s</string>
+    <string name="profile_source_create_new">Yeni Oluştur</string>
+    <string name="profile_source_import">İçe Aktar</string>
+    <string name="profile_add_import_file">Dosyadan içe aktar</string>
+    <string name="profile_add_scan_qr_code">QR kodu tara</string>
+    <string name="profile_add_create_manually">Elle Oluştur</string>
+    <string name="profile_override">Profil Geçersiz Kılma</string>
+    <string name="basic_information">Temel Bilgiler</string>
+    <string name="remote_configuration">Uzak Yapılandırma</string>
+    <string name="last_updated_format">Son güncelleme: %s</string>
+    <string name="content">İçerik</string>
+    <string name="json_viewer">JSON Görüntüleyici</string>
+    <string name="json_editor">JSON Düzenleyici</string>
+    <string name="view_configuration">Yapılandırmayı Görüntüle</string>
+    <string name="save_as_file">Dosya Olarak Kaydet</string>
+    <string name="share_as_file">Dosya Olarak Paylaş</string>
+    <string name="save_content_json">İçeriği JSON Dosyası Olarak Kaydet</string>
+    <string name="share_content_json">İçeriği JSON Dosyası Olarak Paylaş</string>
+    <string name="unsaved_changes">Kaydedilmemiş Değişiklikler</string>
+    <string name="unsaved_changes_message">Kaydedilmemiş değişiklikleriniz var. Bunları atmak istiyor musunuz?</string>
+    <string name="import_profile_confirm_title">Profili İçe Aktar</string>
+    <string name="import_profile_confirm_message">“%s” profili içe aktarılsın mı?</string>
+    <string name="import_action">İçe Aktar</string>
+
+    <!-- Groups -->
+    <string name="group_selected_title">Seçili</string>
+
+    <!-- Log -->
+    <string name="log_level">Günlük Düzeyi</string>
+    <string name="filter_label">Filtre: %s</string>
+    <string name="clear_filter">Temizle</string>
+    <string name="clear_logs">Günlükleri Temizle</string>
+    <string name="search_logs_placeholder">Günlüklerde ara…</string>
+    <string name="logs_copied_to_clipboard">Günlükler panoya kopyalandı</string>
+    <string name="no_logs_to_copy">Kopyalanacak günlük yok</string>
+    <string name="no_logs_to_share">Paylaşılacak günlük yok</string>
+    <string name="intent_share_logs">Günlükleri Paylaş</string>
+    <string name="selected_count">%d seçildi</string>
+    <string name="not_selected">Seçilmedi</string>
+    <string name="save_to_clipboard">Panoya</string>
+    <string name="save_to_file">Dosyaya</string>
+
+    <!-- Settings -->
+    <string name="service">Hizmet</string>
+    <string name="core">Çekirdek</string>
+    <string name="core_version_title">Çekirdek Sürümü</string>
+    <string name="core_data_size">Veri Boyutu</string>
+    <string name="about">Hakkında</string>
+    <string name="source_code">Kaynak Kodu</string>
+    <string name="sponsor">Sponsor Ol</string>
+    <string name="working_directory">Çalışma Dizini</string>
+    <string name="beta_settings">Beta Ayarları</string>
+    <string name="disable_deprecated_warnings">Kullanımdan Kaldırma Uyarılarını Devre Dışı Bırak</string>
+    <string name="cache_size">Önbellek Boyutu</string>
+    <string name="clear_cache">Önbelleği Temizle</string>
+    <string name="notification_settings">Bildirim</string>
+    <string name="enable_notification">Bildirimi Etkinleştir</string>
+    <string name="dynamic_notification">Bildirimde anlık hızı göster</string>
+    <string name="disable_notification_description">Android kısıtlamaları nedeniyle önce bildirim izni vermeniz, ardından bildirim kategorisini devre dışı bırakmak için Ayarlar’a gitmeniz gerekir.</string>
+    <string name="disable_notification_description_legacy">Android kısıtlamaları nedeniyle önce bildirim izni vermeniz, ardından bildirimleri devre dışı bırakmak için Uygulama Bilgileri’ne gitmeniz gerekir.</string>
+    <string name="allow_bypass">Atlamaya İzin Ver</string>
+    <string name="allow_bypass_description">Etkinleştirilirse uygulamalar bu VPN bağlantısını atlayıp doğrudan alttaki ağı kullanabilir.</string>
+    <string name="android_documentation">Android Belgeleri</string>
+    <string name="auto_redirect">Otomatik Yönlendirme</string>
+    <string name="auto_redirect_description">ROOT izni gerekir</string>
+    <string name="system_http_proxy">Sistem HTTP Proxy’si</string>
+    <string name="update_settings">Güncelleme Ayarları</string>
+
+    <!-- Per-App Proxy -->
+    <string name="per_app_proxy">Uygulama Bazlı Proxy</string>
+    <string name="per_app_proxy_mode">Proxy Modu</string>
+    <string name="per_app_proxy_mode_include">Dahil Et</string>
+    <string name="per_app_proxy_mode_include_description">Yalnızca seçili uygulamalar VPN üzerinden geçer</string>
+    <string name="per_app_proxy_mode_exclude">Hariç Tut</string>
+    <string name="per_app_proxy_mode_exclude_description">Seçili uygulamalar VPN’den hariç tutulur</string>
+    <string name="per_app_proxy_action_copy">Kopyala</string>
+    <string name="per_app_proxy_action_copy_package_name">Paket Adı</string>
+    <string name="per_app_proxy_action_copy_uid">UID</string>
+    <string name="per_app_proxy_sort_mode">Sıralama Ölçütü</string>
+    <string name="per_app_proxy_sort_mode_name">Ada göre</string>
+    <string name="per_app_proxy_sort_mode_package_name">Paket adına göre</string>
+    <string name="per_app_proxy_sort_mode_uid">UID’ye göre</string>
+    <string name="per_app_proxy_sort_mode_install_time">Yükleme zamanına göre</string>
+    <string name="per_app_proxy_sort_mode_update_time">Güncelleme zamanına göre</string>
+    <string name="per_app_proxy_sort_mode_reverse">Ters sırala</string>
+    <string name="per_app_proxy_filter">Filtre</string>
+    <string name="per_app_proxy_hide_system_apps">Sistem uygulamalarını gizle</string>
+    <string name="per_app_proxy_hide_offline_apps">Çevrimdışı uygulamaları gizle</string>
+    <string name="per_app_proxy_hide_disabled_apps">Devre dışı uygulamaları gizle</string>
+    <string name="per_app_proxy_select">Seç</string>
+    <string name="per_app_proxy_select_all">Tümünü seç</string>
+    <string name="per_app_proxy_select_none">Tüm seçimleri kaldır</string>
+    <string name="per_app_proxy_backup">Yedekleme</string>
+    <string name="per_app_proxy_import">Panodan içe aktar</string>
+    <string name="per_app_proxy_export">Panoya dışa aktar</string>
+    <string name="per_app_proxy_scan">Tara</string>
+    <string name="per_app_proxy_scan_china_apps">Çin uygulamaları</string>
+    <string name="per_app_proxy_manage">Yönet</string>
+    <string name="content_description_app_icon">Uygulama simgesi</string>
+    <string name="per_app_proxy_managed_mode">Yönetilen Mod</string>
+    <string name="per_app_proxy_managed_mode_description">Çin uygulamalarını otomatik olarak hariç tut</string>
+    <string name="per_app_proxy_package_query_mode">Mod</string>
+    <string name="per_app_proxy_shizuku_required">Play Store’dan yüklendiğinde uygulama bazlı proxy için Shizuku gerekir. Google Play, uygulamaları listelemek için gereken QUERY_ALL_PACKAGES iznini kullanmamıza izin vermiyor (benzer diğer uygulamaların kullanmasını ise yasaklamıyor).</string>
+    <string name="per_app_proxy_root_required">Play Store’dan yüklendiğinde uygulama bazlı proxy için ROOT gerekir. Google Play, uygulamaları listelemek için gereken QUERY_ALL_PACKAGES iznini kullanmamıza izin vermiyor (benzer diğer uygulamaların kullanmasını ise yasaklamıyor).</string>
+    <string name="privileged_access_required">Uygulama listesinin tamamını almak için Root veya Shizuku erişimi gerekir</string>
+
+    <!-- Permissions -->
+    <string name="background_permission">Arka plan izni</string>
+    <string name="background_permission_description">VPN’nin düzgün çalışması için gerekli izinleri verin.\n\nÇinli bir şirketin ürettiği bir cihaz kullanıyorsanız izin verildikten sonra bu kart kaybolmayabilir.</string>
+    <string name="request_background_permission">Pil optimizasyonunu yoksay</string>
+    <string name="location_permission_title">Konum izni</string>
+    <string name="location_permission_description">Profiliniz &lt;strong&gt;&lt;tt&gt;wifi_ssid&lt;/tt&gt; veya &lt;tt&gt;wifi_bssid&lt;/tt&gt; yönlendirme kuralları&lt;/strong&gt; içeriyor. Bu kuralların çalışması için sing-box, bağlı Wi‑Fi ağı hakkında bilgi almak üzere &lt;strong&gt;konum&lt;/strong&gt; iznini &lt;strong&gt;arka planda&lt;/strong&gt; kullanır. Bu bilgiler &lt;strong&gt;yalnızca yönlendirme amacıyla&lt;/strong&gt; kullanılır.</string>
+    <string name="location_permission_background_description">Android 10 ve sonraki sürümlerde &lt;strong&gt;arka planda konum&lt;/strong&gt; izni gerekir. İzni vermek için &lt;strong&gt;Her zaman izin ver&lt;/strong&gt; seçeneğini belirleyin.</string>
+    <string name="local_network_permission_title">Yerel ağ izni</string>
+    <string name="local_network_permission_description">Android 17 ve sonraki sürümler, Wi‑Fi veya Ethernet ağınıza erişmek için yerel ağ izni gerektirir. Android bu izni yakındaki cihazlar izni olarak ister.</string>
+    <string name="notification_permission_title">Bildirim izni</string>
+    <string name="notification_permission_required_description">sing-box, bildirim gönderme izni olmadan anlık ağ hızlarını gösteremez. Hizmeti başlatmadan önce izni verin veya anlık ağ hızı bildirimini devre dışı bırakın.</string>
+    <string name="root_access_required">Root erişimi gerekiyor</string>
+    <string name="root_access_denied">Root erişimi reddedildi</string>
+
+    <!-- Updates -->
+    <string name="check_update">Güncellemeleri Denetle</string>
+    <string name="check_update_automatic">Otomatik Güncelleme Denetimi</string>
+    <string name="check_update_prompt_play">**Play Store** üzerinden otomatik güncelleme denetimini etkinleştirmek istiyor musunuz?</string>
+    <string name="check_update_prompt_github">**GitHub** üzerinden otomatik güncelleme denetimini etkinleştirmek istiyor musunuz?</string>
+    <string name="update_source">Güncelleme Kaynağı</string>
+    <string name="update_source_github">GitHub</string>
+    <string name="update_source_fdroid">F-Droid</string>
+    <string name="github_token">GitHub Token</string>
+    <string name="github_token_description">Daha yüksek GitHub API istek sınırları elde edin</string>
+    <string name="update_track">Güncelleme Kanalı</string>
+    <string name="update_track_stable">Kararlı</string>
+    <string name="update_track_beta">Beta</string>
+    <string name="update_track_not_supported">Geçerli kanal henüz güncelleme denetimini desteklemiyor</string>
+    <string name="view_release">Sürümü Görüntüle</string>
+    <string name="downloading">İndiriliyor…</string>
+    <string name="exporting">Dışa aktarılıyor…</string>
+    <string name="no_updates_available">Güncelleme yok</string>
+    <string name="new_version_available">Yeni sürüm mevcut: %s</string>
+    <string name="auto_update">Otomatik Güncelleme</string>
+    <string name="auto_update_description">Güncellemeleri arka planda otomatik olarak indir ve yükle</string>
+    <string name="fdroid_mirror">F-Droid Yansısı</string>
+    <string name="fdroid_mirror_test_all">Gecikmeye Göre Otomatik Seç</string>
+    <string name="fdroid_mirror_testing">Test ediliyor…</string>
+    <string name="fdroid_mirror_latency">%d ms</string>
+    <string name="fdroid_mirror_failed">Başarısız</string>
+    <string name="fdroid_mirror_add">Yansı Ekle</string>
+    <string name="fdroid_mirror_name_hint">Ad</string>
+    <string name="fdroid_mirror_url_hint">URL</string>
+    <string name="fdroid_mirror_custom">Özel</string>
+    <string name="fdroid_mirror_invalid_url">Geçersiz URL</string>
+    <string name="fdroid_mirror_add_action">Ekle</string>
+    <string name="fdroid_mirror_delete">Sil</string>
+
+    <!-- Silent Install -->
+    <string name="silent_install">Sessiz Yükleme</string>
+    <string name="silent_install_description">Güncellemeleri etkileşim olmadan yükle</string>
+    <string name="silent_install_method">Yükleme Yöntemi</string>
+    <string name="silent_install_verify_failed">%s kullanılamıyor veya izin reddedildi</string>
+    <string name="install_method_package_installer">PackageInstaller</string>
+    <string name="install_method_shizuku">Shizuku</string>
+    <string name="install_method_root">ROOT</string>
+    <string name="package_installer_not_available">Yükleme izni verilmedi</string>
+    <string name="grant_install_permission">Yükleme İzni Ver</string>
+    <string name="grant_install_permission_description">Bu kaynaktan uygulama yüklenmesine izin ver</string>
+
+    <!-- Shizuku -->
+    <string name="shizuku_not_available">Shizuku yüklü değil veya çalışmıyor</string>
+    <string name="shizuku_description">Shizuku, uygulamaların sistem API’lerini daha yüksek ayrıcalıklarla doğrudan kullanmasını sağlar</string>
+    <string name="get_shizuku">Shizuku’yu Edinin</string>
+    <string name="start_shizuku">Shizuku’yu Başlat</string>
+    <string name="request_shizuku">Shizuku İste</string>
+
+    <!-- Time -->
+    <string name="time_just_now">Az önce</string>
+    <string name="time_yesterday">Dün</string>
+    <string name="time_now">Şimdi</string>
+    <string name="time_yesterday_short">1 g.</string>
+    <string name="time_minutes_short">%d dk.</string>
+    <string name="time_hours_short">%d sa.</string>
+    <string name="time_days_short">%d g.</string>
+    <plurals name="time_minutes_ago">
+        <item quantity="one">%d dakika önce</item>
+        <item quantity="other">%d dakika önce</item>
+    </plurals>
+    <plurals name="time_hours_ago">
+        <item quantity="one">%d saat önce</item>
+        <item quantity="other">%d saat önce</item>
+    </plurals>
+    <plurals name="time_days_ago">
+        <item quantity="one">%d gün önce</item>
+        <item quantity="other">%d gün önce</item>
+    </plurals>
+
+    <!-- Menu -->
+    <string name="menu_undo">Geri Al</string>
+    <string name="menu_redo">Yinele</string>
+    <string name="menu_format">Biçimlendir</string>
+    <string name="menu_delete">Sil</string>
+    <string name="menu_share">Paylaş</string>
+
+    <!-- Errors -->
+    <string name="error_title">Hata</string>
+    <string name="error_missing_vpn_permission">VPN izni eksik</string>
+    <string name="error_empty_configuration">Boş yapılandırma</string>
+    <string name="error_empty_file">Boş dosya</string>
+    <string name="error_decode_profile">Profilin kodu çözülemedi: %s</string>
+    <string name="error_invalid_configuration">Geçersiz sing-box yapılandırması: %s</string>
+    <string name="error_profile_not_found">Profil bulunamadı</string>
+    <string name="error_configuration_file_not_found">Yapılandırma dosyası bulunamadı</string>
+    <string name="error_invalid_remote_profile_uri">Geçerli bir sing-box uzak profil URI’si değil</string>
+    <string name="error_parse_profile_link">Profil bağlantısı ayrıştırılamadı</string>
+    <string name="error_start_command_server">Komut sunucusunu başlatma</string>
+    <string name="error_create_service">Hizmeti oluşturma</string>
+    <string name="error_start_service">Hizmeti başlatma</string>
+    <string name="error_deprecated_warning">Kullanımdan Kaldırma Uyarısı</string>
+    <string name="error_deprecated_documentation">Belgeler</string>
+    <string name="file_manager_missing">Cihazınızda standart bir Android dosya seçicisi yok. Material Files gibi bir dosya seçici yükleyin.</string>
+    <string name="no_file_manager">Dosya yöneticisi bulunamadı</string>
+
+    <!-- Failed Operations -->
+    <string name="failed_save_profile">Profil kaydedilemedi: %s</string>
+    <string name="failed_save_logs">Günlükler kaydedilemedi: %s</string>
+    <string name="failed_share_logs">Günlükler paylaşılamadı: %s</string>
+    <string name="failed_read_configuration">Yapılandırma okunamadı: %s</string>
+    <string name="failed_export_configuration">Yapılandırma dışa aktarılamadı: %s</string>
+    <string name="failed_update_profile">Profil güncellenemedi: %s</string>
+
+    <!-- Success Messages -->
+    <string name="success_profile_saved">Profil kaydedildi</string>
+    <string name="success_logs_saved">Günlükler kaydedildi</string>
+    <string name="success_configuration_saved">Yapılandırma kaydedildi</string>
+    <string name="success_configuration_exported">Yapılandırma dışa aktarıldı</string>
+    <string name="copied_to_clipboard">Panoya kopyalandı</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_clipboard_empty">Pano boş</string>
+    <string name="toast_copied_to_clipboard">Panoya dışa aktarıldı</string>
+    <string name="toast_imported_from_clipboard">Panodan içe aktarıldı</string>
+
+    <!-- Scanning -->
+    <string name="profile_add_scan_use_front_camera">Ön kamera</string>
+    <string name="profile_add_scan_use_vendor_analyzer">MLKit çözümleyici</string>
+    <string name="profile_add_scan_enable_torch">El feneri</string>
+    <string name="message_scanning">Taranıyor…</string>
+    <string name="message_scan_app_no_apps_found">Eşleşen uygulama bulunamadı</string>
+    <string name="message_scan_app_found">Aşağıdaki uygulamalar bulundu. Yapmak istediğiniz işlemi seçin.</string>
+
+    <!-- Icon Selection -->
+    <string name="icon">Simge</string>
+    <plurals name="icon_count">
+        <item quantity="one">%d simge</item>
+        <item quantity="other">%d simge</item>
+    </plurals>
+    <string name="no_icons_found">Simge bulunamadı</string>
+    <string name="no_icons_match">“%s” ile eşleşen simge yok</string>
+    <string name="profile_icon">Profil Simgesi</string>
+    <string name="select_icon">Simge Seç</string>
+    <string name="select_profile_icon">Profil Simgesi Seç</string>
+    <string name="search_icons_placeholder">Simgelerde ara…</string>
+    <string name="search_icons">Simgelerde ara</string>
+    <string name="close_search">Aramayı kapat</string>
+    <string name="current_icon_format">Geçerli: %s</string>
+    <string name="categories">Kategoriler</string>
+    <string name="all_icons">Tüm Simgeler</string>
+    <string name="back_to_categories">Kategorilere dön</string>
+
+    <!-- QR Code -->
+
+    <!-- QR Stream (QRS) -->
+    <string name="share_as_qrs">QR Akışı Olarak Paylaş</string>
+    <string name="qrs_fps">FPS</string>
+    <string name="qrs_slice_size">Parça Boyutu</string>
+    <string name="qrs_what_is_qrs">QRS Nedir?</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">Belgede bul</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="content_description_back">Geri</string>
+    <string name="content_description_scroll_to_bottom">En alta kaydır</string>
+    <string name="content_description_exit_selection_mode">Seçim modundan çık</string>
+    <string name="content_description_copy_selected">Seçilenleri kopyala</string>
+    <string name="content_description_clear_search">Aramayı temizle</string>
+    <string name="content_description_qr_code">QR kodu</string>
+    <string name="content_description_resume_logs">Günlükleri sürdür</string>
+    <string name="content_description_pause_logs">Günlükleri duraklat</string>
+    <string name="content_description_collapse_search">Aramayı daralt</string>
+    <string name="content_description_search_logs">Günlüklerde ara</string>
+    <string name="content_description_more_options">Diğer seçenekler</string>
+
+    <!-- Tools -->
+    <string name="title_tools">Araçlar</string>
+    <string name="title_network">Ağ</string>
+    <string name="network_quality">Ağ Kalitesi</string>
+    <string name="network_quality_url">URL</string>
+    <string name="network_quality_serial">Sıralı</string>
+    <string name="network_quality_http3">HTTP/3</string>
+    <string name="network_quality_max_runtime">En Uzun Çalışma Süresi</string>
+    <string name="network_quality_max_runtime_30s">30 sn.</string>
+    <string name="network_quality_max_runtime_60s">60 sn.</string>
+    <string name="network_quality_start">Testi Başlat</string>
+    <string name="network_quality_cancel">Testi İptal Et</string>
+    <string name="network_quality_idle_latency">Boşta Gecikme</string>
+    <string name="network_quality_download">İndirme</string>
+    <string name="network_quality_upload">Yükleme</string>
+    <string name="network_quality_download_rpm">İndirme RPM</string>
+    <string name="network_quality_upload_rpm">Yükleme RPM</string>
+    <string name="network_quality_confidence_high">Güvenilirlik Yüksek</string>
+    <string name="network_quality_confidence_medium">Güvenilirlik Orta</string>
+    <string name="network_quality_confidence_low">Güvenilirlik Düşük</string>
+    <string name="network_quality_metered_title">Sınırlı Bağlantı</string>
+    <string name="network_quality_metered_message">Sınırlı bir bağlantı kullanıyorsunuz. Bu test önemli miktarda veri kullanacak.</string>
+    <string name="network_quality_metered_continue">Devam</string>
+    <string name="tool_configuration">Yapılandırma</string>
+    <string name="tool_results">Sonuçlar</string>
+    <string name="tool_outbound">Giden</string>
+    <string name="tool_default_outbound">Varsayılan</string>
+
+    <!-- Tailscale -->
+    <string name="tailscale_endpoints">Uç Noktalar</string>
+
+    <string name="tailscale_status">Durum</string>
+    <string name="tailscale_state">Durum</string>
+    <string name="tailscale_network">Ağ</string>
+    <string name="tailscale_hostname">Ana Makine Adı</string>
+    <string name="tailscale_open_auth_url">Kimlik Doğrulama URL’sini Aç</string>
+    <string name="tailscale_open_auth_url_qr_code">Kimlik Doğrulama URL’sinin QR Kodunu Göster</string>
+    <string name="tailscale_this_device">Bu Cihaz</string>
+    <string name="tailscale_logout">Oturumu kapat</string>
+    <string name="tailscale_reauthenticate">Yeniden Kimlik Doğrula</string>
+    <string name="tailscale_connected">Bağlı</string>
+    <string name="tailscale_not_connected">Bağlı Değil</string>
+    <string name="tailscale_addresses">Tailscale Adresleri</string>
+    <string name="tailscale_details">Ayrıntılar</string>
+    <string name="tailscale_key_expiry">Anahtar Süresinin Dolması</string>
+    <string name="tailscale_exit_node">Çıkış Düğümü</string>
+    <string name="tailscale_active">Etkin</string>
+    <string name="tailscale_ping">Ping</string>
+    <string name="tailscale_ping_start">Başlat</string>
+    <string name="tailscale_ping_stop">Durdur</string>
+    <string name="tailscale_ping_direct">Doğrudan bağlantı</string>
+    <string name="tailscale_ping_derp">DERP aktarmalı bağlantı</string>
+    <string name="tailscale_ping_peer_relay">Eş aktarıcı bağlantısı</string>
+    <string name="tailscale_ping_endpoint">Uç nokta</string>
+    <string name="tailscale_ping_derp_region">DERP bölgesi</string>
+    <string name="tailscale_ping_peer_relay_address">Eş aktarıcı</string>
+    <string name="tailscale_ping_connecting">Bağlanıyor…</string>
+    <string name="tailscale_ping_no_data">Veri yok</string>
+    <string name="tailscale_shared_in">Paylaşılan</string>
+    <string name="tailscale_expired">Süresi doldu</string>
+    <string name="tailscale_expires_relative">Bitiş: %1$s</string>
+    <string name="tailscale_key_expiry_disabled">Anahtar süre sonu devre dışı</string>
+    <string name="tailscale_last_seen">Son Görülme</string>
+    <string name="tailscale_available">Kullanılabilir</string>
+    <string name="tailscale_yes">Evet</string>
+
+    <!-- Tailscale SSH -->
+    <string name="tailscale_ssh_connect">SSH ile Bağlan</string>
+    <string name="tailscale_ssh_options">SSH Seçenekleri</string>
+    <string name="tailscale_ssh_username">Kullanıcı Adı</string>
+    <string name="tailscale_ssh_terminal_type">Terminal Türü</string>
+    <string name="tailscale_ssh_remember_options">SSH Seçeneklerini Hatırla</string>
+    <string name="tailscale_ssh_quick_connect">Hızlı Bağlan</string>
+    <string name="tailscale_ssh_quick_connect_description">Etkinleştirilirse Araçlar’daki Tailscale girişinin ve eş listesindeki eş girişlerinin bağlam menüsünden (uzun basma) bu eşe hızlıca bağlanabilirsiniz.\n\nBu eş, diğer eşlere SSH ile bağlıyken Yeni Oturum menüsünde de görünür.</string>
+    <string name="tailscale_ssh_terminal_hint">Terminal görünümünü Ayarlar → Ghostty Yapılandırması bölümünden özelleştirebilirsiniz.</string>
+    <string name="tailscale_ssh_connect_button">Bağlan</string>
+    <string name="tailscale_ssh_connecting">Bağlanıyor…</string>
+    <string name="tailscale_ssh_no_sessions">Etkin oturum yok</string>
+    <string name="terminal_session_ended">Oturum sona erdi</string>
+    <string name="terminal_press_any_key">herhangi bir tuşa basın</string>
+    <string name="tailscale_ssh_new_session">Yeni oturum</string>
+    <string name="tailscale_ssh_close_session">Oturumu kapat</string>
+    <string name="terminal_notification_channel">Terminal bildirimleri</string>
+
+    <!-- Terminal Configuration -->
+    <string name="tailscale_terminal_config">Ghostty Yapılandırması</string>
+    <string name="tailscale_terminal_light_theme">Açık Tema</string>
+    <string name="tailscale_terminal_dark_theme">Koyu Tema</string>
+    <string name="tailscale_terminal_font_config">Yazı Tipi</string>
+    <string name="tailscale_terminal_font">Yazı Tipi Ailesi</string>
+    <string name="tailscale_terminal_font_size">Yazı Tipi Boyutu</string>
+    <string name="tailscale_terminal_font_system">Sistem Yazı Tipleri</string>
+    <string name="tailscale_terminal_font_imported">İçe Aktarılan Yazı Tipleri</string>
+    <string name="tailscale_terminal_import_font">Dosyadan İçe Aktar</string>
+    <string name="tailscale_terminal_manage_fonts">İçe Aktarılan Yazı Tiplerini Yönet</string>
+    <string name="tailscale_terminal_manage_fonts_done">Bitti</string>
+    <string name="tailscale_terminal_search_themes">Temalarda ara</string>
+    <string name="tailscale_terminal_light_config">Açık Yapılandırma</string>
+    <string name="tailscale_terminal_dark_config">Koyu Yapılandırma</string>
+    <string name="tailscale_terminal_theme">Tema</string>
+    <string name="tailscale_terminal_custom_config">Özel Yapılandırma</string>
+    <string name="tailscale_terminal_edit_custom_config">Özel Yapılandırmayı Düzenle</string>
+    <string name="tailscale_terminal_light_custom_config">Açık Özel Yapılandırma</string>
+    <string name="tailscale_terminal_dark_custom_config">Koyu Özel Yapılandırma</string>
+    <string name="tailscale_terminal_font_follow_theme">Temayı Takip Et</string>
+    <string name="tailscale_terminal_import_config">Dosyadan İçe Aktar</string>
+
+    <!-- Taildrop -->
+    <plurals name="taildrop_file_count">
+        <item quantity="one">%1$d dosya</item>
+        <item quantity="other">%1$d dosya</item>
+    </plurals>
+    <string name="taildrop_send">Gönder</string>
+    <string name="taildrop_receive">Al</string>
+    <string name="taildrop_files">Dosyalar</string>
+    <string name="taildrop_to">alıcı: %1$s</string>
+    <string name="taildrop_from">gönderen: %1$s</string>
+    <string name="taildrop_save">Kaydet</string>
+    <string name="taildrop_share">Paylaş</string>
+    <string name="taildrop_delete">Sil</string>
+    <string name="taildrop_drop_zone">Göndermek için dosyaları buraya bırakın veya seçmek için dokunun</string>
+    <string name="taildrop_done">Bitti</string>
+    <string name="taildrop_no_targets">Dosya alabilecek cihaz yok</string>
+    <string name="taildrop_no_files_selected">Dosya seçilmedi</string>
+    <string name="taildrop_connecting">Bağlanıyor…</string>
+    <string name="taildrop_dismiss">Kapat</string>
+    <string name="taildrop_open_app">sing-box’ı Aç</string>
+    <string name="taildrop_notification_title">Dosyalar gönderiliyor</string>
+
+    <!-- STUN Test -->
+    <string name="stun_test">STUN Testi</string>
+    <string name="stun_server">Sunucu</string>
+    <string name="stun_start">Testi Başlat</string>
+    <string name="stun_cancel">Testi İptal Et</string>
+    <string name="stun_external_address">Harici Adres</string>
+    <string name="stun_latency">Gecikme</string>
+    <string name="stun_nat_mapping">NAT Eşleme</string>
+    <string name="stun_nat_filtering">NAT Filtreleme</string>
+    <string name="stun_nat_type_detection">NAT Türü Algılama</string>
+    <string name="stun_nat_not_supported">Sunucu tarafından desteklenmiyor</string>
+
+    <!-- Shared Report -->
+    <string name="report_empty">Boş</string>
+    <string name="report_section_reports">Raporlar</string>
+    <string name="report_section_files">Dosyalar</string>
+    <string name="report_delete_all">Tümünü Sil</string>
+    <string name="report_share">Paylaş</string>
+    <string name="report_with_config">Yapılandırmayla</string>
+    <string name="report_with_log">Günlükle</string>
+    <string name="report_share_privacy_warning">Günlükler ve yapılandırma dosyaları özel içerik barındırabilir ve herkese açık paylaşılmamalıdır.</string>
+    <string name="report_share_privacy_warning_config">Yapılandırma dosyaları özel içerik barındırabilir ve herkese açık paylaşılmamalıdır.</string>
+    <string name="report_with_age_encryption">Project S için age ile şifrele</string>
+    <string name="report_age_encryption_description">[age](https://github.com/filosottile/age), modern ve güvenli bir asimetrik şifreleme aracıdır. Etkinleştirildiğinde ZIP dosyası bu projenin açık anahtarıyla şifrelenir; böylece örneğin GitHub sorunlarında herkese açık olarak paylaşılabilir.</string>
+    <string name="report_metadata">Meta Veriler</string>
+    <string name="report_configuration">Yapılandırma</string>
+    <string name="service_not_started">Hizmet başlatılmadı</string>
+    <string name="service_reload_required">Değişiklikleri uygulamak için hizmeti yeniden yükleyin</string>
+    <string name="service_restart_required">Değişiklikleri uygulamak için hizmeti yeniden başlatın</string>
+
+    <!-- Crash Report -->
+    <string name="crash_report">Çökme Raporu</string>
+    <string name="crash_report_go_log">Go Çökme Günlüğü</string>
+    <string name="crash_report_jvm_log">JVM Çökme Günlüğü</string>
+    <string name="crash_report_description">Bir çökme olduğunda rapor alırsınız.</string>
+
+    <!-- OOM Report -->
+    <string name="oom_report">OOM Raporu</string>
+    <string name="oom_report_description">Bellek sınırı etkinken hizmetin bellek kullanımı sınırı aşarsa rapor alırsınız. Rapor toplamayı elle de tetikleyebilirsiniz.</string>
+    <string name="oom_report_fetch">Bellek Raporunu Al</string>
+    <string name="oom_report_enable_memory_limit">Bellek Sınırını Etkinleştir</string>
+    <string name="oom_report_enable_memory_limit_description">Hizmet için esnek bir bellek sınırı belirler. Hizmet, bu sınırın içinde kalmak için çeşitli işlemler uygular.</string>
+    <string name="oom_report_memory_limit">Bellek Sınırı</string>
+    <string name="oom_report_kill_connections">Bağlantıları Sonlandır</string>
+    <string name="oom_report_kill_connections_description">Hizmetin bellek kullanımı sınırı aştığında bellek boşaltmak için tüm bağlantıları sonlandır.</string>
+
+    <!-- Power Report -->
+    <string name="power_report">Güç Raporu</string>
+    <string name="power_report_enable">Güç Raporunu Etkinleştir</string>
+    <string name="power_report_enable_description">Hizmetin her çalıştırılması için bir rapor kaydedilir</string>
+
+    <!-- Xposed Module -->
+    <string name="xposed_description">sing-box için Ayrıcalıklı Geliştirme</string>
+
+    <!-- Privileged Enhancement -->
+    <string name="privilege_module_title">Ayrıcalık modülleri</string>
+    <string name="lsposed_module_activated">LSPosed modülü etkinleştirildi</string>
+    <string name="lsposed_module_pending_update">LSPosed modülü güncellemesi bekliyor</string>
+    <string name="lsposed_module_pending_downgrade">LSPosed modülü sürüm düşürme bekliyor</string>
+    <string name="lsposed_module_not_activated">LSPosed modülü etkinleştirilmedi</string>
+    <string name="privilege_settings">Ayrıcalıklı Geliştirme</string>
+    <string name="privilege_settings_hide_title">Gizleme Ayarları</string>
+    <string name="privilege_settings_hide_description">Seçili uygulamalar için VPN algılanmasını engelle</string>
+    <string name="privilege_settings_hide_manage">Yönet</string>
+    <string name="privilege_settings_hide_test">Testi Çalıştır</string>
+    <string name="privilege_settings_hide_test_result">Test Sonucu</string>
+    <string name="privilege_settings_hide_test_running">Algılama testleri çalıştırılıyor…</string>
+    <string name="privilege_settings_hide_test_not_detected">Algılanmadı</string>
+    <string name="privilege_settings_interface_rename_title">Arayüz Yeniden Adlandırma</string>
+    <string name="privilege_settings_interface_prefix">Arayüz öneki</string>
+    <string name="privilege_settings_vpn_detection_title">VPN Algılama</string>
+    <string name="privilege_settings_view_logs">Günlükleri görüntüle</string>
+    <string name="privilege_settings_export_debug">Hata ayıklama bilgilerini dışa aktar</string>
+    <string name="privilege_settings_hook_logs_empty">Günlük yok</string>
+    <string name="hook_log_error_service_unavailable">Bağlantı hizmeti kullanılamıyor. Cihazı yeniden başlatın veya LSPosed modülünü etkinleştirin.</string>
+    <string name="hook_log_error_transaction_failed">Hook işlemi reddedildi. LSPosed modülünü yüklemek için cihazı yeniden başlatın.</string>
+    <string name="hook_log_error_remote">Günlükler okunurken uzak hata oluştu.</string>
+    <string name="hook_log_error_protocol">Günlük protokolü uyuşmuyor. LSPosed modülünü güncellemek için cihazı yeniden başlatın.</string>
+    <string name="hook_log_error_unknown">Bilinmeyen hata.</string>
+    <string name="privilege_settings_export_debug_complete">Dışa aktarma tamamlandı</string>
+    <string name="privilege_settings_export_debug_message">Bu dosya özel bilgiler içerir ve herkese açık paylaşılmamalıdır. Boyut: %s</string>
+    <string name="privilege_settings_export_debug_failed">Hata ayıklama bilgileri dışa aktarılamadı: %s</string>
+    <string name="privilege_settings_risky_app_title">Uyarı</string>
+    <string name="privilege_settings_risky_vpn_message_single">Bu uygulama bir VPN uygulamasıdır. VPN algılanmasını engellemek sorunlara yol açabilir: %1$s</string>
+    <string name="privilege_settings_risky_vpn_message_multi">Bu uygulamalar VPN uygulamalarıdır. VPN algılanmasını engellemek sorunlara yol açabilir: %1$s</string>
+    <string name="privilege_settings_risky_management_message_single">Bu uygulamanın ağ yönetimi izinleri var. VPN algılanmasını engellemek sorunlara yol açabilir: %1$s</string>
+    <string name="privilege_settings_risky_management_message_multi">Bu uygulamaların ağ yönetimi izinleri var. VPN algılanmasını engellemek sorunlara yol açabilir: %1$s</string>
+    <string name="privilege_module_restart_action">Yeniden Başlat</string>
+    <string name="privilege_module_restart_failed">Yeniden başlatma isteği başarısız oldu: %1$s</string>
+    <string name="privilege_module_restart_notification_title">Yeniden başlatma gerekiyor</string>
+    <string name="privilege_module_restart_notification_message">LSPosed modülü güncellendi. Değişiklikleri uygulamak için cihazı yeniden başlatın.</string>
+    <string name="privilege_module_restart_channel">LSPosed Modülü</string>
+
+    <!-- Remote Control -->
+    <string name="remote_control">Uzaktan Denetim</string>
+    <string name="remote_no_servers">Sunucu yok</string>
+    <string name="remote_new_server">Yeni Sunucu</string>
+    <string name="remote_edit_server">Sunucuyu Düzenle</string>
+    <string name="remote_local_device">Yerel Cihaz</string>
+    <string name="remote_manage_servers">Sunucuları Yönet…</string>
+    <string name="remote_secret">Gizli Anahtar</string>
+    <string name="remote_optional">İsteğe bağlı</string>
+    <string name="remote_connecting">Bağlanıyor…</string>
+    <string name="remote_disconnect">Bağlantıyı Kes</string>
+    <string name="remote_invalid_url">Geçersiz sunucu URL’si: %1$s. Beklenen biçim: host:port, http://host:port veya https://host:port</string>
+    <string name="remote_connect_failed">Uzak sunucuya bağlanılamadı: %1$s</string>
+    <string name="remote_disconnected_from">Uzak sunucuyla bağlantı kesildi: %1$s</string>
+    <string name="remote_checking">Denetleniyor…</string>
+    <string name="remote_available">Kullanılabilir</string>
+    <string name="remote_unavailable">Kullanılamıyor</string>
+
+    <string name="title_services">Hizmetler</string>
+    <string name="usbip_no_server">usbip-server bulunamadı</string>
+    <string name="usbip_no_devices">Bu usbip-server üzerinden paylaşmak için bir USB cihazı seçin.</string>
+    <string name="usbip_no_usb_devices">Bağlı USB cihazı yok</string>
+    <string name="usbip_connect_device">USB cihazı bağla</string>
+    <string name="usbip_detach">Ayır</string>
+    <string name="usbip_state_attaching">Bağlanıyor…</string>
+    <string name="usbip_state_ready">Hazır</string>
+    <string name="usbip_state_error">Hata</string>
+    <string name="usbip_state_idle">Boşta</string>
+    <string name="usbip_state_attached">Bağlandı</string>
+    <string name="usbip_state_unavailable">Kullanılamıyor</string>
+    <string name="usbip_identity">Kimlik</string>
+    <string name="usbip_connection">Bağlantı</string>
+    <string name="usbip_class_interfaces">Sınıf ve Arayüzler</string>
+    <string name="usbip_product">Ürün</string>
+    <string name="usbip_serial">Seri numarası</string>
+    <string name="usbip_version">Sürüm</string>
+    <string name="usbip_bus_id">Veri Yolu Kimliği</string>
+    <string name="usbip_backend">Arka Uç</string>
+    <string name="usbip_speed">Hız</string>
+    <string name="usbip_bus_device">Veri Yolu / Cihaz</string>
+    <string name="usbip_device_class">Cihaz sınıfı</string>
+    <string name="usbip_configuration">Yapılandırma</string>
+    <string name="usbip_interface">Arayüz %1$d</string>
+    <string name="usbip_notification_title">USB/IP paylaşımı</string>
+    <plurals name="usbip_notification_text">
+        <item quantity="one">%1$d USB cihazı paylaşılıyor</item>
+        <item quantity="other">%1$d USB cihazı paylaşılıyor</item>
+    </plurals>
+
+    <string name="endpoint_status">Durum</string>
+    <string name="endpoint_state">Durum</string>
+    <string name="endpoint_authentication">Kimlik Doğrulama</string>
+    <string name="endpoint_open_auth_url">Kimlik Doğrulama URL’sini Aç</string>
+    <string name="endpoint_open_auth_url_qr_code">Kimlik Doğrulama URL’sinin QR Kodunu Göster</string>
+    <string name="endpoint_server">Sunucu</string>
+    <string name="endpoint_network">Ağ</string>
+    <string name="endpoint_cipher">Şifre Algoritması</string>
+    <string name="endpoint_flavor">Varyant</string>
+    <string name="endpoint_transport">Aktarım</string>
+    <string name="endpoint_connected">Bağlı</string>
+    <string name="endpoint_username">Kullanıcı Adı</string>
+    <string name="endpoint_password">Parola</string>
+    <string name="endpoint_response">Yanıt</string>
+    <string name="endpoint_submit">Gönder</string>
+    <string name="endpoint_continue">Devam</string>
+    <string name="endpoint_verifying">Doğrulanıyor</string>
+    <string name="endpoint_globalprotect_sso_unsupported_android">GlobalProtect SAML tarayıcı kimlik doğrulaması Android’de desteklenmiyor.</string>
+    <string name="endpoint_browser_cookie_missing">Tarayıcı kimlik doğrulaması gerekli VPN çerezi olmadan tamamlandı.</string>
+    <string name="endpoint_browser_navigation_failed">Tarayıcıda gezinme başarısız oldu: %1$s</string>
+    <string name="endpoint_browser_too_many_windows">Kimlik doğrulama sayfası çok fazla tarayıcı penceresi açtı.</string>
+    <string name="endpoint_browser_profile_unavailable">Tarayıcı kimlik doğrulaması bu cihazda kullanılamıyor.</string>
+</resources>

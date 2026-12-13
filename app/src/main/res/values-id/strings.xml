@@ -1,0 +1,732 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- App -->
+    <string name="app_version_title">Versi aplikasi</string>
+    <string name="badge_new">Baru</string>
+    <string name="language">Bahasa</string>
+    <string name="system_default">Default sistem</string>
+
+    <!-- Common Actions -->
+    <string name="ok">OK</string>
+    <string name="cancel">Batal</string>
+    <string name="save">Simpan</string>
+    <string name="discard">Buang</string>
+    <string name="edit">Edit</string>
+    <string name="close">Tutup</string>
+    <string name="dismiss">Tutup</string>
+    <string name="stop">Hentikan</string>
+    <string name="reset">Atur Ulang</string>
+    <string name="destroy">Hancurkan</string>
+    <string name="clear">Hapus</string>
+    <string name="browse">Telusuri</string>
+    <string name="search">Cari</string>
+    <string name="action">Tindakan</string>
+    <string name="action_start">Mulai</string>
+    <string name="action_deselect">Batalkan Pilihan</string>
+    <string name="action_reload">Muat Ulang</string>
+    <string name="action_restart">Mulai Ulang</string>
+    <string name="action_toggle">Alihkan</string>
+    <string name="expand">Bentangkan</string>
+    <string name="collapse">Ciutkan</string>
+    <string name="expand_all">Bentangkan Semua</string>
+    <string name="collapse_all">Ciutkan Semua</string>
+    <string name="previous">Sebelumnya</string>
+    <string name="next">Berikutnya</string>
+    <string name="update">Perbarui</string>
+    <string name="read_more">Baca Selengkapnya</string>
+    <string name="no_thanks">Tidak, terima kasih</string>
+    <string name="more_options">Pilihan lainnya</string>
+
+    <!-- Common States -->
+    <string name="enabled">Aktif</string>
+    <string name="disabled">Nonaktif</string>
+    <string name="loading">Memuat…</string>
+    <string name="calculating">Menghitung…</string>
+    <string name="auto">Otomatis</string>
+    <string name="success">Berhasil</string>
+    <string name="default_text">Default</string>
+
+    <!-- Navigation Titles -->
+    <string name="title_dashboard">Dasbor</string>
+    <string name="title_configuration">Profil</string>
+    <string name="title_log">Log</string>
+    <string name="title_settings">Pengaturan</string>
+    <string name="title_app_settings">Aplikasi</string>
+    <string name="title_new_profile">Profil Baru</string>
+    <string name="title_edit_profile">Edit Profil</string>
+    <string name="title_edit_configuration">Edit Konfigurasi</string>
+    <string name="title_groups">Grup</string>
+    <string name="title_debug">Debug</string>
+    <string name="title_connections">Koneksi</string>
+    <string name="title_others">Lainnya</string>
+    <string name="title_scan_result">Hasil Pemindaian</string>
+
+    <!-- Status -->
+    <string name="status_default">Layanan belum dimulai</string>
+    <string name="status_starting">Memulai</string>
+    <string name="status_stopping">Menghentikan</string>
+    <string name="status_started">Dimulai</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_items">Item Dasbor</string>
+    <string name="memory">Memori</string>
+    <string name="goroutines">Goroutine</string>
+    <string name="upload">Unggah</string>
+    <string name="download">Unduh</string>
+    <string name="connections_in">Masuk</string>
+    <string name="connections_out">Keluar</string>
+    <string name="clash_mode">Mode Clash</string>
+    <string name="mode">Mode</string>
+    <string name="system_proxy">Proksi Sistem</string>
+    <string name="url_test">Uji</string>
+    <string name="drag_handle_to_reorder">Seret pegangan untuk mengurutkan ulang item</string>
+    <string name="drag_to_reorder">Seret untuk mengurutkan ulang</string>
+    <string name="reset_order">Atur ulang urutan</string>
+
+    <!-- Connections -->
+    <string name="search_connections">Cari koneksi…</string>
+    <string name="close_connections_confirm">Tutup semua koneksi?</string>
+    <string name="connection_state_all">Semua</string>
+    <string name="connection_state_active">Aktif</string>
+    <string name="connection_state_closed">Ditutup</string>
+    <string name="connection_empty_all">Tidak ada koneksi</string>
+    <string name="connection_empty_active">Tidak ada koneksi aktif</string>
+    <string name="connection_empty_closed">Tidak ada koneksi yang ditutup</string>
+    <string name="connection_empty_search">Tidak ada koneksi yang cocok</string>
+    <string name="connection_sort_date">Tanggal</string>
+    <string name="connection_sort_traffic">Lalu Lintas</string>
+    <string name="connection_sort_traffic_total">Total Lalu Lintas</string>
+    <string name="connection_close">Tutup</string>
+    <string name="connection_close_all">Tutup Semua</string>
+    <string name="connection_state">Status</string>
+    <string name="connection_details">Detail Koneksi</string>
+    <string name="connection_section_basic">Informasi Dasar</string>
+    <string name="connection_section_metadata">Metadata</string>
+    <string name="connection_section_process">Informasi Proses</string>
+    <string name="connection_created_at">Dibuat Pada</string>
+    <string name="connection_closed_at">Ditutup Pada</string>
+    <string name="connection_duration">Durasi</string>
+    <string name="connection_uplink">Uplink</string>
+    <string name="connection_downlink">Downlink</string>
+    <string name="connection_inbound">Inbound</string>
+    <string name="connection_inbound_type">Jenis Inbound</string>
+    <string name="connection_outbound">Outbound</string>
+    <string name="connection_outbound_type">Jenis Outbound</string>
+    <string name="connection_ip_version">Versi IP</string>
+    <string name="connection_network">Jaringan</string>
+    <string name="connection_source">Sumber</string>
+    <string name="connection_destination">Tujuan</string>
+    <string name="connection_domain">Domain</string>
+    <string name="connection_protocol">Protokol</string>
+    <string name="connection_user">Pengguna</string>
+    <string name="connection_from_outbound">Dari Outbound</string>
+    <string name="connection_match_rule">Aturan yang Cocok</string>
+    <string name="connection_chain">Rantai</string>
+    <string name="connection_process_id">ID Proses</string>
+    <string name="connection_user_id">ID Pengguna</string>
+    <string name="connection_user_name">Nama Pengguna</string>
+    <string name="connection_process_path">Jalur Proses</string>
+    <string name="connection_package_name">Nama Paket</string>
+
+    <!-- Profiles -->
+    <string name="no_profiles">Belum ada profil yang dikonfigurasi</string>
+    <string name="add_profile">Tambahkan Profil</string>
+    <string name="update_profile">Perbarui profil</string>
+    <string name="import_remote_profile">Impor profil jarak jauh</string>
+    <string name="import_remote_profile_message">Yakin ingin mengimpor profil jarak jauh %1$s? Anda akan terhubung ke %2$s untuk mengunduh konfigurasi.</string>
+    <string name="import_from_file_description">Impor konfigurasi dari file lokal</string>
+    <string name="scan_qr_code_description">Pindai kode QR konfigurasi</string>
+    <string name="create_new_profile_description">Buat profil baru dari awal</string>
+    <string name="icloud_profile_unsupported">Profil iCloud tidak didukung di platform ini</string>
+    <string name="profile_name">Nama</string>
+    <string name="profile_type">Jenis</string>
+    <string name="profile_source">Sumber</string>
+    <string name="profile_import_file">Impor File</string>
+    <string name="profile_create">Buat</string>
+    <string name="profile_share_url">Bagikan URL sebagai Kode QR</string>
+    <string name="profile_input_required">Wajib</string>
+    <string name="profile_update">Perbarui</string>
+    <string name="profile_auto_update">Pembaruan Otomatis</string>
+    <string name="profile_auto_update_interval">Interval Pembaruan Otomatis (Menit)</string>
+    <string name="profile_auto_update_interval_minimum_hint">Nilai minimum adalah 15</string>
+    <string name="profile_type_local">Lokal</string>
+    <string name="profile_type_remote">Jarak Jauh</string>
+    <string name="profile_type_remote_updated">Jarak Jauh • %s</string>
+    <string name="profile_source_create_new">Buat Baru</string>
+    <string name="profile_source_import">Impor</string>
+    <string name="profile_add_import_file">Impor dari file</string>
+    <string name="profile_add_scan_qr_code">Pindai kode QR</string>
+    <string name="profile_add_create_manually">Buat Secara Manual</string>
+    <string name="profile_override">Penggantian Profil</string>
+    <string name="basic_information">Informasi Dasar</string>
+    <string name="remote_configuration">Konfigurasi Jarak Jauh</string>
+    <string name="last_updated_format">Terakhir diperbarui: %s</string>
+    <string name="content">Konten</string>
+    <string name="json_viewer">Penampil JSON</string>
+    <string name="json_editor">Editor JSON</string>
+    <string name="view_configuration">Lihat Konfigurasi</string>
+    <string name="save_as_file">Simpan sebagai File</string>
+    <string name="share_as_file">Bagikan sebagai File</string>
+    <string name="save_content_json">Simpan Konten sebagai File JSON</string>
+    <string name="share_content_json">Bagikan Konten sebagai File JSON</string>
+    <string name="unsaved_changes">Perubahan Belum Disimpan</string>
+    <string name="unsaved_changes_message">Ada perubahan yang belum disimpan. Buang perubahan tersebut?</string>
+    <string name="import_profile_confirm_title">Impor Profil</string>
+    <string name="import_profile_confirm_message">Impor profil “%s”?</string>
+    <string name="import_action">Impor</string>
+
+    <!-- Groups -->
+    <string name="group_selected_title">Dipilih</string>
+
+    <!-- Log -->
+    <string name="log_level">Tingkat Log</string>
+    <string name="filter_label">Filter: %s</string>
+    <string name="clear_filter">Hapus</string>
+    <string name="clear_logs">Hapus Log</string>
+    <string name="search_logs_placeholder">Cari log…</string>
+    <string name="logs_copied_to_clipboard">Log disalin ke papan klip</string>
+    <string name="no_logs_to_copy">Tidak ada log untuk disalin</string>
+    <string name="no_logs_to_share">Tidak ada log untuk dibagikan</string>
+    <string name="intent_share_logs">Bagikan Log</string>
+    <string name="selected_count">%d dipilih</string>
+    <string name="not_selected">Tidak dipilih</string>
+    <string name="save_to_clipboard">Ke Papan Klip</string>
+    <string name="save_to_file">Ke File</string>
+
+    <!-- Settings -->
+    <string name="service">Layanan</string>
+    <string name="core">Inti</string>
+    <string name="core_version_title">Versi Inti</string>
+    <string name="core_data_size">Ukuran Data</string>
+    <string name="about">Tentang</string>
+    <string name="source_code">Kode Sumber</string>
+    <string name="sponsor">Sponsori</string>
+    <string name="working_directory">Direktori Kerja</string>
+    <string name="beta_settings">Pengaturan Beta</string>
+    <string name="disable_deprecated_warnings">Nonaktifkan Peringatan Usang</string>
+    <string name="cache_size">Ukuran Cache</string>
+    <string name="clear_cache">Hapus Cache</string>
+    <string name="notification_settings">Notifikasi</string>
+    <string name="enable_notification">Aktifkan Notifikasi</string>
+    <string name="dynamic_notification">Tampilkan kecepatan real-time di notifikasi</string>
+    <string name="disable_notification_description">Karena batasan Android, Anda harus memberikan izin notifikasi terlebih dahulu, lalu buka Setelan untuk menonaktifkan kategori notifikasi.</string>
+    <string name="disable_notification_description_legacy">Karena batasan Android, Anda harus memberikan izin notifikasi terlebih dahulu, lalu buka Info Aplikasi untuk menonaktifkan notifikasi.</string>
+    <string name="allow_bypass">Izinkan Bypass</string>
+    <string name="allow_bypass_description">Jika diaktifkan, aplikasi dapat melewati koneksi VPN ini dan langsung menggunakan jaringan dasar.</string>
+    <string name="android_documentation">Dokumentasi Android</string>
+    <string name="auto_redirect">Pengalihan Otomatis</string>
+    <string name="auto_redirect_description">Memerlukan izin ROOT</string>
+    <string name="system_http_proxy">Proksi HTTP Sistem</string>
+    <string name="update_settings">Pengaturan Pembaruan</string>
+
+    <!-- Per-App Proxy -->
+    <string name="per_app_proxy">Proksi Per Aplikasi</string>
+    <string name="per_app_proxy_mode">Mode Proksi</string>
+    <string name="per_app_proxy_mode_include">Sertakan</string>
+    <string name="per_app_proxy_mode_include_description">Hanya aplikasi yang dipilih yang diizinkan melalui VPN</string>
+    <string name="per_app_proxy_mode_exclude">Kecualikan</string>
+    <string name="per_app_proxy_mode_exclude_description">Aplikasi yang dipilih akan dikecualikan dari VPN</string>
+    <string name="per_app_proxy_action_copy">Salin</string>
+    <string name="per_app_proxy_action_copy_package_name">Nama Paket</string>
+    <string name="per_app_proxy_action_copy_uid">UID</string>
+    <string name="per_app_proxy_sort_mode">Urutkan Menurut</string>
+    <string name="per_app_proxy_sort_mode_name">Menurut nama</string>
+    <string name="per_app_proxy_sort_mode_package_name">Menurut nama paket</string>
+    <string name="per_app_proxy_sort_mode_uid">Menurut UID</string>
+    <string name="per_app_proxy_sort_mode_install_time">Menurut waktu pemasangan</string>
+    <string name="per_app_proxy_sort_mode_update_time">Menurut waktu pembaruan</string>
+    <string name="per_app_proxy_sort_mode_reverse">Balik Urutan</string>
+    <string name="per_app_proxy_filter">Filter</string>
+    <string name="per_app_proxy_hide_system_apps">Sembunyikan aplikasi sistem</string>
+    <string name="per_app_proxy_hide_offline_apps">Sembunyikan aplikasi offline</string>
+    <string name="per_app_proxy_hide_disabled_apps">Sembunyikan aplikasi nonaktif</string>
+    <string name="per_app_proxy_select">Pilih</string>
+    <string name="per_app_proxy_select_all">Pilih semua</string>
+    <string name="per_app_proxy_select_none">Batalkan semua pilihan</string>
+    <string name="per_app_proxy_backup">Cadangkan</string>
+    <string name="per_app_proxy_import">Impor dari papan klip</string>
+    <string name="per_app_proxy_export">Ekspor ke papan klip</string>
+    <string name="per_app_proxy_scan">Pindai</string>
+    <string name="per_app_proxy_scan_china_apps">Aplikasi Tiongkok</string>
+    <string name="per_app_proxy_manage">Kelola</string>
+    <string name="content_description_app_icon">Ikon aplikasi</string>
+    <string name="per_app_proxy_managed_mode">Mode Terkelola</string>
+    <string name="per_app_proxy_managed_mode_description">Kecualikan Aplikasi Tiongkok Secara Otomatis</string>
+    <string name="per_app_proxy_package_query_mode">Mode</string>
+    <string name="per_app_proxy_shizuku_required">Jika dipasang dari Play Store, proksi per aplikasi memerlukan Shizuku. Google Play menolak mengizinkan kami menggunakan izin QUERY_ALL_PACKAGES (padahal tidak melarang aplikasi serupa lainnya), yang diperlukan untuk menampilkan daftar aplikasi.</string>
+    <string name="per_app_proxy_root_required">Jika dipasang dari Play Store, proksi per aplikasi memerlukan ROOT. Google Play menolak mengizinkan kami menggunakan izin QUERY_ALL_PACKAGES (padahal tidak melarang aplikasi serupa lainnya), yang diperlukan untuk menampilkan daftar aplikasi.</string>
+    <string name="privileged_access_required">Akses Root atau Shizuku diperlukan untuk mendapatkan daftar aplikasi lengkap</string>
+
+    <!-- Permissions -->
+    <string name="background_permission">Izin latar belakang</string>
+    <string name="background_permission_description">Ajukan izin yang diperlukan agar VPN berfungsi dengan baik.\n\nJika Anda menggunakan perangkat buatan perusahaan Tiongkok, kartu ini mungkin tidak hilang setelah izin diberikan.</string>
+    <string name="request_background_permission">Abaikan Pengoptimalan Baterai</string>
+    <string name="location_permission_title">Izin lokasi</string>
+    <string name="location_permission_description">Profil Anda berisi &lt;strong&gt;aturan perutean &lt;tt&gt;wifi_ssid&lt;/tt&gt; atau &lt;tt&gt;wifi_bssid&lt;/tt&gt;&lt;/strong&gt;. Agar aturan tersebut berfungsi, sing-box menggunakan izin &lt;strong&gt;lokasi&lt;/strong&gt; &lt;strong&gt;di latar belakang&lt;/strong&gt; untuk mendapatkan informasi tentang jaringan Wi-Fi yang terhubung. Informasi tersebut akan digunakan &lt;strong&gt;hanya untuk keperluan perutean&lt;/strong&gt;.</string>
+    <string name="location_permission_background_description">Di Android 10 dan yang lebih baru, izin &lt;strong&gt;lokasi latar belakang&lt;/strong&gt; diperlukan. Pilih &lt;strong&gt;Izinkan sepanjang waktu&lt;/strong&gt; untuk memberikan izin.</string>
+    <string name="local_network_permission_title">Izin jaringan lokal</string>
+    <string name="local_network_permission_description">Android 17 dan versi yang lebih baru memerlukan izin jaringan lokal untuk mengakses jaringan Wi-Fi atau Ethernet Anda. Android memintanya sebagai izin perangkat di sekitar.</string>
+    <string name="notification_permission_title">Izin notifikasi</string>
+    <string name="notification_permission_required_description">sing-box tidak dapat menampilkan kecepatan jaringan real-time tanpa izin untuk mengirim notifikasi. Berikan izin atau nonaktifkan notifikasi kecepatan jaringan real-time sebelum memulai layanan.</string>
+    <string name="root_access_required">Akses root diperlukan</string>
+    <string name="root_access_denied">Akses root ditolak</string>
+
+    <!-- Updates -->
+    <string name="check_update">Periksa Pembaruan</string>
+    <string name="check_update_automatic">Pemeriksaan Pembaruan Otomatis</string>
+    <string name="check_update_prompt_play">Aktifkan pemeriksaan pembaruan otomatis dari **Play Store**?</string>
+    <string name="check_update_prompt_github">Aktifkan pemeriksaan pembaruan otomatis dari **GitHub**?</string>
+    <string name="update_source">Sumber Pembaruan</string>
+    <string name="update_source_github">GitHub</string>
+    <string name="update_source_fdroid">F-Droid</string>
+    <string name="github_token">Token GitHub</string>
+    <string name="github_token_description">Dapatkan batas laju GitHub API yang lebih tinggi</string>
+    <string name="update_track">Kanal Pembaruan</string>
+    <string name="update_track_stable">Stabil</string>
+    <string name="update_track_beta">Beta</string>
+    <string name="update_track_not_supported">Kanal saat ini belum mendukung pemeriksaan pembaruan</string>
+    <string name="view_release">Lihat Rilis</string>
+    <string name="downloading">Mengunduh…</string>
+    <string name="exporting">Mengekspor…</string>
+    <string name="no_updates_available">Tidak ada pembaruan</string>
+    <string name="new_version_available">Versi baru tersedia: %s</string>
+    <string name="auto_update">Pembaruan Otomatis</string>
+    <string name="auto_update_description">Unduh dan pasang pembaruan secara otomatis di latar belakang</string>
+    <string name="fdroid_mirror">Mirror F-Droid</string>
+    <string name="fdroid_mirror_test_all">Pilih Otomatis Berdasarkan Latensi</string>
+    <string name="fdroid_mirror_testing">Menguji…</string>
+    <string name="fdroid_mirror_latency">%d md</string>
+    <string name="fdroid_mirror_failed">Gagal</string>
+    <string name="fdroid_mirror_add">Tambahkan Mirror</string>
+    <string name="fdroid_mirror_name_hint">Nama</string>
+    <string name="fdroid_mirror_url_hint">URL</string>
+    <string name="fdroid_mirror_custom">Khusus</string>
+    <string name="fdroid_mirror_invalid_url">URL tidak valid</string>
+    <string name="fdroid_mirror_add_action">Tambahkan</string>
+    <string name="fdroid_mirror_delete">Hapus</string>
+
+    <!-- Silent Install -->
+    <string name="silent_install">Pemasangan Senyap</string>
+    <string name="silent_install_description">Pasang pembaruan tanpa interaksi</string>
+    <string name="silent_install_method">Metode Pemasangan</string>
+    <string name="silent_install_verify_failed">%s tidak tersedia atau izin ditolak</string>
+    <string name="install_method_package_installer">PackageInstaller</string>
+    <string name="install_method_shizuku">Shizuku</string>
+    <string name="install_method_root">ROOT</string>
+    <string name="package_installer_not_available">Izin pemasangan tidak diberikan</string>
+    <string name="grant_install_permission">Berikan Izin Pemasangan</string>
+    <string name="grant_install_permission_description">Izinkan pemasangan aplikasi dari sumber ini</string>
+
+    <!-- Shizuku -->
+    <string name="shizuku_not_available">Shizuku tidak terpasang atau tidak berjalan</string>
+    <string name="shizuku_description">Shizuku memungkinkan aplikasi menggunakan API sistem secara langsung dengan hak istimewa yang lebih tinggi</string>
+    <string name="get_shizuku">Dapatkan Shizuku</string>
+    <string name="start_shizuku">Mulai Shizuku</string>
+    <string name="request_shizuku">Minta Shizuku</string>
+
+    <!-- Time -->
+    <string name="time_just_now">Baru saja</string>
+    <string name="time_yesterday">Kemarin</string>
+    <string name="time_now">Sekarang</string>
+    <string name="time_yesterday_short">1 hr</string>
+    <string name="time_minutes_short">%d mnt</string>
+    <string name="time_hours_short">%d jam</string>
+    <string name="time_days_short">%d hr</string>
+    <plurals name="time_minutes_ago">
+        <item quantity="other">%d menit yang lalu</item>
+    </plurals>
+    <plurals name="time_hours_ago">
+        <item quantity="other">%d jam yang lalu</item>
+    </plurals>
+    <plurals name="time_days_ago">
+        <item quantity="other">%d hari yang lalu</item>
+    </plurals>
+
+    <!-- Menu -->
+    <string name="menu_undo">Urungkan</string>
+    <string name="menu_redo">Ulangi</string>
+    <string name="menu_format">Format</string>
+    <string name="menu_delete">Hapus</string>
+    <string name="menu_share">Bagikan</string>
+
+    <!-- Errors -->
+    <string name="error_title">Kesalahan</string>
+    <string name="error_missing_vpn_permission">Izin VPN tidak ada</string>
+    <string name="error_empty_configuration">Konfigurasi kosong</string>
+    <string name="error_empty_file">File kosong</string>
+    <string name="error_decode_profile">Gagal mendekode profil: %s</string>
+    <string name="error_invalid_configuration">Konfigurasi sing-box tidak valid: %s</string>
+    <string name="error_profile_not_found">Profil tidak ditemukan</string>
+    <string name="error_configuration_file_not_found">File konfigurasi tidak ditemukan</string>
+    <string name="error_invalid_remote_profile_uri">Bukan URI profil jarak jauh sing-box yang valid</string>
+    <string name="error_parse_profile_link">Gagal mengurai tautan profil</string>
+    <string name="error_start_command_server">Memulai server perintah</string>
+    <string name="error_create_service">Membuat layanan</string>
+    <string name="error_start_service">Memulai layanan</string>
+    <string name="error_deprecated_warning">Peringatan Usang</string>
+    <string name="error_deprecated_documentation">Dokumentasi</string>
+    <string name="file_manager_missing">Perangkat Anda tidak memiliki pemilih file standar Android. Pasang salah satunya, misalnya Material Files.</string>
+    <string name="no_file_manager">Pengelola file tidak ditemukan</string>
+
+    <!-- Failed Operations -->
+    <string name="failed_save_profile">Gagal menyimpan profil: %s</string>
+    <string name="failed_save_logs">Gagal menyimpan log: %s</string>
+    <string name="failed_share_logs">Gagal membagikan log: %s</string>
+    <string name="failed_read_configuration">Gagal membaca konfigurasi: %s</string>
+    <string name="failed_export_configuration">Gagal mengekspor konfigurasi: %s</string>
+    <string name="failed_update_profile">Gagal memperbarui profil: %s</string>
+
+    <!-- Success Messages -->
+    <string name="success_profile_saved">Profil berhasil disimpan</string>
+    <string name="success_logs_saved">Log berhasil disimpan</string>
+    <string name="success_configuration_saved">Konfigurasi disimpan</string>
+    <string name="success_configuration_exported">Konfigurasi berhasil diekspor</string>
+    <string name="copied_to_clipboard">Disalin ke papan klip</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_clipboard_empty">Papan klip kosong</string>
+    <string name="toast_copied_to_clipboard">Diekspor ke papan klip</string>
+    <string name="toast_imported_from_clipboard">Diimpor dari papan klip</string>
+
+    <!-- Scanning -->
+    <string name="profile_add_scan_use_front_camera">Kamera depan</string>
+    <string name="profile_add_scan_use_vendor_analyzer">Penganalisis MLKit</string>
+    <string name="profile_add_scan_enable_torch">Senter</string>
+    <string name="message_scanning">Memindai…</string>
+    <string name="message_scan_app_no_apps_found">Tidak ada aplikasi yang cocok</string>
+    <string name="message_scan_app_found">Aplikasi berikut ditemukan. Pilih tindakan yang Anda inginkan.</string>
+
+    <!-- Icon Selection -->
+    <string name="icon">Ikon</string>
+    <plurals name="icon_count">
+        <item quantity="other">%d ikon</item>
+    </plurals>
+    <string name="no_icons_found">Ikon tidak ditemukan</string>
+    <string name="no_icons_match">Tidak ada ikon yang cocok dengan “%s”</string>
+    <string name="profile_icon">Ikon Profil</string>
+    <string name="select_icon">Pilih Ikon</string>
+    <string name="select_profile_icon">Pilih Ikon Profil</string>
+    <string name="search_icons_placeholder">Cari ikon…</string>
+    <string name="search_icons">Cari ikon</string>
+    <string name="close_search">Tutup pencarian</string>
+    <string name="current_icon_format">Saat ini: %s</string>
+    <string name="categories">Kategori</string>
+    <string name="all_icons">Semua Ikon</string>
+    <string name="back_to_categories">Kembali ke kategori</string>
+
+    <!-- QR Code -->
+
+    <!-- QR Stream (QRS) -->
+    <string name="share_as_qrs">Bagikan sebagai QR Stream</string>
+    <string name="qrs_fps">FPS</string>
+    <string name="qrs_slice_size">Ukuran Potongan</string>
+    <string name="qrs_what_is_qrs">Apa itu QRS</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">Cari di dokumen</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="content_description_back">Kembali</string>
+    <string name="content_description_scroll_to_bottom">Gulir ke bawah</string>
+    <string name="content_description_exit_selection_mode">Keluar dari mode pilihan</string>
+    <string name="content_description_copy_selected">Salin yang dipilih</string>
+    <string name="content_description_clear_search">Hapus pencarian</string>
+    <string name="content_description_qr_code">Kode QR</string>
+    <string name="content_description_resume_logs">Lanjutkan log</string>
+    <string name="content_description_pause_logs">Jeda log</string>
+    <string name="content_description_collapse_search">Ciutkan pencarian</string>
+    <string name="content_description_search_logs">Cari log</string>
+    <string name="content_description_more_options">Pilihan lainnya</string>
+
+    <!-- Tools -->
+    <string name="title_tools">Alat</string>
+    <string name="title_network">Jaringan</string>
+    <string name="network_quality">Kualitas Jaringan</string>
+    <string name="network_quality_url">URL</string>
+    <string name="network_quality_serial">Berurutan</string>
+    <string name="network_quality_http3">HTTP/3</string>
+    <string name="network_quality_max_runtime">Waktu Berjalan Maksimum</string>
+    <string name="network_quality_max_runtime_30s">30 detik</string>
+    <string name="network_quality_max_runtime_60s">60 detik</string>
+    <string name="network_quality_start">Mulai Uji</string>
+    <string name="network_quality_cancel">Batalkan Uji</string>
+    <string name="network_quality_idle_latency">Latensi Saat Diam</string>
+    <string name="network_quality_download">Unduh</string>
+    <string name="network_quality_upload">Unggah</string>
+    <string name="network_quality_download_rpm">RPM Unduh</string>
+    <string name="network_quality_upload_rpm">RPM Unggah</string>
+    <string name="network_quality_confidence_high">Keyakinan Tinggi</string>
+    <string name="network_quality_confidence_medium">Keyakinan Sedang</string>
+    <string name="network_quality_confidence_low">Keyakinan Rendah</string>
+    <string name="network_quality_metered_title">Koneksi Berkuota</string>
+    <string name="network_quality_metered_message">Anda menggunakan koneksi berkuota. Uji ini akan menggunakan data dalam jumlah besar.</string>
+    <string name="network_quality_metered_continue">Lanjutkan</string>
+    <string name="tool_configuration">Konfigurasi</string>
+    <string name="tool_results">Hasil</string>
+    <string name="tool_outbound">Outbound</string>
+    <string name="tool_default_outbound">Default</string>
+
+    <!-- Tailscale -->
+    <string name="tailscale_endpoints">Endpoint</string>
+
+    <string name="tailscale_status">Status</string>
+    <string name="tailscale_state">Keadaan</string>
+    <string name="tailscale_network">Jaringan</string>
+    <string name="tailscale_hostname">Nama Host</string>
+    <string name="tailscale_open_auth_url">Buka URL Autentikasi</string>
+    <string name="tailscale_open_auth_url_qr_code">Tampilkan Kode QR URL Autentikasi</string>
+    <string name="tailscale_this_device">Perangkat Ini</string>
+    <string name="tailscale_logout">Keluar</string>
+    <string name="tailscale_reauthenticate">Autentikasi Ulang</string>
+    <string name="tailscale_connected">Terhubung</string>
+    <string name="tailscale_not_connected">Tidak Terhubung</string>
+    <string name="tailscale_addresses">Alamat Tailscale</string>
+    <string name="tailscale_details">Detail</string>
+    <string name="tailscale_key_expiry">Masa Berlaku Kunci</string>
+    <string name="tailscale_exit_node">Exit Node</string>
+    <string name="tailscale_active">Aktif</string>
+    <string name="tailscale_ping">Ping</string>
+    <string name="tailscale_ping_start">Mulai</string>
+    <string name="tailscale_ping_stop">Hentikan</string>
+    <string name="tailscale_ping_direct">Koneksi langsung</string>
+    <string name="tailscale_ping_derp">Koneksi melalui relai DERP</string>
+    <string name="tailscale_ping_peer_relay">Koneksi relai peer</string>
+    <string name="tailscale_ping_endpoint">Endpoint</string>
+    <string name="tailscale_ping_derp_region">Wilayah DERP</string>
+    <string name="tailscale_ping_peer_relay_address">Relai peer</string>
+    <string name="tailscale_ping_connecting">Menghubungkan…</string>
+    <string name="tailscale_ping_no_data">Tidak ada data</string>
+    <string name="tailscale_shared_in">Dibagikan ke sini</string>
+    <string name="tailscale_expired">Kedaluwarsa</string>
+    <string name="tailscale_expires_relative">Kedaluwarsa %1$s</string>
+    <string name="tailscale_key_expiry_disabled">Masa berlaku kunci dinonaktifkan</string>
+    <string name="tailscale_last_seen">Terakhir Terlihat</string>
+    <string name="tailscale_available">Tersedia</string>
+    <string name="tailscale_yes">Ya</string>
+
+    <!-- Tailscale SSH -->
+    <string name="tailscale_ssh_connect">Hubungkan melalui SSH</string>
+    <string name="tailscale_ssh_options">Opsi SSH</string>
+    <string name="tailscale_ssh_username">Nama Pengguna</string>
+    <string name="tailscale_ssh_terminal_type">Jenis Terminal</string>
+    <string name="tailscale_ssh_remember_options">Ingat Opsi SSH</string>
+    <string name="tailscale_ssh_quick_connect">Hubungkan Cepat</string>
+    <string name="tailscale_ssh_quick_connect_description">Jika diaktifkan, Anda dapat dengan cepat terhubung ke peer ini melalui menu konteks (tekan lama) pada entri Tailscale di Alat dan pada entri peer di daftar peer.\n\nPeer ini juga akan muncul di menu Sesi Baru saat terhubung ke peer lain melalui SSH.</string>
+    <string name="tailscale_ssh_terminal_hint">Anda dapat menyesuaikan tampilan terminal di Pengaturan → Konfigurasi Ghostty.</string>
+    <string name="tailscale_ssh_connect_button">Hubungkan</string>
+    <string name="tailscale_ssh_connecting">Menghubungkan…</string>
+    <string name="tailscale_ssh_no_sessions">Tidak ada sesi aktif</string>
+    <string name="terminal_session_ended">Sesi berakhir</string>
+    <string name="terminal_press_any_key">tekan tombol apa saja</string>
+    <string name="tailscale_ssh_new_session">Sesi baru</string>
+    <string name="tailscale_ssh_close_session">Tutup sesi</string>
+    <string name="terminal_notification_channel">Notifikasi terminal</string>
+
+    <!-- Terminal Configuration -->
+    <string name="tailscale_terminal_config">Konfigurasi Ghostty</string>
+    <string name="tailscale_terminal_light_theme">Tema Terang</string>
+    <string name="tailscale_terminal_dark_theme">Tema Gelap</string>
+    <string name="tailscale_terminal_font_config">Font</string>
+    <string name="tailscale_terminal_font">Keluarga Font</string>
+    <string name="tailscale_terminal_font_size">Ukuran Font</string>
+    <string name="tailscale_terminal_font_system">Font Sistem</string>
+    <string name="tailscale_terminal_font_imported">Font yang Diimpor</string>
+    <string name="tailscale_terminal_import_font">Impor dari File</string>
+    <string name="tailscale_terminal_manage_fonts">Kelola Font yang Diimpor</string>
+    <string name="tailscale_terminal_manage_fonts_done">Selesai</string>
+    <string name="tailscale_terminal_search_themes">Cari tema</string>
+    <string name="tailscale_terminal_light_config">Konfigurasi Terang</string>
+    <string name="tailscale_terminal_dark_config">Konfigurasi Gelap</string>
+    <string name="tailscale_terminal_theme">Tema</string>
+    <string name="tailscale_terminal_custom_config">Konfigurasi Khusus</string>
+    <string name="tailscale_terminal_edit_custom_config">Edit Konfigurasi Khusus</string>
+    <string name="tailscale_terminal_light_custom_config">Konfigurasi Khusus Terang</string>
+    <string name="tailscale_terminal_dark_custom_config">Konfigurasi Khusus Gelap</string>
+    <string name="tailscale_terminal_font_follow_theme">Ikuti Tema</string>
+    <string name="tailscale_terminal_import_config">Impor dari File</string>
+
+    <!-- Taildrop -->
+    <plurals name="taildrop_file_count">
+        <item quantity="other">%1$d file</item>
+    </plurals>
+    <string name="taildrop_send">Kirim</string>
+    <string name="taildrop_receive">Terima</string>
+    <string name="taildrop_files">File</string>
+    <string name="taildrop_to">ke %1$s</string>
+    <string name="taildrop_from">dari %1$s</string>
+    <string name="taildrop_save">Simpan</string>
+    <string name="taildrop_share">Bagikan</string>
+    <string name="taildrop_delete">Hapus</string>
+    <string name="taildrop_drop_zone">Letakkan file di sini untuk dikirim, atau ketuk untuk memilih</string>
+    <string name="taildrop_done">Selesai</string>
+    <string name="taildrop_no_targets">Tidak ada perangkat yang dapat menerima file</string>
+    <string name="taildrop_no_files_selected">Tidak ada file yang dipilih</string>
+    <string name="taildrop_connecting">Menghubungkan…</string>
+    <string name="taildrop_dismiss">Tutup</string>
+    <string name="taildrop_open_app">Buka sing-box</string>
+    <string name="taildrop_notification_title">Mengirim file</string>
+
+    <!-- STUN Test -->
+    <string name="stun_test">Uji STUN</string>
+    <string name="stun_server">Server</string>
+    <string name="stun_start">Mulai Uji</string>
+    <string name="stun_cancel">Batalkan Uji</string>
+    <string name="stun_external_address">Alamat Eksternal</string>
+    <string name="stun_latency">Latensi</string>
+    <string name="stun_nat_mapping">Pemetaan NAT</string>
+    <string name="stun_nat_filtering">Pemfilteran NAT</string>
+    <string name="stun_nat_type_detection">Deteksi Jenis NAT</string>
+    <string name="stun_nat_not_supported">Tidak didukung oleh server</string>
+
+    <!-- Shared Report -->
+    <string name="report_empty">Kosong</string>
+    <string name="report_section_reports">Laporan</string>
+    <string name="report_section_files">File</string>
+    <string name="report_delete_all">Hapus Semua</string>
+    <string name="report_share">Bagikan</string>
+    <string name="report_with_config">Dengan Konfigurasi</string>
+    <string name="report_with_log">Dengan Log</string>
+    <string name="report_share_privacy_warning">Log dan file konfigurasi mungkin berisi konten pribadi dan tidak boleh dipublikasikan.</string>
+    <string name="report_share_privacy_warning_config">File konfigurasi mungkin berisi konten pribadi dan tidak boleh dipublikasikan.</string>
+    <string name="report_with_age_encryption">Enkripsi dengan age untuk Project S</string>
+    <string name="report_age_encryption_description">[age](https://github.com/filosottile/age) adalah alat enkripsi asimetris yang modern dan aman. Jika diaktifkan, file zip dienkripsi dengan kunci publik proyek ini sehingga dapat diunggah secara publik, misalnya di GitHub issue.</string>
+    <string name="report_metadata">Metadata</string>
+    <string name="report_configuration">Konfigurasi</string>
+    <string name="service_not_started">Layanan belum dimulai</string>
+    <string name="service_reload_required">Muat ulang layanan untuk menerapkan perubahan</string>
+    <string name="service_restart_required">Mulai ulang layanan untuk menerapkan perubahan</string>
+
+    <!-- Crash Report -->
+    <string name="crash_report">Laporan Crash</string>
+    <string name="crash_report_go_log">Log Crash Go</string>
+    <string name="crash_report_jvm_log">Log Crash JVM</string>
+    <string name="crash_report_description">Anda akan menerima laporan saat terjadi crash.</string>
+
+    <!-- OOM Report -->
+    <string name="oom_report">Laporan OOM</string>
+    <string name="oom_report_description">Saat batas memori diaktifkan, Anda akan menerima laporan jika memori layanan melebihi batas. Anda juga dapat memicu pengumpulan laporan secara manual.</string>
+    <string name="oom_report_fetch">Ambil Laporan Memori</string>
+    <string name="oom_report_enable_memory_limit">Aktifkan Batas Memori</string>
+    <string name="oom_report_enable_memory_limit_description">Berikan batas memori lunak untuk layanan. Layanan akan menjalankan beberapa proses untuk mencoba tetap berada dalam batas memori ini.</string>
+    <string name="oom_report_memory_limit">Batas Memori</string>
+    <string name="oom_report_kill_connections">Hentikan Koneksi</string>
+    <string name="oom_report_kill_connections_description">Hentikan semua koneksi untuk mengosongkan memori saat memori layanan melebihi batas.</string>
+
+    <!-- Power Report -->
+    <string name="power_report">Laporan Daya</string>
+    <string name="power_report_enable">Aktifkan Laporan Daya</string>
+    <string name="power_report_enable_description">Laporan disimpan untuk setiap kali layanan dijalankan</string>
+
+    <!-- Xposed Module -->
+    <string name="xposed_description">Peningkatan Hak Istimewa untuk sing-box</string>
+
+    <!-- Privileged Enhancement -->
+    <string name="privilege_module_title">Modul hak istimewa</string>
+    <string name="lsposed_module_activated">Modul LSPosed diaktifkan</string>
+    <string name="lsposed_module_pending_update">Pembaruan modul LSPosed tertunda</string>
+    <string name="lsposed_module_pending_downgrade">Penurunan versi modul LSPosed tertunda</string>
+    <string name="lsposed_module_not_activated">Modul LSPosed tidak diaktifkan</string>
+    <string name="privilege_settings">Peningkatan Hak Istimewa</string>
+    <string name="privilege_settings_hide_title">Pengaturan Penyembunyian</string>
+    <string name="privilege_settings_hide_description">Tangkal deteksi VPN untuk aplikasi yang dipilih</string>
+    <string name="privilege_settings_hide_manage">Kelola</string>
+    <string name="privilege_settings_hide_test">Jalankan Uji</string>
+    <string name="privilege_settings_hide_test_result">Hasil Uji</string>
+    <string name="privilege_settings_hide_test_running">Menjalankan uji deteksi…</string>
+    <string name="privilege_settings_hide_test_not_detected">Tidak terdeteksi</string>
+    <string name="privilege_settings_interface_rename_title">Ganti Nama Antarmuka</string>
+    <string name="privilege_settings_interface_prefix">Awalan antarmuka</string>
+    <string name="privilege_settings_vpn_detection_title">Deteksi VPN</string>
+    <string name="privilege_settings_view_logs">Lihat log</string>
+    <string name="privilege_settings_export_debug">Ekspor info debug</string>
+    <string name="privilege_settings_hook_logs_empty">Tidak ada log</string>
+    <string name="hook_log_error_service_unavailable">Layanan konektivitas tidak tersedia. Mulai ulang perangkat atau aktifkan modul LSPosed.</string>
+    <string name="hook_log_error_transaction_failed">Transaksi hook ditolak. Mulai ulang perangkat untuk memuat modul LSPosed.</string>
+    <string name="hook_log_error_remote">Kesalahan jarak jauh saat membaca log.</string>
+    <string name="hook_log_error_protocol">Protokol log tidak cocok. Mulai ulang perangkat untuk memperbarui modul LSPosed.</string>
+    <string name="hook_log_error_unknown">Kesalahan tidak dikenal.</string>
+    <string name="privilege_settings_export_debug_complete">Ekspor selesai</string>
+    <string name="privilege_settings_export_debug_message">File ini berisi informasi pribadi dan tidak boleh dibagikan secara publik. Ukuran: %s</string>
+    <string name="privilege_settings_export_debug_failed">Gagal mengekspor info debug: %s</string>
+    <string name="privilege_settings_risky_app_title">Peringatan</string>
+    <string name="privilege_settings_risky_vpn_message_single">Aplikasi ini adalah aplikasi VPN. Menangkal deteksi VPN dapat menyebabkan masalah: %1$s</string>
+    <string name="privilege_settings_risky_vpn_message_multi">Aplikasi-aplikasi ini adalah aplikasi VPN. Menangkal deteksi VPN dapat menyebabkan masalah: %1$s</string>
+    <string name="privilege_settings_risky_management_message_single">Aplikasi ini memiliki izin pengelolaan jaringan. Menangkal deteksi VPN dapat menyebabkan masalah: %1$s</string>
+    <string name="privilege_settings_risky_management_message_multi">Aplikasi-aplikasi ini memiliki izin pengelolaan jaringan. Menangkal deteksi VPN dapat menyebabkan masalah: %1$s</string>
+    <string name="privilege_module_restart_action">Mulai Ulang</string>
+    <string name="privilege_module_restart_failed">Gagal meminta mulai ulang: %1$s</string>
+    <string name="privilege_module_restart_notification_title">Perlu dimulai ulang</string>
+    <string name="privilege_module_restart_notification_message">Modul LSPosed diperbarui. Mulai ulang perangkat untuk menerapkan perubahan.</string>
+    <string name="privilege_module_restart_channel">Modul LSPosed</string>
+
+    <!-- Remote Control -->
+    <string name="remote_control">Kontrol Jarak Jauh</string>
+    <string name="remote_no_servers">Tidak ada server</string>
+    <string name="remote_new_server">Server Baru</string>
+    <string name="remote_edit_server">Edit Server</string>
+    <string name="remote_local_device">Perangkat Lokal</string>
+    <string name="remote_manage_servers">Kelola Server…</string>
+    <string name="remote_secret">Rahasia</string>
+    <string name="remote_optional">Opsional</string>
+    <string name="remote_connecting">Menghubungkan…</string>
+    <string name="remote_disconnect">Putuskan</string>
+    <string name="remote_invalid_url">URL server tidak valid: %1$s, format yang diharapkan host:port, http://host:port, atau https://host:port</string>
+    <string name="remote_connect_failed">Gagal terhubung ke server jarak jauh %1$s</string>
+    <string name="remote_disconnected_from">Terputus dari server jarak jauh %1$s</string>
+    <string name="remote_checking">Memeriksa…</string>
+    <string name="remote_available">Tersedia</string>
+    <string name="remote_unavailable">Tidak tersedia</string>
+
+    <string name="title_services">Layanan</string>
+    <string name="usbip_no_server">usbip-server tidak ditemukan</string>
+    <string name="usbip_no_devices">Pilih perangkat USB untuk dibagikan melalui usbip-server ini.</string>
+    <string name="usbip_no_usb_devices">Tidak ada perangkat USB yang terhubung</string>
+    <string name="usbip_connect_device">Hubungkan perangkat USB</string>
+    <string name="usbip_detach">Lepaskan</string>
+    <string name="usbip_state_attaching">Memasang…</string>
+    <string name="usbip_state_ready">Siap</string>
+    <string name="usbip_state_error">Kesalahan</string>
+    <string name="usbip_state_idle">Diam</string>
+    <string name="usbip_state_attached">Terpasang</string>
+    <string name="usbip_state_unavailable">Tidak tersedia</string>
+    <string name="usbip_identity">Identitas</string>
+    <string name="usbip_connection">Koneksi</string>
+    <string name="usbip_class_interfaces">Kelas &amp; Antarmuka</string>
+    <string name="usbip_product">Produk</string>
+    <string name="usbip_serial">Nomor seri</string>
+    <string name="usbip_version">Versi</string>
+    <string name="usbip_bus_id">ID Bus</string>
+    <string name="usbip_backend">Backend</string>
+    <string name="usbip_speed">Kecepatan</string>
+    <string name="usbip_bus_device">Bus / Perangkat</string>
+    <string name="usbip_device_class">Kelas perangkat</string>
+    <string name="usbip_configuration">Konfigurasi</string>
+    <string name="usbip_interface">Antarmuka %1$d</string>
+    <string name="usbip_notification_title">Berbagi USB/IP</string>
+    <plurals name="usbip_notification_text">
+        <item quantity="other">Membagikan %1$d perangkat USB</item>
+    </plurals>
+
+    <string name="endpoint_status">Status</string>
+    <string name="endpoint_state">Keadaan</string>
+    <string name="endpoint_authentication">Autentikasi</string>
+    <string name="endpoint_open_auth_url">Buka URL Autentikasi</string>
+    <string name="endpoint_open_auth_url_qr_code">Tampilkan Kode QR URL Autentikasi</string>
+    <string name="endpoint_server">Server</string>
+    <string name="endpoint_network">Jaringan</string>
+    <string name="endpoint_cipher">Cipher</string>
+    <string name="endpoint_flavor">Varian</string>
+    <string name="endpoint_transport">Transport</string>
+    <string name="endpoint_connected">Terhubung</string>
+    <string name="endpoint_username">Nama Pengguna</string>
+    <string name="endpoint_password">Kata Sandi</string>
+    <string name="endpoint_response">Respons</string>
+    <string name="endpoint_submit">Kirim</string>
+    <string name="endpoint_continue">Lanjutkan</string>
+    <string name="endpoint_verifying">Memverifikasi</string>
+    <string name="endpoint_globalprotect_sso_unsupported_android">Autentikasi browser SAML GlobalProtect tidak didukung di Android.</string>
+    <string name="endpoint_browser_cookie_missing">Autentikasi browser selesai tanpa cookie VPN yang diperlukan.</string>
+    <string name="endpoint_browser_navigation_failed">Navigasi browser gagal: %1$s</string>
+    <string name="endpoint_browser_too_many_windows">Halaman autentikasi membuka terlalu banyak jendela browser.</string>
+    <string name="endpoint_browser_profile_unavailable">Autentikasi browser tidak tersedia di perangkat ini.</string>
+</resources>

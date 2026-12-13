@@ -1,0 +1,738 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- App -->
+    <string name="app_version_title">ஆப்ஸ் பதிப்பு</string>
+    <string name="badge_new">புதியது</string>
+    <string name="language">மொழி</string>
+    <string name="system_default">சிஸ்டம் இயல்பு</string>
+
+    <!-- Common Actions -->
+    <string name="ok">சரி</string>
+    <string name="cancel">ரத்துசெய்</string>
+    <string name="save">சேமி</string>
+    <string name="discard">நிராகரி</string>
+    <string name="edit">திருத்து</string>
+    <string name="close">மூடு</string>
+    <string name="dismiss">நிராகரி</string>
+    <string name="stop">நிறுத்து</string>
+    <string name="reset">மீட்டமை</string>
+    <string name="destroy">அழி</string>
+    <string name="clear">அழி</string>
+    <string name="browse">உலாவு</string>
+    <string name="search">தேடு</string>
+    <string name="action">செயல்</string>
+    <string name="action_start">தொடங்கு</string>
+    <string name="action_deselect">தேர்வை நீக்கு</string>
+    <string name="action_reload">மீண்டும் ஏற்று</string>
+    <string name="action_restart">மீண்டும் தொடங்கு</string>
+    <string name="action_toggle">நிலைமாற்று</string>
+    <string name="expand">விரி</string>
+    <string name="collapse">சுருக்கு</string>
+    <string name="expand_all">அனைத்தையும் விரி</string>
+    <string name="collapse_all">அனைத்தையும் சுருக்கு</string>
+    <string name="previous">முந்தையது</string>
+    <string name="next">அடுத்தது</string>
+    <string name="update">புதுப்பி</string>
+    <string name="read_more">மேலும் படி</string>
+    <string name="no_thanks">வேண்டாம்</string>
+    <string name="more_options">மேலும் விருப்பங்கள்</string>
+
+    <!-- Common States -->
+    <string name="enabled">இயக்கப்பட்டது</string>
+    <string name="disabled">முடக்கப்பட்டது</string>
+    <string name="loading">ஏற்றப்படுகிறது…</string>
+    <string name="calculating">கணக்கிடப்படுகிறது...</string>
+    <string name="auto">தானியங்கு</string>
+    <string name="success">வெற்றி</string>
+    <string name="default_text">இயல்பு</string>
+
+    <!-- Navigation Titles -->
+    <string name="title_dashboard">டாஷ்போர்டு</string>
+    <string name="title_configuration">சுயவிவரங்கள்</string>
+    <string name="title_log">பதிவுகள்</string>
+    <string name="title_settings">அமைப்புகள்</string>
+    <string name="title_app_settings">ஆப்ஸ்</string>
+    <string name="title_new_profile">புதிய சுயவிவரம்</string>
+    <string name="title_edit_profile">சுயவிவரத்தைத் திருத்துதல்</string>
+    <string name="title_edit_configuration">உள்ளமைவைத் திருத்துதல்</string>
+    <string name="title_groups">குழுக்கள்</string>
+    <string name="title_debug">பிழைத்திருத்தம்</string>
+    <string name="title_connections">இணைப்புகள்</string>
+    <string name="title_others">மற்றவை</string>
+    <string name="title_scan_result">ஸ்கேன் முடிவு</string>
+
+    <!-- Status -->
+    <string name="status_default">சேவை தொடங்கப்படவில்லை</string>
+    <string name="status_starting">தொடங்குகிறது</string>
+    <string name="status_stopping">நிறுத்தப்படுகிறது</string>
+    <string name="status_started">தொடங்கப்பட்டது</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_items">டாஷ்போர்டு உருப்படிகள்</string>
+    <string name="memory">நினைவகம்</string>
+    <string name="goroutines">Goroutines</string>
+    <string name="upload">பதிவேற்றம்</string>
+    <string name="download">பதிவிறக்கம்</string>
+    <string name="connections_in">உள்வரும்</string>
+    <string name="connections_out">வெளிச்செல்லும்</string>
+    <string name="clash_mode">Clash பயன்முறை</string>
+    <string name="mode">பயன்முறை</string>
+    <string name="system_proxy">சிஸ்டம் ப்ராக்ஸி</string>
+    <string name="url_test">சோதி</string>
+    <string name="drag_handle_to_reorder">உருப்படிகளை மறுவரிசைப்படுத்த ஹேண்டிலை இழுக்கவும்</string>
+    <string name="drag_to_reorder">மறுவரிசைப்படுத்த இழுக்கவும்</string>
+    <string name="reset_order">வரிசையை மீட்டமை</string>
+
+    <!-- Connections -->
+    <string name="search_connections">இணைப்புகளைத் தேடுக…</string>
+    <string name="close_connections_confirm">அனைத்து இணைப்புகளையும் மூடவா?</string>
+    <string name="connection_state_all">அனைத்தும்</string>
+    <string name="connection_state_active">செயலில் உள்ளவை</string>
+    <string name="connection_state_closed">மூடப்பட்டவை</string>
+    <string name="connection_empty_all">இணைப்புகள் இல்லை</string>
+    <string name="connection_empty_active">செயலில் உள்ள இணைப்புகள் இல்லை</string>
+    <string name="connection_empty_closed">மூடப்பட்ட இணைப்புகள் இல்லை</string>
+    <string name="connection_empty_search">பொருந்தும் இணைப்புகள் இல்லை</string>
+    <string name="connection_sort_date">தேதி</string>
+    <string name="connection_sort_traffic">டிராஃபிக்</string>
+    <string name="connection_sort_traffic_total">மொத்த டிராஃபிக்</string>
+    <string name="connection_close">மூடு</string>
+    <string name="connection_close_all">அனைத்தையும் மூடு</string>
+    <string name="connection_state">நிலை</string>
+    <string name="connection_details">இணைப்பு விவரங்கள்</string>
+    <string name="connection_section_basic">அடிப்படைத் தகவல்</string>
+    <string name="connection_section_metadata">மெட்டாடேட்டா</string>
+    <string name="connection_section_process">செயல்முறைத் தகவல்</string>
+    <string name="connection_created_at">உருவாக்கப்பட்ட நேரம்</string>
+    <string name="connection_closed_at">மூடப்பட்ட நேரம்</string>
+    <string name="connection_duration">கால அளவு</string>
+    <string name="connection_uplink">அப்லிங்க்</string>
+    <string name="connection_downlink">டவுன்லிங்க்</string>
+    <string name="connection_inbound">உள்வரும்</string>
+    <string name="connection_inbound_type">உள்வரும் வகை</string>
+    <string name="connection_outbound">வெளிச்செல்லும்</string>
+    <string name="connection_outbound_type">வெளிச்செல்லும் வகை</string>
+    <string name="connection_ip_version">IP பதிப்பு</string>
+    <string name="connection_network">நெட்வொர்க்</string>
+    <string name="connection_source">மூலம்</string>
+    <string name="connection_destination">சேருமிடம்</string>
+    <string name="connection_domain">டொமைன்</string>
+    <string name="connection_protocol">நெறிமுறை</string>
+    <string name="connection_user">பயனர்</string>
+    <string name="connection_from_outbound">வெளிச்செல்லும் மூலம்</string>
+    <string name="connection_match_rule">பொருந்திய விதி</string>
+    <string name="connection_chain">சங்கிலி</string>
+    <string name="connection_process_id">செயல்முறை ID</string>
+    <string name="connection_user_id">பயனர் ID</string>
+    <string name="connection_user_name">பயனர் பெயர்</string>
+    <string name="connection_process_path">செயல்முறைப் பாதை</string>
+    <string name="connection_package_name">பேக்கேஜ் பெயர்</string>
+
+    <!-- Profiles -->
+    <string name="no_profiles">சுயவிவரங்கள் எதுவும் உள்ளமைக்கப்படவில்லை</string>
+    <string name="add_profile">சுயவிவரத்தைச் சேர்</string>
+    <string name="update_profile">சுயவிவரத்தைப் புதுப்பி</string>
+    <string name="import_remote_profile">தொலைநிலைச் சுயவிவரத்தை இறக்குமதி செய்</string>
+    <string name="import_remote_profile_message">%1$s என்ற தொலைநிலைச் சுயவிவரத்தை இறக்குமதி செய்ய வேண்டுமா? உள்ளமைவைப் பதிவிறக்க %2$s உடன் இணைக்கப்படுவீர்கள்.</string>
+    <string name="import_from_file_description">சாதனத்தில் உள்ள கோப்பிலிருந்து உள்ளமைவை இறக்குமதி செய்யலாம்</string>
+    <string name="scan_qr_code_description">உள்ளமைவு QR குறியீட்டை ஸ்கேன் செய்யலாம்</string>
+    <string name="create_new_profile_description">புதிய சுயவிவரத்தைப் புதிதாக உருவாக்கலாம்</string>
+    <string name="icloud_profile_unsupported">இந்தத் தளத்தில் iCloud சுயவிவரம் ஆதரிக்கப்படவில்லை</string>
+    <string name="profile_name">பெயர்</string>
+    <string name="profile_type">வகை</string>
+    <string name="profile_source">மூலம்</string>
+    <string name="profile_import_file">கோப்பை இறக்குமதி செய்</string>
+    <string name="profile_create">உருவாக்கு</string>
+    <string name="profile_share_url">URL-ஐ QR குறியீடாகப் பகிர்</string>
+    <string name="profile_input_required">தேவை</string>
+    <string name="profile_update">புதுப்பி</string>
+    <string name="profile_auto_update">தானியங்கு புதுப்பிப்பு</string>
+    <string name="profile_auto_update_interval">தானியங்கு புதுப்பிப்பு இடைவெளி (நிமிடங்கள்)</string>
+    <string name="profile_auto_update_interval_minimum_hint">குறைந்தபட்ச மதிப்பு 15</string>
+    <string name="profile_type_local">உள்ளூர்</string>
+    <string name="profile_type_remote">தொலைநிலை</string>
+    <string name="profile_type_remote_updated">தொலைநிலை • %s</string>
+    <string name="profile_source_create_new">புதிதாக உருவாக்கு</string>
+    <string name="profile_source_import">இறக்குமதி</string>
+    <string name="profile_add_import_file">கோப்பிலிருந்து இறக்குமதி செய்</string>
+    <string name="profile_add_scan_qr_code">QR குறியீட்டை ஸ்கேன் செய்</string>
+    <string name="profile_add_create_manually">நேரடியாக உருவாக்கு</string>
+    <string name="profile_override">சுயவிவர மேலெழுதல்</string>
+    <string name="basic_information">அடிப்படைத் தகவல்</string>
+    <string name="remote_configuration">தொலைநிலை உள்ளமைவு</string>
+    <string name="last_updated_format">கடைசியாகப் புதுப்பித்தது: %s</string>
+    <string name="content">உள்ளடக்கம்</string>
+    <string name="json_viewer">JSON வியூவர்</string>
+    <string name="json_editor">JSON எடிட்டர்</string>
+    <string name="view_configuration">உள்ளமைவைக் காட்டு</string>
+    <string name="save_as_file">கோப்பாகச் சேமி</string>
+    <string name="share_as_file">கோப்பாகப் பகிர்</string>
+    <string name="save_content_json">உள்ளடக்க JSON கோப்பைச் சேமி</string>
+    <string name="share_content_json">உள்ளடக்க JSON கோப்பைப் பகிர்</string>
+    <string name="unsaved_changes">சேமிக்கப்படாத மாற்றங்கள்</string>
+    <string name="unsaved_changes_message">சேமிக்கப்படாத மாற்றங்கள் உள்ளன. அவற்றை நிராகரிக்க வேண்டுமா?</string>
+    <string name="import_profile_confirm_title">சுயவிவரத்தை இறக்குமதி செய்தல்</string>
+    <string name="import_profile_confirm_message">\"%s\" சுயவிவரத்தை இறக்குமதி செய்யவா?</string>
+    <string name="import_action">இறக்குமதி செய்</string>
+
+    <!-- Groups -->
+    <string name="group_selected_title">தேர்ந்தெடுக்கப்பட்டது</string>
+
+    <!-- Log -->
+    <string name="log_level">பதிவு நிலை</string>
+    <string name="filter_label">வடிப்பான்: %s</string>
+    <string name="clear_filter">அழி</string>
+    <string name="clear_logs">பதிவுகளை அழி</string>
+    <string name="search_logs_placeholder">பதிவுகளைத் தேடுக…</string>
+    <string name="logs_copied_to_clipboard">பதிவுகள் கிளிப்போர்டுக்கு நகலெடுக்கப்பட்டன</string>
+    <string name="no_logs_to_copy">நகலெடுக்கப் பதிவுகள் இல்லை</string>
+    <string name="no_logs_to_share">பகிரப் பதிவுகள் இல்லை</string>
+    <string name="intent_share_logs">பதிவுகளைப் பகிர்</string>
+    <string name="selected_count">%d தேர்ந்தெடுக்கப்பட்டன</string>
+    <string name="not_selected">தேர்ந்தெடுக்கப்படவில்லை</string>
+    <string name="save_to_clipboard">கிளிப்போர்டுக்கு</string>
+    <string name="save_to_file">கோப்புக்கு</string>
+
+    <!-- Settings -->
+    <string name="service">சேவை</string>
+    <string name="core">கோர்</string>
+    <string name="core_version_title">கோர் பதிப்பு</string>
+    <string name="core_data_size">டேட்டா அளவு</string>
+    <string name="about">அறிமுகம்</string>
+    <string name="source_code">மூலக் குறியீடு</string>
+    <string name="sponsor">ஸ்பான்சர்</string>
+    <string name="working_directory">பணிக் கோப்பகம்</string>
+    <string name="beta_settings">பீட்டா அமைப்புகள்</string>
+    <string name="disable_deprecated_warnings">வழக்கொழிந்த எச்சரிக்கைகளை முடக்கு</string>
+    <string name="cache_size">தற்காலிகச் சேமிப்பக அளவு</string>
+    <string name="clear_cache">தற்காலிகச் சேமிப்பகத்தை அழி</string>
+    <string name="notification_settings">அறிவிப்பு</string>
+    <string name="enable_notification">அறிவிப்பை இயக்கு</string>
+    <string name="dynamic_notification">அறிவிப்பில் நிகழ்நேர வேகத்தைக் காட்டு</string>
+    <string name="disable_notification_description">Android கட்டுப்பாடுகள் காரணமாக முதலில் அறிவிப்பு அனுமதியை வழங்க வேண்டும். பிறகு அறிவிப்பு வகையை முடக்க அமைப்புகளுக்குச் செல்ல வேண்டும்.</string>
+    <string name="disable_notification_description_legacy">Android கட்டுப்பாடுகள் காரணமாக முதலில் அறிவிப்பு அனுமதியை வழங்க வேண்டும். பிறகு அறிவிப்புகளை முடக்க ஆப்ஸ் தகவலுக்குச் செல்ல வேண்டும்.</string>
+    <string name="allow_bypass">பைபாஸை அனுமதி</string>
+    <string name="allow_bypass_description">இயக்கினால் ஆப்ஸ் இந்த VPN இணைப்பைத் தவிர்த்து அடிப்படை நெட்வொர்க்கை நேரடியாகப் பயன்படுத்தலாம்.</string>
+    <string name="android_documentation">Android ஆவணங்கள்</string>
+    <string name="auto_redirect">தானியங்கு திசைதிருப்பல்</string>
+    <string name="auto_redirect_description">ROOT அனுமதி தேவை</string>
+    <string name="system_http_proxy">சிஸ்டம் HTTP ப்ராக்ஸி</string>
+    <string name="update_settings">புதுப்பிப்பு அமைப்புகள்</string>
+
+    <!-- Per-App Proxy -->
+    <string name="per_app_proxy">ஆப்ஸ்வாரியான ப்ராக்ஸி</string>
+    <string name="per_app_proxy_mode">ப்ராக்ஸி பயன்முறை</string>
+    <string name="per_app_proxy_mode_include">சேர்</string>
+    <string name="per_app_proxy_mode_include_description">தேர்ந்தெடுத்த ஆப்ஸ் மட்டுமே VPN வழியாக அனுமதிக்கப்படும்</string>
+    <string name="per_app_proxy_mode_exclude">விலக்கு</string>
+    <string name="per_app_proxy_mode_exclude_description">தேர்ந்தெடுத்த ஆப்ஸ் VPN-இலிருந்து விலக்கப்படும்</string>
+    <string name="per_app_proxy_action_copy">நகலெடு</string>
+    <string name="per_app_proxy_action_copy_package_name">பேக்கேஜ் பெயர்</string>
+    <string name="per_app_proxy_action_copy_uid">UID</string>
+    <string name="per_app_proxy_sort_mode">வரிசைப்படுத்து</string>
+    <string name="per_app_proxy_sort_mode_name">பெயரின்படி</string>
+    <string name="per_app_proxy_sort_mode_package_name">பேக்கேஜ் பெயரின்படி</string>
+    <string name="per_app_proxy_sort_mode_uid">UID-இன்படி</string>
+    <string name="per_app_proxy_sort_mode_install_time">நிறுவிய நேரத்தின்படி</string>
+    <string name="per_app_proxy_sort_mode_update_time">புதுப்பித்த நேரத்தின்படி</string>
+    <string name="per_app_proxy_sort_mode_reverse">தலைகீழ்</string>
+    <string name="per_app_proxy_filter">வடிகட்டு</string>
+    <string name="per_app_proxy_hide_system_apps">சிஸ்டம் ஆப்ஸை மறை</string>
+    <string name="per_app_proxy_hide_offline_apps">ஆஃப்லைன் ஆப்ஸை மறை</string>
+    <string name="per_app_proxy_hide_disabled_apps">முடக்கப்பட்ட ஆப்ஸை மறை</string>
+    <string name="per_app_proxy_select">தேர்ந்தெடு</string>
+    <string name="per_app_proxy_select_all">அனைத்தையும் தேர்ந்தெடு</string>
+    <string name="per_app_proxy_select_none">அனைத்தின் தேர்வையும் நீக்கு</string>
+    <string name="per_app_proxy_backup">காப்புப்பிரதி</string>
+    <string name="per_app_proxy_import">கிளிப்போர்டிலிருந்து இறக்குமதி செய்</string>
+    <string name="per_app_proxy_export">கிளிப்போர்டுக்கு ஏற்றுமதி செய்</string>
+    <string name="per_app_proxy_scan">ஸ்கேன் செய்</string>
+    <string name="per_app_proxy_scan_china_apps">சீன ஆப்ஸ்</string>
+    <string name="per_app_proxy_manage">நிர்வகி</string>
+    <string name="content_description_app_icon">ஆப்ஸ் ஐகான்</string>
+    <string name="per_app_proxy_managed_mode">நிர்வகிக்கப்படும் பயன்முறை</string>
+    <string name="per_app_proxy_managed_mode_description">சீன ஆப்ஸைத் தானாக விலக்கும்</string>
+    <string name="per_app_proxy_package_query_mode">பயன்முறை</string>
+    <string name="per_app_proxy_shizuku_required">Play Store-இலிருந்து நிறுவியிருந்தால் ஆப்ஸ்வாரியான ப்ராக்ஸிக்கு Shizuku தேவை. ஆப்ஸைப் பட்டியலிட QUERY_ALL_PACKAGES அனுமதி தேவை. ஆனால் இதேபோன்ற பிற ஆப்ஸைத் தடுக்காமல் இருக்கும் Google Play இந்த அனுமதியைப் பயன்படுத்த எங்களை அனுமதிக்க மறுக்கிறது.</string>
+    <string name="per_app_proxy_root_required">Play Store-இலிருந்து நிறுவியிருந்தால் ஆப்ஸ்வாரியான ப்ராக்ஸிக்கு ROOT தேவை. ஆப்ஸைப் பட்டியலிட QUERY_ALL_PACKAGES அனுமதி தேவை. ஆனால் இதேபோன்ற பிற ஆப்ஸைத் தடுக்காமல் இருக்கும் Google Play இந்த அனுமதியைப் பயன்படுத்த எங்களை அனுமதிக்க மறுக்கிறது.</string>
+    <string name="privileged_access_required">முழு ஆப்ஸ் பட்டியலைப் பெற Root அல்லது Shizuku அணுகல் தேவை</string>
+
+    <!-- Permissions -->
+    <string name="background_permission">பின்னணி அனுமதி</string>
+    <string name="background_permission_description">VPN சரியாகச் செயல்படத் தேவையான அனுமதிகளைக் கோரலாம்.\n\nசீன நிறுவனம் தயாரித்த சாதனத்தைப் பயன்படுத்தினால் அனுமதி வழங்கிய பிறகும் இந்தக் கார்டு மறையாமல் இருக்கலாம்.</string>
+    <string name="request_background_permission">புறக்கணி</string>
+    <string name="location_permission_title">இருப்பிட அனுமதி</string>
+    <string name="location_permission_description">உங்கள் சுயவிவரத்தில் &lt;strong&gt;&lt;tt&gt;wifi_ssid&lt;/tt&gt; அல்லது &lt;tt&gt;wifi_bssid&lt;/tt&gt; ரூட்டிங் விதிகள்&lt;/strong&gt; உள்ளன. அவை செயல்பட இணைக்கப்பட்டுள்ள Wi-Fi நெட்வொர்க் பற்றிய தகவலைப் பெற sing-box &lt;strong&gt;பின்னணியில்&lt;/strong&gt; &lt;strong&gt;இருப்பிட&lt;/strong&gt; அனுமதியைப் பயன்படுத்துகிறது. இந்தத் தகவல் &lt;strong&gt;ரூட்டிங் நோக்கங்களுக்காக மட்டுமே&lt;/strong&gt; பயன்படுத்தப்படும்.</string>
+    <string name="location_permission_background_description">Android 10 மற்றும் அதற்குப் பிந்தைய பதிப்புகளில் &lt;strong&gt;பின்னணி இருப்பிட&lt;/strong&gt; அனுமதி தேவை. அனுமதியை வழங்க &lt;strong&gt;எப்போதும் அனுமதி&lt;/strong&gt; என்பதைத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="local_network_permission_title">உள்ளூர் நெட்வொர்க் அனுமதி</string>
+    <string name="local_network_permission_description">உங்கள் Wi-Fi அல்லது Ethernet நெட்வொர்க்கை அணுக Android 17 மற்றும் அதற்குப் பிந்தைய பதிப்புகளில் உள்ளூர் நெட்வொர்க் அனுமதி தேவை. Android இதை அருகிலுள்ள சாதனங்கள் அனுமதியாகக் கோரும்.</string>
+    <string name="notification_permission_title">அறிவிப்பு அனுமதி</string>
+    <string name="notification_permission_required_description">அறிவிப்புகளை அனுப்பும் அனுமதி இல்லாமல் sing-box நிகழ்நேர நெட்வொர்க் வேகத்தைக் காட்ட முடியாது. சேவையைத் தொடங்கும் முன் அனுமதியை வழங்கவும் அல்லது நிகழ்நேர நெட்வொர்க் வேக அறிவிப்பை முடக்கவும்.</string>
+    <string name="root_access_required">Root அணுகல் தேவை</string>
+    <string name="root_access_denied">Root அணுகல் மறுக்கப்பட்டது</string>
+
+    <!-- Updates -->
+    <string name="check_update">புதுப்பிப்பைச் சரிபார்</string>
+    <string name="check_update_automatic">தானியங்கு புதுப்பிப்புச் சரிபார்ப்பு</string>
+    <string name="check_update_prompt_play">**Play Store**-இலிருந்து புதுப்பிப்புகளைத் தானாகச் சரிபார்ப்பதை இயக்க வேண்டுமா?</string>
+    <string name="check_update_prompt_github">**GitHub**-இலிருந்து புதுப்பிப்புகளைத் தானாகச் சரிபார்ப்பதை இயக்க வேண்டுமா?</string>
+    <string name="update_source">புதுப்பிப்பு மூலம்</string>
+    <string name="update_source_github">GitHub</string>
+    <string name="update_source_fdroid">F-Droid</string>
+    <string name="github_token">GitHub டோக்கன்</string>
+    <string name="github_token_description">அதிக GitHub API விகித வரம்புகளைப் பெறலாம்</string>
+    <string name="update_track">புதுப்பிப்புத் தடம்</string>
+    <string name="update_track_stable">நிலையானது</string>
+    <string name="update_track_beta">பீட்டா</string>
+    <string name="update_track_not_supported">தற்போதைய தடம் இன்னும் புதுப்பிப்புச் சரிபார்ப்பை ஆதரிக்கவில்லை</string>
+    <string name="view_release">வெளியீட்டைக் காட்டு</string>
+    <string name="downloading">பதிவிறக்கப்படுகிறது…</string>
+    <string name="exporting">ஏற்றுமதி செய்யப்படுகிறது…</string>
+    <string name="no_updates_available">புதுப்பிப்புகள் எதுவும் இல்லை</string>
+    <string name="new_version_available">புதிய பதிப்பு கிடைக்கிறது: %s</string>
+    <string name="auto_update">தானியங்கு புதுப்பிப்பு</string>
+    <string name="auto_update_description">புதுப்பிப்புகளைப் பின்னணியில் தானாகப் பதிவிறக்கி நிறுவும்</string>
+    <string name="fdroid_mirror">F-Droid மிரர்</string>
+    <string name="fdroid_mirror_test_all">தாமதத்தின்படி தானாகத் தேர்ந்தெடு</string>
+    <string name="fdroid_mirror_testing">சோதிக்கப்படுகிறது…</string>
+    <string name="fdroid_mirror_latency">%d ms</string>
+    <string name="fdroid_mirror_failed">தோல்வியடைந்தது</string>
+    <string name="fdroid_mirror_add">மிரரைச் சேர்</string>
+    <string name="fdroid_mirror_name_hint">பெயர்</string>
+    <string name="fdroid_mirror_url_hint">URL</string>
+    <string name="fdroid_mirror_custom">பிரத்தியேகம்</string>
+    <string name="fdroid_mirror_invalid_url">தவறான URL</string>
+    <string name="fdroid_mirror_add_action">சேர்</string>
+    <string name="fdroid_mirror_delete">நீக்கு</string>
+
+    <!-- Silent Install -->
+    <string name="silent_install">அமைதியான நிறுவல்</string>
+    <string name="silent_install_description">எந்தச் செயலும் இல்லாமல் புதுப்பிப்புகளை நிறுவும்</string>
+    <string name="silent_install_method">நிறுவல் முறை</string>
+    <string name="silent_install_verify_failed">%s கிடைக்கவில்லை அல்லது அனுமதி மறுக்கப்பட்டது</string>
+    <string name="install_method_package_installer">PackageInstaller</string>
+    <string name="install_method_shizuku">Shizuku</string>
+    <string name="install_method_root">ROOT</string>
+    <string name="package_installer_not_available">நிறுவல் அனுமதி வழங்கப்படவில்லை</string>
+    <string name="grant_install_permission">நிறுவல் அனுமதியை வழங்கு</string>
+    <string name="grant_install_permission_description">இந்த மூலத்திலிருந்து ஆப்ஸை நிறுவ அனுமதிக்கலாம்</string>
+
+    <!-- Shizuku -->
+    <string name="shizuku_not_available">Shizuku நிறுவப்படவில்லை அல்லது இயங்கவில்லை</string>
+    <string name="shizuku_description">Shizuku மூலம் ஆப்ஸ் அதிக சலுகைகளுடன் சிஸ்டம் API-களை நேரடியாகப் பயன்படுத்தலாம்</string>
+    <string name="get_shizuku">Shizuku-ஐப் பெறு</string>
+    <string name="start_shizuku">Shizuku-ஐத் தொடங்கு</string>
+    <string name="request_shizuku">Shizuku-ஐக் கோரு</string>
+
+    <!-- Time -->
+    <string name="time_just_now">இப்போதுதான்</string>
+    <string name="time_yesterday">நேற்று</string>
+    <string name="time_now">இப்போது</string>
+    <string name="time_yesterday_short">1 நாள்</string>
+    <string name="time_minutes_short">%d நிமி</string>
+    <string name="time_hours_short">%d மணி</string>
+    <string name="time_days_short">%d நாள்</string>
+    <plurals name="time_minutes_ago">
+        <item quantity="one">%d நிமிடத்திற்கு முன்பு</item>
+        <item quantity="other">%d நிமிடங்களுக்கு முன்பு</item>
+    </plurals>
+    <plurals name="time_hours_ago">
+        <item quantity="one">%d மணிநேரத்திற்கு முன்பு</item>
+        <item quantity="other">%d மணிநேரத்திற்கு முன்பு</item>
+    </plurals>
+    <plurals name="time_days_ago">
+        <item quantity="one">%d நாளுக்கு முன்பு</item>
+        <item quantity="other">%d நாட்களுக்கு முன்பு</item>
+    </plurals>
+
+    <!-- Menu -->
+    <string name="menu_undo">செயல்தவிர்</string>
+    <string name="menu_redo">மீண்டும் செய்</string>
+    <string name="menu_format">வடிவமை</string>
+    <string name="menu_delete">நீக்கு</string>
+    <string name="menu_share">பகிர்</string>
+
+    <!-- Errors -->
+    <string name="error_title">பிழை</string>
+    <string name="error_missing_vpn_permission">VPN அனுமதி இல்லை</string>
+    <string name="error_empty_configuration">உள்ளமைவு காலியாக உள்ளது</string>
+    <string name="error_empty_file">கோப்பு காலியாக உள்ளது</string>
+    <string name="error_decode_profile">சுயவிவரத்தை டிகோட் செய்ய முடியவில்லை: %s</string>
+    <string name="error_invalid_configuration">தவறான sing-box உள்ளமைவு: %s</string>
+    <string name="error_profile_not_found">சுயவிவரம் கண்டறியப்படவில்லை</string>
+    <string name="error_configuration_file_not_found">உள்ளமைவுக் கோப்பு கண்டறியப்படவில்லை</string>
+    <string name="error_invalid_remote_profile_uri">சரியான sing-box தொலைநிலைச் சுயவிவர URI அல்ல</string>
+    <string name="error_parse_profile_link">சுயவிவர இணைப்பைப் பாகுபடுத்த முடியவில்லை</string>
+    <string name="error_start_command_server">கட்டளைச் சேவையகத்தைத் தொடங்குதல்</string>
+    <string name="error_create_service">சேவையை உருவாக்குதல்</string>
+    <string name="error_start_service">சேவையைத் தொடங்குதல்</string>
+    <string name="error_deprecated_warning">வழக்கொழிவு எச்சரிக்கை</string>
+    <string name="error_deprecated_documentation">ஆவணங்கள்</string>
+    <string name="file_manager_missing">உங்கள் சாதனத்தில் Android நிலையான கோப்புத் தேர்வி இல்லை. Material Files போன்ற ஒன்றை நிறுவவும்.</string>
+    <string name="no_file_manager">ஃபைல் மேனேஜர் எதுவும் கண்டறியப்படவில்லை</string>
+
+    <!-- Failed Operations -->
+    <string name="failed_save_profile">சுயவிவரத்தைச் சேமிக்க முடியவில்லை: %s</string>
+    <string name="failed_save_logs">பதிவுகளைச் சேமிக்க முடியவில்லை: %s</string>
+    <string name="failed_share_logs">பதிவுகளைப் பகிர முடியவில்லை: %s</string>
+    <string name="failed_read_configuration">உள்ளமைவைப் படிக்க முடியவில்லை: %s</string>
+    <string name="failed_export_configuration">உள்ளமைவை ஏற்றுமதி செய்ய முடியவில்லை: %s</string>
+    <string name="failed_update_profile">சுயவிவரத்தைப் புதுப்பிக்க முடியவில்லை: %s</string>
+
+    <!-- Success Messages -->
+    <string name="success_profile_saved">சுயவிவரம் சேமிக்கப்பட்டது</string>
+    <string name="success_logs_saved">பதிவுகள் சேமிக்கப்பட்டன</string>
+    <string name="success_configuration_saved">உள்ளமைவு சேமிக்கப்பட்டது</string>
+    <string name="success_configuration_exported">உள்ளமைவு ஏற்றுமதி செய்யப்பட்டது</string>
+    <string name="copied_to_clipboard">கிளிப்போர்டுக்கு நகலெடுக்கப்பட்டது</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_clipboard_empty">கிளிப்போர்டு காலியாக உள்ளது</string>
+    <string name="toast_copied_to_clipboard">கிளிப்போர்டுக்கு ஏற்றுமதி செய்யப்பட்டது</string>
+    <string name="toast_imported_from_clipboard">கிளிப்போர்டிலிருந்து இறக்குமதி செய்யப்பட்டது</string>
+
+    <!-- Scanning -->
+    <string name="profile_add_scan_use_front_camera">முன்பக்கக் கேமரா</string>
+    <string name="profile_add_scan_use_vendor_analyzer">MLKit அனலைசர்</string>
+    <string name="profile_add_scan_enable_torch">டார்ச்</string>
+    <string name="message_scanning">ஸ்கேன் செய்யப்படுகிறது…</string>
+    <string name="message_scan_app_no_apps_found">பொருந்தும் ஆப்ஸ் எதுவும் கண்டறியப்படவில்லை</string>
+    <string name="message_scan_app_found">பின்வரும் ஆப்ஸ் கண்டறியப்பட்டன. நீங்கள் செய்ய விரும்பும் செயலைத் தேர்ந்தெடுக்கவும்.</string>
+
+    <!-- Icon Selection -->
+    <string name="icon">ஐகான்</string>
+    <plurals name="icon_count">
+        <item quantity="one">%d ஐகான்</item>
+        <item quantity="other">%d ஐகான்கள்</item>
+    </plurals>
+    <string name="no_icons_found">ஐகான்கள் எதுவும் கண்டறியப்படவில்லை</string>
+    <string name="no_icons_match">\"%s\" உடன் பொருந்தும் ஐகான்கள் இல்லை</string>
+    <string name="profile_icon">சுயவிவர ஐகான்</string>
+    <string name="select_icon">ஐகானைத் தேர்ந்தெடு</string>
+    <string name="select_profile_icon">சுயவிவர ஐகானைத் தேர்ந்தெடு</string>
+    <string name="search_icons_placeholder">ஐகான்களைத் தேடுக...</string>
+    <string name="search_icons">ஐகான்களைத் தேடு</string>
+    <string name="close_search">தேடலை மூடு</string>
+    <string name="current_icon_format">தற்போதையது: %s</string>
+    <string name="categories">வகைகள்</string>
+    <string name="all_icons">அனைத்து ஐகான்களும்</string>
+    <string name="back_to_categories">வகைகளுக்குத் திரும்பு</string>
+
+    <!-- QR Code -->
+
+    <!-- QR Stream (QRS) -->
+    <string name="share_as_qrs">QR ஸ்ட்ரீமாகப் பகிர்</string>
+    <string name="qrs_fps">FPS</string>
+    <string name="qrs_slice_size">துண்டு அளவு</string>
+    <string name="qrs_what_is_qrs">QRS என்றால் என்ன</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">ஆவணத்தில் கண்டறி</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="content_description_back">பின்செல்</string>
+    <string name="content_description_scroll_to_bottom">கீழே உருட்டு</string>
+    <string name="content_description_exit_selection_mode">தேர்வுப் பயன்முறையிலிருந்து வெளியேறு</string>
+    <string name="content_description_copy_selected">தேர்ந்தெடுத்தவற்றை நகலெடு</string>
+    <string name="content_description_clear_search">தேடலை அழி</string>
+    <string name="content_description_qr_code">QR குறியீடு</string>
+    <string name="content_description_resume_logs">பதிவுகளைத் தொடர்</string>
+    <string name="content_description_pause_logs">பதிவுகளை இடைநிறுத்து</string>
+    <string name="content_description_collapse_search">தேடலைச் சுருக்கு</string>
+    <string name="content_description_search_logs">பதிவுகளைத் தேடு</string>
+    <string name="content_description_more_options">மேலும் விருப்பங்கள்</string>
+
+    <!-- Tools -->
+    <string name="title_tools">கருவிகள்</string>
+    <string name="title_network">நெட்வொர்க்</string>
+    <string name="network_quality">நெட்வொர்க் தரம்</string>
+    <string name="network_quality_url">URL</string>
+    <string name="network_quality_serial">வரிசைமுறை</string>
+    <string name="network_quality_http3">HTTP/3</string>
+    <string name="network_quality_max_runtime">அதிகபட்ச இயக்க நேரம்</string>
+    <string name="network_quality_max_runtime_30s">30 வினாடி</string>
+    <string name="network_quality_max_runtime_60s">60 வினாடி</string>
+    <string name="network_quality_start">சோதனையைத் தொடங்கு</string>
+    <string name="network_quality_cancel">சோதனையை ரத்துசெய்</string>
+    <string name="network_quality_idle_latency">செயலற்ற நிலைத் தாமதம்</string>
+    <string name="network_quality_download">பதிவிறக்கம்</string>
+    <string name="network_quality_upload">பதிவேற்றம்</string>
+    <string name="network_quality_download_rpm">பதிவிறக்க RPM</string>
+    <string name="network_quality_upload_rpm">பதிவேற்ற RPM</string>
+    <string name="network_quality_confidence_high">நம்பகத்தன்மை: அதிகம்</string>
+    <string name="network_quality_confidence_medium">நம்பகத்தன்மை: நடுத்தரம்</string>
+    <string name="network_quality_confidence_low">நம்பகத்தன்மை: குறைவு</string>
+    <string name="network_quality_metered_title">கட்டண அளவீட்டு இணைப்பு</string>
+    <string name="network_quality_metered_message">நீங்கள் கட்டண அளவீட்டு இணைப்பில் உள்ளீர்கள். இந்தச் சோதனை கணிசமான அளவு டேட்டாவைப் பயன்படுத்தும்.</string>
+    <string name="network_quality_metered_continue">தொடர்</string>
+    <string name="tool_configuration">உள்ளமைவு</string>
+    <string name="tool_results">முடிவுகள்</string>
+    <string name="tool_outbound">வெளிச்செல்லும்</string>
+    <string name="tool_default_outbound">இயல்பு</string>
+
+    <!-- Tailscale -->
+    <string name="tailscale_endpoints">எண்ட்பாயிண்ட்கள்</string>
+
+    <string name="tailscale_status">நிலை</string>
+    <string name="tailscale_state">நிலை</string>
+    <string name="tailscale_network">நெட்வொர்க்</string>
+    <string name="tailscale_hostname">ஹோஸ்ட்பெயர்</string>
+    <string name="tailscale_open_auth_url">அங்கீகரிப்பு URL-ஐத் திற</string>
+    <string name="tailscale_open_auth_url_qr_code">அங்கீகரிப்பு URL QR குறியீட்டைக் காட்டு</string>
+    <string name="tailscale_this_device">இந்தச் சாதனம்</string>
+    <string name="tailscale_logout">வெளியேறு</string>
+    <string name="tailscale_reauthenticate">மீண்டும் அங்கீகரி</string>
+    <string name="tailscale_connected">இணைக்கப்பட்டது</string>
+    <string name="tailscale_not_connected">இணைக்கப்படவில்லை</string>
+    <string name="tailscale_addresses">Tailscale முகவரிகள்</string>
+    <string name="tailscale_details">விவரங்கள்</string>
+    <string name="tailscale_key_expiry">கீ காலாவதி</string>
+    <string name="tailscale_exit_node">வெளியேறும் நோட்</string>
+    <string name="tailscale_active">செயலில் உள்ளது</string>
+    <string name="tailscale_ping">பிங்</string>
+    <string name="tailscale_ping_start">தொடங்கு</string>
+    <string name="tailscale_ping_stop">நிறுத்து</string>
+    <string name="tailscale_ping_direct">நேரடி இணைப்பு</string>
+    <string name="tailscale_ping_derp">DERP வழியான இணைப்பு</string>
+    <string name="tailscale_ping_peer_relay">பியர் ரிலே இணைப்பு</string>
+    <string name="tailscale_ping_endpoint">எண்ட்பாயிண்ட்</string>
+    <string name="tailscale_ping_derp_region">DERP பிராந்தியம்</string>
+    <string name="tailscale_ping_peer_relay_address">பியர் ரிலே</string>
+    <string name="tailscale_ping_connecting">இணைக்கப்படுகிறது…</string>
+    <string name="tailscale_ping_no_data">டேட்டா இல்லை</string>
+    <string name="tailscale_shared_in">பகிரப்பட்டது</string>
+    <string name="tailscale_expired">காலாவதியானது</string>
+    <string name="tailscale_expires_relative">காலாவதி: %1$s</string>
+    <string name="tailscale_key_expiry_disabled">கீ காலாவதி முடக்கப்பட்டது</string>
+    <string name="tailscale_last_seen">கடைசியாகப் பார்த்தது</string>
+    <string name="tailscale_available">கிடைக்கிறது</string>
+    <string name="tailscale_yes">ஆம்</string>
+
+    <!-- Tailscale SSH -->
+    <string name="tailscale_ssh_connect">SSH வழியாக இணை</string>
+    <string name="tailscale_ssh_options">SSH விருப்பங்கள்</string>
+    <string name="tailscale_ssh_username">பயனர்பெயர்</string>
+    <string name="tailscale_ssh_terminal_type">டெர்மினல் வகை</string>
+    <string name="tailscale_ssh_remember_options">SSH விருப்பங்களை நினைவில் வை</string>
+    <string name="tailscale_ssh_quick_connect">விரைவு இணைப்பு</string>
+    <string name="tailscale_ssh_quick_connect_description">இயக்கினால் கருவிகளில் உள்ள Tailscale உள்ளீட்டிலும் பியர் பட்டியலில் உள்ள பியர் உள்ளீடுகளிலும் சூழல் மெனு (நீண்ட அழுத்தம்) மூலம் இந்தப் பியருடன் விரைவாக இணையலாம்.\n\nபிற பியர்களுடன் SSH வழியாக இணைந்திருக்கும்போது இந்தப் பியர் புதிய அமர்வு மெனுவிலும் தோன்றும்.</string>
+    <string name="tailscale_ssh_terminal_hint">அமைப்புகள் → Ghostty உள்ளமைவு என்பதில் டெர்மினல் தோற்றத்தைப் பிரத்தியேகமாக்கலாம்.</string>
+    <string name="tailscale_ssh_connect_button">இணை</string>
+    <string name="tailscale_ssh_connecting">இணைக்கப்படுகிறது…</string>
+    <string name="tailscale_ssh_no_sessions">செயலில் உள்ள அமர்வுகள் இல்லை</string>
+    <string name="terminal_session_ended">அமர்வு முடிந்தது</string>
+    <string name="terminal_press_any_key">ஏதேனும் ஒரு விசையை அழுத்தவும்</string>
+    <string name="tailscale_ssh_new_session">புதிய அமர்வு</string>
+    <string name="tailscale_ssh_close_session">அமர்வை மூடு</string>
+    <string name="terminal_notification_channel">டெர்மினல் அறிவிப்புகள்</string>
+
+    <!-- Terminal Configuration -->
+    <string name="tailscale_terminal_config">Ghostty உள்ளமைவு</string>
+    <string name="tailscale_terminal_light_theme">லைட் தீம்</string>
+    <string name="tailscale_terminal_dark_theme">டார்க் தீம்</string>
+    <string name="tailscale_terminal_font_config">எழுத்துரு</string>
+    <string name="tailscale_terminal_font">எழுத்துருக் குடும்பம்</string>
+    <string name="tailscale_terminal_font_size">எழுத்துரு அளவு</string>
+    <string name="tailscale_terminal_font_system">சிஸ்டம் எழுத்துருக்கள்</string>
+    <string name="tailscale_terminal_font_imported">இறக்குமதி செய்த எழுத்துருக்கள்</string>
+    <string name="tailscale_terminal_import_font">கோப்பிலிருந்து இறக்குமதி செய்</string>
+    <string name="tailscale_terminal_manage_fonts">இறக்குமதி செய்த எழுத்துருக்களை நிர்வகி</string>
+    <string name="tailscale_terminal_manage_fonts_done">முடிந்தது</string>
+    <string name="tailscale_terminal_search_themes">தீம்களைத் தேடு</string>
+    <string name="tailscale_terminal_light_config">லைட் உள்ளமைவு</string>
+    <string name="tailscale_terminal_dark_config">டார்க் உள்ளமைவு</string>
+    <string name="tailscale_terminal_theme">தீம்</string>
+    <string name="tailscale_terminal_custom_config">பிரத்தியேக உள்ளமைவு</string>
+    <string name="tailscale_terminal_edit_custom_config">பிரத்தியேக உள்ளமைவைத் திருத்து</string>
+    <string name="tailscale_terminal_light_custom_config">லைட் பிரத்தியேக உள்ளமைவு</string>
+    <string name="tailscale_terminal_dark_custom_config">டார்க் பிரத்தியேக உள்ளமைவு</string>
+    <string name="tailscale_terminal_font_follow_theme">தீமைப் பின்பற்று</string>
+    <string name="tailscale_terminal_import_config">கோப்பிலிருந்து இறக்குமதி செய்</string>
+
+    <!-- Taildrop -->
+    <plurals name="taildrop_file_count">
+        <item quantity="one">%1$d கோப்பு</item>
+        <item quantity="other">%1$d கோப்புகள்</item>
+    </plurals>
+    <string name="taildrop_send">அனுப்பு</string>
+    <string name="taildrop_receive">பெறு</string>
+    <string name="taildrop_files">கோப்புகள்</string>
+    <string name="taildrop_to">%1$s-க்கு</string>
+    <string name="taildrop_from">%1$s-இடமிருந்து</string>
+    <string name="taildrop_save">சேமி</string>
+    <string name="taildrop_share">பகிர்</string>
+    <string name="taildrop_delete">நீக்கு</string>
+    <string name="taildrop_drop_zone">அனுப்ப வேண்டிய கோப்புகளை இங்கே இழுத்துவிடவும் அல்லது தேர்ந்தெடுக்கத் தட்டவும்</string>
+    <string name="taildrop_done">முடிந்தது</string>
+    <string name="taildrop_no_targets">கோப்புகளைப் பெறக்கூடிய சாதனங்கள் இல்லை</string>
+    <string name="taildrop_no_files_selected">கோப்புகள் எதுவும் தேர்ந்தெடுக்கப்படவில்லை</string>
+    <string name="taildrop_connecting">இணைக்கப்படுகிறது…</string>
+    <string name="taildrop_dismiss">நிராகரி</string>
+    <string name="taildrop_open_app">sing-box-ஐத் திற</string>
+    <string name="taildrop_notification_title">கோப்புகள் அனுப்பப்படுகின்றன</string>
+
+    <!-- STUN Test -->
+    <string name="stun_test">STUN சோதனை</string>
+    <string name="stun_server">சேவையகம்</string>
+    <string name="stun_start">சோதனையைத் தொடங்கு</string>
+    <string name="stun_cancel">சோதனையை ரத்துசெய்</string>
+    <string name="stun_external_address">வெளிப்புற முகவரி</string>
+    <string name="stun_latency">தாமதம்</string>
+    <string name="stun_nat_mapping">NAT மேப்பிங்</string>
+    <string name="stun_nat_filtering">NAT வடிகட்டல்</string>
+    <string name="stun_nat_type_detection">NAT வகைக் கண்டறிதல்</string>
+    <string name="stun_nat_not_supported">சேவையகம் ஆதரிக்கவில்லை</string>
+
+    <!-- Shared Report -->
+    <string name="report_empty">காலி</string>
+    <string name="report_section_reports">அறிக்கைகள்</string>
+    <string name="report_section_files">கோப்புகள்</string>
+    <string name="report_delete_all">அனைத்தையும் நீக்கு</string>
+    <string name="report_share">பகிர்</string>
+    <string name="report_with_config">உள்ளமைவுடன்</string>
+    <string name="report_with_log">பதிவுடன்</string>
+    <string name="report_share_privacy_warning">பதிவுகளிலும் உள்ளமைவுக் கோப்புகளிலும் தனிப்பட்ட உள்ளடக்கம் இருக்கலாம். அவற்றைப் பொதுவில் வெளியிடக்கூடாது.</string>
+    <string name="report_share_privacy_warning_config">உள்ளமைவுக் கோப்புகளில் தனிப்பட்ட உள்ளடக்கம் இருக்கலாம். அவற்றைப் பொதுவில் வெளியிடக்கூடாது.</string>
+    <string name="report_with_age_encryption">Project S-க்காக age மூலம் என்க்ரிப்ட் செய்</string>
+    <string name="report_age_encryption_description">[age](https://github.com/filosottile/age) என்பது நவீனமான பாதுகாப்பான சமச்சீரற்ற என்க்ரிப்ஷன் கருவி. இயக்கினால் zip கோப்பு இந்தத் திட்டத்தின் பொது கீ மூலம் என்க்ரிப்ட் செய்யப்படும். எனவே அதை GitHub issues போன்ற இடங்களில் பொதுவில் வெளியிடலாம்.</string>
+    <string name="report_metadata">மெட்டாடேட்டா</string>
+    <string name="report_configuration">உள்ளமைவு</string>
+    <string name="service_not_started">சேவை தொடங்கப்படவில்லை</string>
+    <string name="service_reload_required">மாற்றங்களைப் பயன்படுத்த சேவையை மீண்டும் ஏற்றவும்</string>
+    <string name="service_restart_required">மாற்றங்களைப் பயன்படுத்த சேவையை மீண்டும் தொடங்கவும்</string>
+
+    <!-- Crash Report -->
+    <string name="crash_report">செயலிழப்பு அறிக்கை</string>
+    <string name="crash_report_go_log">Go செயலிழப்புப் பதிவு</string>
+    <string name="crash_report_jvm_log">JVM செயலிழப்புப் பதிவு</string>
+    <string name="crash_report_description">செயலிழப்பு ஏற்படும்போது உங்களுக்கு அறிக்கை கிடைக்கும்.</string>
+
+    <!-- OOM Report -->
+    <string name="oom_report">OOM அறிக்கை</string>
+    <string name="oom_report_description">நினைவக வரம்பு இயக்கப்பட்டிருக்கும்போது சேவையின் நினைவகம் வரம்பை மீறினால் உங்களுக்கு அறிக்கை கிடைக்கும். அறிக்கைச் சேகரிப்பை நீங்களே தொடங்கவும் செய்யலாம்.</string>
+    <string name="oom_report_fetch">நினைவக அறிக்கையைப் பெறு</string>
+    <string name="oom_report_enable_memory_limit">நினைவக வரம்பை இயக்கு</string>
+    <string name="oom_report_enable_memory_limit_description">சேவைக்கு மென்மையான நினைவக வரம்பை வழங்கலாம். இந்த நினைவக வரம்புக்குள் இருக்க சேவை பல்வேறு செயல்முறைகளைச் செய்யும்.</string>
+    <string name="oom_report_memory_limit">நினைவக வரம்பு</string>
+    <string name="oom_report_kill_connections">இணைப்புகளை முடி</string>
+    <string name="oom_report_kill_connections_description">சேவையின் நினைவகம் வரம்பை மீறும்போது நினைவகத்தை விடுவிக்க அனைத்து இணைப்புகளையும் முடிக்கலாம்.</string>
+
+    <!-- Power Report -->
+    <string name="power_report">மின் அறிக்கை</string>
+    <string name="power_report_enable">மின் அறிக்கையை இயக்கு</string>
+    <string name="power_report_enable_description">சேவையின் ஒவ்வொரு இயக்கத்திற்கும் அறிக்கை சேமிக்கப்படும்</string>
+
+    <!-- Xposed Module -->
+    <string name="xposed_description">sing-box-க்கான சலுகை மேம்பாடு</string>
+
+    <!-- Privileged Enhancement -->
+    <string name="privilege_module_title">சலுகை மாட்யூல்கள்</string>
+    <string name="lsposed_module_activated">LSPosed மாட்யூல் செயல்படுத்தப்பட்டது</string>
+    <string name="lsposed_module_pending_update">LSPosed மாட்யூல் புதுப்பிப்பு நிலுவையில் உள்ளது</string>
+    <string name="lsposed_module_pending_downgrade">LSPosed மாட்யூல் தரமிறக்கம் நிலுவையில் உள்ளது</string>
+    <string name="lsposed_module_not_activated">LSPosed மாட்யூல் செயல்படுத்தப்படவில்லை</string>
+    <string name="privilege_settings">சலுகை மேம்பாடு</string>
+    <string name="privilege_settings_hide_title">அமைப்புகளை மறைத்தல்</string>
+    <string name="privilege_settings_hide_description">தேர்ந்தெடுத்த ஆப்ஸுக்கு VPN கண்டறிதலைத் தடுக்கலாம்</string>
+    <string name="privilege_settings_hide_manage">நிர்வகி</string>
+    <string name="privilege_settings_hide_test">சோதனையை இயக்கு</string>
+    <string name="privilege_settings_hide_test_result">சோதனை முடிவு</string>
+    <string name="privilege_settings_hide_test_running">கண்டறிதல் சோதனைகள் இயங்குகின்றன…</string>
+    <string name="privilege_settings_hide_test_not_detected">கண்டறியப்படவில்லை</string>
+    <string name="privilege_settings_interface_rename_title">இடைமுகப் பெயர்மாற்றம்</string>
+    <string name="privilege_settings_interface_prefix">இடைமுக முன்னொட்டு</string>
+    <string name="privilege_settings_vpn_detection_title">VPN கண்டறிதல்</string>
+    <string name="privilege_settings_view_logs">பதிவுகளைக் காட்டு</string>
+    <string name="privilege_settings_export_debug">பிழைத்திருத்தத் தகவலை ஏற்றுமதி செய்</string>
+    <string name="privilege_settings_hook_logs_empty">பதிவுகள் இல்லை</string>
+    <string name="hook_log_error_service_unavailable">இணைப்புச் சேவை கிடைக்கவில்லை. மறுதொடக்கம் செய்யவும் அல்லது LSPosed மாட்யூலைச் செயல்படுத்தவும்.</string>
+    <string name="hook_log_error_transaction_failed">ஹூக் பரிவர்த்தனை நிராகரிக்கப்பட்டது. LSPosed மாட்யூலை ஏற்ற மறுதொடக்கம் செய்யவும்.</string>
+    <string name="hook_log_error_remote">பதிவுகளைப் படிக்கும்போது தொலைநிலைப் பிழை ஏற்பட்டது.</string>
+    <string name="hook_log_error_protocol">பதிவு நெறிமுறை பொருந்தவில்லை. LSPosed மாட்யூலைப் புதுப்பிக்க மறுதொடக்கம் செய்யவும்.</string>
+    <string name="hook_log_error_unknown">அறியப்படாத பிழை.</string>
+    <string name="privilege_settings_export_debug_complete">ஏற்றுமதி முடிந்தது</string>
+    <string name="privilege_settings_export_debug_message">இந்தக் கோப்பில் தனிப்பட்ட தகவல்கள் உள்ளன. இதைப் பொதுவில் பகிரக்கூடாது. அளவு: %s</string>
+    <string name="privilege_settings_export_debug_failed">பிழைத்திருத்தத் தகவலை ஏற்றுமதி செய்ய முடியவில்லை: %s</string>
+    <string name="privilege_settings_risky_app_title">எச்சரிக்கை</string>
+    <string name="privilege_settings_risky_vpn_message_single">இது VPN ஆப்ஸ். VPN கண்டறிதலைத் தடுப்பது சிக்கல்களை ஏற்படுத்தலாம்: %1$s</string>
+    <string name="privilege_settings_risky_vpn_message_multi">இவை VPN ஆப்ஸ். VPN கண்டறிதலைத் தடுப்பது சிக்கல்களை ஏற்படுத்தலாம்: %1$s</string>
+    <string name="privilege_settings_risky_management_message_single">இந்த ஆப்ஸுக்கு நெட்வொர்க் நிர்வாக அனுமதிகள் உள்ளன. VPN கண்டறிதலைத் தடுப்பது சிக்கல்களை ஏற்படுத்தலாம்: %1$s</string>
+    <string name="privilege_settings_risky_management_message_multi">இந்த ஆப்ஸுக்கு நெட்வொர்க் நிர்வாக அனுமதிகள் உள்ளன. VPN கண்டறிதலைத் தடுப்பது சிக்கல்களை ஏற்படுத்தலாம்: %1$s</string>
+    <string name="privilege_module_restart_action">மறுதொடக்கம் செய்</string>
+    <string name="privilege_module_restart_failed">மறுதொடக்கத்தைக் கோர முடியவில்லை: %1$s</string>
+    <string name="privilege_module_restart_notification_title">மறுதொடக்கம் தேவை</string>
+    <string name="privilege_module_restart_notification_message">LSPosed மாட்யூல் புதுப்பிக்கப்பட்டது. மாற்றங்களைப் பயன்படுத்த மறுதொடக்கம் செய்யவும்.</string>
+    <string name="privilege_module_restart_channel">LSPosed மாட்யூல்</string>
+
+    <!-- Remote Control -->
+    <string name="remote_control">தொலைநிலைக் கட்டுப்பாடு</string>
+    <string name="remote_no_servers">சேவையகங்கள் இல்லை</string>
+    <string name="remote_new_server">புதிய சேவையகம்</string>
+    <string name="remote_edit_server">சேவையகத்தைத் திருத்துதல்</string>
+    <string name="remote_local_device">இந்தச் சாதனம்</string>
+    <string name="remote_manage_servers">சேவையகங்களை நிர்வகி…</string>
+    <string name="remote_secret">சீக்ரெட்</string>
+    <string name="remote_optional">விருப்பத்தேர்வு</string>
+    <string name="remote_connecting">இணைக்கப்படுகிறது…</string>
+    <string name="remote_disconnect">துண்டி</string>
+    <string name="remote_invalid_url">தவறான சேவையக URL: %1$s. host:port, http://host:port அல்லது https://host:port வடிவத்தில் இருக்க வேண்டும்</string>
+    <string name="remote_connect_failed">%1$s தொலைநிலைச் சேவையகத்துடன் இணைக்க முடியவில்லை</string>
+    <string name="remote_disconnected_from">%1$s தொலைநிலைச் சேவையகத்திலிருந்து துண்டிக்கப்பட்டது</string>
+    <string name="remote_checking">சரிபார்க்கப்படுகிறது…</string>
+    <string name="remote_available">கிடைக்கிறது</string>
+    <string name="remote_unavailable">கிடைக்கவில்லை</string>
+
+    <string name="title_services">சேவைகள்</string>
+    <string name="usbip_no_server">usbip-server எதுவும் கண்டறியப்படவில்லை</string>
+    <string name="usbip_no_devices">இந்த usbip-server மூலம் பகிர USB சாதனத்தைத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="usbip_no_usb_devices">USB சாதனங்கள் எதுவும் இணைக்கப்படவில்லை</string>
+    <string name="usbip_connect_device">USB சாதனத்தை இணை</string>
+    <string name="usbip_detach">பிரி</string>
+    <string name="usbip_state_attaching">இணைக்கப்படுகிறது…</string>
+    <string name="usbip_state_ready">தயார்</string>
+    <string name="usbip_state_error">பிழை</string>
+    <string name="usbip_state_idle">செயலற்றது</string>
+    <string name="usbip_state_attached">இணைக்கப்பட்டது</string>
+    <string name="usbip_state_unavailable">கிடைக்கவில்லை</string>
+    <string name="usbip_identity">அடையாளம்</string>
+    <string name="usbip_connection">இணைப்பு</string>
+    <string name="usbip_class_interfaces">வகுப்பு &amp; இடைமுகங்கள்</string>
+    <string name="usbip_product">தயாரிப்பு</string>
+    <string name="usbip_serial">வரிசை எண்</string>
+    <string name="usbip_version">பதிப்பு</string>
+    <string name="usbip_bus_id">பஸ் ID</string>
+    <string name="usbip_backend">பேக்எண்ட்</string>
+    <string name="usbip_speed">வேகம்</string>
+    <string name="usbip_bus_device">பஸ் / சாதனம்</string>
+    <string name="usbip_device_class">சாதன வகுப்பு</string>
+    <string name="usbip_configuration">உள்ளமைவு</string>
+    <string name="usbip_interface">இடைமுகம் %1$d</string>
+    <string name="usbip_notification_title">USB/IP பகிர்வு</string>
+    <plurals name="usbip_notification_text">
+        <item quantity="one">%1$d USB சாதனம் பகிரப்படுகிறது</item>
+        <item quantity="other">%1$d USB சாதனங்கள் பகிரப்படுகின்றன</item>
+    </plurals>
+
+    <string name="endpoint_status">நிலை</string>
+    <string name="endpoint_state">நிலை</string>
+    <string name="endpoint_authentication">அங்கீகரிப்பு</string>
+    <string name="endpoint_open_auth_url">அங்கீகரிப்பு URL-ஐத் திற</string>
+    <string name="endpoint_open_auth_url_qr_code">அங்கீகரிப்பு URL QR குறியீட்டைக் காட்டு</string>
+    <string name="endpoint_server">சேவையகம்</string>
+    <string name="endpoint_network">நெட்வொர்க்</string>
+    <string name="endpoint_cipher">சைஃபர்</string>
+    <string name="endpoint_flavor">ஃப்ளேவர்</string>
+    <string name="endpoint_transport">டிரான்ஸ்போர்ட்</string>
+    <string name="endpoint_connected">இணைக்கப்பட்டது</string>
+    <string name="endpoint_username">பயனர்பெயர்</string>
+    <string name="endpoint_password">கடவுச்சொல்</string>
+    <string name="endpoint_response">பதில்</string>
+    <string name="endpoint_submit">சமர்ப்பி</string>
+    <string name="endpoint_continue">தொடர்</string>
+    <string name="endpoint_verifying">சரிபார்க்கப்படுகிறது</string>
+    <string name="endpoint_globalprotect_sso_unsupported_android">GlobalProtect SAML உலாவி அங்கீகரிப்பு Android-இல் ஆதரிக்கப்படவில்லை.</string>
+    <string name="endpoint_browser_cookie_missing">உலாவி அங்கீகரிப்பு முடிந்தது. ஆனால் தேவையான VPN குக்கீ கிடைக்கவில்லை.</string>
+    <string name="endpoint_browser_navigation_failed">உலாவி வழிசெலுத்தல் தோல்வியடைந்தது: %1$s</string>
+    <string name="endpoint_browser_too_many_windows">அங்கீகரிப்புப் பக்கம் அதிகமான உலாவிச் சாளரங்களைத் திறந்தது.</string>
+    <string name="endpoint_browser_profile_unavailable">இந்தச் சாதனத்தில் உலாவி அங்கீகரிப்பு கிடைக்கவில்லை.</string>
+</resources>

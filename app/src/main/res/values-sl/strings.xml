@@ -1,0 +1,750 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- App -->
+    <string name="app_version_title">Različica aplikacije</string>
+    <string name="badge_new">Novo</string>
+    <string name="language">Jezik</string>
+    <string name="system_default">Sistemsko privzeto</string>
+
+    <!-- Common Actions -->
+    <string name="ok">V redu</string>
+    <string name="cancel">Prekliči</string>
+    <string name="save">Shrani</string>
+    <string name="discard">Zavrzi</string>
+    <string name="edit">Uredi</string>
+    <string name="close">Zapri</string>
+    <string name="dismiss">Opusti</string>
+    <string name="stop">Ustavi</string>
+    <string name="reset">Ponastavi</string>
+    <string name="destroy">Uniči</string>
+    <string name="clear">Počisti</string>
+    <string name="browse">Prebrskaj</string>
+    <string name="search">Iskanje</string>
+    <string name="action">Dejanje</string>
+    <string name="action_start">Zaženi</string>
+    <string name="action_deselect">Prekliči izbiro</string>
+    <string name="action_reload">Znova naloži</string>
+    <string name="action_restart">Znova zaženi</string>
+    <string name="action_toggle">Preklopi</string>
+    <string name="expand">Razširi</string>
+    <string name="collapse">Strni</string>
+    <string name="expand_all">Razširi vse</string>
+    <string name="collapse_all">Strni vse</string>
+    <string name="previous">Prejšnje</string>
+    <string name="next">Naslednje</string>
+    <string name="update">Posodobi</string>
+    <string name="read_more">Preberi več</string>
+    <string name="no_thanks">Ne, hvala</string>
+    <string name="more_options">Več možnosti</string>
+
+    <!-- Common States -->
+    <string name="enabled">Vklopljeno</string>
+    <string name="disabled">Izklopljeno</string>
+    <string name="loading">Nalaganje …</string>
+    <string name="calculating">Izračunavanje …</string>
+    <string name="auto">Samodejno</string>
+    <string name="success">Uspešno</string>
+    <string name="default_text">Privzeto</string>
+
+    <!-- Navigation Titles -->
+    <string name="title_dashboard">Nadzorna plošča</string>
+    <string name="title_configuration">Profili</string>
+    <string name="title_log">Dnevniki</string>
+    <string name="title_settings">Nastavitve</string>
+    <string name="title_app_settings">Aplikacija</string>
+    <string name="title_new_profile">Nov profil</string>
+    <string name="title_edit_profile">Urejanje profila</string>
+    <string name="title_edit_configuration">Urejanje konfiguracije</string>
+    <string name="title_groups">Skupine</string>
+    <string name="title_debug">Odpravljanje napak</string>
+    <string name="title_connections">Povezave</string>
+    <string name="title_others">Drugo</string>
+    <string name="title_scan_result">Rezultat skeniranja</string>
+
+    <!-- Status -->
+    <string name="status_default">Storitev ni zagnana</string>
+    <string name="status_starting">Zaganjanje</string>
+    <string name="status_stopping">Ustavljanje</string>
+    <string name="status_started">Zagnano</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_items">Elementi nadzorne plošče</string>
+    <string name="memory">Pomnilnik</string>
+    <string name="goroutines">Gorutine</string>
+    <string name="upload">Nalaganje</string>
+    <string name="download">Prenos</string>
+    <string name="connections_in">Vhod</string>
+    <string name="connections_out">Izhod</string>
+    <string name="clash_mode">Način Clash</string>
+    <string name="mode">Način</string>
+    <string name="system_proxy">Sistemski proxy</string>
+    <string name="url_test">Preizkusi</string>
+    <string name="drag_handle_to_reorder">Povlecite ročico, da spremenite vrstni red elementov</string>
+    <string name="drag_to_reorder">Povlecite, da spremenite vrstni red</string>
+    <string name="reset_order">Ponastavi vrstni red</string>
+
+    <!-- Connections -->
+    <string name="search_connections">Iskanje povezav …</string>
+    <string name="close_connections_confirm">Želite zapreti vse povezave?</string>
+    <string name="connection_state_all">Vse</string>
+    <string name="connection_state_active">Aktivne</string>
+    <string name="connection_state_closed">Zaprte</string>
+    <string name="connection_empty_all">Ni povezav</string>
+    <string name="connection_empty_active">Ni aktivnih povezav</string>
+    <string name="connection_empty_closed">Ni zaprtih povezav</string>
+    <string name="connection_empty_search">Ni ujemajočih se povezav</string>
+    <string name="connection_sort_date">Datum</string>
+    <string name="connection_sort_traffic">Promet</string>
+    <string name="connection_sort_traffic_total">Skupni promet</string>
+    <string name="connection_close">Zapri</string>
+    <string name="connection_close_all">Zapri vse</string>
+    <string name="connection_state">Stanje</string>
+    <string name="connection_details">Podrobnosti povezave</string>
+    <string name="connection_section_basic">Osnovni podatki</string>
+    <string name="connection_section_metadata">Metapodatki</string>
+    <string name="connection_section_process">Podatki o procesu</string>
+    <string name="connection_created_at">Ustvarjeno</string>
+    <string name="connection_closed_at">Zaprto</string>
+    <string name="connection_duration">Trajanje</string>
+    <string name="connection_uplink">Poslano</string>
+    <string name="connection_downlink">Prejeto</string>
+    <string name="connection_inbound">Vhod</string>
+    <string name="connection_inbound_type">Vrsta vhoda</string>
+    <string name="connection_outbound">Izhod</string>
+    <string name="connection_outbound_type">Vrsta izhoda</string>
+    <string name="connection_ip_version">Različica IP</string>
+    <string name="connection_network">Omrežje</string>
+    <string name="connection_source">Vir</string>
+    <string name="connection_destination">Cilj</string>
+    <string name="connection_domain">Domena</string>
+    <string name="connection_protocol">Protokol</string>
+    <string name="connection_user">Uporabnik</string>
+    <string name="connection_from_outbound">Iz izhoda</string>
+    <string name="connection_match_rule">Ujemajoče se pravilo</string>
+    <string name="connection_chain">Veriga</string>
+    <string name="connection_process_id">ID procesa</string>
+    <string name="connection_user_id">ID uporabnika</string>
+    <string name="connection_user_name">Uporabniško ime</string>
+    <string name="connection_process_path">Pot procesa</string>
+    <string name="connection_package_name">Ime paketa</string>
+
+    <!-- Profiles -->
+    <string name="no_profiles">Ni konfiguriranih profilov</string>
+    <string name="add_profile">Dodaj profil</string>
+    <string name="update_profile">Posodobi profil</string>
+    <string name="import_remote_profile">Uvozi oddaljeni profil</string>
+    <string name="import_remote_profile_message">Ali res želite uvoziti oddaljeni profil %1$s? Za prenos konfiguracije se boste povezali s strežnikom %2$s.</string>
+    <string name="import_from_file_description">Uvozite konfiguracijo iz lokalne datoteke</string>
+    <string name="scan_qr_code_description">Skenirajte kodo QR s konfiguracijo</string>
+    <string name="create_new_profile_description">Ustvarite nov profil iz nič</string>
+    <string name="icloud_profile_unsupported">Profil iCloud na tej platformi ni podprt</string>
+    <string name="profile_name">Ime</string>
+    <string name="profile_type">Vrsta</string>
+    <string name="profile_source">Vir</string>
+    <string name="profile_import_file">Uvozi datoteko</string>
+    <string name="profile_create">Ustvari</string>
+    <string name="profile_share_url">Deli URL kot kodo QR</string>
+    <string name="profile_input_required">Obvezno</string>
+    <string name="profile_update">Posodobi</string>
+    <string name="profile_auto_update">Samodejno posodabljanje</string>
+    <string name="profile_auto_update_interval">Interval samodejnega posodabljanja (minute)</string>
+    <string name="profile_auto_update_interval_minimum_hint">Najmanjša vrednost je 15</string>
+    <string name="profile_type_local">Lokalni</string>
+    <string name="profile_type_remote">Oddaljeni</string>
+    <string name="profile_type_remote_updated">Oddaljeni • %s</string>
+    <string name="profile_source_create_new">Ustvari novega</string>
+    <string name="profile_source_import">Uvozi</string>
+    <string name="profile_add_import_file">Uvozi iz datoteke</string>
+    <string name="profile_add_scan_qr_code">Skeniraj kodo QR</string>
+    <string name="profile_add_create_manually">Ustvari ročno</string>
+    <string name="profile_override">Preglasitev profila</string>
+    <string name="basic_information">Osnovni podatki</string>
+    <string name="remote_configuration">Oddaljena konfiguracija</string>
+    <string name="last_updated_format">Zadnja posodobitev: %s</string>
+    <string name="content">Vsebina</string>
+    <string name="json_viewer">Pregledovalnik JSON</string>
+    <string name="json_editor">Urejevalnik JSON</string>
+    <string name="view_configuration">Prikaži konfiguracijo</string>
+    <string name="save_as_file">Shrani kot datoteko</string>
+    <string name="share_as_file">Deli kot datoteko</string>
+    <string name="save_content_json">Shrani vsebino kot datoteko JSON</string>
+    <string name="share_content_json">Deli vsebino kot datoteko JSON</string>
+    <string name="unsaved_changes">Neshranjene spremembe</string>
+    <string name="unsaved_changes_message">Imate neshranjene spremembe. Ali jih želite zavreči?</string>
+    <string name="import_profile_confirm_title">Uvoz profila</string>
+    <string name="import_profile_confirm_message">Želite uvoziti profil »%s«?</string>
+    <string name="import_action">Uvozi</string>
+
+    <!-- Groups -->
+    <string name="group_selected_title">Izbrano</string>
+
+    <!-- Log -->
+    <string name="log_level">Raven dnevnika</string>
+    <string name="filter_label">Filter: %s</string>
+    <string name="clear_filter">Počisti</string>
+    <string name="clear_logs">Počisti dnevnike</string>
+    <string name="search_logs_placeholder">Iskanje po dnevnikih …</string>
+    <string name="logs_copied_to_clipboard">Dnevniki so kopirani v odložišče</string>
+    <string name="no_logs_to_copy">Ni dnevnikov za kopiranje</string>
+    <string name="no_logs_to_share">Ni dnevnikov za deljenje</string>
+    <string name="intent_share_logs">Deli dnevnike</string>
+    <string name="selected_count">Izbrano: %d</string>
+    <string name="not_selected">Ni izbrano</string>
+    <string name="save_to_clipboard">V odložišče</string>
+    <string name="save_to_file">V datoteko</string>
+
+    <!-- Settings -->
+    <string name="service">Storitev</string>
+    <string name="core">Jedro</string>
+    <string name="core_version_title">Različica jedra</string>
+    <string name="core_data_size">Velikost podatkov</string>
+    <string name="about">O aplikaciji</string>
+    <string name="source_code">Izvorna koda</string>
+    <string name="sponsor">Podpri</string>
+    <string name="working_directory">Delovna mapa</string>
+    <string name="beta_settings">Nastavitve beta</string>
+    <string name="disable_deprecated_warnings">Izklopi opozorila o opuščenih funkcijah</string>
+    <string name="cache_size">Velikost predpomnilnika</string>
+    <string name="clear_cache">Počisti predpomnilnik</string>
+    <string name="notification_settings">Obvestilo</string>
+    <string name="enable_notification">Vklopi obvestilo</string>
+    <string name="dynamic_notification">Prikaz hitrosti v realnem času v obvestilu</string>
+    <string name="disable_notification_description">Zaradi omejitev sistema Android morate najprej odobriti dovoljenje za obvestila, nato pa v Nastavitvah izklopiti kategorijo obvestil.</string>
+    <string name="disable_notification_description_legacy">Zaradi omejitev sistema Android morate najprej odobriti dovoljenje za obvestila, nato pa v Podatkih o aplikaciji izklopiti obvestila.</string>
+    <string name="allow_bypass">Dovoli obhod</string>
+    <string name="allow_bypass_description">Če je ta možnost vklopljena, lahko aplikacije obidejo to povezavo VPN in namesto nje neposredno uporabijo osnovno omrežje.</string>
+    <string name="android_documentation">Dokumentacija za Android</string>
+    <string name="auto_redirect">Samodejna preusmeritev</string>
+    <string name="auto_redirect_description">Zahteva dovoljenje ROOT</string>
+    <string name="system_http_proxy">Sistemski proxy HTTP</string>
+    <string name="update_settings">Nastavitve posodobitev</string>
+
+    <!-- Per-App Proxy -->
+    <string name="per_app_proxy">Proxy za posamezne aplikacije</string>
+    <string name="per_app_proxy_mode">Način proxyja</string>
+    <string name="per_app_proxy_mode_include">Vključi</string>
+    <string name="per_app_proxy_mode_include_description">Prek VPN lahko gredo samo izbrane aplikacije</string>
+    <string name="per_app_proxy_mode_exclude">Izključi</string>
+    <string name="per_app_proxy_mode_exclude_description">Izbrane aplikacije bodo izključene iz VPN</string>
+    <string name="per_app_proxy_action_copy">Kopiraj</string>
+    <string name="per_app_proxy_action_copy_package_name">Ime paketa</string>
+    <string name="per_app_proxy_action_copy_uid">UID</string>
+    <string name="per_app_proxy_sort_mode">Razvrsti po</string>
+    <string name="per_app_proxy_sort_mode_name">Po imenu</string>
+    <string name="per_app_proxy_sort_mode_package_name">Po imenu paketa</string>
+    <string name="per_app_proxy_sort_mode_uid">Po UID</string>
+    <string name="per_app_proxy_sort_mode_install_time">Po času namestitve</string>
+    <string name="per_app_proxy_sort_mode_update_time">Po času posodobitve</string>
+    <string name="per_app_proxy_sort_mode_reverse">Obratni vrstni red</string>
+    <string name="per_app_proxy_filter">Filter</string>
+    <string name="per_app_proxy_hide_system_apps">Skrij sistemske aplikacije</string>
+    <string name="per_app_proxy_hide_offline_apps">Skrij aplikacije brez povezave</string>
+    <string name="per_app_proxy_hide_disabled_apps">Skrij onemogočene aplikacije</string>
+    <string name="per_app_proxy_select">Izberi</string>
+    <string name="per_app_proxy_select_all">Izberi vse</string>
+    <string name="per_app_proxy_select_none">Prekliči izbiro vseh</string>
+    <string name="per_app_proxy_backup">Varnostna kopija</string>
+    <string name="per_app_proxy_import">Uvozi iz odložišča</string>
+    <string name="per_app_proxy_export">Izvozi v odložišče</string>
+    <string name="per_app_proxy_scan">Skeniraj</string>
+    <string name="per_app_proxy_scan_china_apps">Kitajske aplikacije</string>
+    <string name="per_app_proxy_manage">Upravljaj</string>
+    <string name="content_description_app_icon">Ikona aplikacije</string>
+    <string name="per_app_proxy_managed_mode">Upravljani način</string>
+    <string name="per_app_proxy_managed_mode_description">Samodejno izključi kitajske aplikacije</string>
+    <string name="per_app_proxy_package_query_mode">Način</string>
+    <string name="per_app_proxy_shizuku_required">Pri namestitvi iz Trgovine Play proxy za posamezne aplikacije zahteva Shizuku. Google Play nam ne dovoli uporabe dovoljenja QUERY_ALL_PACKAGES (drugim podobnim aplikacijam pa tega ne prepoveduje), ki je potrebno za prikaz seznama aplikacij.</string>
+    <string name="per_app_proxy_root_required">Pri namestitvi iz Trgovine Play proxy za posamezne aplikacije zahteva ROOT. Google Play nam ne dovoli uporabe dovoljenja QUERY_ALL_PACKAGES (drugim podobnim aplikacijam pa tega ne prepoveduje), ki je potrebno za prikaz seznama aplikacij.</string>
+    <string name="privileged_access_required">Za celoten seznam aplikacij je potreben dostop root ali Shizuku</string>
+
+    <!-- Permissions -->
+    <string name="background_permission">Dovoljenje za delovanje v ozadju</string>
+    <string name="background_permission_description">Zahtevajte potrebna dovoljenja, da bo VPN deloval pravilno.\n\nČe uporabljate napravo kitajskega proizvajalca, kartica po odobritvi dovoljenja morda ne bo izginila.</string>
+    <string name="request_background_permission">Prezri optimizacijo baterije</string>
+    <string name="location_permission_title">Dovoljenje za lokacijo</string>
+    <string name="location_permission_description">Vaš profil vsebuje &lt;strong&gt;pravila usmerjanja &lt;tt&gt;wifi_ssid&lt;/tt&gt; ali &lt;tt&gt;wifi_bssid&lt;/tt&gt;&lt;/strong&gt;. Da bi delovala, sing-box uporablja dovoljenje za &lt;strong&gt;lokacijo&lt;/strong&gt; &lt;strong&gt;v ozadju&lt;/strong&gt; za pridobivanje podatkov o povezanem omrežju Wi-Fi. Podatki bodo uporabljeni &lt;strong&gt;samo za usmerjanje&lt;/strong&gt;.</string>
+    <string name="location_permission_background_description">V sistemu Android 10 in novejših je potrebno dovoljenje za &lt;strong&gt;lokacijo v ozadju&lt;/strong&gt;. Za odobritev dovoljenja izberite &lt;strong&gt;Dovoli ves čas&lt;/strong&gt;.</string>
+    <string name="local_network_permission_title">Dovoljenje za lokalno omrežje</string>
+    <string name="local_network_permission_description">Android 17 in novejše različice za dostop do omrežja Wi-Fi ali Ethernet zahtevajo dovoljenje za lokalno omrežje. Android ga zahteva kot dovoljenje za naprave v bližini.</string>
+    <string name="notification_permission_title">Dovoljenje za obvestila</string>
+    <string name="notification_permission_required_description">sing-box brez dovoljenja za pošiljanje obvestil ne more prikazovati hitrosti omrežja v realnem času. Pred zagonom storitve odobrite dovoljenje ali izklopite obvestilo o hitrosti omrežja v realnem času.</string>
+    <string name="root_access_required">Potreben je dostop root</string>
+    <string name="root_access_denied">Dostop root je zavrnjen</string>
+
+    <!-- Updates -->
+    <string name="check_update">Preveri posodobitve</string>
+    <string name="check_update_automatic">Samodejno preverjanje posodobitev</string>
+    <string name="check_update_prompt_play">Ali želite vklopiti samodejno preverjanje posodobitev v **Trgovini Play**?</string>
+    <string name="check_update_prompt_github">Ali želite vklopiti samodejno preverjanje posodobitev na **GitHubu**?</string>
+    <string name="update_source">Vir posodobitev</string>
+    <string name="update_source_github">GitHub</string>
+    <string name="update_source_fdroid">F-Droid</string>
+    <string name="github_token">Žeton GitHub</string>
+    <string name="github_token_description">Pridobite višje omejitve zahtev za GitHub API</string>
+    <string name="update_track">Kanal posodobitev</string>
+    <string name="update_track_stable">Stabilni</string>
+    <string name="update_track_beta">Beta</string>
+    <string name="update_track_not_supported">Trenutni kanal še ne podpira preverjanja posodobitev</string>
+    <string name="view_release">Prikaži izdajo</string>
+    <string name="downloading">Prenašanje …</string>
+    <string name="exporting">Izvažanje …</string>
+    <string name="no_updates_available">Ni razpoložljivih posodobitev</string>
+    <string name="new_version_available">Na voljo je nova različica: %s</string>
+    <string name="auto_update">Samodejno posodabljanje</string>
+    <string name="auto_update_description">Samodejni prenos in namestitev posodobitev v ozadju</string>
+    <string name="fdroid_mirror">Zrcalni strežnik F-Droid</string>
+    <string name="fdroid_mirror_test_all">Samodejna izbira glede na zakasnitev</string>
+    <string name="fdroid_mirror_testing">Preizkušanje …</string>
+    <string name="fdroid_mirror_latency">%d ms</string>
+    <string name="fdroid_mirror_failed">Ni uspelo</string>
+    <string name="fdroid_mirror_add">Dodaj zrcalni strežnik</string>
+    <string name="fdroid_mirror_name_hint">Ime</string>
+    <string name="fdroid_mirror_url_hint">URL</string>
+    <string name="fdroid_mirror_custom">Po meri</string>
+    <string name="fdroid_mirror_invalid_url">Neveljaven URL</string>
+    <string name="fdroid_mirror_add_action">Dodaj</string>
+    <string name="fdroid_mirror_delete">Izbriši</string>
+
+    <!-- Silent Install -->
+    <string name="silent_install">Tiha namestitev</string>
+    <string name="silent_install_description">Namestitev posodobitev brez posredovanja uporabnika</string>
+    <string name="silent_install_method">Način namestitve</string>
+    <string name="silent_install_verify_failed">%s ni na voljo ali pa je bilo dovoljenje zavrnjeno</string>
+    <string name="install_method_package_installer">PackageInstaller</string>
+    <string name="install_method_shizuku">Shizuku</string>
+    <string name="install_method_root">ROOT</string>
+    <string name="package_installer_not_available">Dovoljenje za namestitev ni odobreno</string>
+    <string name="grant_install_permission">Odobri dovoljenje za namestitev</string>
+    <string name="grant_install_permission_description">Dovolite nameščanje aplikacij iz tega vira</string>
+
+    <!-- Shizuku -->
+    <string name="shizuku_not_available">Shizuku ni nameščen ali se ne izvaja</string>
+    <string name="shizuku_description">Shizuku aplikacijam omogoča neposredno uporabo sistemskih API-jev z višjimi pravicami</string>
+    <string name="get_shizuku">Prenesi Shizuku</string>
+    <string name="start_shizuku">Zaženi Shizuku</string>
+    <string name="request_shizuku">Zahtevaj Shizuku</string>
+
+    <!-- Time -->
+    <string name="time_just_now">Pravkar</string>
+    <string name="time_yesterday">Včeraj</string>
+    <string name="time_now">Zdaj</string>
+    <string name="time_yesterday_short">1 d</string>
+    <string name="time_minutes_short">%d min</string>
+    <string name="time_hours_short">%d h</string>
+    <string name="time_days_short">%d d</string>
+    <plurals name="time_minutes_ago">
+        <item quantity="one">pred %d minuto</item>
+        <item quantity="two">pred %d minutama</item>
+        <item quantity="few">pred %d minutami</item>
+        <item quantity="other">pred %d minutami</item>
+    </plurals>
+    <plurals name="time_hours_ago">
+        <item quantity="one">pred %d uro</item>
+        <item quantity="two">pred %d urama</item>
+        <item quantity="few">pred %d urami</item>
+        <item quantity="other">pred %d urami</item>
+    </plurals>
+    <plurals name="time_days_ago">
+        <item quantity="one">pred %d dnevom</item>
+        <item quantity="two">pred %d dnevoma</item>
+        <item quantity="few">pred %d dnevi</item>
+        <item quantity="other">pred %d dnevi</item>
+    </plurals>
+
+    <!-- Menu -->
+    <string name="menu_undo">Razveljavi</string>
+    <string name="menu_redo">Uveljavi</string>
+    <string name="menu_format">Oblikuj</string>
+    <string name="menu_delete">Izbriši</string>
+    <string name="menu_share">Deli</string>
+
+    <!-- Errors -->
+    <string name="error_title">Napaka</string>
+    <string name="error_missing_vpn_permission">Manjka dovoljenje za VPN</string>
+    <string name="error_empty_configuration">Prazna konfiguracija</string>
+    <string name="error_empty_file">Prazna datoteka</string>
+    <string name="error_decode_profile">Dekodiranje profila ni uspelo: %s</string>
+    <string name="error_invalid_configuration">Neveljavna konfiguracija sing-box: %s</string>
+    <string name="error_profile_not_found">Profila ni mogoče najti</string>
+    <string name="error_configuration_file_not_found">Konfiguracijske datoteke ni mogoče najti</string>
+    <string name="error_invalid_remote_profile_uri">To ni veljaven URI oddaljenega profila sing-box</string>
+    <string name="error_parse_profile_link">Razčlenjevanje povezave do profila ni uspelo</string>
+    <string name="error_start_command_server">Zagon ukaznega strežnika</string>
+    <string name="error_create_service">Ustvarjanje storitve</string>
+    <string name="error_start_service">Zagon storitve</string>
+    <string name="error_deprecated_warning">Opozorilo o opuščeni funkciji</string>
+    <string name="error_deprecated_documentation">Dokumentacija</string>
+    <string name="file_manager_missing">V napravi ni standardnega izbirnika datotek za Android. Namestite ga, na primer Material Files.</string>
+    <string name="no_file_manager">Upravitelja datotek ni mogoče najti</string>
+
+    <!-- Failed Operations -->
+    <string name="failed_save_profile">Shranjevanje profila ni uspelo: %s</string>
+    <string name="failed_save_logs">Shranjevanje dnevnikov ni uspelo: %s</string>
+    <string name="failed_share_logs">Deljenje dnevnikov ni uspelo: %s</string>
+    <string name="failed_read_configuration">Branje konfiguracije ni uspelo: %s</string>
+    <string name="failed_export_configuration">Izvoz konfiguracije ni uspel: %s</string>
+    <string name="failed_update_profile">Posodobitev profila ni uspela: %s</string>
+
+    <!-- Success Messages -->
+    <string name="success_profile_saved">Profil je uspešno shranjen</string>
+    <string name="success_logs_saved">Dnevniki so uspešno shranjeni</string>
+    <string name="success_configuration_saved">Konfiguracija je shranjena</string>
+    <string name="success_configuration_exported">Konfiguracija je uspešno izvožena</string>
+    <string name="copied_to_clipboard">Kopirano v odložišče</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_clipboard_empty">Odložišče je prazno</string>
+    <string name="toast_copied_to_clipboard">Izvoženo v odložišče</string>
+    <string name="toast_imported_from_clipboard">Uvoženo iz odložišča</string>
+
+    <!-- Scanning -->
+    <string name="profile_add_scan_use_front_camera">Sprednja kamera</string>
+    <string name="profile_add_scan_use_vendor_analyzer">Analizator MLKit</string>
+    <string name="profile_add_scan_enable_torch">Svetilka</string>
+    <string name="message_scanning">Skeniranje …</string>
+    <string name="message_scan_app_no_apps_found">Ni ujemajočih se aplikacij</string>
+    <string name="message_scan_app_found">Najdene so bile te aplikacije. Izberite želeno dejanje.</string>
+
+    <!-- Icon Selection -->
+    <string name="icon">Ikona</string>
+    <plurals name="icon_count">
+        <item quantity="one">%d ikona</item>
+        <item quantity="two">%d ikoni</item>
+        <item quantity="few">%d ikone</item>
+        <item quantity="other">%d ikon</item>
+    </plurals>
+    <string name="no_icons_found">Ni ikon</string>
+    <string name="no_icons_match">Nobena ikona se ne ujema z »%s«</string>
+    <string name="profile_icon">Ikona profila</string>
+    <string name="select_icon">Izberi ikono</string>
+    <string name="select_profile_icon">Izberi ikono profila</string>
+    <string name="search_icons_placeholder">Iskanje ikon …</string>
+    <string name="search_icons">Iskanje ikon</string>
+    <string name="close_search">Zapri iskanje</string>
+    <string name="current_icon_format">Trenutna: %s</string>
+    <string name="categories">Kategorije</string>
+    <string name="all_icons">Vse ikone</string>
+    <string name="back_to_categories">Nazaj na kategorije</string>
+
+    <!-- QR Code -->
+
+    <!-- QR Stream (QRS) -->
+    <string name="share_as_qrs">Deli kot tok QR</string>
+    <string name="qrs_fps">FPS</string>
+    <string name="qrs_slice_size">Velikost delčka</string>
+    <string name="qrs_what_is_qrs">Kaj je QRS</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">Iskanje v dokumentu</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="content_description_back">Nazaj</string>
+    <string name="content_description_scroll_to_bottom">Pomakni se na dno</string>
+    <string name="content_description_exit_selection_mode">Zapri način izbire</string>
+    <string name="content_description_copy_selected">Kopiraj izbrano</string>
+    <string name="content_description_clear_search">Počisti iskanje</string>
+    <string name="content_description_qr_code">Koda QR</string>
+    <string name="content_description_resume_logs">Nadaljuj dnevnike</string>
+    <string name="content_description_pause_logs">Začasno ustavi dnevnike</string>
+    <string name="content_description_collapse_search">Strni iskanje</string>
+    <string name="content_description_search_logs">Iskanje po dnevnikih</string>
+    <string name="content_description_more_options">Več možnosti</string>
+
+    <!-- Tools -->
+    <string name="title_tools">Orodja</string>
+    <string name="title_network">Omrežje</string>
+    <string name="network_quality">Kakovost omrežja</string>
+    <string name="network_quality_url">URL</string>
+    <string name="network_quality_serial">Zaporedno</string>
+    <string name="network_quality_http3">HTTP/3</string>
+    <string name="network_quality_max_runtime">Najdaljše trajanje</string>
+    <string name="network_quality_max_runtime_30s">30 s</string>
+    <string name="network_quality_max_runtime_60s">60 s</string>
+    <string name="network_quality_start">Začni preizkus</string>
+    <string name="network_quality_cancel">Prekliči preizkus</string>
+    <string name="network_quality_idle_latency">Zakasnitev v mirovanju</string>
+    <string name="network_quality_download">Prenos</string>
+    <string name="network_quality_upload">Nalaganje</string>
+    <string name="network_quality_download_rpm">RPM prenosa</string>
+    <string name="network_quality_upload_rpm">RPM nalaganja</string>
+    <string name="network_quality_confidence_high">Visoka zanesljivost</string>
+    <string name="network_quality_confidence_medium">Srednja zanesljivost</string>
+    <string name="network_quality_confidence_low">Nizka zanesljivost</string>
+    <string name="network_quality_metered_title">Povezava z omejenim prenosom podatkov</string>
+    <string name="network_quality_metered_message">Uporabljate povezavo z omejenim prenosom podatkov. Ta preizkus bo porabil precejšnjo količino podatkov.</string>
+    <string name="network_quality_metered_continue">Nadaljuj</string>
+    <string name="tool_configuration">Konfiguracija</string>
+    <string name="tool_results">Rezultati</string>
+    <string name="tool_outbound">Izhod</string>
+    <string name="tool_default_outbound">Privzeto</string>
+
+    <!-- Tailscale -->
+    <string name="tailscale_endpoints">Končne točke</string>
+
+    <string name="tailscale_status">Status</string>
+    <string name="tailscale_state">Stanje</string>
+    <string name="tailscale_network">Omrežje</string>
+    <string name="tailscale_hostname">Ime gostitelja</string>
+    <string name="tailscale_open_auth_url">Odpri URL za preverjanje pristnosti</string>
+    <string name="tailscale_open_auth_url_qr_code">Pokaži kodo QR URL-ja za preverjanje pristnosti</string>
+    <string name="tailscale_this_device">Ta naprava</string>
+    <string name="tailscale_logout">Odjava</string>
+    <string name="tailscale_reauthenticate">Znova preveri pristnost</string>
+    <string name="tailscale_connected">Povezano</string>
+    <string name="tailscale_not_connected">Ni povezano</string>
+    <string name="tailscale_addresses">Naslovi Tailscale</string>
+    <string name="tailscale_details">Podrobnosti</string>
+    <string name="tailscale_key_expiry">Potek ključa</string>
+    <string name="tailscale_exit_node">Izhodno vozlišče</string>
+    <string name="tailscale_active">Aktivno</string>
+    <string name="tailscale_ping">Ping</string>
+    <string name="tailscale_ping_start">Zaženi</string>
+    <string name="tailscale_ping_stop">Ustavi</string>
+    <string name="tailscale_ping_direct">Neposredna povezava</string>
+    <string name="tailscale_ping_derp">Povezava prek posrednika DERP</string>
+    <string name="tailscale_ping_peer_relay">Povezava prek funkcije Peer relay</string>
+    <string name="tailscale_ping_endpoint">Končna točka</string>
+    <string name="tailscale_ping_derp_region">Regija DERP</string>
+    <string name="tailscale_ping_peer_relay_address">Peer relay</string>
+    <string name="tailscale_ping_connecting">Povezovanje …</string>
+    <string name="tailscale_ping_no_data">Ni podatkov</string>
+    <string name="tailscale_shared_in">V skupni rabi</string>
+    <string name="tailscale_expired">Poteklo</string>
+    <string name="tailscale_expires_relative">Poteče %1$s</string>
+    <string name="tailscale_key_expiry_disabled">Potek ključa je izklopljen</string>
+    <string name="tailscale_last_seen">Nazadnje videno</string>
+    <string name="tailscale_available">Na voljo</string>
+    <string name="tailscale_yes">Da</string>
+
+    <!-- Tailscale SSH -->
+    <string name="tailscale_ssh_connect">Poveži prek SSH</string>
+    <string name="tailscale_ssh_options">Možnosti SSH</string>
+    <string name="tailscale_ssh_username">Uporabniško ime</string>
+    <string name="tailscale_ssh_terminal_type">Vrsta terminala</string>
+    <string name="tailscale_ssh_remember_options">Zapomni si možnosti SSH</string>
+    <string name="tailscale_ssh_quick_connect">Hitra povezava</string>
+    <string name="tailscale_ssh_quick_connect_description">Če je ta možnost vklopljena, se lahko s to napravo hitro povežete prek kontekstnega menija (dolg pritisk) vnosa Tailscale v Orodjih in vnosov na seznamu naprav.\n\nTa naprava bo prikazana tudi v meniju Nova seja, ko ste prek SSH povezani z drugimi napravami.</string>
+    <string name="tailscale_ssh_terminal_hint">Videz terminala lahko prilagodite v Nastavitve → Konfiguracija Ghostty.</string>
+    <string name="tailscale_ssh_connect_button">Poveži</string>
+    <string name="tailscale_ssh_connecting">Povezovanje …</string>
+    <string name="tailscale_ssh_no_sessions">Ni aktivnih sej</string>
+    <string name="terminal_session_ended">Seja je končana</string>
+    <string name="terminal_press_any_key">pritisnite poljubno tipko</string>
+    <string name="tailscale_ssh_new_session">Nova seja</string>
+    <string name="tailscale_ssh_close_session">Zapri sejo</string>
+    <string name="terminal_notification_channel">Obvestila terminala</string>
+
+    <!-- Terminal Configuration -->
+    <string name="tailscale_terminal_config">Konfiguracija Ghostty</string>
+    <string name="tailscale_terminal_light_theme">Svetla tema</string>
+    <string name="tailscale_terminal_dark_theme">Temna tema</string>
+    <string name="tailscale_terminal_font_config">Pisava</string>
+    <string name="tailscale_terminal_font">Družina pisav</string>
+    <string name="tailscale_terminal_font_size">Velikost pisave</string>
+    <string name="tailscale_terminal_font_system">Sistemske pisave</string>
+    <string name="tailscale_terminal_font_imported">Uvožene pisave</string>
+    <string name="tailscale_terminal_import_font">Uvozi iz datoteke</string>
+    <string name="tailscale_terminal_manage_fonts">Upravljaj uvožene pisave</string>
+    <string name="tailscale_terminal_manage_fonts_done">Končano</string>
+    <string name="tailscale_terminal_search_themes">Iskanje tem</string>
+    <string name="tailscale_terminal_light_config">Svetla konfiguracija</string>
+    <string name="tailscale_terminal_dark_config">Temna konfiguracija</string>
+    <string name="tailscale_terminal_theme">Tema</string>
+    <string name="tailscale_terminal_custom_config">Konfiguracija po meri</string>
+    <string name="tailscale_terminal_edit_custom_config">Uredi konfiguracijo po meri</string>
+    <string name="tailscale_terminal_light_custom_config">Svetla konfiguracija po meri</string>
+    <string name="tailscale_terminal_dark_custom_config">Temna konfiguracija po meri</string>
+    <string name="tailscale_terminal_font_follow_theme">Sledi temi</string>
+    <string name="tailscale_terminal_import_config">Uvozi iz datoteke</string>
+
+    <!-- Taildrop -->
+    <plurals name="taildrop_file_count">
+        <item quantity="one">%1$d datoteka</item>
+        <item quantity="two">%1$d datoteki</item>
+        <item quantity="few">%1$d datoteke</item>
+        <item quantity="other">%1$d datotek</item>
+    </plurals>
+    <string name="taildrop_send">Pošlji</string>
+    <string name="taildrop_receive">Prejmi</string>
+    <string name="taildrop_files">Datoteke</string>
+    <string name="taildrop_to">za %1$s</string>
+    <string name="taildrop_from">od %1$s</string>
+    <string name="taildrop_save">Shrani</string>
+    <string name="taildrop_share">Deli</string>
+    <string name="taildrop_delete">Izbriši</string>
+    <string name="taildrop_drop_zone">Spustite datoteke sem, da jih pošljete, ali tapnite za izbiro</string>
+    <string name="taildrop_done">Končano</string>
+    <string name="taildrop_no_targets">Nobena naprava ne more prejemati datotek</string>
+    <string name="taildrop_no_files_selected">Ni izbranih datotek</string>
+    <string name="taildrop_connecting">Povezovanje …</string>
+    <string name="taildrop_dismiss">Opusti</string>
+    <string name="taildrop_open_app">Odpri sing-box</string>
+    <string name="taildrop_notification_title">Pošiljanje datotek</string>
+
+    <!-- STUN Test -->
+    <string name="stun_test">Preizkus STUN</string>
+    <string name="stun_server">Strežnik</string>
+    <string name="stun_start">Začni preizkus</string>
+    <string name="stun_cancel">Prekliči preizkus</string>
+    <string name="stun_external_address">Zunanji naslov</string>
+    <string name="stun_latency">Zakasnitev</string>
+    <string name="stun_nat_mapping">Preslikava NAT</string>
+    <string name="stun_nat_filtering">Filtriranje NAT</string>
+    <string name="stun_nat_type_detection">Zaznavanje vrste NAT</string>
+    <string name="stun_nat_not_supported">Strežnik tega ne podpira</string>
+
+    <!-- Shared Report -->
+    <string name="report_empty">Prazno</string>
+    <string name="report_section_reports">Poročila</string>
+    <string name="report_section_files">Datoteke</string>
+    <string name="report_delete_all">Izbriši vse</string>
+    <string name="report_share">Deli</string>
+    <string name="report_with_config">S konfiguracijo</string>
+    <string name="report_with_log">Z dnevnikom</string>
+    <string name="report_share_privacy_warning">Dnevniki in konfiguracijske datoteke lahko vsebujejo zasebne podatke in jih ne smete objaviti.</string>
+    <string name="report_share_privacy_warning_config">Konfiguracijske datoteke lahko vsebujejo zasebne podatke in jih ne smete objaviti.</string>
+    <string name="report_with_age_encryption">Šifriraj z age za Project S</string>
+    <string name="report_age_encryption_description">[age](https://github.com/filosottile/age) je sodobno in varno orodje za asimetrično šifriranje. Če je ta možnost vklopljena, je datoteka ZIP šifrirana z javnim ključem tega projekta, tako da jo lahko objavite javno, na primer v težavah (issues) na GitHubu.</string>
+    <string name="report_metadata">Metapodatki</string>
+    <string name="report_configuration">Konfiguracija</string>
+    <string name="service_not_started">Storitev ni zagnana</string>
+    <string name="service_reload_required">Za uveljavitev sprememb znova naložite storitev</string>
+    <string name="service_restart_required">Za uveljavitev sprememb znova zaženite storitev</string>
+
+    <!-- Crash Report -->
+    <string name="crash_report">Poročilo o zrušitvi</string>
+    <string name="crash_report_go_log">Dnevnik zrušitve Go</string>
+    <string name="crash_report_jvm_log">Dnevnik zrušitve JVM</string>
+    <string name="crash_report_description">Ob zrušitvi boste prejeli poročilo.</string>
+
+    <!-- OOM Report -->
+    <string name="oom_report">Poročilo OOM</string>
+    <string name="oom_report_description">Ko je omejitev pomnilnika vklopljena, boste prejeli poročilo, če pomnilnik storitve preseže omejitev. Zbiranje poročila lahko sprožite tudi ročno.</string>
+    <string name="oom_report_fetch">Pridobi poročilo o pomnilniku</string>
+    <string name="oom_report_enable_memory_limit">Vklopi omejitev pomnilnika</string>
+    <string name="oom_report_enable_memory_limit_description">Nastavi mehko omejitev pomnilnika za storitev. Storitev bo izvedla več postopkov, da bi ostala znotraj te omejitve.</string>
+    <string name="oom_report_memory_limit">Omejitev pomnilnika</string>
+    <string name="oom_report_kill_connections">Prekini povezave</string>
+    <string name="oom_report_kill_connections_description">Ko pomnilnik storitve preseže omejitev, prekine vse povezave, da sprosti pomnilnik.</string>
+
+    <!-- Power Report -->
+    <string name="power_report">Poročilo o porabi energije</string>
+    <string name="power_report_enable">Vklopi poročilo o porabi energije</string>
+    <string name="power_report_enable_description">Za vsak zagon storitve se shrani poročilo</string>
+
+    <!-- Xposed Module -->
+    <string name="xposed_description">Privilegirana izboljšava za sing-box</string>
+
+    <!-- Privileged Enhancement -->
+    <string name="privilege_module_title">Privilegirani moduli</string>
+    <string name="lsposed_module_activated">Modul LSPosed je aktiviran</string>
+    <string name="lsposed_module_pending_update">Posodobitev modula LSPosed čaka</string>
+    <string name="lsposed_module_pending_downgrade">Vrnitev modula LSPosed na starejšo različico čaka</string>
+    <string name="lsposed_module_not_activated">Modul LSPosed ni aktiviran</string>
+    <string name="privilege_settings">Privilegirana izboljšava</string>
+    <string name="privilege_settings_hide_title">Nastavitve skrivanja</string>
+    <string name="privilege_settings_hide_description">Preprečevanje zaznavanja VPN za izbrane aplikacije</string>
+    <string name="privilege_settings_hide_manage">Upravljaj</string>
+    <string name="privilege_settings_hide_test">Zaženi preizkus</string>
+    <string name="privilege_settings_hide_test_result">Rezultat preizkusa</string>
+    <string name="privilege_settings_hide_test_running">Izvajanje preizkusov zaznavanja …</string>
+    <string name="privilege_settings_hide_test_not_detected">Ni zaznano</string>
+    <string name="privilege_settings_interface_rename_title">Preimenovanje vmesnika</string>
+    <string name="privilege_settings_interface_prefix">Predpona vmesnika</string>
+    <string name="privilege_settings_vpn_detection_title">Zaznavanje VPN</string>
+    <string name="privilege_settings_view_logs">Prikaži dnevnike</string>
+    <string name="privilege_settings_export_debug">Izvozi podatke za odpravljanje napak</string>
+    <string name="privilege_settings_hook_logs_empty">Ni dnevnikov</string>
+    <string name="hook_log_error_service_unavailable">Storitev povezljivosti ni na voljo. Znova zaženite napravo ali aktivirajte modul LSPosed.</string>
+    <string name="hook_log_error_transaction_failed">Transakcija kljuke je bila zavrnjena. Znova zaženite napravo, da se naloži modul LSPosed.</string>
+    <string name="hook_log_error_remote">Pri branju dnevnikov je prišlo do oddaljene napake.</string>
+    <string name="hook_log_error_protocol">Neujemanje protokola dnevnika. Znova zaženite napravo, da se posodobi modul LSPosed.</string>
+    <string name="hook_log_error_unknown">Neznana napaka.</string>
+    <string name="privilege_settings_export_debug_complete">Izvoz je končan</string>
+    <string name="privilege_settings_export_debug_message">Ta datoteka vsebuje zasebne podatke in je ne smete javno deliti. Velikost: %s</string>
+    <string name="privilege_settings_export_debug_failed">Izvoz podatkov za odpravljanje napak ni uspel: %s</string>
+    <string name="privilege_settings_risky_app_title">Opozorilo</string>
+    <string name="privilege_settings_risky_vpn_message_single">Ta aplikacija je aplikacija VPN. Preprečevanje zaznavanja VPN lahko povzroči težave: %1$s</string>
+    <string name="privilege_settings_risky_vpn_message_multi">Te aplikacije so aplikacije VPN. Preprečevanje zaznavanja VPN lahko povzroči težave: %1$s</string>
+    <string name="privilege_settings_risky_management_message_single">Ta aplikacija ima dovoljenja za upravljanje omrežja. Preprečevanje zaznavanja VPN lahko povzroči težave: %1$s</string>
+    <string name="privilege_settings_risky_management_message_multi">Te aplikacije imajo dovoljenja za upravljanje omrežja. Preprečevanje zaznavanja VPN lahko povzroči težave: %1$s</string>
+    <string name="privilege_module_restart_action">Znova zaženi</string>
+    <string name="privilege_module_restart_failed">Zahteva za vnovični zagon ni uspela: %1$s</string>
+    <string name="privilege_module_restart_notification_title">Potreben je vnovični zagon</string>
+    <string name="privilege_module_restart_notification_message">Modul LSPosed je posodobljen. Za uveljavitev sprememb znova zaženite napravo.</string>
+    <string name="privilege_module_restart_channel">Modul LSPosed</string>
+
+    <!-- Remote Control -->
+    <string name="remote_control">Oddaljeno upravljanje</string>
+    <string name="remote_no_servers">Ni strežnikov</string>
+    <string name="remote_new_server">Nov strežnik</string>
+    <string name="remote_edit_server">Uredi strežnik</string>
+    <string name="remote_local_device">Lokalna naprava</string>
+    <string name="remote_manage_servers">Upravljaj strežnike …</string>
+    <string name="remote_secret">Skrivnost</string>
+    <string name="remote_optional">Izbirno</string>
+    <string name="remote_connecting">Povezovanje …</string>
+    <string name="remote_disconnect">Prekini povezavo</string>
+    <string name="remote_invalid_url">Neveljaven URL strežnika: %1$s. Pričakovana oblika: host:port, http://host:port ali https://host:port</string>
+    <string name="remote_connect_failed">Povezava z oddaljenim strežnikom %1$s ni uspela</string>
+    <string name="remote_disconnected_from">Povezava z oddaljenim strežnikom %1$s je prekinjena</string>
+    <string name="remote_checking">Preverjanje …</string>
+    <string name="remote_available">Na voljo</string>
+    <string name="remote_unavailable">Ni na voljo</string>
+
+    <string name="title_services">Storitve</string>
+    <string name="usbip_no_server">Strežnika usbip-server ni mogoče najti</string>
+    <string name="usbip_no_devices">Izberite napravo USB, ki jo želite deliti prek tega strežnika usbip-server.</string>
+    <string name="usbip_no_usb_devices">Ni povezanih naprav USB</string>
+    <string name="usbip_connect_device">Poveži napravo USB</string>
+    <string name="usbip_detach">Odklopi</string>
+    <string name="usbip_state_attaching">Priklapljanje …</string>
+    <string name="usbip_state_ready">Pripravljeno</string>
+    <string name="usbip_state_error">Napaka</string>
+    <string name="usbip_state_idle">Nedejavno</string>
+    <string name="usbip_state_attached">Priklopljeno</string>
+    <string name="usbip_state_unavailable">Ni na voljo</string>
+    <string name="usbip_identity">Identiteta</string>
+    <string name="usbip_connection">Povezava</string>
+    <string name="usbip_class_interfaces">Razred in vmesniki</string>
+    <string name="usbip_product">Izdelek</string>
+    <string name="usbip_serial">Serijska številka</string>
+    <string name="usbip_version">Različica</string>
+    <string name="usbip_bus_id">ID vodila</string>
+    <string name="usbip_backend">Zaledje</string>
+    <string name="usbip_speed">Hitrost</string>
+    <string name="usbip_bus_device">Vodilo/naprava</string>
+    <string name="usbip_device_class">Razred naprave</string>
+    <string name="usbip_configuration">Konfiguracija</string>
+    <string name="usbip_interface">Vmesnik %1$d</string>
+    <string name="usbip_notification_title">Deljenje USB/IP</string>
+    <plurals name="usbip_notification_text">
+        <item quantity="one">V skupni rabi je %1$d naprava USB</item>
+        <item quantity="two">V skupni rabi sta %1$d napravi USB</item>
+        <item quantity="few">V skupni rabi so %1$d naprave USB</item>
+        <item quantity="other">V skupni rabi je %1$d naprav USB</item>
+    </plurals>
+
+    <string name="endpoint_status">Status</string>
+    <string name="endpoint_state">Stanje</string>
+    <string name="endpoint_authentication">Preverjanje pristnosti</string>
+    <string name="endpoint_open_auth_url">Odpri URL za preverjanje pristnosti</string>
+    <string name="endpoint_open_auth_url_qr_code">Pokaži kodo QR URL-ja za preverjanje pristnosti</string>
+    <string name="endpoint_server">Strežnik</string>
+    <string name="endpoint_network">Omrežje</string>
+    <string name="endpoint_cipher">Šifra</string>
+    <string name="endpoint_flavor">Različica protokola</string>
+    <string name="endpoint_transport">Transport</string>
+    <string name="endpoint_connected">Povezano</string>
+    <string name="endpoint_username">Uporabniško ime</string>
+    <string name="endpoint_password">Geslo</string>
+    <string name="endpoint_response">Odgovor</string>
+    <string name="endpoint_submit">Pošlji</string>
+    <string name="endpoint_continue">Nadaljuj</string>
+    <string name="endpoint_verifying">Preverjanje</string>
+    <string name="endpoint_globalprotect_sso_unsupported_android">Preverjanje pristnosti GlobalProtect SAML v brskalniku v sistemu Android ni podprto.</string>
+    <string name="endpoint_browser_cookie_missing">Preverjanje pristnosti v brskalniku se je končalo brez zahtevanega piškotka VPN.</string>
+    <string name="endpoint_browser_navigation_failed">Krmarjenje v brskalniku ni uspelo: %1$s</string>
+    <string name="endpoint_browser_too_many_windows">Stran za preverjanje pristnosti je odprla preveč oken brskalnika.</string>
+    <string name="endpoint_browser_profile_unavailable">Preverjanje pristnosti v brskalniku v tej napravi ni na voljo.</string>
+</resources>

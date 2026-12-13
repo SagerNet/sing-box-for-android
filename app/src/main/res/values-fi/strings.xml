@@ -1,0 +1,738 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- App -->
+    <string name="app_version_title">Sovelluksen versio</string>
+    <string name="badge_new">Uusi</string>
+    <string name="language">Kieli</string>
+    <string name="system_default">Järjestelmän oletus</string>
+
+    <!-- Common Actions -->
+    <string name="ok">OK</string>
+    <string name="cancel">Peruuta</string>
+    <string name="save">Tallenna</string>
+    <string name="discard">Hylkää</string>
+    <string name="edit">Muokkaa</string>
+    <string name="close">Sulje</string>
+    <string name="dismiss">Sulje</string>
+    <string name="stop">Pysäytä</string>
+    <string name="reset">Nollaa</string>
+    <string name="destroy">Tuhoa</string>
+    <string name="clear">Tyhjennä</string>
+    <string name="browse">Selaa</string>
+    <string name="search">Hae</string>
+    <string name="action">Toiminto</string>
+    <string name="action_start">Käynnistä</string>
+    <string name="action_deselect">Poista valinta</string>
+    <string name="action_reload">Lataa uudelleen</string>
+    <string name="action_restart">Käynnistä uudelleen</string>
+    <string name="action_toggle">Vaihda</string>
+    <string name="expand">Laajenna</string>
+    <string name="collapse">Supista</string>
+    <string name="expand_all">Laajenna kaikki</string>
+    <string name="collapse_all">Supista kaikki</string>
+    <string name="previous">Edellinen</string>
+    <string name="next">Seuraava</string>
+    <string name="update">Päivitä</string>
+    <string name="read_more">Lue lisää</string>
+    <string name="no_thanks">Ei kiitos</string>
+    <string name="more_options">Lisää vaihtoehtoja</string>
+
+    <!-- Common States -->
+    <string name="enabled">Päällä</string>
+    <string name="disabled">Pois päältä</string>
+    <string name="loading">Ladataan…</string>
+    <string name="calculating">Lasketaan…</string>
+    <string name="auto">Automaattinen</string>
+    <string name="success">Onnistui</string>
+    <string name="default_text">Oletus</string>
+
+    <!-- Navigation Titles -->
+    <string name="title_dashboard">Kojelauta</string>
+    <string name="title_configuration">Profiilit</string>
+    <string name="title_log">Lokit</string>
+    <string name="title_settings">Asetukset</string>
+    <string name="title_app_settings">Sovellus</string>
+    <string name="title_new_profile">Uusi profiili</string>
+    <string name="title_edit_profile">Muokkaa profiilia</string>
+    <string name="title_edit_configuration">Muokkaa määrityksiä</string>
+    <string name="title_groups">Ryhmät</string>
+    <string name="title_debug">Virheenkorjaus</string>
+    <string name="title_connections">Yhteydet</string>
+    <string name="title_others">Muut</string>
+    <string name="title_scan_result">Skannauksen tulos</string>
+
+    <!-- Status -->
+    <string name="status_default">Palvelua ei ole käynnistetty</string>
+    <string name="status_starting">Käynnistetään</string>
+    <string name="status_stopping">Pysäytetään</string>
+    <string name="status_started">Käynnissä</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_items">Kojelaudan kohteet</string>
+    <string name="memory">Muisti</string>
+    <string name="goroutines">Gorutiinit</string>
+    <string name="upload">Lähetys</string>
+    <string name="download">Lataus</string>
+    <string name="connections_in">Saapuvat</string>
+    <string name="connections_out">Lähtevät</string>
+    <string name="clash_mode">Clash-tila</string>
+    <string name="mode">Tila</string>
+    <string name="system_proxy">Järjestelmän välityspalvelin</string>
+    <string name="url_test">Testaa</string>
+    <string name="drag_handle_to_reorder">Muuta kohteiden järjestystä vetämällä kahvasta</string>
+    <string name="drag_to_reorder">Muuta järjestystä vetämällä</string>
+    <string name="reset_order">Palauta järjestys</string>
+
+    <!-- Connections -->
+    <string name="search_connections">Hae yhteyksiä…</string>
+    <string name="close_connections_confirm">Suljetaanko kaikki yhteydet?</string>
+    <string name="connection_state_all">Kaikki</string>
+    <string name="connection_state_active">Aktiiviset</string>
+    <string name="connection_state_closed">Suljetut</string>
+    <string name="connection_empty_all">Ei yhteyksiä</string>
+    <string name="connection_empty_active">Ei aktiivisia yhteyksiä</string>
+    <string name="connection_empty_closed">Ei suljettuja yhteyksiä</string>
+    <string name="connection_empty_search">Ei vastaavia yhteyksiä</string>
+    <string name="connection_sort_date">Päivämäärä</string>
+    <string name="connection_sort_traffic">Liikenne</string>
+    <string name="connection_sort_traffic_total">Liikenne yhteensä</string>
+    <string name="connection_close">Sulje</string>
+    <string name="connection_close_all">Sulje kaikki</string>
+    <string name="connection_state">Tila</string>
+    <string name="connection_details">Yhteyden tiedot</string>
+    <string name="connection_section_basic">Perustiedot</string>
+    <string name="connection_section_metadata">Metatiedot</string>
+    <string name="connection_section_process">Prosessin tiedot</string>
+    <string name="connection_created_at">Luotu</string>
+    <string name="connection_closed_at">Suljettu</string>
+    <string name="connection_duration">Kesto</string>
+    <string name="connection_uplink">Lähetys</string>
+    <string name="connection_downlink">Lataus</string>
+    <string name="connection_inbound">Saapuva</string>
+    <string name="connection_inbound_type">Saapuvan tyyppi</string>
+    <string name="connection_outbound">Lähtevä</string>
+    <string name="connection_outbound_type">Lähtevän tyyppi</string>
+    <string name="connection_ip_version">IP-versio</string>
+    <string name="connection_network">Verkko</string>
+    <string name="connection_source">Lähde</string>
+    <string name="connection_destination">Kohde</string>
+    <string name="connection_domain">Verkkotunnus</string>
+    <string name="connection_protocol">Protokolla</string>
+    <string name="connection_user">Käyttäjä</string>
+    <string name="connection_from_outbound">Lähtevästä</string>
+    <string name="connection_match_rule">Vastaava sääntö</string>
+    <string name="connection_chain">Ketju</string>
+    <string name="connection_process_id">Prosessin tunnus</string>
+    <string name="connection_user_id">Käyttäjätunnus (UID)</string>
+    <string name="connection_user_name">Käyttäjänimi</string>
+    <string name="connection_process_path">Prosessin polku</string>
+    <string name="connection_package_name">Paketin nimi</string>
+
+    <!-- Profiles -->
+    <string name="no_profiles">Profiileja ei ole määritetty</string>
+    <string name="add_profile">Lisää profiili</string>
+    <string name="update_profile">Päivitä profiili</string>
+    <string name="import_remote_profile">Tuo etäprofiili</string>
+    <string name="import_remote_profile_message">Haluatko varmasti tuoda etäprofiilin %1$s? Määritykset ladataan yhdistämällä palvelimeen %2$s.</string>
+    <string name="import_from_file_description">Tuo määritykset paikallisesta tiedostosta</string>
+    <string name="scan_qr_code_description">Skannaa määritysten QR-koodi</string>
+    <string name="create_new_profile_description">Luo uusi profiili alusta alkaen</string>
+    <string name="icloud_profile_unsupported">iCloud-profiileja ei tueta tällä alustalla</string>
+    <string name="profile_name">Nimi</string>
+    <string name="profile_type">Tyyppi</string>
+    <string name="profile_source">Lähde</string>
+    <string name="profile_import_file">Tuo tiedosto</string>
+    <string name="profile_create">Luo</string>
+    <string name="profile_share_url">Jaa URL QR-koodina</string>
+    <string name="profile_input_required">Pakollinen</string>
+    <string name="profile_update">Päivitä</string>
+    <string name="profile_auto_update">Automaattinen päivitys</string>
+    <string name="profile_auto_update_interval">Automaattisen päivityksen väli (minuuttia)</string>
+    <string name="profile_auto_update_interval_minimum_hint">Vähimmäisarvo on 15</string>
+    <string name="profile_type_local">Paikallinen</string>
+    <string name="profile_type_remote">Etä</string>
+    <string name="profile_type_remote_updated">Etä • %s</string>
+    <string name="profile_source_create_new">Luo uusi</string>
+    <string name="profile_source_import">Tuo</string>
+    <string name="profile_add_import_file">Tuo tiedostosta</string>
+    <string name="profile_add_scan_qr_code">Skannaa QR-koodi</string>
+    <string name="profile_add_create_manually">Luo manuaalisesti</string>
+    <string name="profile_override">Profiilin ohitus</string>
+    <string name="basic_information">Perustiedot</string>
+    <string name="remote_configuration">Etämääritykset</string>
+    <string name="last_updated_format">Päivitetty viimeksi: %s</string>
+    <string name="content">Sisältö</string>
+    <string name="json_viewer">JSON-katselin</string>
+    <string name="json_editor">JSON-editori</string>
+    <string name="view_configuration">Näytä määritykset</string>
+    <string name="save_as_file">Tallenna tiedostona</string>
+    <string name="share_as_file">Jaa tiedostona</string>
+    <string name="save_content_json">Tallenna sisältö JSON-tiedostona</string>
+    <string name="share_content_json">Jaa sisältö JSON-tiedostona</string>
+    <string name="unsaved_changes">Tallentamattomia muutoksia</string>
+    <string name="unsaved_changes_message">Sinulla on tallentamattomia muutoksia. Haluatko hylätä ne?</string>
+    <string name="import_profile_confirm_title">Tuo profiili</string>
+    <string name="import_profile_confirm_message">Tuodaanko profiili ”%s”?</string>
+    <string name="import_action">Tuo</string>
+
+    <!-- Groups -->
+    <string name="group_selected_title">Valittu</string>
+
+    <!-- Log -->
+    <string name="log_level">Lokitaso</string>
+    <string name="filter_label">Suodatin: %s</string>
+    <string name="clear_filter">Tyhjennä</string>
+    <string name="clear_logs">Tyhjennä lokit</string>
+    <string name="search_logs_placeholder">Hae lokeista…</string>
+    <string name="logs_copied_to_clipboard">Lokit kopioitiin leikepöydälle</string>
+    <string name="no_logs_to_copy">Ei kopioitavia lokeja</string>
+    <string name="no_logs_to_share">Ei jaettavia lokeja</string>
+    <string name="intent_share_logs">Jaa lokit</string>
+    <string name="selected_count">Valittu: %d</string>
+    <string name="not_selected">Ei valittu</string>
+    <string name="save_to_clipboard">Leikepöydälle</string>
+    <string name="save_to_file">Tiedostoon</string>
+
+    <!-- Settings -->
+    <string name="service">Palvelu</string>
+    <string name="core">Ydin</string>
+    <string name="core_version_title">Ytimen versio</string>
+    <string name="core_data_size">Datan koko</string>
+    <string name="about">Tietoja</string>
+    <string name="source_code">Lähdekoodi</string>
+    <string name="sponsor">Tue</string>
+    <string name="working_directory">Työhakemisto</string>
+    <string name="beta_settings">Beta-asetukset</string>
+    <string name="disable_deprecated_warnings">Poista vanhentuneiden ominaisuuksien varoitukset käytöstä</string>
+    <string name="cache_size">Välimuistin koko</string>
+    <string name="clear_cache">Tyhjennä välimuisti</string>
+    <string name="notification_settings">Ilmoitukset</string>
+    <string name="enable_notification">Ota ilmoitukset käyttöön</string>
+    <string name="dynamic_notification">Näytä reaaliaikainen nopeus ilmoituksessa</string>
+    <string name="disable_notification_description">Androidin rajoitusten vuoksi sinun on ensin annettava ilmoituslupa ja poistettava sitten ilmoitusluokka käytöstä Asetuksissa.</string>
+    <string name="disable_notification_description_legacy">Androidin rajoitusten vuoksi sinun on ensin annettava ilmoituslupa ja poistettava sitten ilmoitukset käytöstä sovelluksen tiedoissa.</string>
+    <string name="allow_bypass">Salli ohitus</string>
+    <string name="allow_bypass_description">Jos tämä on käytössä, sovellukset voivat ohittaa tämän VPN-yhteyden ja käyttää suoraan taustalla olevaa verkkoa.</string>
+    <string name="android_documentation">Android-dokumentaatio</string>
+    <string name="auto_redirect">Automaattinen uudelleenohjaus</string>
+    <string name="auto_redirect_description">Vaatii ROOT-oikeudet</string>
+    <string name="system_http_proxy">Järjestelmän HTTP-välityspalvelin</string>
+    <string name="update_settings">Päivitysasetukset</string>
+
+    <!-- Per-App Proxy -->
+    <string name="per_app_proxy">Sovelluskohtainen välityspalvelin</string>
+    <string name="per_app_proxy_mode">Välitystila</string>
+    <string name="per_app_proxy_mode_include">Sisällytä</string>
+    <string name="per_app_proxy_mode_include_description">Vain valitut sovellukset ohjataan VPN:n kautta</string>
+    <string name="per_app_proxy_mode_exclude">Jätä pois</string>
+    <string name="per_app_proxy_mode_exclude_description">Valitut sovellukset jätetään VPN:n ulkopuolelle</string>
+    <string name="per_app_proxy_action_copy">Kopioi</string>
+    <string name="per_app_proxy_action_copy_package_name">Paketin nimi</string>
+    <string name="per_app_proxy_action_copy_uid">UID</string>
+    <string name="per_app_proxy_sort_mode">Järjestä</string>
+    <string name="per_app_proxy_sort_mode_name">Nimen mukaan</string>
+    <string name="per_app_proxy_sort_mode_package_name">Paketin nimen mukaan</string>
+    <string name="per_app_proxy_sort_mode_uid">UID:n mukaan</string>
+    <string name="per_app_proxy_sort_mode_install_time">Asennusajan mukaan</string>
+    <string name="per_app_proxy_sort_mode_update_time">Päivitysajan mukaan</string>
+    <string name="per_app_proxy_sort_mode_reverse">Käänteinen</string>
+    <string name="per_app_proxy_filter">Suodata</string>
+    <string name="per_app_proxy_hide_system_apps">Piilota järjestelmäsovellukset</string>
+    <string name="per_app_proxy_hide_offline_apps">Piilota offline-sovellukset</string>
+    <string name="per_app_proxy_hide_disabled_apps">Piilota käytöstä poistetut sovellukset</string>
+    <string name="per_app_proxy_select">Valitse</string>
+    <string name="per_app_proxy_select_all">Valitse kaikki</string>
+    <string name="per_app_proxy_select_none">Poista kaikki valinnat</string>
+    <string name="per_app_proxy_backup">Varmuuskopio</string>
+    <string name="per_app_proxy_import">Tuo leikepöydältä</string>
+    <string name="per_app_proxy_export">Vie leikepöydälle</string>
+    <string name="per_app_proxy_scan">Skannaa</string>
+    <string name="per_app_proxy_scan_china_apps">Kiinalaiset sovellukset</string>
+    <string name="per_app_proxy_manage">Hallinnoi</string>
+    <string name="content_description_app_icon">Sovelluksen kuvake</string>
+    <string name="per_app_proxy_managed_mode">Hallinnoitu tila</string>
+    <string name="per_app_proxy_managed_mode_description">Jätä kiinalaiset sovellukset automaattisesti pois</string>
+    <string name="per_app_proxy_package_query_mode">Tila</string>
+    <string name="per_app_proxy_shizuku_required">Kun sovellus on asennettu Play Kaupasta, sovelluskohtainen välityspalvelin vaatii Shizukun. Google Play ei salli meidän käyttää QUERY_ALL_PACKAGES-lupaa (vaikka se ei estä muita vastaavia sovelluksia käyttämästä sitä), jota tarvitaan sovellusten luetteloimiseen.</string>
+    <string name="per_app_proxy_root_required">Kun sovellus on asennettu Play Kaupasta, sovelluskohtainen välityspalvelin vaatii ROOT-oikeudet. Google Play ei salli meidän käyttää QUERY_ALL_PACKAGES-lupaa (vaikka se ei estä muita vastaavia sovelluksia käyttämästä sitä), jota tarvitaan sovellusten luetteloimiseen.</string>
+    <string name="privileged_access_required">Täydellisen sovellusluettelon hakeminen vaatii Root- tai Shizuku-käyttöoikeuden</string>
+
+    <!-- Permissions -->
+    <string name="background_permission">Taustalupa</string>
+    <string name="background_permission_description">Anna tarvittavat luvat, jotta VPN toimii oikein.\n\nJos käytät kiinalaisen valmistajan laitetta, kortti ei välttämättä katoa luvan antamisen jälkeen.</string>
+    <string name="request_background_permission">Ohita akun optimointi</string>
+    <string name="location_permission_title">Sijaintilupa</string>
+    <string name="location_permission_description">Profiilisi sisältää &lt;strong&gt;&lt;tt&gt;wifi_ssid&lt;/tt&gt;- tai &lt;tt&gt;wifi_bssid&lt;/tt&gt;-reitityssääntöjä&lt;/strong&gt;. Jotta ne toimisivat, sing-box käyttää &lt;strong&gt;sijaintilupaa&lt;/strong&gt; &lt;strong&gt;taustalla&lt;/strong&gt; yhdistetyn Wi-Fi-verkon tietojen hakemiseen. Tietoja käytetään &lt;strong&gt;vain reititykseen&lt;/strong&gt;.</string>
+    <string name="location_permission_background_description">Android 10:ssä ja uudemmissa vaaditaan &lt;strong&gt;taustasijaintilupa&lt;/strong&gt;. Anna lupa valitsemalla &lt;strong&gt;Salli aina&lt;/strong&gt;.</string>
+    <string name="local_network_permission_title">Paikallisverkon lupa</string>
+    <string name="local_network_permission_description">Android 17 ja uudemmat versiot vaativat paikallisverkon luvan Wi-Fi- tai Ethernet-verkon käyttämiseen. Android pyytää sitä lähellä olevien laitteiden lupana.</string>
+    <string name="notification_permission_title">Ilmoituslupa</string>
+    <string name="notification_permission_required_description">sing-box ei voi näyttää reaaliaikaista verkkonopeutta ilman lupaa lähettää ilmoituksia. Anna lupa tai poista reaaliaikaisen verkkonopeuden ilmoitus käytöstä ennen palvelun käynnistämistä.</string>
+    <string name="root_access_required">Root-käyttöoikeus vaaditaan</string>
+    <string name="root_access_denied">Root-käyttöoikeus evättiin</string>
+
+    <!-- Updates -->
+    <string name="check_update">Tarkista päivitykset</string>
+    <string name="check_update_automatic">Automaattinen päivitysten tarkistus</string>
+    <string name="check_update_prompt_play">Haluatko ottaa käyttöön automaattisen päivitysten tarkistuksen **Play Kaupasta**?</string>
+    <string name="check_update_prompt_github">Haluatko ottaa käyttöön automaattisen päivitysten tarkistuksen **GitHubista**?</string>
+    <string name="update_source">Päivityslähde</string>
+    <string name="update_source_github">GitHub</string>
+    <string name="update_source_fdroid">F-Droid</string>
+    <string name="github_token">GitHub-tunnus</string>
+    <string name="github_token_description">Saat korkeammat GitHub API -pyyntörajat</string>
+    <string name="update_track">Päivityskanava</string>
+    <string name="update_track_stable">Vakaa</string>
+    <string name="update_track_beta">Beta</string>
+    <string name="update_track_not_supported">Nykyinen kanava ei vielä tue päivitysten tarkistusta</string>
+    <string name="view_release">Näytä julkaisu</string>
+    <string name="downloading">Ladataan…</string>
+    <string name="exporting">Viedään…</string>
+    <string name="no_updates_available">Päivityksiä ei ole saatavilla</string>
+    <string name="new_version_available">Uusi versio saatavilla: %s</string>
+    <string name="auto_update">Automaattinen päivitys</string>
+    <string name="auto_update_description">Lataa ja asenna päivitykset automaattisesti taustalla</string>
+    <string name="fdroid_mirror">F-Droid-peili</string>
+    <string name="fdroid_mirror_test_all">Valitse automaattisesti viiveen mukaan</string>
+    <string name="fdroid_mirror_testing">Testataan…</string>
+    <string name="fdroid_mirror_latency">%d ms</string>
+    <string name="fdroid_mirror_failed">Epäonnistui</string>
+    <string name="fdroid_mirror_add">Lisää peili</string>
+    <string name="fdroid_mirror_name_hint">Nimi</string>
+    <string name="fdroid_mirror_url_hint">URL</string>
+    <string name="fdroid_mirror_custom">Mukautettu</string>
+    <string name="fdroid_mirror_invalid_url">Virheellinen URL</string>
+    <string name="fdroid_mirror_add_action">Lisää</string>
+    <string name="fdroid_mirror_delete">Poista</string>
+
+    <!-- Silent Install -->
+    <string name="silent_install">Hiljainen asennus</string>
+    <string name="silent_install_description">Asenna päivitykset ilman vuorovaikutusta</string>
+    <string name="silent_install_method">Asennustapa</string>
+    <string name="silent_install_verify_failed">%s ei ole käytettävissä tai lupa evättiin</string>
+    <string name="install_method_package_installer">PackageInstaller</string>
+    <string name="install_method_shizuku">Shizuku</string>
+    <string name="install_method_root">ROOT</string>
+    <string name="package_installer_not_available">Asennuslupaa ei ole annettu</string>
+    <string name="grant_install_permission">Anna asennuslupa</string>
+    <string name="grant_install_permission_description">Salli sovellusten asentaminen tästä lähteestä</string>
+
+    <!-- Shizuku -->
+    <string name="shizuku_not_available">Shizukua ei ole asennettu tai se ei ole käynnissä</string>
+    <string name="shizuku_description">Shizuku antaa sovellusten käyttää järjestelmän ohjelmointirajapintoja suoraan korkeammilla oikeuksilla</string>
+    <string name="get_shizuku">Hanki Shizuku</string>
+    <string name="start_shizuku">Käynnistä Shizuku</string>
+    <string name="request_shizuku">Pyydä Shizukua</string>
+
+    <!-- Time -->
+    <string name="time_just_now">Juuri nyt</string>
+    <string name="time_yesterday">Eilen</string>
+    <string name="time_now">Nyt</string>
+    <string name="time_yesterday_short">1 pv</string>
+    <string name="time_minutes_short">%d min</string>
+    <string name="time_hours_short">%d t</string>
+    <string name="time_days_short">%d pv</string>
+    <plurals name="time_minutes_ago">
+        <item quantity="one">%d minuutti sitten</item>
+        <item quantity="other">%d minuuttia sitten</item>
+    </plurals>
+    <plurals name="time_hours_ago">
+        <item quantity="one">%d tunti sitten</item>
+        <item quantity="other">%d tuntia sitten</item>
+    </plurals>
+    <plurals name="time_days_ago">
+        <item quantity="one">%d päivä sitten</item>
+        <item quantity="other">%d päivää sitten</item>
+    </plurals>
+
+    <!-- Menu -->
+    <string name="menu_undo">Kumoa</string>
+    <string name="menu_redo">Tee uudelleen</string>
+    <string name="menu_format">Muotoile</string>
+    <string name="menu_delete">Poista</string>
+    <string name="menu_share">Jaa</string>
+
+    <!-- Errors -->
+    <string name="error_title">Virhe</string>
+    <string name="error_missing_vpn_permission">VPN-lupa puuttuu</string>
+    <string name="error_empty_configuration">Tyhjät määritykset</string>
+    <string name="error_empty_file">Tyhjä tiedosto</string>
+    <string name="error_decode_profile">Profiilin purkaminen epäonnistui: %s</string>
+    <string name="error_invalid_configuration">Virheelliset sing-box-määritykset: %s</string>
+    <string name="error_profile_not_found">Profiilia ei löytynyt</string>
+    <string name="error_configuration_file_not_found">Määritystiedostoa ei löytynyt</string>
+    <string name="error_invalid_remote_profile_uri">Virheellinen sing-box-etäprofiilin URI</string>
+    <string name="error_parse_profile_link">Profiililinkin jäsentäminen epäonnistui</string>
+    <string name="error_start_command_server">Komentopalvelimen käynnistys</string>
+    <string name="error_create_service">Palvelun luonti</string>
+    <string name="error_start_service">Palvelun käynnistys</string>
+    <string name="error_deprecated_warning">Vanhentumisvaroitus</string>
+    <string name="error_deprecated_documentation">Dokumentaatio</string>
+    <string name="file_manager_missing">Laitteestasi puuttuu Androidin vakiotiedostovalitsin. Asenna sellainen, esimerkiksi Material Files.</string>
+    <string name="no_file_manager">Tiedostonhallintaa ei löytynyt</string>
+
+    <!-- Failed Operations -->
+    <string name="failed_save_profile">Profiilin tallentaminen epäonnistui: %s</string>
+    <string name="failed_save_logs">Lokien tallentaminen epäonnistui: %s</string>
+    <string name="failed_share_logs">Lokien jakaminen epäonnistui: %s</string>
+    <string name="failed_read_configuration">Määritysten lukeminen epäonnistui: %s</string>
+    <string name="failed_export_configuration">Määritysten vieminen epäonnistui: %s</string>
+    <string name="failed_update_profile">Profiilin päivittäminen epäonnistui: %s</string>
+
+    <!-- Success Messages -->
+    <string name="success_profile_saved">Profiili tallennettiin</string>
+    <string name="success_logs_saved">Lokit tallennettiin</string>
+    <string name="success_configuration_saved">Määritykset tallennettiin</string>
+    <string name="success_configuration_exported">Määritykset vietiin</string>
+    <string name="copied_to_clipboard">Kopioitu leikepöydälle</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_clipboard_empty">Leikepöytä on tyhjä</string>
+    <string name="toast_copied_to_clipboard">Viety leikepöydälle</string>
+    <string name="toast_imported_from_clipboard">Tuotu leikepöydältä</string>
+
+    <!-- Scanning -->
+    <string name="profile_add_scan_use_front_camera">Etukamera</string>
+    <string name="profile_add_scan_use_vendor_analyzer">MLKit-analysaattori</string>
+    <string name="profile_add_scan_enable_torch">Taskulamppu</string>
+    <string name="message_scanning">Skannataan…</string>
+    <string name="message_scan_app_no_apps_found">Vastaavia sovelluksia ei löytynyt</string>
+    <string name="message_scan_app_found">Seuraavat sovellukset löytyivät. Valitse haluamasi toiminto.</string>
+
+    <!-- Icon Selection -->
+    <string name="icon">Kuvake</string>
+    <plurals name="icon_count">
+        <item quantity="one">%d kuvake</item>
+        <item quantity="other">%d kuvaketta</item>
+    </plurals>
+    <string name="no_icons_found">Kuvakkeita ei löytynyt</string>
+    <string name="no_icons_match">Haulla ”%s” ei löytynyt kuvakkeita</string>
+    <string name="profile_icon">Profiilin kuvake</string>
+    <string name="select_icon">Valitse kuvake</string>
+    <string name="select_profile_icon">Valitse profiilin kuvake</string>
+    <string name="search_icons_placeholder">Hae kuvakkeita…</string>
+    <string name="search_icons">Hae kuvakkeita</string>
+    <string name="close_search">Sulje haku</string>
+    <string name="current_icon_format">Nykyinen: %s</string>
+    <string name="categories">Luokat</string>
+    <string name="all_icons">Kaikki kuvakkeet</string>
+    <string name="back_to_categories">Takaisin luokkiin</string>
+
+    <!-- QR Code -->
+
+    <!-- QR Stream (QRS) -->
+    <string name="share_as_qrs">Jaa QR Streamina</string>
+    <string name="qrs_fps">Kuvaa/s</string>
+    <string name="qrs_slice_size">Palan koko</string>
+    <string name="qrs_what_is_qrs">Mikä on QRS</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">Etsi asiakirjasta</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="content_description_back">Takaisin</string>
+    <string name="content_description_scroll_to_bottom">Vieritä loppuun</string>
+    <string name="content_description_exit_selection_mode">Poistu valintatilasta</string>
+    <string name="content_description_copy_selected">Kopioi valitut</string>
+    <string name="content_description_clear_search">Tyhjennä haku</string>
+    <string name="content_description_qr_code">QR-koodi</string>
+    <string name="content_description_resume_logs">Jatka lokeja</string>
+    <string name="content_description_pause_logs">Keskeytä lokit</string>
+    <string name="content_description_collapse_search">Supista haku</string>
+    <string name="content_description_search_logs">Hae lokeista</string>
+    <string name="content_description_more_options">Lisää vaihtoehtoja</string>
+
+    <!-- Tools -->
+    <string name="title_tools">Työkalut</string>
+    <string name="title_network">Verkko</string>
+    <string name="network_quality">Verkon laatu</string>
+    <string name="network_quality_url">URL</string>
+    <string name="network_quality_serial">Sarjassa</string>
+    <string name="network_quality_http3">HTTP/3</string>
+    <string name="network_quality_max_runtime">Enimmäiskesto</string>
+    <string name="network_quality_max_runtime_30s">30 s</string>
+    <string name="network_quality_max_runtime_60s">60 s</string>
+    <string name="network_quality_start">Aloita testi</string>
+    <string name="network_quality_cancel">Peruuta testi</string>
+    <string name="network_quality_idle_latency">Viive levossa</string>
+    <string name="network_quality_download">Lataus</string>
+    <string name="network_quality_upload">Lähetys</string>
+    <string name="network_quality_download_rpm">Latauksen RPM</string>
+    <string name="network_quality_upload_rpm">Lähetyksen RPM</string>
+    <string name="network_quality_confidence_high">Luotettavuus korkea</string>
+    <string name="network_quality_confidence_medium">Luotettavuus keskitaso</string>
+    <string name="network_quality_confidence_low">Luotettavuus matala</string>
+    <string name="network_quality_metered_title">Käytön mukaan laskutettava yhteys</string>
+    <string name="network_quality_metered_message">Käytät käytön mukaan laskutettavaa yhteyttä. Tämä testi kuluttaa huomattavan määrän dataa.</string>
+    <string name="network_quality_metered_continue">Jatka</string>
+    <string name="tool_configuration">Määritykset</string>
+    <string name="tool_results">Tulokset</string>
+    <string name="tool_outbound">Lähtevä</string>
+    <string name="tool_default_outbound">Oletus</string>
+
+    <!-- Tailscale -->
+    <string name="tailscale_endpoints">Päätepisteet</string>
+
+    <string name="tailscale_status">Tila</string>
+    <string name="tailscale_state">Tila</string>
+    <string name="tailscale_network">Verkko</string>
+    <string name="tailscale_hostname">Isäntänimi</string>
+    <string name="tailscale_open_auth_url">Avaa todennus-URL</string>
+    <string name="tailscale_open_auth_url_qr_code">Näytä todennus-URL:n QR-koodi</string>
+    <string name="tailscale_this_device">Tämä laite</string>
+    <string name="tailscale_logout">Kirjaudu ulos</string>
+    <string name="tailscale_reauthenticate">Todenna uudelleen</string>
+    <string name="tailscale_connected">Yhdistetty</string>
+    <string name="tailscale_not_connected">Ei yhdistetty</string>
+    <string name="tailscale_addresses">Tailscale-osoitteet</string>
+    <string name="tailscale_details">Tiedot</string>
+    <string name="tailscale_key_expiry">Avaimen vanheneminen</string>
+    <string name="tailscale_exit_node">Poistumissolmu</string>
+    <string name="tailscale_active">Aktiivinen</string>
+    <string name="tailscale_ping">Ping</string>
+    <string name="tailscale_ping_start">Aloita</string>
+    <string name="tailscale_ping_stop">Pysäytä</string>
+    <string name="tailscale_ping_direct">Suora yhteys</string>
+    <string name="tailscale_ping_derp">DERP-välitetty yhteys</string>
+    <string name="tailscale_ping_peer_relay">Vertaisvälitetty yhteys</string>
+    <string name="tailscale_ping_endpoint">Päätepiste</string>
+    <string name="tailscale_ping_derp_region">DERP-alue</string>
+    <string name="tailscale_ping_peer_relay_address">Vertaisvälittäjä</string>
+    <string name="tailscale_ping_connecting">Yhdistetään…</string>
+    <string name="tailscale_ping_no_data">Ei tietoja</string>
+    <string name="tailscale_shared_in">Jaettu tänne</string>
+    <string name="tailscale_expired">Vanhentunut</string>
+    <string name="tailscale_expires_relative">Vanhenee %1$s</string>
+    <string name="tailscale_key_expiry_disabled">Avaimen vanheneminen ei käytössä</string>
+    <string name="tailscale_last_seen">Nähty viimeksi</string>
+    <string name="tailscale_available">Käytettävissä</string>
+    <string name="tailscale_yes">Kyllä</string>
+
+    <!-- Tailscale SSH -->
+    <string name="tailscale_ssh_connect">Yhdistä SSH:lla</string>
+    <string name="tailscale_ssh_options">SSH-asetukset</string>
+    <string name="tailscale_ssh_username">Käyttäjänimi</string>
+    <string name="tailscale_ssh_terminal_type">Päätteen tyyppi</string>
+    <string name="tailscale_ssh_remember_options">Muista SSH-asetukset</string>
+    <string name="tailscale_ssh_quick_connect">Pikayhteys</string>
+    <string name="tailscale_ssh_quick_connect_description">Jos tämä on käytössä, voit yhdistää tähän vertaislaitteeseen nopeasti Työkalujen Tailscale-kohteen ja vertaisluettelon kohteiden pikavalikosta (pitkä painallus).\n\nTämä vertaislaite näkyy myös Uusi istunto -valikossa, kun olet yhteydessä muihin vertaislaitteisiin SSH:lla.</string>
+    <string name="tailscale_ssh_terminal_hint">Voit mukauttaa päätteen ulkoasua kohdassa Asetukset → Ghostty-määritykset.</string>
+    <string name="tailscale_ssh_connect_button">Yhdistä</string>
+    <string name="tailscale_ssh_connecting">Yhdistetään…</string>
+    <string name="tailscale_ssh_no_sessions">Ei aktiivisia istuntoja</string>
+    <string name="terminal_session_ended">Istunto päättyi</string>
+    <string name="terminal_press_any_key">paina mitä tahansa näppäintä</string>
+    <string name="tailscale_ssh_new_session">Uusi istunto</string>
+    <string name="tailscale_ssh_close_session">Sulje istunto</string>
+    <string name="terminal_notification_channel">Päätteen ilmoitukset</string>
+
+    <!-- Terminal Configuration -->
+    <string name="tailscale_terminal_config">Ghostty-määritykset</string>
+    <string name="tailscale_terminal_light_theme">Vaalea teema</string>
+    <string name="tailscale_terminal_dark_theme">Tumma teema</string>
+    <string name="tailscale_terminal_font_config">Fontti</string>
+    <string name="tailscale_terminal_font">Fonttiperhe</string>
+    <string name="tailscale_terminal_font_size">Fonttikoko</string>
+    <string name="tailscale_terminal_font_system">Järjestelmäfontit</string>
+    <string name="tailscale_terminal_font_imported">Tuodut fontit</string>
+    <string name="tailscale_terminal_import_font">Tuo tiedostosta</string>
+    <string name="tailscale_terminal_manage_fonts">Hallinnoi tuotuja fontteja</string>
+    <string name="tailscale_terminal_manage_fonts_done">Valmis</string>
+    <string name="tailscale_terminal_search_themes">Hae teemoja</string>
+    <string name="tailscale_terminal_light_config">Vaaleat määritykset</string>
+    <string name="tailscale_terminal_dark_config">Tummat määritykset</string>
+    <string name="tailscale_terminal_theme">Teema</string>
+    <string name="tailscale_terminal_custom_config">Mukautetut määritykset</string>
+    <string name="tailscale_terminal_edit_custom_config">Muokkaa mukautettuja määrityksiä</string>
+    <string name="tailscale_terminal_light_custom_config">Vaaleat mukautetut määritykset</string>
+    <string name="tailscale_terminal_dark_custom_config">Tummat mukautetut määritykset</string>
+    <string name="tailscale_terminal_font_follow_theme">Seuraa teemaa</string>
+    <string name="tailscale_terminal_import_config">Tuo tiedostosta</string>
+
+    <!-- Taildrop -->
+    <plurals name="taildrop_file_count">
+        <item quantity="one">%1$d tiedosto</item>
+        <item quantity="other">%1$d tiedostoa</item>
+    </plurals>
+    <string name="taildrop_send">Lähetä</string>
+    <string name="taildrop_receive">Vastaanota</string>
+    <string name="taildrop_files">Tiedostot</string>
+    <string name="taildrop_to">vastaanottaja: %1$s</string>
+    <string name="taildrop_from">lähettäjä: %1$s</string>
+    <string name="taildrop_save">Tallenna</string>
+    <string name="taildrop_share">Jaa</string>
+    <string name="taildrop_delete">Poista</string>
+    <string name="taildrop_drop_zone">Pudota lähetettävät tiedostot tähän tai valitse napauttamalla</string>
+    <string name="taildrop_done">Valmis</string>
+    <string name="taildrop_no_targets">Mikään laite ei voi vastaanottaa tiedostoja</string>
+    <string name="taildrop_no_files_selected">Tiedostoja ei ole valittu</string>
+    <string name="taildrop_connecting">Yhdistetään…</string>
+    <string name="taildrop_dismiss">Sulje</string>
+    <string name="taildrop_open_app">Avaa sing-box</string>
+    <string name="taildrop_notification_title">Lähetetään tiedostoja</string>
+
+    <!-- STUN Test -->
+    <string name="stun_test">STUN-testi</string>
+    <string name="stun_server">Palvelin</string>
+    <string name="stun_start">Aloita testi</string>
+    <string name="stun_cancel">Peruuta testi</string>
+    <string name="stun_external_address">Ulkoinen osoite</string>
+    <string name="stun_latency">Viive</string>
+    <string name="stun_nat_mapping">NAT-kuvaus</string>
+    <string name="stun_nat_filtering">NAT-suodatus</string>
+    <string name="stun_nat_type_detection">NAT-tyypin tunnistus</string>
+    <string name="stun_nat_not_supported">Palvelin ei tue</string>
+
+    <!-- Shared Report -->
+    <string name="report_empty">Tyhjä</string>
+    <string name="report_section_reports">Raportit</string>
+    <string name="report_section_files">Tiedostot</string>
+    <string name="report_delete_all">Poista kaikki</string>
+    <string name="report_share">Jaa</string>
+    <string name="report_with_config">Määritysten kanssa</string>
+    <string name="report_with_log">Lokin kanssa</string>
+    <string name="report_share_privacy_warning">Lokit ja määritystiedostot voivat sisältää yksityisiä tietoja, eikä niitä pidä julkaista.</string>
+    <string name="report_share_privacy_warning_config">Määritystiedostot voivat sisältää yksityisiä tietoja, eikä niitä pidä julkaista.</string>
+    <string name="report_with_age_encryption">Salaa agella Project S:lle</string>
+    <string name="report_age_encryption_description">[age](https://github.com/filosottile/age) on moderni ja turvallinen epäsymmetrisen salauksen työkalu. Kun tämä on käytössä, zip-tiedosto salataan tämän projektin julkisella avaimella, joten sen voi julkaista avoimesti, esimerkiksi GitHub-issueissa.</string>
+    <string name="report_metadata">Metatiedot</string>
+    <string name="report_configuration">Määritykset</string>
+    <string name="service_not_started">Palvelua ei ole käynnistetty</string>
+    <string name="service_reload_required">Ota muutokset käyttöön lataamalla palvelu uudelleen</string>
+    <string name="service_restart_required">Ota muutokset käyttöön käynnistämällä palvelu uudelleen</string>
+
+    <!-- Crash Report -->
+    <string name="crash_report">Kaatumisraportti</string>
+    <string name="crash_report_go_log">Go-kaatumisloki</string>
+    <string name="crash_report_jvm_log">JVM-kaatumisloki</string>
+    <string name="crash_report_description">Saat raportin, kun tapahtuu kaatuminen.</string>
+
+    <!-- OOM Report -->
+    <string name="oom_report">Muistin loppumisen raportti</string>
+    <string name="oom_report_description">Kun muistiraja on käytössä, saat raportin, jos palvelun muistinkäyttö ylittää rajan. Voit myös käynnistää raportin keräämisen manuaalisesti.</string>
+    <string name="oom_report_fetch">Hae muistiraportti</string>
+    <string name="oom_report_enable_memory_limit">Ota muistiraja käyttöön</string>
+    <string name="oom_report_enable_memory_limit_description">Aseta palvelulle pehmeä muistiraja. Palvelu pyrkii useilla toimenpiteillä pysymään tämän rajan sisällä.</string>
+    <string name="oom_report_memory_limit">Muistiraja</string>
+    <string name="oom_report_kill_connections">Katkaise yhteydet</string>
+    <string name="oom_report_kill_connections_description">Katkaise kaikki yhteydet muistin vapauttamiseksi, kun palvelun muistinkäyttö ylittää rajan.</string>
+
+    <!-- Power Report -->
+    <string name="power_report">Virtaraportti</string>
+    <string name="power_report_enable">Ota virtaraportti käyttöön</string>
+    <string name="power_report_enable_description">Jokaisesta palvelun ajokerrasta tallennetaan raportti</string>
+
+    <!-- Xposed Module -->
+    <string name="xposed_description">Etuoikeutettu laajennus sing-boxille</string>
+
+    <!-- Privileged Enhancement -->
+    <string name="privilege_module_title">Etuoikeutetut moduulit</string>
+    <string name="lsposed_module_activated">LSPosed-moduuli on aktivoitu</string>
+    <string name="lsposed_module_pending_update">LSPosed-moduulin päivitys odottaa</string>
+    <string name="lsposed_module_pending_downgrade">LSPosed-moduulin vanhempaan versioon palaaminen odottaa</string>
+    <string name="lsposed_module_not_activated">LSPosed-moduulia ei ole aktivoitu</string>
+    <string name="privilege_settings">Etuoikeutettu laajennus</string>
+    <string name="privilege_settings_hide_title">Piilotusasetukset</string>
+    <string name="privilege_settings_hide_description">Estä VPN:n tunnistus valituilta sovelluksilta</string>
+    <string name="privilege_settings_hide_manage">Hallinnoi</string>
+    <string name="privilege_settings_hide_test">Suorita testi</string>
+    <string name="privilege_settings_hide_test_result">Testin tulos</string>
+    <string name="privilege_settings_hide_test_running">Suoritetaan tunnistustestejä…</string>
+    <string name="privilege_settings_hide_test_not_detected">Ei tunnistettu</string>
+    <string name="privilege_settings_interface_rename_title">Liitännän uudelleennimeäminen</string>
+    <string name="privilege_settings_interface_prefix">Liitännän etuliite</string>
+    <string name="privilege_settings_vpn_detection_title">VPN:n tunnistus</string>
+    <string name="privilege_settings_view_logs">Näytä lokit</string>
+    <string name="privilege_settings_export_debug">Vie virheenkorjaustiedot</string>
+    <string name="privilege_settings_hook_logs_empty">Ei lokeja</string>
+    <string name="hook_log_error_service_unavailable">Yhteyspalvelu ei ole käytettävissä. Käynnistä laite uudelleen tai aktivoi LSPosed-moduuli.</string>
+    <string name="hook_log_error_transaction_failed">Hook-transaktio hylättiin. Lataa LSPosed-moduuli käynnistämällä laite uudelleen.</string>
+    <string name="hook_log_error_remote">Etävirhe lokeja luettaessa.</string>
+    <string name="hook_log_error_protocol">Lokiprotokolla ei täsmää. Päivitä LSPosed-moduuli käynnistämällä laite uudelleen.</string>
+    <string name="hook_log_error_unknown">Tuntematon virhe.</string>
+    <string name="privilege_settings_export_debug_complete">Vienti valmis</string>
+    <string name="privilege_settings_export_debug_message">Tämä tiedosto sisältää yksityisiä tietoja, eikä sitä pidä jakaa julkisesti. Koko: %s</string>
+    <string name="privilege_settings_export_debug_failed">Virheenkorjaustietojen vieminen epäonnistui: %s</string>
+    <string name="privilege_settings_risky_app_title">Varoitus</string>
+    <string name="privilege_settings_risky_vpn_message_single">Tämä sovellus on VPN-sovellus. VPN:n tunnistuksen estäminen voi aiheuttaa ongelmia: %1$s</string>
+    <string name="privilege_settings_risky_vpn_message_multi">Nämä sovellukset ovat VPN-sovelluksia. VPN:n tunnistuksen estäminen voi aiheuttaa ongelmia: %1$s</string>
+    <string name="privilege_settings_risky_management_message_single">Tällä sovelluksella on verkonhallintaoikeudet. VPN:n tunnistuksen estäminen voi aiheuttaa ongelmia: %1$s</string>
+    <string name="privilege_settings_risky_management_message_multi">Näillä sovelluksilla on verkonhallintaoikeudet. VPN:n tunnistuksen estäminen voi aiheuttaa ongelmia: %1$s</string>
+    <string name="privilege_module_restart_action">Käynnistä uudelleen</string>
+    <string name="privilege_module_restart_failed">Uudelleenkäynnistyksen pyytäminen epäonnistui: %1$s</string>
+    <string name="privilege_module_restart_notification_title">Uudelleenkäynnistys vaaditaan</string>
+    <string name="privilege_module_restart_notification_message">LSPosed-moduuli päivitettiin. Ota muutokset käyttöön käynnistämällä laite uudelleen.</string>
+    <string name="privilege_module_restart_channel">LSPosed-moduuli</string>
+
+    <!-- Remote Control -->
+    <string name="remote_control">Etäohjaus</string>
+    <string name="remote_no_servers">Ei palvelimia</string>
+    <string name="remote_new_server">Uusi palvelin</string>
+    <string name="remote_edit_server">Muokkaa palvelinta</string>
+    <string name="remote_local_device">Paikallinen laite</string>
+    <string name="remote_manage_servers">Hallinnoi palvelimia…</string>
+    <string name="remote_secret">Salaisuus</string>
+    <string name="remote_optional">Valinnainen</string>
+    <string name="remote_connecting">Yhdistetään…</string>
+    <string name="remote_disconnect">Katkaise yhteys</string>
+    <string name="remote_invalid_url">Virheellinen palvelimen URL: %1$s. Odotettu muoto: host:port, http://host:port tai https://host:port</string>
+    <string name="remote_connect_failed">Yhdistäminen etäpalvelimeen epäonnistui: %1$s</string>
+    <string name="remote_disconnected_from">Yhteys etäpalvelimeen katkaistiin: %1$s</string>
+    <string name="remote_checking">Tarkistetaan…</string>
+    <string name="remote_available">Käytettävissä</string>
+    <string name="remote_unavailable">Ei käytettävissä</string>
+
+    <string name="title_services">Palvelut</string>
+    <string name="usbip_no_server">usbip-serveriä ei löytynyt</string>
+    <string name="usbip_no_devices">Valitse USB-laite, jonka haluat jakaa tämän usbip-serverin kautta.</string>
+    <string name="usbip_no_usb_devices">USB-laitteita ei ole liitetty</string>
+    <string name="usbip_connect_device">Yhdistä USB-laite</string>
+    <string name="usbip_detach">Irrota</string>
+    <string name="usbip_state_attaching">Liitetään…</string>
+    <string name="usbip_state_ready">Valmis</string>
+    <string name="usbip_state_error">Virhe</string>
+    <string name="usbip_state_idle">Toimeton</string>
+    <string name="usbip_state_attached">Liitetty</string>
+    <string name="usbip_state_unavailable">Ei käytettävissä</string>
+    <string name="usbip_identity">Tunnistetiedot</string>
+    <string name="usbip_connection">Yhteys</string>
+    <string name="usbip_class_interfaces">Luokka ja liitännät</string>
+    <string name="usbip_product">Tuote</string>
+    <string name="usbip_serial">Sarjanumero</string>
+    <string name="usbip_version">Versio</string>
+    <string name="usbip_bus_id">Väylän tunnus</string>
+    <string name="usbip_backend">Taustajärjestelmä</string>
+    <string name="usbip_speed">Nopeus</string>
+    <string name="usbip_bus_device">Väylä/laite</string>
+    <string name="usbip_device_class">Laiteluokka</string>
+    <string name="usbip_configuration">Määritykset</string>
+    <string name="usbip_interface">Liitäntä %1$d</string>
+    <string name="usbip_notification_title">USB/IP-jako</string>
+    <plurals name="usbip_notification_text">
+        <item quantity="one">Jaetaan %1$d USB-laite</item>
+        <item quantity="other">Jaetaan %1$d USB-laitetta</item>
+    </plurals>
+
+    <string name="endpoint_status">Tila</string>
+    <string name="endpoint_state">Tila</string>
+    <string name="endpoint_authentication">Todennus</string>
+    <string name="endpoint_open_auth_url">Avaa todennus-URL</string>
+    <string name="endpoint_open_auth_url_qr_code">Näytä todennus-URL:n QR-koodi</string>
+    <string name="endpoint_server">Palvelin</string>
+    <string name="endpoint_network">Verkko</string>
+    <string name="endpoint_cipher">Salaus</string>
+    <string name="endpoint_flavor">Protokollan muunnelma</string>
+    <string name="endpoint_transport">Siirto</string>
+    <string name="endpoint_connected">Yhdistetty</string>
+    <string name="endpoint_username">Käyttäjänimi</string>
+    <string name="endpoint_password">Salasana</string>
+    <string name="endpoint_response">Vastaus</string>
+    <string name="endpoint_submit">Lähetä</string>
+    <string name="endpoint_continue">Jatka</string>
+    <string name="endpoint_verifying">Vahvistetaan</string>
+    <string name="endpoint_globalprotect_sso_unsupported_android">GlobalProtect SAML -selaintodennusta ei tueta Androidissa.</string>
+    <string name="endpoint_browser_cookie_missing">Selaintodennus valmistui ilman vaadittua VPN-evästettä.</string>
+    <string name="endpoint_browser_navigation_failed">Selaimen siirtyminen epäonnistui: %1$s</string>
+    <string name="endpoint_browser_too_many_windows">Todennussivu avasi liian monta selainikkunaa.</string>
+    <string name="endpoint_browser_profile_unavailable">Selaintodennus ei ole käytettävissä tällä laitteella.</string>
+</resources>

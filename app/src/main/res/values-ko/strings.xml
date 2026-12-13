@@ -1,0 +1,732 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- App -->
+    <string name="app_version_title">앱 버전</string>
+    <string name="badge_new">신규</string>
+    <string name="language">언어</string>
+    <string name="system_default">시스템 기본값</string>
+
+    <!-- Common Actions -->
+    <string name="ok">확인</string>
+    <string name="cancel">취소</string>
+    <string name="save">저장</string>
+    <string name="discard">폐기</string>
+    <string name="edit">편집</string>
+    <string name="close">닫기</string>
+    <string name="dismiss">닫기</string>
+    <string name="stop">중지</string>
+    <string name="reset">재설정</string>
+    <string name="destroy">파기</string>
+    <string name="clear">지우기</string>
+    <string name="browse">찾아보기</string>
+    <string name="search">검색</string>
+    <string name="action">동작</string>
+    <string name="action_start">시작</string>
+    <string name="action_deselect">선택 해제</string>
+    <string name="action_reload">다시 로드</string>
+    <string name="action_restart">재시작</string>
+    <string name="action_toggle">전환</string>
+    <string name="expand">펼치기</string>
+    <string name="collapse">접기</string>
+    <string name="expand_all">모두 펼치기</string>
+    <string name="collapse_all">모두 접기</string>
+    <string name="previous">이전</string>
+    <string name="next">다음</string>
+    <string name="update">업데이트</string>
+    <string name="read_more">더 읽기</string>
+    <string name="no_thanks">괜찮습니다</string>
+    <string name="more_options">추가 옵션</string>
+
+    <!-- Common States -->
+    <string name="enabled">켬</string>
+    <string name="disabled">끔</string>
+    <string name="loading">로드 중…</string>
+    <string name="calculating">계산 중…</string>
+    <string name="auto">자동</string>
+    <string name="success">성공</string>
+    <string name="default_text">기본값</string>
+
+    <!-- Navigation Titles -->
+    <string name="title_dashboard">대시보드</string>
+    <string name="title_configuration">프로필</string>
+    <string name="title_log">로그</string>
+    <string name="title_settings">설정</string>
+    <string name="title_app_settings">앱</string>
+    <string name="title_new_profile">새로운 프로필</string>
+    <string name="title_edit_profile">프로필 편집</string>
+    <string name="title_edit_configuration">구성 편집</string>
+    <string name="title_groups">그룹</string>
+    <string name="title_debug">디버그</string>
+    <string name="title_connections">연결</string>
+    <string name="title_others">기타</string>
+    <string name="title_scan_result">스캔 결과</string>
+
+    <!-- Status -->
+    <string name="status_default">서비스가 시작되지 않음</string>
+    <string name="status_starting">시작 중</string>
+    <string name="status_stopping">중지 중</string>
+    <string name="status_started">시작됨</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_items">대시보드 항목</string>
+    <string name="memory">메모리</string>
+    <string name="goroutines">고루틴</string>
+    <string name="upload">업로드</string>
+    <string name="download">다운로드</string>
+    <string name="connections_in">인바운드</string>
+    <string name="connections_out">아웃바운드</string>
+    <string name="clash_mode">Clash 모드</string>
+    <string name="mode">모드</string>
+    <string name="system_proxy">시스템 프록시</string>
+    <string name="url_test">테스트</string>
+    <string name="drag_handle_to_reorder">핸들을 드래그하여 항목 순서 변경</string>
+    <string name="drag_to_reorder">드래그하여 순서 변경</string>
+    <string name="reset_order">순서 재설정</string>
+
+    <!-- Connections -->
+    <string name="search_connections">연결 검색…</string>
+    <string name="close_connections_confirm">모든 연결을 닫겠습니까?</string>
+    <string name="connection_state_all">전체</string>
+    <string name="connection_state_active">활성</string>
+    <string name="connection_state_closed">닫힘</string>
+    <string name="connection_empty_all">연결 없음</string>
+    <string name="connection_empty_active">활성 연결 없음</string>
+    <string name="connection_empty_closed">닫힌 연결 없음</string>
+    <string name="connection_empty_search">일치하는 연결 없음</string>
+    <string name="connection_sort_date">날짜</string>
+    <string name="connection_sort_traffic">트래픽</string>
+    <string name="connection_sort_traffic_total">총 트래픽</string>
+    <string name="connection_close">닫기</string>
+    <string name="connection_close_all">모두 닫기</string>
+    <string name="connection_state">상태</string>
+    <string name="connection_details">연결 세부사항</string>
+    <string name="connection_section_basic">기본 정보</string>
+    <string name="connection_section_metadata">메타데이터</string>
+    <string name="connection_section_process">프로세스 정보</string>
+    <string name="connection_created_at">생성 시간</string>
+    <string name="connection_closed_at">닫힌 시간</string>
+    <string name="connection_duration">지속 시간</string>
+    <string name="connection_uplink">업링크</string>
+    <string name="connection_downlink">다운링크</string>
+    <string name="connection_inbound">인바운드</string>
+    <string name="connection_inbound_type">인바운드 유형</string>
+    <string name="connection_outbound">아웃바운드</string>
+    <string name="connection_outbound_type">아웃바운드 유형</string>
+    <string name="connection_ip_version">IP 버전</string>
+    <string name="connection_network">네트워크</string>
+    <string name="connection_source">출발지</string>
+    <string name="connection_destination">목적지</string>
+    <string name="connection_domain">도메인</string>
+    <string name="connection_protocol">프로토콜</string>
+    <string name="connection_user">사용자</string>
+    <string name="connection_from_outbound">원래 아웃바운드</string>
+    <string name="connection_match_rule">일치 규칙</string>
+    <string name="connection_chain">체인</string>
+    <string name="connection_process_id">프로세스 ID</string>
+    <string name="connection_user_id">사용자 ID</string>
+    <string name="connection_user_name">사용자 이름</string>
+    <string name="connection_process_path">프로세스 경로</string>
+    <string name="connection_package_name">패키지 이름</string>
+
+    <!-- Profiles -->
+    <string name="no_profiles">구성된 프로필 없음</string>
+    <string name="add_profile">프로필 추가</string>
+    <string name="update_profile">프로필 업데이트</string>
+    <string name="import_remote_profile">원격 프로필 가져오기</string>
+    <string name="import_remote_profile_message">원격 프로필 %1$s을(를) 가져오겠습니까? 구성을 다운로드하기 위해 %2$s에 연결합니다.</string>
+    <string name="import_from_file_description">로컬 파일에서 구성 가져오기</string>
+    <string name="scan_qr_code_description">구성 QR 코드 스캔</string>
+    <string name="create_new_profile_description">새로운 프로필을 처음부터 생성</string>
+    <string name="icloud_profile_unsupported">현재 플랫폼에서는 iCloud 프로필을 지원하지 않습니다</string>
+    <string name="profile_name">이름</string>
+    <string name="profile_type">유형</string>
+    <string name="profile_source">소스</string>
+    <string name="profile_import_file">파일 가져오기</string>
+    <string name="profile_create">생성</string>
+    <string name="profile_share_url">URL을 QR 코드로 공유</string>
+    <string name="profile_input_required">필수</string>
+    <string name="profile_update">업데이트</string>
+    <string name="profile_auto_update">자동 업데이트</string>
+    <string name="profile_auto_update_interval">자동 업데이트 간격(분)</string>
+    <string name="profile_auto_update_interval_minimum_hint">최솟값은 15입니다</string>
+    <string name="profile_type_local">로컬</string>
+    <string name="profile_type_remote">원격</string>
+    <string name="profile_type_remote_updated">원격 • %s</string>
+    <string name="profile_source_create_new">새로 생성</string>
+    <string name="profile_source_import">가져오기</string>
+    <string name="profile_add_import_file">파일에서 가져오기</string>
+    <string name="profile_add_scan_qr_code">QR 코드 스캔</string>
+    <string name="profile_add_create_manually">수동으로 생성</string>
+    <string name="profile_override">프로필 재정의</string>
+    <string name="basic_information">기본 정보</string>
+    <string name="remote_configuration">원격 구성</string>
+    <string name="last_updated_format">마지막 업데이트: %s</string>
+    <string name="content">내용</string>
+    <string name="json_viewer">JSON 뷰어</string>
+    <string name="json_editor">JSON 편집기</string>
+    <string name="view_configuration">구성 보기</string>
+    <string name="save_as_file">파일로 저장</string>
+    <string name="share_as_file">파일로 공유</string>
+    <string name="save_content_json">내용 JSON 파일 저장</string>
+    <string name="share_content_json">내용 JSON 파일 공유</string>
+    <string name="unsaved_changes">저장되지 않은 변경 사항</string>
+    <string name="unsaved_changes_message">저장되지 않은 변경 사항이 있습니다. 폐기하겠습니까?</string>
+    <string name="import_profile_confirm_title">프로필 가져오기</string>
+    <string name="import_profile_confirm_message">‘%s’ 프로필을 가져오겠습니까?</string>
+    <string name="import_action">가져오기</string>
+
+    <!-- Groups -->
+    <string name="group_selected_title">선택됨</string>
+
+    <!-- Log -->
+    <string name="log_level">로그 수준</string>
+    <string name="filter_label">필터: %s</string>
+    <string name="clear_filter">지우기</string>
+    <string name="clear_logs">로그 지우기</string>
+    <string name="search_logs_placeholder">로그 검색…</string>
+    <string name="logs_copied_to_clipboard">로그가 클립보드에 복사됨</string>
+    <string name="no_logs_to_copy">복사할 로그 없음</string>
+    <string name="no_logs_to_share">공유할 로그 없음</string>
+    <string name="intent_share_logs">로그 공유</string>
+    <string name="selected_count">%d개 선택됨</string>
+    <string name="not_selected">선택 안 됨</string>
+    <string name="save_to_clipboard">클립보드로</string>
+    <string name="save_to_file">파일로</string>
+
+    <!-- Settings -->
+    <string name="service">서비스</string>
+    <string name="core">코어</string>
+    <string name="core_version_title">코어 버전</string>
+    <string name="core_data_size">데이터 크기</string>
+    <string name="about">정보</string>
+    <string name="source_code">소스 코드</string>
+    <string name="sponsor">후원</string>
+    <string name="working_directory">작업 디렉토리</string>
+    <string name="beta_settings">베타 설정</string>
+    <string name="disable_deprecated_warnings">더 이상 사용되지 않는 기능 경고 끄기</string>
+    <string name="cache_size">캐시 크기</string>
+    <string name="clear_cache">캐시 지우기</string>
+    <string name="notification_settings">알림</string>
+    <string name="enable_notification">알림 켜기</string>
+    <string name="dynamic_notification">알림에 실시간 속도 표시</string>
+    <string name="disable_notification_description">Android 제한으로 인해 먼저 알림 권한을 허용한 다음 ‘설정’에서 알림 카테고리를 꺼야 합니다.</string>
+    <string name="disable_notification_description_legacy">Android 제한으로 인해 먼저 알림 권한을 허용한 다음 ‘앱 정보’에서 알림을 꺼야 합니다.</string>
+    <string name="allow_bypass">우회 허용</string>
+    <string name="allow_bypass_description">켜면 앱이 이 VPN 연결을 우회하여 기본 네트워크를 직접 사용할 수 있습니다.</string>
+    <string name="android_documentation">Android 문서</string>
+    <string name="auto_redirect">자동 리디렉션</string>
+    <string name="auto_redirect_description">ROOT 권한 필요</string>
+    <string name="system_http_proxy">시스템 HTTP 프록시</string>
+    <string name="update_settings">업데이트 설정</string>
+
+    <!-- Per-App Proxy -->
+    <string name="per_app_proxy">앱별 프록시</string>
+    <string name="per_app_proxy_mode">프록시 모드</string>
+    <string name="per_app_proxy_mode_include">포함</string>
+    <string name="per_app_proxy_mode_include_description">선택한 앱만 VPN을 통과할 수 있음</string>
+    <string name="per_app_proxy_mode_exclude">제외</string>
+    <string name="per_app_proxy_mode_exclude_description">선택한 앱은 VPN에서 제외됨</string>
+    <string name="per_app_proxy_action_copy">복사</string>
+    <string name="per_app_proxy_action_copy_package_name">패키지 이름</string>
+    <string name="per_app_proxy_action_copy_uid">UID</string>
+    <string name="per_app_proxy_sort_mode">정렬 기준</string>
+    <string name="per_app_proxy_sort_mode_name">이름순</string>
+    <string name="per_app_proxy_sort_mode_package_name">패키지 이름순</string>
+    <string name="per_app_proxy_sort_mode_uid">UID순</string>
+    <string name="per_app_proxy_sort_mode_install_time">설치 시간순</string>
+    <string name="per_app_proxy_sort_mode_update_time">업데이트 시간순</string>
+    <string name="per_app_proxy_sort_mode_reverse">역순</string>
+    <string name="per_app_proxy_filter">필터</string>
+    <string name="per_app_proxy_hide_system_apps">시스템 앱 숨기기</string>
+    <string name="per_app_proxy_hide_offline_apps">오프라인 앱 숨기기</string>
+    <string name="per_app_proxy_hide_disabled_apps">비활성화된 앱 숨기기</string>
+    <string name="per_app_proxy_select">선택</string>
+    <string name="per_app_proxy_select_all">모두 선택</string>
+    <string name="per_app_proxy_select_none">모두 선택 해제</string>
+    <string name="per_app_proxy_backup">백업</string>
+    <string name="per_app_proxy_import">클립보드에서 가져오기</string>
+    <string name="per_app_proxy_export">클립보드로 내보내기</string>
+    <string name="per_app_proxy_scan">스캔</string>
+    <string name="per_app_proxy_scan_china_apps">중국 앱</string>
+    <string name="per_app_proxy_manage">관리</string>
+    <string name="content_description_app_icon">앱 아이콘</string>
+    <string name="per_app_proxy_managed_mode">관리 모드</string>
+    <string name="per_app_proxy_managed_mode_description">중국 앱 자동 제외</string>
+    <string name="per_app_proxy_package_query_mode">모드</string>
+    <string name="per_app_proxy_shizuku_required">Play 스토어에서 설치한 경우 앱별 프록시에 Shizuku가 필요합니다. Google Play는 앱 목록 표시에 필요한 QUERY_ALL_PACKAGES 권한의 사용을 허용하지 않습니다(다른 유사한 앱에는 금지하지 않으면서).</string>
+    <string name="per_app_proxy_root_required">Play 스토어에서 설치한 경우 앱별 프록시에 ROOT가 필요합니다. Google Play는 앱 목록 표시에 필요한 QUERY_ALL_PACKAGES 권한의 사용을 허용하지 않습니다(다른 유사한 앱에는 금지하지 않으면서).</string>
+    <string name="privileged_access_required">전체 앱 목록을 가져오려면 Root 또는 Shizuku 접근 권한이 필요합니다</string>
+
+    <!-- Permissions -->
+    <string name="background_permission">백그라운드 권한</string>
+    <string name="background_permission_description">VPN이 제대로 작동하도록 필요한 권한을 신청하세요.\n\n중국 회사에서 만든 기기를 사용하는 경우 권한을 허용한 후에도 이 카드가 사라지지 않을 수 있습니다.</string>
+    <string name="request_background_permission">배터리 최적화 무시</string>
+    <string name="location_permission_title">위치 권한</string>
+    <string name="location_permission_description">프로필에 &lt;strong&gt;&lt;tt&gt;wifi_ssid&lt;/tt&gt; 또는 &lt;tt&gt;wifi_bssid&lt;/tt&gt; 라우팅 규칙&lt;/strong&gt;이 포함되어 있습니다. 이 규칙이 작동하도록 sing-box는 &lt;strong&gt;백그라운드에서&lt;/strong&gt; &lt;strong&gt;위치&lt;/strong&gt; 권한을 사용하여 연결된 Wi-Fi 네트워크 정보를 가져옵니다. 이 정보는 &lt;strong&gt;라우팅 목적으로만&lt;/strong&gt; 사용됩니다.</string>
+    <string name="location_permission_background_description">Android 10 이상에서는 &lt;strong&gt;백그라운드 위치&lt;/strong&gt; 권한이 필요합니다. 권한을 허용하려면 &lt;strong&gt;항상 허용&lt;/strong&gt;을 선택하세요.</string>
+    <string name="local_network_permission_title">로컬 네트워크 권한</string>
+    <string name="local_network_permission_description">Android 17 이상 버전에서는 Wi-Fi 또는 이더넷 네트워크에 접근하려면 로컬 네트워크 권한이 필요합니다. Android에서는 이 권한을 ‘근처 기기’ 권한으로 요청합니다.</string>
+    <string name="notification_permission_title">알림 권한</string>
+    <string name="notification_permission_required_description">알림 전송 권한이 없으면 sing-box에서 실시간 네트워크 속도를 표시할 수 없습니다. 서비스를 시작하기 전에 권한을 허용하거나 실시간 네트워크 속도 알림을 끄세요.</string>
+    <string name="root_access_required">Root 접근 권한 필요</string>
+    <string name="root_access_denied">Root 접근 권한 거부됨</string>
+
+    <!-- Updates -->
+    <string name="check_update">업데이트 확인</string>
+    <string name="check_update_automatic">자동 업데이트 확인</string>
+    <string name="check_update_prompt_play">**Play 스토어**에서 자동 업데이트 확인을 켜겠습니까?</string>
+    <string name="check_update_prompt_github">**GitHub**에서 자동 업데이트 확인을 켜겠습니까?</string>
+    <string name="update_source">업데이트 소스</string>
+    <string name="update_source_github">GitHub</string>
+    <string name="update_source_fdroid">F-Droid</string>
+    <string name="github_token">GitHub 토큰</string>
+    <string name="github_token_description">더 높은 GitHub API 속도 제한 받기</string>
+    <string name="update_track">업데이트 채널</string>
+    <string name="update_track_stable">안정 버전</string>
+    <string name="update_track_beta">베타</string>
+    <string name="update_track_not_supported">현재 채널은 아직 업데이트 확인을 지원하지 않습니다</string>
+    <string name="view_release">릴리스 보기</string>
+    <string name="downloading">다운로드 중…</string>
+    <string name="exporting">내보내는 중…</string>
+    <string name="no_updates_available">사용 가능한 업데이트 없음</string>
+    <string name="new_version_available">새로운 버전 사용 가능: %s</string>
+    <string name="auto_update">자동 업데이트</string>
+    <string name="auto_update_description">백그라운드에서 업데이트를 자동으로 다운로드하고 설치</string>
+    <string name="fdroid_mirror">F-Droid 미러</string>
+    <string name="fdroid_mirror_test_all">지연 시간으로 자동 선택</string>
+    <string name="fdroid_mirror_testing">테스트 중…</string>
+    <string name="fdroid_mirror_latency">%dms</string>
+    <string name="fdroid_mirror_failed">실패</string>
+    <string name="fdroid_mirror_add">미러 추가</string>
+    <string name="fdroid_mirror_name_hint">이름</string>
+    <string name="fdroid_mirror_url_hint">URL</string>
+    <string name="fdroid_mirror_custom">사용자 설정</string>
+    <string name="fdroid_mirror_invalid_url">유효하지 않은 URL</string>
+    <string name="fdroid_mirror_add_action">추가</string>
+    <string name="fdroid_mirror_delete">삭제</string>
+
+    <!-- Silent Install -->
+    <string name="silent_install">자동 설치</string>
+    <string name="silent_install_description">조작 없이 업데이트 설치</string>
+    <string name="silent_install_method">설치 방법</string>
+    <string name="silent_install_verify_failed">%s을(를) 사용할 수 없거나 권한이 거부되었습니다</string>
+    <string name="install_method_package_installer">PackageInstaller</string>
+    <string name="install_method_shizuku">Shizuku</string>
+    <string name="install_method_root">ROOT</string>
+    <string name="package_installer_not_available">설치 권한이 허용되지 않음</string>
+    <string name="grant_install_permission">설치 권한 허용</string>
+    <string name="grant_install_permission_description">이 출처에서 앱 설치 허용</string>
+
+    <!-- Shizuku -->
+    <string name="shizuku_not_available">Shizuku가 설치되어 있지 않거나 실행 중이 아닙니다</string>
+    <string name="shizuku_description">Shizuku를 사용하면 앱이 더 높은 권한으로 시스템 API를 직접 사용할 수 있습니다</string>
+    <string name="get_shizuku">Shizuku 받기</string>
+    <string name="start_shizuku">Shizuku 시작</string>
+    <string name="request_shizuku">Shizuku 요청</string>
+
+    <!-- Time -->
+    <string name="time_just_now">방금</string>
+    <string name="time_yesterday">어제</string>
+    <string name="time_now">지금</string>
+    <string name="time_yesterday_short">1일</string>
+    <string name="time_minutes_short">%d분</string>
+    <string name="time_hours_short">%d시간</string>
+    <string name="time_days_short">%d일</string>
+    <plurals name="time_minutes_ago">
+        <item quantity="other">%d분 전</item>
+    </plurals>
+    <plurals name="time_hours_ago">
+        <item quantity="other">%d시간 전</item>
+    </plurals>
+    <plurals name="time_days_ago">
+        <item quantity="other">%d일 전</item>
+    </plurals>
+
+    <!-- Menu -->
+    <string name="menu_undo">실행 취소</string>
+    <string name="menu_redo">실행 복귀</string>
+    <string name="menu_format">포맷</string>
+    <string name="menu_delete">삭제</string>
+    <string name="menu_share">공유</string>
+
+    <!-- Errors -->
+    <string name="error_title">오류</string>
+    <string name="error_missing_vpn_permission">VPN 권한 없음</string>
+    <string name="error_empty_configuration">구성이 비어 있음</string>
+    <string name="error_empty_file">파일이 비어 있음</string>
+    <string name="error_decode_profile">프로필 디코딩 실패: %s</string>
+    <string name="error_invalid_configuration">유효하지 않은 sing-box 구성: %s</string>
+    <string name="error_profile_not_found">프로필을 찾을 수 없음</string>
+    <string name="error_configuration_file_not_found">구성 파일을 찾을 수 없음</string>
+    <string name="error_invalid_remote_profile_uri">유효한 sing-box 원격 프로필 URI가 아닙니다</string>
+    <string name="error_parse_profile_link">프로필 링크 구문 분석 실패</string>
+    <string name="error_start_command_server">명령 서버 시작</string>
+    <string name="error_create_service">서비스 생성</string>
+    <string name="error_start_service">서비스 시작</string>
+    <string name="error_deprecated_warning">더 이상 사용되지 않는 기능 경고</string>
+    <string name="error_deprecated_documentation">문서</string>
+    <string name="file_manager_missing">기기에 Android 표준 파일 선택기가 없습니다. Material Files 등을 설치하세요.</string>
+    <string name="no_file_manager">파일 관리자를 찾을 수 없음</string>
+
+    <!-- Failed Operations -->
+    <string name="failed_save_profile">프로필 저장 실패: %s</string>
+    <string name="failed_save_logs">로그 저장 실패: %s</string>
+    <string name="failed_share_logs">로그 공유 실패: %s</string>
+    <string name="failed_read_configuration">구성 읽기 실패: %s</string>
+    <string name="failed_export_configuration">구성 내보내기 실패: %s</string>
+    <string name="failed_update_profile">프로필 업데이트 실패: %s</string>
+
+    <!-- Success Messages -->
+    <string name="success_profile_saved">프로필이 저장됨</string>
+    <string name="success_logs_saved">로그가 저장됨</string>
+    <string name="success_configuration_saved">구성이 저장됨</string>
+    <string name="success_configuration_exported">구성을 내보냄</string>
+    <string name="copied_to_clipboard">클립보드에 복사됨</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_clipboard_empty">클립보드가 비어 있음</string>
+    <string name="toast_copied_to_clipboard">클립보드로 내보냄</string>
+    <string name="toast_imported_from_clipboard">클립보드에서 가져옴</string>
+
+    <!-- Scanning -->
+    <string name="profile_add_scan_use_front_camera">전면 카메라</string>
+    <string name="profile_add_scan_use_vendor_analyzer">MLKit 분석기</string>
+    <string name="profile_add_scan_enable_torch">손전등</string>
+    <string name="message_scanning">스캔 중…</string>
+    <string name="message_scan_app_no_apps_found">일치하는 앱을 찾을 수 없음</string>
+    <string name="message_scan_app_found">다음 앱을 찾았습니다. 원하는 동작을 선택하세요.</string>
+
+    <!-- Icon Selection -->
+    <string name="icon">아이콘</string>
+    <plurals name="icon_count">
+        <item quantity="other">아이콘 %d개</item>
+    </plurals>
+    <string name="no_icons_found">아이콘을 찾을 수 없음</string>
+    <string name="no_icons_match">‘%s’와(과) 일치하는 아이콘 없음</string>
+    <string name="profile_icon">프로필 아이콘</string>
+    <string name="select_icon">아이콘 선택</string>
+    <string name="select_profile_icon">프로필 아이콘 선택</string>
+    <string name="search_icons_placeholder">아이콘 검색…</string>
+    <string name="search_icons">아이콘 검색</string>
+    <string name="close_search">검색 닫기</string>
+    <string name="current_icon_format">현재: %s</string>
+    <string name="categories">카테고리</string>
+    <string name="all_icons">모든 아이콘</string>
+    <string name="back_to_categories">카테고리로 돌아가기</string>
+
+    <!-- QR Code -->
+
+    <!-- QR Stream (QRS) -->
+    <string name="share_as_qrs">QR 스트림으로 공유</string>
+    <string name="qrs_fps">프레임 속도</string>
+    <string name="qrs_slice_size">조각 크기</string>
+    <string name="qrs_what_is_qrs">QRS란?</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">문서에서 찾기</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="content_description_back">뒤로</string>
+    <string name="content_description_scroll_to_bottom">맨 아래로 스크롤</string>
+    <string name="content_description_exit_selection_mode">선택 모드 종료</string>
+    <string name="content_description_copy_selected">선택 항목 복사</string>
+    <string name="content_description_clear_search">검색 지우기</string>
+    <string name="content_description_qr_code">QR 코드</string>
+    <string name="content_description_resume_logs">로그 재개</string>
+    <string name="content_description_pause_logs">로그 일시 정지</string>
+    <string name="content_description_collapse_search">검색 접기</string>
+    <string name="content_description_search_logs">로그 검색</string>
+    <string name="content_description_more_options">추가 옵션</string>
+
+    <!-- Tools -->
+    <string name="title_tools">도구</string>
+    <string name="title_network">네트워크</string>
+    <string name="network_quality">네트워크 품질</string>
+    <string name="network_quality_url">URL</string>
+    <string name="network_quality_serial">순차 테스트</string>
+    <string name="network_quality_http3">HTTP/3</string>
+    <string name="network_quality_max_runtime">최대 실행 시간</string>
+    <string name="network_quality_max_runtime_30s">30초</string>
+    <string name="network_quality_max_runtime_60s">60초</string>
+    <string name="network_quality_start">테스트 시작</string>
+    <string name="network_quality_cancel">테스트 취소</string>
+    <string name="network_quality_idle_latency">유휴 지연 시간</string>
+    <string name="network_quality_download">다운로드</string>
+    <string name="network_quality_upload">업로드</string>
+    <string name="network_quality_download_rpm">다운로드 RPM</string>
+    <string name="network_quality_upload_rpm">업로드 RPM</string>
+    <string name="network_quality_confidence_high">신뢰도 높음</string>
+    <string name="network_quality_confidence_medium">신뢰도 보통</string>
+    <string name="network_quality_confidence_low">신뢰도 낮음</string>
+    <string name="network_quality_metered_title">데이터 요금제 연결</string>
+    <string name="network_quality_metered_message">데이터 요금제 연결을 사용 중입니다. 이 테스트는 상당한 양의 데이터를 사용합니다.</string>
+    <string name="network_quality_metered_continue">계속</string>
+    <string name="tool_configuration">구성</string>
+    <string name="tool_results">결과</string>
+    <string name="tool_outbound">아웃바운드</string>
+    <string name="tool_default_outbound">기본값</string>
+
+    <!-- Tailscale -->
+    <string name="tailscale_endpoints">엔드포인트</string>
+
+    <string name="tailscale_status">상태</string>
+    <string name="tailscale_state">상태</string>
+    <string name="tailscale_network">네트워크</string>
+    <string name="tailscale_hostname">호스트 이름</string>
+    <string name="tailscale_open_auth_url">인증 URL 열기</string>
+    <string name="tailscale_open_auth_url_qr_code">인증 URL QR 코드 보기</string>
+    <string name="tailscale_this_device">이 기기</string>
+    <string name="tailscale_logout">로그아웃</string>
+    <string name="tailscale_reauthenticate">재인증</string>
+    <string name="tailscale_connected">연결됨</string>
+    <string name="tailscale_not_connected">연결 안 됨</string>
+    <string name="tailscale_addresses">Tailscale 주소</string>
+    <string name="tailscale_details">세부사항</string>
+    <string name="tailscale_key_expiry">키 만료</string>
+    <string name="tailscale_exit_node">출구 노드</string>
+    <string name="tailscale_active">활성</string>
+    <string name="tailscale_ping">핑</string>
+    <string name="tailscale_ping_start">시작</string>
+    <string name="tailscale_ping_stop">중지</string>
+    <string name="tailscale_ping_direct">직접 연결</string>
+    <string name="tailscale_ping_derp">DERP 중계 연결</string>
+    <string name="tailscale_ping_peer_relay">피어 중계 연결</string>
+    <string name="tailscale_ping_endpoint">엔드포인트</string>
+    <string name="tailscale_ping_derp_region">DERP 지역</string>
+    <string name="tailscale_ping_peer_relay_address">피어 중계</string>
+    <string name="tailscale_ping_connecting">연결 중…</string>
+    <string name="tailscale_ping_no_data">데이터 없음</string>
+    <string name="tailscale_shared_in">공유됨</string>
+    <string name="tailscale_expired">만료됨</string>
+    <string name="tailscale_expires_relative">%1$s 만료</string>
+    <string name="tailscale_key_expiry_disabled">키 만료 꺼짐</string>
+    <string name="tailscale_last_seen">마지막 접속</string>
+    <string name="tailscale_available">사용 가능</string>
+    <string name="tailscale_yes">예</string>
+
+    <!-- Tailscale SSH -->
+    <string name="tailscale_ssh_connect">SSH로 연결</string>
+    <string name="tailscale_ssh_options">SSH 옵션</string>
+    <string name="tailscale_ssh_username">사용자 이름</string>
+    <string name="tailscale_ssh_terminal_type">터미널 유형</string>
+    <string name="tailscale_ssh_remember_options">SSH 옵션 기억하기</string>
+    <string name="tailscale_ssh_quick_connect">빠른 연결</string>
+    <string name="tailscale_ssh_quick_connect_description">켜면 ‘도구’의 Tailscale 항목과 피어 목록의 피어 항목에서 컨텍스트 메뉴(길게 누르기)를 통해 이 피어에 빠르게 연결할 수 있습니다.\n\n다른 피어에 SSH로 연결되어 있을 때도 이 피어가 ‘새로운 세션’ 메뉴에 표시됩니다.</string>
+    <string name="tailscale_ssh_terminal_hint">‘설정’ → ‘Ghostty 구성’에서 터미널 모양을 사용자화할 수 있습니다.</string>
+    <string name="tailscale_ssh_connect_button">연결</string>
+    <string name="tailscale_ssh_connecting">연결 중…</string>
+    <string name="tailscale_ssh_no_sessions">활성 세션 없음</string>
+    <string name="terminal_session_ended">세션 종료됨</string>
+    <string name="terminal_press_any_key">아무 키나 누르세요</string>
+    <string name="tailscale_ssh_new_session">새로운 세션</string>
+    <string name="tailscale_ssh_close_session">세션 닫기</string>
+    <string name="terminal_notification_channel">터미널 알림</string>
+
+    <!-- Terminal Configuration -->
+    <string name="tailscale_terminal_config">Ghostty 구성</string>
+    <string name="tailscale_terminal_light_theme">라이트 테마</string>
+    <string name="tailscale_terminal_dark_theme">다크 테마</string>
+    <string name="tailscale_terminal_font_config">서체</string>
+    <string name="tailscale_terminal_font">서체 패밀리</string>
+    <string name="tailscale_terminal_font_size">서체 크기</string>
+    <string name="tailscale_terminal_font_system">시스템 서체</string>
+    <string name="tailscale_terminal_font_imported">가져온 서체</string>
+    <string name="tailscale_terminal_import_font">파일에서 가져오기</string>
+    <string name="tailscale_terminal_manage_fonts">가져온 서체 관리</string>
+    <string name="tailscale_terminal_manage_fonts_done">완료</string>
+    <string name="tailscale_terminal_search_themes">테마 검색</string>
+    <string name="tailscale_terminal_light_config">라이트 구성</string>
+    <string name="tailscale_terminal_dark_config">다크 구성</string>
+    <string name="tailscale_terminal_theme">테마</string>
+    <string name="tailscale_terminal_custom_config">사용자 설정 구성</string>
+    <string name="tailscale_terminal_edit_custom_config">사용자 설정 구성 편집</string>
+    <string name="tailscale_terminal_light_custom_config">라이트 사용자 설정 구성</string>
+    <string name="tailscale_terminal_dark_custom_config">다크 사용자 설정 구성</string>
+    <string name="tailscale_terminal_font_follow_theme">테마 따르기</string>
+    <string name="tailscale_terminal_import_config">파일에서 가져오기</string>
+
+    <!-- Taildrop -->
+    <plurals name="taildrop_file_count">
+        <item quantity="other">파일 %1$d개</item>
+    </plurals>
+    <string name="taildrop_send">보내기</string>
+    <string name="taildrop_receive">받기</string>
+    <string name="taildrop_files">파일</string>
+    <string name="taildrop_to">받는 기기: %1$s</string>
+    <string name="taildrop_from">보낸 기기: %1$s</string>
+    <string name="taildrop_save">저장</string>
+    <string name="taildrop_share">공유</string>
+    <string name="taildrop_delete">삭제</string>
+    <string name="taildrop_drop_zone">여기에 파일을 놓아 보내거나 탭하여 선택</string>
+    <string name="taildrop_done">완료</string>
+    <string name="taildrop_no_targets">파일을 받을 수 있는 기기 없음</string>
+    <string name="taildrop_no_files_selected">선택된 파일 없음</string>
+    <string name="taildrop_connecting">연결 중…</string>
+    <string name="taildrop_dismiss">닫기</string>
+    <string name="taildrop_open_app">sing-box 열기</string>
+    <string name="taildrop_notification_title">파일 보내는 중</string>
+
+    <!-- STUN Test -->
+    <string name="stun_test">STUN 테스트</string>
+    <string name="stun_server">서버</string>
+    <string name="stun_start">테스트 시작</string>
+    <string name="stun_cancel">테스트 취소</string>
+    <string name="stun_external_address">외부 주소</string>
+    <string name="stun_latency">지연 시간</string>
+    <string name="stun_nat_mapping">NAT 매핑</string>
+    <string name="stun_nat_filtering">NAT 필터링</string>
+    <string name="stun_nat_type_detection">NAT 유형 감지</string>
+    <string name="stun_nat_not_supported">서버에서 지원하지 않음</string>
+
+    <!-- Shared Report -->
+    <string name="report_empty">비어 있음</string>
+    <string name="report_section_reports">보고서</string>
+    <string name="report_section_files">파일</string>
+    <string name="report_delete_all">모두 삭제</string>
+    <string name="report_share">공유</string>
+    <string name="report_with_config">구성 포함</string>
+    <string name="report_with_log">로그 포함</string>
+    <string name="report_share_privacy_warning">로그와 구성 파일에는 개인적인 내용이 포함될 수 있으므로 공개해서는 안 됩니다.</string>
+    <string name="report_share_privacy_warning_config">구성 파일에는 개인적인 내용이 포함될 수 있으므로 공개해서는 안 됩니다.</string>
+    <string name="report_with_age_encryption">Project S용 age로 암호화</string>
+    <string name="report_age_encryption_description">[age](https://github.com/filosottile/age)는 현대적이고 안전한 비대칭 암호화 도구입니다. 켜면 zip 파일이 이 프로젝트의 공개 키로 암호화되므로 GitHub 이슈 등에 공개적으로 게시할 수 있습니다.</string>
+    <string name="report_metadata">메타데이터</string>
+    <string name="report_configuration">구성</string>
+    <string name="service_not_started">서비스가 시작되지 않음</string>
+    <string name="service_reload_required">변경 사항을 적용하려면 서비스를 다시 로드하세요</string>
+    <string name="service_restart_required">변경 사항을 적용하려면 서비스를 재시작하세요</string>
+
+    <!-- Crash Report -->
+    <string name="crash_report">충돌 보고서</string>
+    <string name="crash_report_go_log">Go 충돌 로그</string>
+    <string name="crash_report_jvm_log">JVM 충돌 로그</string>
+    <string name="crash_report_description">충돌이 발생하면 보고서를 받게 됩니다.</string>
+
+    <!-- OOM Report -->
+    <string name="oom_report">OOM 보고서</string>
+    <string name="oom_report_description">메모리 제한을 켜면 서비스 메모리가 제한을 초과할 때 보고서를 받게 됩니다. 보고서 수집을 수동으로 실행할 수도 있습니다.</string>
+    <string name="oom_report_fetch">메모리 보고서 가져오기</string>
+    <string name="oom_report_enable_memory_limit">메모리 제한 켜기</string>
+    <string name="oom_report_enable_memory_limit_description">서비스에 소프트 메모리 제한을 설정합니다. 서비스는 이 메모리 제한 내에 머무르기 위해 여러 처리를 수행합니다.</string>
+    <string name="oom_report_memory_limit">메모리 제한</string>
+    <string name="oom_report_kill_connections">연결 강제 종료</string>
+    <string name="oom_report_kill_connections_description">서비스 메모리가 제한을 초과하면 모든 연결을 강제 종료하여 메모리를 확보합니다.</string>
+
+    <!-- Power Report -->
+    <string name="power_report">전력 보고서</string>
+    <string name="power_report_enable">전력 보고서 켜기</string>
+    <string name="power_report_enable_description">서비스를 실행할 때마다 보고서가 저장됩니다</string>
+
+    <!-- Xposed Module -->
+    <string name="xposed_description">sing-box 권한 강화</string>
+
+    <!-- Privileged Enhancement -->
+    <string name="privilege_module_title">권한 모듈</string>
+    <string name="lsposed_module_activated">LSPosed 모듈 활성화됨</string>
+    <string name="lsposed_module_pending_update">LSPosed 모듈 업데이트 대기 중</string>
+    <string name="lsposed_module_pending_downgrade">LSPosed 모듈 다운그레이드 대기 중</string>
+    <string name="lsposed_module_not_activated">LSPosed 모듈 활성화 안 됨</string>
+    <string name="privilege_settings">권한 강화</string>
+    <string name="privilege_settings_hide_title">숨기기 설정</string>
+    <string name="privilege_settings_hide_description">선택한 앱에 대해 VPN 감지 방지</string>
+    <string name="privilege_settings_hide_manage">관리</string>
+    <string name="privilege_settings_hide_test">테스트 실행</string>
+    <string name="privilege_settings_hide_test_result">테스트 결과</string>
+    <string name="privilege_settings_hide_test_running">감지 테스트 실행 중…</string>
+    <string name="privilege_settings_hide_test_not_detected">감지되지 않음</string>
+    <string name="privilege_settings_interface_rename_title">인터페이스 이름 변경</string>
+    <string name="privilege_settings_interface_prefix">인터페이스 접두사</string>
+    <string name="privilege_settings_vpn_detection_title">VPN 감지</string>
+    <string name="privilege_settings_view_logs">로그 보기</string>
+    <string name="privilege_settings_export_debug">디버그 정보 내보내기</string>
+    <string name="privilege_settings_hook_logs_empty">로그 없음</string>
+    <string name="hook_log_error_service_unavailable">연결 서비스를 사용할 수 없습니다. 재부팅하거나 LSPosed 모듈을 활성화하세요.</string>
+    <string name="hook_log_error_transaction_failed">후크 트랜잭션이 거부되었습니다. LSPosed 모듈을 로드하려면 재부팅하세요.</string>
+    <string name="hook_log_error_remote">로그를 읽는 중 원격 오류가 발생했습니다.</string>
+    <string name="hook_log_error_protocol">로그 프로토콜이 일치하지 않습니다. LSPosed 모듈을 업데이트하려면 재부팅하세요.</string>
+    <string name="hook_log_error_unknown">알 수 없는 오류입니다.</string>
+    <string name="privilege_settings_export_debug_complete">내보내기 완료</string>
+    <string name="privilege_settings_export_debug_message">이 파일에는 개인 정보가 포함되어 있으므로 공개적으로 공유해서는 안 됩니다. 크기: %s</string>
+    <string name="privilege_settings_export_debug_failed">디버그 정보 내보내기 실패: %s</string>
+    <string name="privilege_settings_risky_app_title">경고</string>
+    <string name="privilege_settings_risky_vpn_message_single">이 앱은 VPN 앱입니다. VPN 감지를 방지하면 문제가 발생할 수 있습니다: %1$s</string>
+    <string name="privilege_settings_risky_vpn_message_multi">이 앱들은 VPN 앱입니다. VPN 감지를 방지하면 문제가 발생할 수 있습니다: %1$s</string>
+    <string name="privilege_settings_risky_management_message_single">이 앱에는 네트워크 관리 권한이 있습니다. VPN 감지를 방지하면 문제가 발생할 수 있습니다: %1$s</string>
+    <string name="privilege_settings_risky_management_message_multi">이 앱들에는 네트워크 관리 권한이 있습니다. VPN 감지를 방지하면 문제가 발생할 수 있습니다: %1$s</string>
+    <string name="privilege_module_restart_action">재부팅</string>
+    <string name="privilege_module_restart_failed">재부팅 요청 실패: %1$s</string>
+    <string name="privilege_module_restart_notification_title">재부팅 필요</string>
+    <string name="privilege_module_restart_notification_message">LSPosed 모듈이 업데이트되었습니다. 변경 사항을 적용하려면 재부팅하세요.</string>
+    <string name="privilege_module_restart_channel">LSPosed 모듈</string>
+
+    <!-- Remote Control -->
+    <string name="remote_control">원격 제어</string>
+    <string name="remote_no_servers">서버 없음</string>
+    <string name="remote_new_server">새로운 서버</string>
+    <string name="remote_edit_server">서버 편집</string>
+    <string name="remote_local_device">로컬 기기</string>
+    <string name="remote_manage_servers">서버 관리…</string>
+    <string name="remote_secret">시크릿</string>
+    <string name="remote_optional">선택 사항</string>
+    <string name="remote_connecting">연결 중…</string>
+    <string name="remote_disconnect">연결 해제</string>
+    <string name="remote_invalid_url">유효하지 않은 서버 URL: %1$s. host:port, http://host:port 또는 https://host:port 형식이어야 합니다</string>
+    <string name="remote_connect_failed">원격 서버 %1$s에 연결하지 못했습니다</string>
+    <string name="remote_disconnected_from">원격 서버 %1$s와(과) 연결이 해제되었습니다</string>
+    <string name="remote_checking">확인 중…</string>
+    <string name="remote_available">사용 가능</string>
+    <string name="remote_unavailable">사용 불가</string>
+
+    <string name="title_services">서비스</string>
+    <string name="usbip_no_server">usbip-server를 찾을 수 없음</string>
+    <string name="usbip_no_devices">이 usbip-server를 통해 공유할 USB 기기를 선택하세요.</string>
+    <string name="usbip_no_usb_devices">연결된 USB 기기 없음</string>
+    <string name="usbip_connect_device">USB 기기 연결</string>
+    <string name="usbip_detach">분리</string>
+    <string name="usbip_state_attaching">연결 중…</string>
+    <string name="usbip_state_ready">준비됨</string>
+    <string name="usbip_state_error">오류</string>
+    <string name="usbip_state_idle">유휴</string>
+    <string name="usbip_state_attached">연결됨</string>
+    <string name="usbip_state_unavailable">사용 불가</string>
+    <string name="usbip_identity">식별 정보</string>
+    <string name="usbip_connection">연결</string>
+    <string name="usbip_class_interfaces">클래스 및 인터페이스</string>
+    <string name="usbip_product">제품</string>
+    <string name="usbip_serial">일련번호</string>
+    <string name="usbip_version">버전</string>
+    <string name="usbip_bus_id">버스 ID</string>
+    <string name="usbip_backend">백엔드</string>
+    <string name="usbip_speed">속도</string>
+    <string name="usbip_bus_device">버스 / 기기</string>
+    <string name="usbip_device_class">기기 클래스</string>
+    <string name="usbip_configuration">구성</string>
+    <string name="usbip_interface">인터페이스 %1$d</string>
+    <string name="usbip_notification_title">USB/IP 공유</string>
+    <plurals name="usbip_notification_text">
+        <item quantity="other">USB 기기 %1$d개 공유 중</item>
+    </plurals>
+
+    <string name="endpoint_status">상태</string>
+    <string name="endpoint_state">상태</string>
+    <string name="endpoint_authentication">인증</string>
+    <string name="endpoint_open_auth_url">인증 URL 열기</string>
+    <string name="endpoint_open_auth_url_qr_code">인증 URL QR 코드 보기</string>
+    <string name="endpoint_server">서버</string>
+    <string name="endpoint_network">네트워크</string>
+    <string name="endpoint_cipher">암호화 방식</string>
+    <string name="endpoint_flavor">프로토콜 유형</string>
+    <string name="endpoint_transport">전송</string>
+    <string name="endpoint_connected">연결됨</string>
+    <string name="endpoint_username">사용자 이름</string>
+    <string name="endpoint_password">암호</string>
+    <string name="endpoint_response">응답</string>
+    <string name="endpoint_submit">제출</string>
+    <string name="endpoint_continue">계속</string>
+    <string name="endpoint_verifying">확인 중</string>
+    <string name="endpoint_globalprotect_sso_unsupported_android">Android에서는 GlobalProtect SAML 브라우저 인증을 지원하지 않습니다.</string>
+    <string name="endpoint_browser_cookie_missing">브라우저 인증이 완료되었지만 필요한 VPN 쿠키가 없습니다.</string>
+    <string name="endpoint_browser_navigation_failed">브라우저 탐색 실패: %1$s</string>
+    <string name="endpoint_browser_too_many_windows">인증 페이지에서 너무 많은 브라우저 창을 열었습니다.</string>
+    <string name="endpoint_browser_profile_unavailable">이 기기에서는 브라우저 인증을 사용할 수 없습니다.</string>
+</resources>
