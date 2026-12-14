@@ -24,9 +24,9 @@ class HookLogViewModel : BaseLogViewModel() {
             if (result.failure != null) {
                 val detail = buildErrorMessage(context, result)
                 allLogs.clear()
+                updateDisplayedLogs()
                 _uiState.update {
                     it.copy(
-                        logs = emptyList(),
                         isConnected = false,
                         errorTitle = context.getString(R.string.error_title),
                         errorMessage = detail,
@@ -39,7 +39,6 @@ class HookLogViewModel : BaseLogViewModel() {
             allLogs.addAll(logs)
             _uiState.update {
                 it.copy(
-                    logs = emptyList(),
                     isConnected = true,
                     errorTitle = null,
                     errorMessage = null,
@@ -57,7 +56,7 @@ class HookLogViewModel : BaseLogViewModel() {
         private const val ANSI_WHITE = "\u001B[37m"
     }
 
-    private fun processLogEntry(entry: LogEntry): ProcessedLogEntry {
+    private fun processLogEntry(entry: LogEntry): LogEntryData {
         val level = when (entry.level) {
             LogEntry.LEVEL_DEBUG -> LogLevel.DEBUG
             LogEntry.LEVEL_INFO -> LogLevel.INFO
@@ -82,10 +81,11 @@ class HookLogViewModel : BaseLogViewModel() {
                 append("\n").append(entry.stackTrace)
             }
         }
-        return ProcessedLogEntry(
+        return LogEntryData(
             id = logIdGenerator.incrementAndGet(),
-            entry = LogEntryData(level, AnsiColorUtils.stripAnsi(message)),
-            annotatedString = AnsiColorUtils.ansiToAnnotatedString(message),
+            level = level,
+            message = message,
+            searchText = AnsiColorUtils.stripAnsi(message),
         )
     }
 
