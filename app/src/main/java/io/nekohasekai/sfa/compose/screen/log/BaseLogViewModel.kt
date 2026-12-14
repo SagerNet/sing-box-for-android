@@ -1,5 +1,6 @@
 package io.nekohasekai.sfa.compose.screen.log
 
+import androidx.compose.runtime.mutableStateListOf
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import io.nekohasekai.sfa.compose.util.AnsiColorUtils
@@ -9,9 +10,9 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.debounce
 import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
-import java.util.LinkedList
 import java.util.concurrent.atomic.AtomicLong
 
 @OptIn(FlowPreview::class)
@@ -27,17 +28,21 @@ abstract class BaseLogViewModel :
     protected val _scrollToBottomTrigger = MutableStateFlow(0)
     override val scrollToBottomTrigger: StateFlow<Int> = _scrollToBottomTrigger.asStateFlow()
 
-    protected val _searchQueryInternal = MutableStateFlow("")
     protected val logIdGenerator = AtomicLong(0)
-    protected val allLogs = LinkedList<ProcessedLogEntry>()
+    protected val allLogs = ArrayDeque<LogEntryData>()
+    private val displayedLogs = mutableStateListOf<LogEntryData>()
+    override val logs: List<LogEntryData> get() = displayedLogs.toList()
+
+    private var levelPriority = LogLevel.Default.priority
+    private var searchQuery = ""
 
     init {
         viewModelScope.launch {
-            _searchQueryInternal
-                .debounce(300)
+            uiState.map { it.searchQuery }
                 .distinctUntilChanged()
-                .collect {
-                    updateDisplayedLogs()
+                .debounce(300)
+                .collect { query ->
+                    if (query != searchQuery) updateDisplayedLogs()
                 }
         }
     }
@@ -58,7 +63,6 @@ abstract class BaseLogViewModel :
 
     override fun updateSearchQuery(query: String) {
         _uiState.update { it.copy(searchQuery = query) }
-        _searchQueryInternal.value = query
     }
 
     override fun setLogLevel(level: LogLevel) {
@@ -112,42 +116,43 @@ abstract class BaseLogViewModel :
     }
 
     override fun getSelectedLogsText(): String {
-        val state = _uiState.value
-        return state.selectedLogIndices
+        val entries = logs
+        return _uiState.value.selectedLogIndices
             .sorted()
             .mapNotNull { index ->
-                state.logs.getOrNull(index)?.entry?.message?.let { AnsiColorUtils.stripAnsi(it) }
+                entries.getOrNull(index)?.message?.let { AnsiColorUtils.stripAnsi(it) }
             }
             .joinToString("\n")
     }
 
-    override fun getAllLogsText(): String = _uiState.value.logs.joinToString("\n") { AnsiColorUtils.stripAnsi(it.entry.message) }
+    override fun getAllLogsText(): String = logs.joinToString("\n") { AnsiColorUtils.stripAnsi(it.message) }
+
+    private fun matches(log: LogEntryData): Boolean = log.level.priority <= levelPriority &&
+        (searchQuery.isEmpty() || log.searchText.contains(searchQuery, ignoreCase = true))
+
+    protected fun appendLogEntries(entries: List<LogEntryData>, maxLines: Int): Boolean {
+        var removed = 0
+        while (allLogs.size + entries.size > maxLines) {
+            if (allLogs.removeFirst() === displayedLogs.getOrNull(removed)) removed++
+        }
+        allLogs.addAll(entries)
+        if (removed > 0) displayedLogs.subList(0, removed).clear()
+        val added = entries.filter(::matches)
+        if (added.isEmpty()) return false
+        displayedLogs.addAll(added)
+        return true
+    }
 
     protected fun updateDisplayedLogs() {
-        val currentState = _uiState.value
-        val levelPriority =
-            if (currentState.filterLogLevel != LogLevel.Default) {
-                currentState.filterLogLevel.priority
-            } else {
-                currentState.defaultLogLevel.priority
-            }
-        val searchQuery = currentState.searchQuery
-
-        val logsToDisplay =
-            allLogs.asSequence()
-                .filter { log -> log.entry.level.priority <= levelPriority }
-                .filter { log ->
-                    searchQuery.isEmpty() || log.entry.message.contains(searchQuery, ignoreCase = true)
-                }
-                .toList()
-
-        val selectionCleared =
-            if (_uiState.value.isSelectionMode && _uiState.value.logs != logsToDisplay) {
-                emptySet<Int>()
-            } else {
-                _uiState.value.selectedLogIndices
-            }
-
-        _uiState.update { it.copy(logs = logsToDisplay, selectedLogIndices = selectionCleared) }
+        val state = _uiState.value
+        levelPriority = if (state.filterLogLevel == LogLevel.Default) state.defaultLogLevel.priority else state.filterLogLevel.priority
+        searchQuery = state.searchQuery
+        val filtered = allLogs.filter(::matches)
+        if (logs == filtered) return
+        displayedLogs.clear()
+        displayedLogs.addAll(filtered)
+        if (state.isSelectionMode) {
+            _uiState.update { it.copy(selectedLogIndices = emptySet()) }
+        }
     }
 }

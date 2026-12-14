@@ -15,17 +15,20 @@ import io.nekohasekai.sfa.utils.CommandClient
 import io.nekohasekai.sfa.utils.CommandTarget
 import io.nekohasekai.sfa.utils.RemoteControlManager
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.conflate
 import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.flowOn
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import java.util.concurrent.atomic.AtomicLong
 
 data class ConnectionsUiState(
     val connections: List<Connection> = emptyList(),
-    val allConnections: List<Connection> = emptyList(),
     val isLoading: Boolean = false,
     val stateFilter: ConnectionStateFilter = ConnectionStateFilter.Active,
     val sort: ConnectionSort = ConnectionSort.ByDate,
@@ -55,7 +58,7 @@ class ConnectionsViewModel :
 
     private var connectionsStore: Connections? = null
     private val connectionsLock = Any()
-    private val connectionsGeneration = AtomicLong(0)
+    private val connectionUpdates = MutableStateFlow(0L)
 
     override fun createInitialState() = ConnectionsUiState()
 
@@ -103,16 +106,7 @@ class ConnectionsViewModel :
             return
         }
         if (status != Status.Started) {
-            withContext(Dispatchers.Default) {
-                synchronized(connectionsLock) {
-                    connectionsStore?.close()
-                    connectionsStore = null
-                    connectionsGeneration.incrementAndGet()
-                }
-            }
-            updateState {
-                copy(connections = emptyList(), allConnections = emptyList(), isLoading = false)
-            }
+            clearConnections()
         }
     }
 
@@ -127,17 +121,14 @@ class ConnectionsViewModel :
 
     fun setStateFilter(filter: ConnectionStateFilter) {
         updateState { copy(stateFilter = filter) }
-        requestConnectionsRefresh()
     }
 
     fun setSort(sort: ConnectionSort) {
         updateState { copy(sort = sort) }
-        requestConnectionsRefresh()
     }
 
     fun setSearchText(text: String) {
         updateState { copy(searchText = text) }
-        requestConnectionsRefresh()
     }
 
     fun toggleSearch() {
@@ -147,9 +138,6 @@ class ConnectionsViewModel :
                 isSearchActive = newSearchActive,
                 searchText = if (newSearchActive) searchText else "",
             )
-        }
-        if (!newSearchActive) {
-            requestConnectionsRefresh()
         }
     }
 
@@ -180,98 +168,47 @@ class ConnectionsViewModel :
     }
 
     override fun onDisconnected() {
-        viewModelScope.launch(Dispatchers.Default) {
+        viewModelScope.launch { clearConnections() }
+    }
+
+    private suspend fun clearConnections() {
+        val revision = withContext(Dispatchers.Default) {
             synchronized(connectionsLock) {
                 connectionsStore?.close()
                 connectionsStore = null
-                connectionsGeneration.incrementAndGet()
+                connectionUpdates.update { it + 1 }
+                connectionUpdates.value
             }
-            withContext(Dispatchers.Main) {
-                updateState {
-                    copy(connections = emptyList(), allConnections = emptyList(), isLoading = false)
-                }
-            }
+        }
+        if (revision == connectionUpdates.value) {
+            updateState { copy(connections = emptyList(), isLoading = false) }
         }
     }
 
     override fun writeConnectionEvents(events: ConnectionEvents) {
-        val generation = connectionsGeneration.get()
-        val snapshot = synchronized(connectionsLock) {
+        synchronized(connectionsLock) {
             val store = connectionsStore ?: checkNotNull(newConnections()).also { connectionsStore = it }
             store.applyEvents(events)
-            buildConnectionLists(store, uiState.value)
+            connectionUpdates.update { it + 1 }
         }
-        if (connectionsGeneration.get() != generation) {
-            return
-        }
-        viewModelScope.launch(Dispatchers.Main) {
-            if (connectionsGeneration.get() != generation) {
-                return@launch
+    }
+
+    suspend fun collectConnections() {
+        val query = uiState.map { Triple(it.stateFilter, it.sort, it.searchText) }.distinctUntilChanged()
+        combine(connectionUpdates, query) { revision, (filter, sort, search) ->
+            val page = synchronized(connectionsLock) {
+                connectionsStore?.query(filter.libboxValue, sort.libboxValue, search, 0)
             }
-            updateState {
-                copy(
-                    connections = snapshot.connections,
-                    allConnections = snapshot.allConnections,
-                    isLoading = false,
-                )
+            revision to page?.items?.map { Connection.from(it) }
+        }.flowOn(Dispatchers.Default).conflate().collect { (revision, items) ->
+            if (items != null && revision == connectionUpdates.value) {
+                updateState { copy(connections = items, isLoading = false) }
             }
         }
     }
 
-    private fun requestConnectionsRefresh() {
-        viewModelScope.launch(Dispatchers.Default) {
-            val generation = connectionsGeneration.get()
-            val snapshot = synchronized(connectionsLock) {
-                val store = connectionsStore ?: return@synchronized null
-                buildConnectionLists(store, uiState.value)
-            } ?: return@launch
-            if (connectionsGeneration.get() != generation) {
-                return@launch
-            }
-            withContext(Dispatchers.Main) {
-                if (connectionsGeneration.get() != generation) {
-                    return@withContext
-                }
-                updateState {
-                    copy(
-                        connections = snapshot.connections,
-                        allConnections = snapshot.allConnections,
-                        isLoading = false,
-                    )
-                }
-            }
-        }
-    }
-
-    private fun buildConnectionLists(
-        connections: Connections,
-        currentState: ConnectionsUiState,
-    ): ConnectionLists {
-        val allConnectionList = connections.list()
-            .filter { it.outboundType != "dns" }
-            .map { Connection.from(it) }
-
-        connections.filterState(currentState.stateFilter.libboxValue)
-
-        when (currentState.sort) {
-            ConnectionSort.ByDate -> connections.sortByDate()
-            ConnectionSort.ByTraffic -> connections.sortByTraffic()
-            ConnectionSort.ByTrafficTotal -> connections.sortByTrafficTotal()
-        }
-
-        val connectionList = connections.list()
-            .filter { it.outboundType != "dns" }
-            .map { Connection.from(it) }
-            .filter { it.performSearch(currentState.searchText) }
-
-        return ConnectionLists(
-            connections = connectionList,
-            allConnections = allConnectionList,
-        )
-    }
-
-    private data class ConnectionLists(
-        val connections: List<Connection>,
-        val allConnections: List<Connection>,
-    )
+    fun connectionDetails(id: String): Flow<Connection?> = connectionUpdates.map {
+        val connection = synchronized(connectionsLock) { connectionsStore?.get(id) }
+        connection?.takeIf { it.id.isNotEmpty() }?.let { Connection.from(it) }
+    }.flowOn(Dispatchers.Default)
 }

@@ -2,7 +2,6 @@ package io.nekohasekai.sfa.compose.screen.log
 
 import androidx.lifecycle.viewModelScope
 import io.nekohasekai.libbox.LogEntry
-import io.nekohasekai.sfa.compose.util.AnsiColorUtils
 import io.nekohasekai.sfa.constant.Status
 import io.nekohasekai.sfa.utils.AppLifecycleObserver
 import io.nekohasekai.sfa.utils.CommandClient
@@ -15,7 +14,6 @@ import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import java.util.LinkedList
 
 class LogViewModel :
     BaseLogViewModel(),
@@ -24,7 +22,7 @@ class LogViewModel :
         private val maxLines = 3000
     }
 
-    private val bufferedLogs = LinkedList<ProcessedLogEntry>()
+    private val bufferedLogs = ArrayDeque<LogEntryData>()
     private val commandClient =
         CommandClient(
             scope = viewModelScope,
@@ -59,13 +57,10 @@ class LogViewModel :
 
     private data class SessionTarget(val connect: Boolean, val remoteServerId: Long?)
 
-    private fun processLogEntry(entry: LogEntry): ProcessedLogEntry {
-        val level = LogLevel.entries.find { it.priority == entry.level } ?: LogLevel.Default
-        return ProcessedLogEntry(
-            id = logIdGenerator.incrementAndGet(),
-            entry = LogEntryData(level = level, message = entry.message),
-            annotatedString = AnsiColorUtils.ansiToAnnotatedString(entry.message),
-        )
+    private fun processLogEntry(entry: LogEntry): LogEntryData {
+        val priority = entry.level
+        val level = LogLevel.entries.find { it.priority == priority } ?: LogLevel.Default
+        return LogEntryData(logIdGenerator.incrementAndGet(), level, entry.message)
     }
 
     override fun updateServiceStatus(status: Status) {
@@ -127,48 +122,26 @@ class LogViewModel :
     }
 
     override fun appendLogs(message: List<LogEntry>) {
-        val processedLogs = message.map { processLogEntry(it) }
+        if (message.isEmpty()) return
+        val first = (message.size - maxLines).coerceAtLeast(0)
+        val entries = message.subList(first, message.size).map(::processLogEntry)
         viewModelScope.launch(Dispatchers.Main) {
-            if (_uiState.value.isPaused) {
-                bufferedLogs.addAll(processedLogs)
-            } else {
-                val totalSize = allLogs.size + processedLogs.size
-                val removeCount = (totalSize - maxLines).coerceAtLeast(0)
-
-                if (removeCount > 0) {
-                    repeat(removeCount) {
-                        allLogs.removeFirst()
-                    }
-                }
-
-                allLogs.addAll(processedLogs)
-                updateDisplayedLogs()
-
-                if (_autoScrollEnabled.value && !_uiState.value.isPaused && !_uiState.value.isSearchActive) {
-                    scrollToBottom()
-                }
+            val state = _uiState.value
+            if (state.isPaused) {
+                while (bufferedLogs.size + entries.size > maxLines) bufferedLogs.removeFirst()
+                bufferedLogs.addAll(entries)
+            } else if (appendLogEntries(entries, maxLines) && _autoScrollEnabled.value && !state.isSearchActive) {
+                scrollToBottom()
             }
         }
     }
 
     override fun togglePause() {
-        val currentState = _uiState.value
-        if (currentState.isPaused && bufferedLogs.isNotEmpty()) {
-            val totalSize = allLogs.size + bufferedLogs.size
-            val removeCount = (totalSize - maxLines).coerceAtLeast(0)
-
-            if (removeCount > 0) {
-                repeat(removeCount) {
-                    allLogs.removeFirst()
-                }
-            }
-
-            allLogs.addAll(bufferedLogs)
+        if (_uiState.value.isPaused && bufferedLogs.isNotEmpty()) {
+            appendLogEntries(bufferedLogs, maxLines)
             bufferedLogs.clear()
         }
-
         _uiState.update { it.copy(isPaused = !it.isPaused) }
-        updateDisplayedLogs()
     }
 
     override fun onCleared() {
