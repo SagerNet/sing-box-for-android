@@ -115,7 +115,6 @@ import io.nekohasekai.sfa.compose.component.ServiceStatusBar
 import io.nekohasekai.sfa.compose.component.SnackbarHost
 import io.nekohasekai.sfa.compose.component.UpdateAvailableDialog
 import io.nekohasekai.sfa.compose.component.UptimeText
-import io.nekohasekai.sfa.compose.model.Connection
 import io.nekohasekai.sfa.compose.navigation.NavHost
 import io.nekohasekai.sfa.compose.navigation.NewProfileArgs
 import io.nekohasekai.sfa.compose.navigation.ProfileRoutes
@@ -125,6 +124,7 @@ import io.nekohasekai.sfa.compose.screen.configuration.ProfileImportHandler
 import io.nekohasekai.sfa.compose.screen.connections.ConnectionDetailsScreen
 import io.nekohasekai.sfa.compose.screen.connections.ConnectionsPage
 import io.nekohasekai.sfa.compose.screen.connections.ConnectionsViewModel
+import io.nekohasekai.sfa.compose.screen.connections.rememberConnectionDetails
 import io.nekohasekai.sfa.compose.screen.dashboard.DashboardViewModel
 import io.nekohasekai.sfa.compose.screen.dashboard.GroupsCard
 import io.nekohasekai.sfa.compose.screen.dashboard.groups.GroupsViewModel
@@ -1364,9 +1364,6 @@ class MainActivity :
                     }
                 },
             )
-            val groupsUiState by groupsViewModel.uiState.collectAsState()
-            val allCollapsed = groupsUiState.expandedGroups.isEmpty()
-
             ModalBottomSheet(
                 onDismissRequest = { showGroupsSheet = false },
                 sheetState = groupsSheetState,
@@ -1383,7 +1380,7 @@ class MainActivity :
                         serviceStatus = currentServiceStatus,
                         commandClient = dashboardViewModel.commandClient,
                         viewModel = groupsViewModel,
-                        listHeaderContent = {
+                        listHeaderContent = { hasGroups, allCollapsed ->
                             Row(
                                 modifier =
                                 Modifier
@@ -1398,7 +1395,7 @@ class MainActivity :
                                     fontWeight = FontWeight.Medium,
                                     color = MaterialTheme.colorScheme.onSurface,
                                 )
-                                if (groupsUiState.groups.isNotEmpty()) {
+                                if (hasGroups) {
                                     IconButton(onClick = { groupsViewModel.toggleAllGroups() }) {
                                         Icon(
                                             imageVector = if (allCollapsed) {
@@ -1427,16 +1424,7 @@ class MainActivity :
         if (showConnectionsSheet && !useNavigationRail) {
             val connectionsSheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
             val connectionsViewModel: ConnectionsViewModel = viewModel()
-            val connectionsUiState by connectionsViewModel.uiState.collectAsState()
             var selectedConnectionId by remember { mutableStateOf<String?>(null) }
-            val selectedConnection = connectionsUiState.allConnections.find { it.id == selectedConnectionId }
-            var cachedConnection by remember { mutableStateOf<Connection?>(null) }
-            if (selectedConnection != null) {
-                cachedConnection = selectedConnection
-            } else if (selectedConnectionId != null && cachedConnection?.isActive == true) {
-                cachedConnection = cachedConnection?.copy(closedAt = System.currentTimeMillis())
-            }
-            val displayConnection = if (selectedConnectionId != null) cachedConnection else null
 
             LaunchedEffect(Unit) {
                 connectionsViewModel.setVisible(true)
@@ -1462,6 +1450,7 @@ class MainActivity :
                         .fillMaxWidth()
                         .fillMaxHeight(),
                 ) {
+                    val displayConnection = selectedConnectionId?.let { rememberConnectionDetails(connectionsViewModel, it) }
                     if (displayConnection != null) {
                         BackHandler {
                             selectedConnectionId = null

@@ -42,6 +42,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
@@ -63,10 +64,12 @@ import io.nekohasekai.sfa.compat.rememberOverscrollEffectCompat
 import io.nekohasekai.sfa.compose.model.Connection
 import io.nekohasekai.sfa.compose.model.ConnectionSort
 import io.nekohasekai.sfa.compose.model.ConnectionStateFilter
+import io.nekohasekai.sfa.compose.shared.rememberAppIconCache
 import io.nekohasekai.sfa.compose.topbar.LocalScaffoldPadding
 import io.nekohasekai.sfa.compose.topbar.OverrideTopBar
 import io.nekohasekai.sfa.compose.util.rememberSheetDismissFromContentOnlyIfGestureStartedAtTopModifier
 import io.nekohasekai.sfa.constant.Status
+import io.nekohasekai.sfa.utils.RemoteControlManager
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -297,6 +300,21 @@ fun ConnectionsPage(
     }
 }
 
+@Composable
+internal fun rememberConnectionDetails(viewModel: ConnectionsViewModel, connectionId: String): Connection? {
+    val initial = remember(viewModel, connectionId) { viewModel.uiState.value.connections.find { it.id == connectionId } }
+    val connection by produceState(initial, viewModel, connectionId) {
+        viewModel.connectionDetails(connectionId).collect { latest ->
+            if (latest != null) {
+                value = latest
+            } else if (value?.isActive == true) {
+                value = value?.copy(closedAt = System.currentTimeMillis())
+            }
+        }
+    }
+    return connection
+}
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ConnectionDetailsRoute(
@@ -306,16 +324,7 @@ fun ConnectionDetailsRoute(
     onBack: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    val uiState by viewModel.uiState.collectAsState()
-    val connection =
-        uiState.allConnections.find { it.id == connectionId }
-            ?: uiState.connections.find { it.id == connectionId }
-    var cachedConnection by remember { mutableStateOf(connection) }
-    if (connection != null) {
-        cachedConnection = connection
-    } else if (cachedConnection?.isActive == true) {
-        cachedConnection = cachedConnection?.copy(closedAt = System.currentTimeMillis())
-    }
+    val connection = rememberConnectionDetails(viewModel, connectionId)
 
     OverrideTopBar {
         TopAppBar(
@@ -329,7 +338,7 @@ fun ConnectionDetailsRoute(
                 }
             },
             actions = {
-                if (cachedConnection?.isActive == true) {
+                if (connection?.isActive == true) {
                     IconButton(onClick = { viewModel.closeConnection(connectionId) }) {
                         Icon(
                             imageVector = Icons.Default.Close,
@@ -341,11 +350,8 @@ fun ConnectionDetailsRoute(
         )
     }
 
-    LaunchedEffect(Unit) {
+    DisposableEffect(viewModel) {
         viewModel.setVisible(true)
-    }
-
-    DisposableEffect(Unit) {
         onDispose {
             viewModel.setVisible(false)
         }
@@ -355,14 +361,14 @@ fun ConnectionDetailsRoute(
         viewModel.updateServiceStatus(serviceStatus)
     }
 
-    if (cachedConnection == null) {
+    if (connection == null) {
         LaunchedEffect(connectionId) {
             onBack()
         }
         Box(modifier = modifier.fillMaxSize())
     } else {
         ConnectionDetailsScreen(
-            connection = cachedConnection!!,
+            connection = connection,
             onBack = onBack,
             onClose = { viewModel.closeConnection(connectionId) },
             modifier = modifier,
@@ -382,11 +388,12 @@ fun ConnectionsScreen(
 ) {
     val uiState by viewModel.uiState.collectAsState()
 
-    LaunchedEffect(Unit) {
-        viewModel.setVisible(true)
+    LaunchedEffect(viewModel) {
+        viewModel.collectConnections()
     }
 
-    DisposableEffect(Unit) {
+    DisposableEffect(viewModel) {
+        viewModel.setVisible(true)
         onDispose {
             viewModel.setVisible(false)
         }
@@ -396,6 +403,8 @@ fun ConnectionsScreen(
         viewModel.updateServiceStatus(serviceStatus)
     }
 
+    val remoteServer by RemoteControlManager.remoteServer.collectAsState()
+    val iconCache = if (remoteServer == null) rememberAppIconCache() else null
     val lazyListState = rememberSaveable(saver = LazyListState.Saver) { LazyListState() }
     val emptyMessage =
         when {
@@ -498,6 +507,7 @@ fun ConnectionsScreen(
                     ) { connection ->
                         ConnectionItem(
                             connection = connection,
+                            iconCache = iconCache,
                             onClick = { onConnectionClick(connection) },
                             onClose = { viewModel.closeConnection(connection.id) },
                         )
@@ -581,6 +591,7 @@ fun ConnectionsScreen(
                         ) { connection ->
                             ConnectionItem(
                                 connection = connection,
+                                iconCache = iconCache,
                                 onClick = { onConnectionClick(connection) },
                                 onClose = { viewModel.closeConnection(connection.id) },
                             )

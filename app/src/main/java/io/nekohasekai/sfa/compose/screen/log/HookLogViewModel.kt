@@ -56,7 +56,7 @@ class HookLogViewModel : BaseLogViewModel() {
         private const val ANSI_WHITE = "\u001B[37m"
     }
 
-    private fun processLogEntry(entry: LogEntry): ProcessedLogEntry {
+    private fun processLogEntry(entry: LogEntry): LogEntryData {
         val level = when (entry.level) {
             LogEntry.LEVEL_DEBUG -> LogLevel.DEBUG
             LogEntry.LEVEL_INFO -> LogLevel.INFO
@@ -81,10 +81,11 @@ class HookLogViewModel : BaseLogViewModel() {
                 append("\n").append(entry.stackTrace)
             }
         }
-        return ProcessedLogEntry(
+        return LogEntryData(
             id = logIdGenerator.incrementAndGet(),
-            entry = LogEntryData(level, AnsiColorUtils.stripAnsi(message)),
-            annotatedString = AnsiColorUtils.ansiToAnnotatedString(message),
+            level = level,
+            message = message,
+            searchText = AnsiColorUtils.stripAnsi(message),
         )
     }
 

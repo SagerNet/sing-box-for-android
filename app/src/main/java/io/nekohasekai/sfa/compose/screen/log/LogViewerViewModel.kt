@@ -5,6 +5,7 @@ import kotlinx.coroutines.flow.StateFlow
 
 interface LogViewerViewModel {
     val uiState: StateFlow<LogUiState>
+    val logs: List<LogEntryData>
     val scrollToBottomTrigger: StateFlow<Int>
     val isAtBottom: StateFlow<Boolean>
 

@@ -47,6 +47,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.core.graphics.drawable.toBitmap
 import io.nekohasekai.sfa.R
+import io.nekohasekai.sfa.vendor.PackageQueryManager
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
@@ -103,12 +104,17 @@ class AppIconCache(
     operator fun get(packageName: String): ImageBitmap? = icons[packageName]
 
     suspend fun load(packageCache: PackageCache): ImageBitmap = withContext(packageResourceDispatcher) {
-        val icon =
-            packageCache.appInfo.loadIcon(packageManager)
-                .toBitmap(sizePx, sizePx)
-                .asImageBitmap()
-        icons.put(packageCache.packageName, icon)
-        icon
+        loadIcon(packageCache.appInfo)
+    }
+
+    suspend fun load(packageName: String): ImageBitmap? = withContext(packageResourceDispatcher) {
+        icons[packageName] ?: PackageQueryManager.getApplicationInfo(packageName)?.let(::loadIcon)
+    }
+
+    private fun loadIcon(info: ApplicationInfo): ImageBitmap {
+        val icon = info.loadIcon(packageManager).toBitmap(sizePx, sizePx).asImageBitmap()
+        icons.put(info.packageName, icon)
+        return icon
     }
 }
 

@@ -28,6 +28,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -90,6 +91,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.input.ImeAction
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.content.FileProvider
@@ -102,6 +104,7 @@ import io.nekohasekai.sfa.compose.component.RemoteControlMenuItems
 import io.nekohasekai.sfa.compose.component.rememberRemoteServers
 import io.nekohasekai.sfa.compose.topbar.LocalScaffoldPadding
 import io.nekohasekai.sfa.compose.topbar.OverrideTopBar
+import io.nekohasekai.sfa.compose.util.AnsiColorUtils
 import io.nekohasekai.sfa.compose.util.ensureContrast
 import io.nekohasekai.sfa.constant.Status
 import io.nekohasekai.sfa.utils.RemoteControlManager
@@ -131,7 +134,7 @@ fun LogScreen(
 ) {
     val resolvedViewModel = viewModel ?: viewModel<LogViewModel>()
     val uiState by resolvedViewModel.uiState.collectAsState()
-    val hasVisibleLogs = uiState.logs.isNotEmpty()
+    val hasVisibleLogs by remember(resolvedViewModel) { derivedStateOf { resolvedViewModel.logs.isNotEmpty() } }
     val context = LocalContext.current
     val windowSizeClass = currentWindowAdaptiveInfo().windowSizeClass
     val isTablet = windowSizeClass.isWidthAtLeastBreakpointCompat(WindowSizeClassCompat.WIDTH_DP_MEDIUM_LOWER_BOUND)
@@ -270,13 +273,7 @@ fun LogScreen(
         }
     }
 
-    // Handle scroll to bottom requests from ViewModel
-    val scrollToBottomTrigger by resolvedViewModel.scrollToBottomTrigger.collectAsState()
-    LaunchedEffect(scrollToBottomTrigger) {
-        if (scrollToBottomTrigger > 0 && uiState.logs.isNotEmpty()) {
-            listState.animateScrollToItem(uiState.logs.size - 1)
-        }
-    }
+    ObserveLogScroll(resolvedViewModel, listState)
 
     // Update service status in ViewModel
     LaunchedEffect(serviceStatus) {
@@ -516,41 +513,13 @@ fun LogScreen(
                     showStatusBar -> 74.dp
                     else -> 0.dp
                 }
-                LazyColumn(
-                    state = listState,
-                    modifier = Modifier.fillMaxSize(),
-                    contentPadding =
-                    PaddingValues(
-                        start = 8.dp,
-                        end = 8.dp,
-                        top = 8.dp,
-                        bottom = scaffoldPadding.calculateBottomPadding() + bottomPadding + 8.dp,
-                    ),
-                    verticalArrangement = Arrangement.spacedBy(2.dp),
-                ) {
-                    itemsIndexed(
-                        items = uiState.logs,
-                        key = { _, log -> log.id },
-                    ) { index, log ->
-                        LogItem(
-                            annotatedString = log.annotatedString,
-                            index = index,
-                            isSelected = uiState.selectedLogIndices.contains(index),
-                            isSelectionMode = uiState.isSelectionMode,
-                            onLongClick = {
-                                if (!uiState.isSelectionMode) {
-                                    resolvedViewModel.toggleSelectionMode()
-                                    resolvedViewModel.toggleLogSelection(index)
-                                }
-                            },
-                            onClick = {
-                                if (uiState.isSelectionMode) {
-                                    resolvedViewModel.toggleLogSelection(index)
-                                }
-                            },
-                        )
-                    }
-                }
+                LogList(
+                    viewModel = resolvedViewModel,
+                    listState = listState,
+                    isSelectionMode = uiState.isSelectionMode,
+                    selectedLogIndices = uiState.selectedLogIndices,
+                    bottomPadding = scaffoldPadding.calculateBottomPadding() + bottomPadding + 8.dp,
+                )
             }
         } // Close Column
 
@@ -882,11 +851,57 @@ fun LogScreen(
     } // Close Box that contains Column, Options Menu and FAB
 }
 
+@Composable
+private fun ObserveLogScroll(viewModel: LogViewerViewModel, listState: LazyListState) {
+    val scrollToBottomTrigger by viewModel.scrollToBottomTrigger.collectAsState()
+    LaunchedEffect(scrollToBottomTrigger) {
+        if (scrollToBottomTrigger > 0) {
+            val lastIndex = viewModel.logs.lastIndex
+            if (lastIndex >= 0) listState.animateScrollToItem(lastIndex)
+        }
+    }
+}
+
+@Composable
+private fun LogList(
+    viewModel: LogViewerViewModel,
+    listState: LazyListState,
+    isSelectionMode: Boolean,
+    selectedLogIndices: Set<Int>,
+    bottomPadding: Dp,
+) {
+    LazyColumn(
+        state = listState,
+        modifier = Modifier.fillMaxSize(),
+        contentPadding = PaddingValues(start = 8.dp, end = 8.dp, top = 8.dp, bottom = bottomPadding),
+        verticalArrangement = Arrangement.spacedBy(2.dp),
+    ) {
+        itemsIndexed(
+            items = viewModel.logs,
+            key = { _, log -> log.id },
+        ) { index, log ->
+            LogItem(
+                message = log.message,
+                isSelected = selectedLogIndices.contains(index),
+                isSelectionMode = isSelectionMode,
+                onLongClick = {
+                    if (!isSelectionMode) {
+                        viewModel.toggleSelectionMode()
+                        viewModel.toggleLogSelection(index)
+                    }
+                },
+                onClick = {
+                    if (isSelectionMode) viewModel.toggleLogSelection(index)
+                },
+            )
+        }
+    }
+}
+
 @OptIn(ExperimentalFoundationApi::class)
 @Composable
-fun LogItem(
-    annotatedString: AnnotatedString,
-    index: Int,
+private fun LogItem(
+    message: String,
     isSelected: Boolean,
     isSelectionMode: Boolean,
     onLongClick: () -> Unit,
@@ -899,7 +914,9 @@ fun LogItem(
             MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.3f)
         }
     val background = containerColor.compositeOver(MaterialTheme.colorScheme.background)
+    val annotatedString = remember(message) { AnsiColorUtils.ansiToAnnotatedString(message) }
     val text = remember(annotatedString, background) {
+        if (annotatedString.spanStyles.isEmpty()) return@remember annotatedString
         AnnotatedString(
             annotatedString.text,
             annotatedString.spanStyles.map { range ->
