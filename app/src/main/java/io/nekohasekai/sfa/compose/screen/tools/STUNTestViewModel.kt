@@ -69,8 +69,9 @@ class STUNTestViewModel : BaseViewModel<STUNTestState, Nothing>() {
             viewModelScope.launch(Dispatchers.IO) {
                 try {
                     val session =
-                        CommandTarget.standaloneClient()
-                            .startSTUNTest(server, outboundTag, handler)
+                        CommandTarget.useStandaloneClient {
+                            it.startSTUNTest(server, outboundTag, handler)
+                        }
                     if (!currentState.isRunning) {
                         runCatching { session?.use { it.goClose() } }
                         return@launch

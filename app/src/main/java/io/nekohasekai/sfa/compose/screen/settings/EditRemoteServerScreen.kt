@@ -42,7 +42,7 @@ import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.text.input.VisualTransformation
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
-import io.nekohasekai.libbox.newRemoteConnectionOptions
+import io.nekohasekai.libbox.RemoteConnectionOptions
 import io.nekohasekai.libbox.newStandaloneRemoteCommandClient
 import io.nekohasekai.sfa.R
 import io.nekohasekai.sfa.compose.theme.LocalStatusColors
@@ -108,16 +108,14 @@ fun EditRemoteServerScreen(navController: NavController, serverId: Long = -1L) {
         }
         val reachable = withContext(Dispatchers.IO) {
             try {
-                newRemoteConnectionOptions().use { options ->
-                    options.url = RemoteServer.connectURL(url)
-                    options.secret = secret
-                    checkNotNull(newStandaloneRemoteCommandClient(options)).use { client ->
-                        try {
-                            client.getStartedAt()
-                            true
-                        } finally {
-                            runCatching { client.disconnect() }
-                        }
+                checkNotNull(
+                    newStandaloneRemoteCommandClient(RemoteConnectionOptions(RemoteServer.connectURL(url), secret)),
+                ).use { client ->
+                    try {
+                        client.getStartedAt()
+                        true
+                    } finally {
+                        runCatching { client.disconnect() }
                     }
                 }
             } catch (_: Exception) {

@@ -1,10 +1,10 @@
 package io.nekohasekai.sfa.compose.screen.tools
 
 import androidx.lifecycle.viewModelScope
+import io.nekohasekai.libbox.OpenVPNChallengeResponse
 import io.nekohasekai.libbox.OpenVPNStatusHandler
 import io.nekohasekai.libbox.OpenVPNStatusSubscription
 import io.nekohasekai.libbox.OpenVPNStatusUpdate
-import io.nekohasekai.libbox.newOpenVPNChallengeResponse
 import io.nekohasekai.sfa.compose.base.BaseViewModel
 import io.nekohasekai.sfa.utils.CommandTarget
 import kotlinx.coroutines.Dispatchers
@@ -64,15 +64,14 @@ class OpenVPNStatusViewModel : BaseViewModel<OpenVPNStatusState, Nothing>() {
 
         viewModelScope.launch(Dispatchers.IO) {
             try {
-                val client = CommandTarget.standaloneClient()
-                if (client.getAPIVersion() < MIN_API_VERSION_OPENVPN) {
-                    viewModelScope.launch {
-                        updateState { copy(endpoints = emptyList(), isSubscribed = false) }
-                        subscription = null
+                val session = CommandTarget.useStandaloneClient { client ->
+                    if (client.getAPIVersion() < MIN_API_VERSION_OPENVPN) {
+                        viewModelScope.launch {
+                            updateState { copy(endpoints = emptyList(), isSubscribed = false) }
+                            subscription = null
+                        }
+                        return@launch
                     }
-                    return@launch
-                }
-                val session =
                     client.subscribeOpenVPNStatus(
                         object : OpenVPNStatusHandler {
                             override fun onStatusUpdate(status: OpenVPNStatusUpdate) {
@@ -95,6 +94,7 @@ class OpenVPNStatusViewModel : BaseViewModel<OpenVPNStatusState, Nothing>() {
                             }
                         },
                     )
+                }
                 if (!currentState.isSubscribed) {
                     runCatching { session?.use { it.goClose() } }
                     return@launch
@@ -128,12 +128,7 @@ class OpenVPNStatusViewModel : BaseViewModel<OpenVPNStatusState, Nothing>() {
         secret: String,
     ): String? = withContext(Dispatchers.IO) {
         try {
-            newOpenVPNChallengeResponse().use { response ->
-                response.username = username
-                response.password = password
-                response.secret = secret
-                CommandTarget.standaloneClient().submitOpenVPNChallengeResponse(endpointTag, challengeID, response)
-            }
+            CommandTarget.useStandaloneClient { it.submitOpenVPNChallengeResponse(endpointTag, challengeID, OpenVPNChallengeResponse(username, password, secret)) }
             null
         } catch (e: Exception) {
             e.message ?: "submit challenge response failed"

@@ -289,9 +289,8 @@ class MainActivity :
         }
         if (uri.scheme == "sing-box" && uri.host == "import-remote-profile") {
             try {
-                checkNotNull(parseRemoteProfileImportLink(uri.toString())).use { profile ->
-                    pendingImportProfile = Triple(profile.name, profile.host, profile.url)
-                }
+                val profile = parseRemoteProfileImportLink(uri.toString())
+                pendingImportProfile = Triple(profile.name, profile.host, profile.url)
                 showImportProfileDialog = true
             } catch (e: Exception) {
                 pendingIntentErrorMessage = e.message ?: getString(R.string.error_parse_profile_link)

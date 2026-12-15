@@ -64,19 +64,21 @@ object TaildropFiles {
         val destination = File(cacheDirectory, name)
         val finish = CompletableDeferred<String>()
         val session = checkNotNull(
-            CommandTarget.standaloneClient().downloadTaildropFile(
-                endpointTag,
-                name,
-                destination.path,
-                object : TaildropDownloadHandler {
-                    override fun onProgress(downloaded: Long, total: Long) {
-                    }
+            CommandTarget.useStandaloneClient {
+                it.downloadTaildropFile(
+                    endpointTag,
+                    name,
+                    destination.path,
+                    object : TaildropDownloadHandler {
+                        override fun onProgress(downloaded: Long, total: Long) {
+                        }
 
-                    override fun onFinish(errorMessage: String) {
-                        finish.complete(errorMessage)
-                    }
-                },
-            ),
+                        override fun onFinish(errorMessage: String) {
+                            finish.complete(errorMessage)
+                        }
+                    },
+                )
+            },
         )
         session.use {
             try {
@@ -117,8 +119,8 @@ class TaildropViewModel : BaseViewModel<TaildropInboxState, Nothing>() {
         viewModelScope.launch(Dispatchers.IO) {
             try {
                 val session = checkNotNull(
-                    CommandTarget.standaloneClient()
-                        .subscribeTaildropInbox(
+                    CommandTarget.useStandaloneClient {
+                        it.subscribeTaildropInbox(
                             endpointTag,
                             object : TaildropInboxHandler {
                                 override fun onInboxUpdate(inbox: TaildropInbox) {
@@ -140,7 +142,8 @@ class TaildropViewModel : BaseViewModel<TaildropInboxState, Nothing>() {
                                     }
                                 }
                             },
-                        ),
+                        )
+                    },
                 )
                 subscription.store(token, session)
             } catch (e: Exception) {
@@ -162,7 +165,7 @@ class TaildropViewModel : BaseViewModel<TaildropInboxState, Nothing>() {
     fun markInboxRead(endpointTag: String) {
         viewModelScope.launch(Dispatchers.IO) {
             try {
-                CommandTarget.standaloneClient().markTaildropInboxRead(endpointTag)
+                CommandTarget.useStandaloneClient { it.markTaildropInboxRead(endpointTag) }
             } catch (e: Exception) {
                 sendErrorMessage(e.message ?: "mark inbox read failed")
             }
@@ -172,7 +175,7 @@ class TaildropViewModel : BaseViewModel<TaildropInboxState, Nothing>() {
     fun cancelReceiving(endpointTag: String, senderID: String, name: String) {
         viewModelScope.launch(Dispatchers.IO) {
             try {
-                CommandTarget.standaloneClient().cancelTaildropReceiving(endpointTag, senderID, name)
+                CommandTarget.useStandaloneClient { it.cancelTaildropReceiving(endpointTag, senderID, name) }
             } catch (e: Exception) {
                 sendErrorMessage(e.message ?: "cancel receiving failed")
             }
@@ -182,7 +185,7 @@ class TaildropViewModel : BaseViewModel<TaildropInboxState, Nothing>() {
     fun delete(endpointTag: String, name: String) {
         viewModelScope.launch(Dispatchers.IO) {
             try {
-                CommandTarget.standaloneClient().deleteTaildropFile(endpointTag, name)
+                CommandTarget.useStandaloneClient { it.deleteTaildropFile(endpointTag, name) }
             } catch (e: Exception) {
                 sendErrorMessage(e.message ?: "delete failed")
             }
@@ -191,19 +194,14 @@ class TaildropViewModel : BaseViewModel<TaildropInboxState, Nothing>() {
 
     fun deleteAll(endpointTag: String, names: List<String>) {
         viewModelScope.launch(Dispatchers.IO) {
-            val client = try {
-                CommandTarget.standaloneClient()
+            try {
+                CommandTarget.useStandaloneClient { client ->
+                    for (name in names) {
+                        client.deleteTaildropFile(endpointTag, name)
+                    }
+                }
             } catch (e: Exception) {
                 sendErrorMessage(e.message ?: "delete failed")
-                return@launch
-            }
-            for (name in names) {
-                try {
-                    client.deleteTaildropFile(endpointTag, name)
-                } catch (e: Exception) {
-                    sendErrorMessage(e.message ?: "delete failed")
-                    return@launch
-                }
             }
         }
     }

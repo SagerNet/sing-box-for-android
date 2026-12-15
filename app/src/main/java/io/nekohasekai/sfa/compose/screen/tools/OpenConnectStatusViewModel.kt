@@ -127,16 +127,15 @@ class OpenConnectStatusViewModel : BaseViewModel<OpenConnectStatusState, Nothing
 
         viewModelScope.launch(Dispatchers.IO) {
             try {
-                val client = CommandTarget.standaloneClient()
-                val apiVersion = client.getAPIVersion()
-                if (apiVersion < MIN_API_VERSION_OPENCONNECT) {
-                    viewModelScope.launch {
-                        updateState { copy(endpoints = emptyList(), isSubscribed = false) }
-                        subscription = null
+                val session = CommandTarget.useStandaloneClient { client ->
+                    val apiVersion = client.getAPIVersion()
+                    if (apiVersion < MIN_API_VERSION_OPENCONNECT) {
+                        viewModelScope.launch {
+                            updateState { copy(endpoints = emptyList(), isSubscribed = false) }
+                            subscription = null
+                        }
+                        return@launch
                     }
-                    return@launch
-                }
-                val session =
                     client.subscribeOpenConnectStatus(
                         object : OpenConnectStatusHandler {
                             override fun onStatusUpdate(status: OpenConnectStatusUpdate) {
@@ -159,6 +158,7 @@ class OpenConnectStatusViewModel : BaseViewModel<OpenConnectStatusState, Nothing
                             }
                         },
                     )
+                }
                 if (!currentState.isSubscribed) {
                     runCatching { session?.use { it.goClose() } }
                     return@launch
@@ -186,11 +186,13 @@ class OpenConnectStatusViewModel : BaseViewModel<OpenConnectStatusState, Nothing
 
     suspend fun submitAuthFormResponse(endpointTag: String, challengeID: String, values: Map<String, String>): String? = withContext(Dispatchers.IO) {
         try {
-            CommandTarget.standaloneClient().submitOpenConnectAuthFormResponse(
-                endpointTag,
-                challengeID,
-                values.map { (key, value) -> OpenConnectFormValue(key, value) },
-            )
+            CommandTarget.useStandaloneClient {
+                it.submitOpenConnectAuthFormResponse(
+                    endpointTag,
+                    challengeID,
+                    values.map { (key, value) -> OpenConnectFormValue(key, value) },
+                )
+            }
             null
         } catch (e: Exception) {
             e.message ?: "submit auth form failed"
@@ -200,15 +202,17 @@ class OpenConnectStatusViewModel : BaseViewModel<OpenConnectStatusState, Nothing
     fun submitBrowserResponse(endpointTag: String, challengeID: String, result: OpenConnectBrowserResultData) {
         viewModelScope.launch(Dispatchers.IO) {
             try {
-                CommandTarget.standaloneClient().submitOpenConnectBrowserAuthResponse(
-                    endpointTag,
-                    challengeID,
-                    OpenConnectBrowserResult(
-                        finalURL = result.finalURL,
-                        cookies = result.cookies.map { OpenConnectBrowserCookie(it.name, it.value) },
-                        headers = emptyList(),
-                    ),
-                )
+                CommandTarget.useStandaloneClient {
+                    it.submitOpenConnectBrowserAuthResponse(
+                        endpointTag,
+                        challengeID,
+                        OpenConnectBrowserResult(
+                            finalURL = result.finalURL,
+                            cookies = result.cookies.map { OpenConnectBrowserCookie(it.name, it.value) },
+                            headers = emptyList(),
+                        ),
+                    )
+                }
             } catch (exception: Exception) {
                 sendErrorMessage(exception.message ?: "submit browser authentication result failed")
             }
@@ -218,7 +222,7 @@ class OpenConnectStatusViewModel : BaseViewModel<OpenConnectStatusState, Nothing
     fun cancelAuthChallenge(endpointTag: String, challengeID: String) {
         viewModelScope.launch(Dispatchers.IO) {
             try {
-                CommandTarget.standaloneClient().cancelOpenConnectAuthChallenge(endpointTag, challengeID)
+                CommandTarget.useStandaloneClient { it.cancelOpenConnectAuthChallenge(endpointTag, challengeID) }
             } catch (exception: Exception) {
                 sendErrorMessage(exception.message ?: "cancel authentication failed")
             }
