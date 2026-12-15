@@ -12,12 +12,12 @@ import android.util.Log
 import com.topjohnwu.superuser.ipc.RootService
 import io.nekohasekai.libbox.AutoRedirectHandler
 import io.nekohasekai.libbox.AutoRedirectSessionRef
+import io.nekohasekai.libbox.BridgeOptions
 import io.nekohasekai.libbox.BridgeSessionRef
 import io.nekohasekai.libbox.NeighborSubscription
 import io.nekohasekai.libbox.NeighborUpdateListener
 import io.nekohasekai.libbox.ShellSessionRef
 import io.nekohasekai.libbox.newAutoRedirectService
-import io.nekohasekai.libbox.newBridgeOptions
 import io.nekohasekai.libbox.newBridgeService
 import io.nekohasekai.libbox.openNativePipeSession
 import io.nekohasekai.libbox.openNativeShellSession
@@ -210,15 +210,17 @@ class RootServer : RootService() {
             routeTable: Int,
         ): IBridgeSession {
             val session = checkNotNull(
-                newBridgeOptions().use { options ->
-                    options.bridgeName = bridgeName ?: ""
-                    options.mtu = mtu
-                    options.inet4Port = inet4Port ?: ""
-                    options.inet6Port = inet6Port ?: ""
-                    options.ruleIndex = ruleIndex
-                    options.routeTable = routeTable
-                    newBridgeService(options)
-                },
+                newBridgeService(
+                    BridgeOptions(
+                        bridgeName = bridgeName ?: "",
+                        mtu = mtu,
+                        inet4Port = inet4Port ?: "",
+                        inet6Port = inet6Port ?: "",
+                        `interface` = "",
+                        ruleIndex = ruleIndex,
+                        routeTable = routeTable,
+                    ),
+                ),
             )
             val binder = BridgeSessionBinder(session)
             synchronized(bridgeSessions) {

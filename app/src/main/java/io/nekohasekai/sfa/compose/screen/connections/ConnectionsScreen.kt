@@ -268,7 +268,7 @@ fun ConnectionsPage(
                         leadingIcon = {
                             Icon(Icons.Default.Close, contentDescription = null)
                         },
-                        enabled = uiState.connections.any { it.isActive },
+                        enabled = uiState.hasActiveConnections,
                     )
                 }
             }

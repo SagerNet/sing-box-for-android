@@ -9,20 +9,20 @@ fun checkFDroidUpdate(context: Context): UpdateInfo? {
 
     @Suppress("DEPRECATION")
     val versionCode = context.packageManager.getPackageInfo(packageName, 0).versionCode
-    return libboxCheckFDroidUpdate(
+    val result = libboxCheckFDroidUpdate(
         Settings.fdroidMirrorUrl,
         packageName,
         versionCode,
         context.cacheDir.absolutePath,
-    )?.use { result ->
-        UpdateInfo(
-            versionCode = result.versionCode,
-            versionName = result.versionName,
-            downloadUrl = result.downloadURL,
-            releaseUrl = "https://f-droid.org/packages/$packageName/",
-            releaseNotes = null,
-            isPrerelease = false,
-            fileSize = result.fileSize,
-        )
-    }
+    )
+    if (result.versionCode == 0) return null
+    return UpdateInfo(
+        versionCode = result.versionCode,
+        versionName = result.versionName,
+        downloadUrl = result.downloadURL,
+        releaseUrl = "https://f-droid.org/packages/$packageName/",
+        releaseNotes = null,
+        isPrerelease = false,
+        fileSize = result.fileSize,
+    )
 }

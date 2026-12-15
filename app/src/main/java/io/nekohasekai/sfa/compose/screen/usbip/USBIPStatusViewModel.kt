@@ -68,15 +68,14 @@ class USBIPStatusViewModel : BaseViewModel<USBIPStatusState, Nothing>() {
 
         viewModelScope.launch(Dispatchers.IO) {
             try {
-                val client = CommandTarget.standaloneClient()
-                if (client.getAPIVersion() < MIN_API_VERSION_USBIP) {
-                    viewModelScope.launch {
-                        updateState { copy(servers = emptyList(), isSubscribed = false) }
-                        subscription = null
+                val session = CommandTarget.useStandaloneClient { client ->
+                    if (client.getAPIVersion() < MIN_API_VERSION_USBIP) {
+                        viewModelScope.launch {
+                            updateState { copy(servers = emptyList(), isSubscribed = false) }
+                            subscription = null
+                        }
+                        return@launch
                     }
-                    return@launch
-                }
-                val session =
                     client.subscribeUSBIPServerStatus(
                         object : USBIPServerStatusHandler {
                             override fun onStatusUpdate(status: USBIPServerStatusUpdate) {
@@ -99,6 +98,7 @@ class USBIPStatusViewModel : BaseViewModel<USBIPStatusState, Nothing>() {
                             }
                         },
                     )
+                }
                 if (!currentState.isSubscribed) {
                     runCatching { session?.use { it.goClose() } }
                     return@launch
@@ -131,12 +131,11 @@ class USBIPStatusViewModel : BaseViewModel<USBIPStatusState, Nothing>() {
 
     private fun convertUpdate(status: USBIPServerStatusUpdate): List<UsbipServerData> = status.servers.map(::convertServer)
 
-    private fun convertServer(server: USBIPServerStatus): UsbipServerData =
-        UsbipServerData(
-            serverTag = server.serverTag,
-            readOnly = server.readOnly,
-            devices = server.devices.map(::convertDevice),
-        )
+    private fun convertServer(server: USBIPServerStatus): UsbipServerData = UsbipServerData(
+        serverTag = server.serverTag,
+        readOnly = server.readOnly,
+        devices = server.devices.map(::convertDevice),
+    )
 
     private fun convertDevice(device: USBSharedDevice): UsbSharedDeviceData = UsbSharedDeviceData(
         busId = device.busID,

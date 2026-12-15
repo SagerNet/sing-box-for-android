@@ -245,7 +245,7 @@ class NewProfileViewModel(application: Application) : AndroidViewModel(applicati
                 ProfileSource.CreateNew -> "{}"
                 ProfileSource.Import -> {
                     if (state.qrsData != null) {
-                        checkNotNull(decodeProfileContent(state.qrsData)).use { it.config }
+                        decodeProfileContent(state.qrsData).config
                     } else {
                         state.importUri?.let { uri ->
                             val sourceURL = uri.toString()

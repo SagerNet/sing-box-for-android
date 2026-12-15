@@ -100,7 +100,7 @@ class LogViewModel :
         viewModelScope.launch(Dispatchers.Main) {
             allLogs.clear()
             bufferedLogs.clear()
-            _uiState.update { it.copy(isPaused = false) }
+            setPaused(false)
             updateDisplayedLogs()
         }
     }
@@ -110,7 +110,7 @@ class LogViewModel :
             val sent =
                 withContext(Dispatchers.IO) {
                     runCatching {
-                        CommandTarget.standaloneClient().clearLogs()
+                        CommandTarget.useStandaloneClient { it.clearLogs() }
                     }.isSuccess
                 }
             // With the service stopped there is no broadcast to clear the UI,
@@ -136,12 +136,10 @@ class LogViewModel :
         }
     }
 
-    override fun togglePause() {
-        if (_uiState.value.isPaused && bufferedLogs.isNotEmpty()) {
-            appendLogEntries(bufferedLogs, maxLines)
-            bufferedLogs.clear()
-        }
-        _uiState.update { it.copy(isPaused = !it.isPaused) }
+    override fun onPausedChanged(paused: Boolean) {
+        if (paused || bufferedLogs.isEmpty()) return
+        appendLogEntries(bufferedLogs, maxLines)
+        bufferedLogs.clear()
     }
 
     override fun onCleared() {

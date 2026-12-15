@@ -3,9 +3,10 @@ package io.nekohasekai.sfa.ktx
 import android.content.Context
 import android.content.Intent
 import androidx.core.content.FileProvider
+import io.nekohasekai.libbox.ProfileContent
 import io.nekohasekai.libbox.ProfileTypeLocal
 import io.nekohasekai.libbox.ProfileTypeRemote
-import io.nekohasekai.libbox.newProfileContent
+import io.nekohasekai.libbox.encodeProfileContent
 import io.nekohasekai.sfa.database.Profile
 import io.nekohasekai.sfa.database.TypedProfile
 import kotlinx.coroutines.Dispatchers
@@ -13,25 +14,23 @@ import kotlinx.coroutines.withContext
 import java.io.File
 import androidx.appcompat.R as AppCompatR
 
-suspend fun Context.shareProfile(profile: Profile) {
-    val encoded = newProfileContent().use { content ->
-        content.name = profile.name
-        when (profile.typed.type) {
-            TypedProfile.Type.Local -> {
-                content.type = ProfileTypeLocal
-            }
+fun Profile.encodeContent(): ByteArray = encodeProfileContent(
+    ProfileContent(
+        name = name,
+        type = when (typed.type) {
+            TypedProfile.Type.Local -> ProfileTypeLocal
+            TypedProfile.Type.Remote -> ProfileTypeRemote
+        },
+        config = File(typed.path).readText(),
+        remotePath = typed.remoteURL,
+        autoUpdate = typed.autoUpdate,
+        autoUpdateInterval = typed.autoUpdateInterval,
+        lastUpdated = typed.lastUpdated.time,
+    ),
+)
 
-            TypedProfile.Type.Remote -> {
-                content.type = ProfileTypeRemote
-            }
-        }
-        content.config = File(profile.typed.path).readText()
-        content.remotePath = profile.typed.remoteURL
-        content.autoUpdate = profile.typed.autoUpdate
-        content.autoUpdateInterval = profile.typed.autoUpdateInterval
-        content.lastUpdated = profile.typed.lastUpdated.time
-        content.encode()
-    }
+suspend fun Context.shareProfile(profile: Profile) {
+    val encoded = profile.encodeContent()
 
     val configDirectory = File(cacheDir, "share").also { it.mkdirs() }
     val profileFile = File(configDirectory, "${profile.name}.bpf")

@@ -43,8 +43,8 @@ class TailscalePingViewModel : BaseViewModel<TailscalePingState, Nothing>() {
         viewModelScope.launch(Dispatchers.IO) {
             try {
                 val session =
-                    CommandTarget.standaloneClient()
-                        .startTailscalePing(
+                    CommandTarget.useStandaloneClient {
+                        it.startTailscalePing(
                             endpointTag,
                             peerIP,
                             object : TailscalePingHandler {
@@ -86,6 +86,7 @@ class TailscalePingViewModel : BaseViewModel<TailscalePingState, Nothing>() {
                                 }
                             },
                         )
+                    }
                 if (!currentState.isRunning) {
                     runCatching { session?.use { it.goClose() } }
                     return@launch

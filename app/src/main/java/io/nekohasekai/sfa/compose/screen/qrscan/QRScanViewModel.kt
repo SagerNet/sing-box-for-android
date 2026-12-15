@@ -370,7 +370,7 @@ class QRScanViewModel(application: Application) : AndroidViewModel(application) 
                 data
             }
             Log.d(TAG, "Decoding profile content, size: ${actualData.size}")
-            checkNotNull(decodeProfileContent(actualData)).close()
+            decodeProfileContent(actualData)
             _uiState.update { it.copy(result = QRScanResult.QRSData(actualData)) }
         } catch (e: Exception) {
             _uiState.update { it.copy(errorMessage = e.message) }
@@ -389,7 +389,7 @@ class QRScanViewModel(application: Application) : AndroidViewModel(application) 
                 imageAnalysis?.setAnalyzer(analysisExecutor, imageAnalyzer!!)
                 return false
             }
-            checkNotNull(parseRemoteProfileImportLink(uri.toString())).close()
+            parseRemoteProfileImportLink(uri.toString())
             _uiState.update { it.copy(result = QRScanResult.RemoteProfile(uri)) }
             return true
         } catch (e: Exception) {
