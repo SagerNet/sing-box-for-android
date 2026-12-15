@@ -21,6 +21,7 @@ import kotlinx.coroutines.DelicateCoroutinesApi
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.GlobalScope
 import kotlinx.coroutines.launch
+import java.lang.ref.WeakReference
 
 open class CommandClient(
     private val scope: CoroutineScope,
@@ -141,17 +142,11 @@ open class CommandClient(
                 )
                 newClient =
                     if (remoteServer != null) {
-                        CommandTarget.libboxOptions(remoteServer).use { remoteOptions ->
-                            checkNotNull(
-                                newRemoteCommandClient(
-                                    ClientHandler(epoch),
-                                    options,
-                                    remoteOptions,
-                                ),
-                            )
-                        }
+                        checkNotNull(
+                            newRemoteCommandClient(ClientHandler(this@CommandClient, epoch), options, CommandTarget.libboxOptions(remoteServer)),
+                        )
                     } else {
-                        checkNotNull(newCommandClient(ClientHandler(epoch), options))
+                        checkNotNull(newCommandClient(ClientHandler(this@CommandClient, epoch), options))
                     }
                 try {
                     newClient.connect()
@@ -213,15 +208,20 @@ open class CommandClient(
 
     private fun isActiveEpoch(epoch: Int): Boolean = synchronized(access) { epoch == connectionEpoch }
 
-    private inner class ClientHandler(private val epoch: Int) : CommandClientHandler {
-        override fun connected() {
-            if (!isActiveEpoch(epoch)) return
+    private class ClientHandler(client: CommandClient, private val epoch: Int) : CommandClientHandler {
+        private val client = WeakReference(client)
+
+        private inline fun withActiveClient(block: CommandClient.() -> Unit) {
+            val client = client.get() ?: return
+            if (client.isActiveEpoch(epoch)) client.block()
+        }
+
+        override fun connected() = withActiveClient {
             getAllHandlers().forEach { it.onConnected() }
             Log.d("CommandClient", "connected")
         }
 
-        override fun disconnected(message: String) {
-            if (!isActiveEpoch(epoch)) return
+        override fun disconnected(message: String) = withActiveClient {
             getAllHandlers().forEach { it.onDisconnected() }
             if (message.isNotEmpty()) {
                 handler.onConnectionError(message)
@@ -229,60 +229,46 @@ open class CommandClient(
             Log.d("CommandClient", "disconnected: $message")
         }
 
-        override fun writeGroups(message: List<OutboundGroup>) {
-            if (!isActiveEpoch(epoch)) {
-                return
-            }
+        override fun writeGroups(message: List<OutboundGroup>) = withActiveClient {
             val groups = message.toMutableList()
             cachedGroups = groups
             getAllHandlers().forEach { it.updateGroups(groups) }
         }
 
-        override fun writeOutbounds(message: List<OutboundGroupItem>) {
-            if (!isActiveEpoch(epoch)) {
-                return
-            }
+        override fun writeOutbounds(message: List<OutboundGroupItem>) = withActiveClient {
             cachedOutbounds = message
             getAllHandlers().forEach { it.updateOutbounds(message) }
         }
 
-        override fun setDefaultLogLevel(level: Int) {
-            if (!isActiveEpoch(epoch)) return
+        override fun setDefaultLogLevel(level: Int) = withActiveClient {
             getAllHandlers().forEach { it.setDefaultLogLevel(level) }
         }
 
-        override fun clearLogs() {
-            if (!isActiveEpoch(epoch)) return
+        override fun clearLogs() = withActiveClient {
             getAllHandlers().forEach { it.clearLogs() }
         }
 
-        override fun writeLogs(messageList: List<LogEntry>) {
-            if (!isActiveEpoch(epoch)) {
-                return
-            }
+        override fun writeLogs(messageList: List<LogEntry>) = withActiveClient {
             getAllHandlers().forEach { it.appendLogs(messageList) }
         }
 
-        override fun writeStatus(message: StatusMessage) {
-            if (!isActiveEpoch(epoch)) return
+        override fun writeStatus(message: StatusMessage) = withActiveClient {
             getAllHandlers().forEach { it.updateStatus(message) }
         }
 
-        override fun initializeClashMode(modeList: List<String>, currentMode: String) {
-            if (!isActiveEpoch(epoch)) return
+        override fun initializeClashMode(modeList: List<String>, currentMode: String) = withActiveClient {
             getAllHandlers().forEach { it.initializeClashMode(modeList, currentMode) }
         }
 
-        override fun updateClashMode(newMode: String) {
-            if (!isActiveEpoch(epoch)) return
+        override fun updateClashMode(newMode: String) = withActiveClient {
             getAllHandlers().forEach { it.updateClashMode(newMode) }
         }
 
         override fun writeConnectionEvents(events: ConnectionEvents?) {
-            if (events == null) return
-            events.use { pendingEvents ->
-                if (!isActiveEpoch(epoch)) return
-                getAllHandlers().forEach { it.writeConnectionEvents(pendingEvents) }
+            events?.use { pendingEvents ->
+                withActiveClient {
+                    getAllHandlers().forEach { it.writeConnectionEvents(pendingEvents) }
+                }
             }
         }
     }

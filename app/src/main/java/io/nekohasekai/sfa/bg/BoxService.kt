@@ -21,12 +21,11 @@ import androidx.lifecycle.MutableLiveData
 import io.nekohasekai.libbox.CommandServer
 import io.nekohasekai.libbox.CommandServerHandler
 import io.nekohasekai.libbox.Notification
+import io.nekohasekai.libbox.OverrideOptions
 import io.nekohasekai.libbox.PlatformInterface
 import io.nekohasekai.libbox.SystemProxyStatus
 import io.nekohasekai.libbox.discardPowerReportDraft
 import io.nekohasekai.libbox.newCommandServer
-import io.nekohasekai.libbox.newOverrideOptions
-import io.nekohasekai.libbox.newSystemProxyStatus
 import io.nekohasekai.libbox.promoteOOMDraft
 import io.nekohasekai.sfa.Application
 import io.nekohasekai.sfa.R
@@ -167,18 +166,7 @@ class BoxService(private val service: Service, private val platformInterface: Pl
 
             val server = commandServer ?: return
             try {
-                newOverrideOptions().use { options ->
-                    options.autoRedirect = Settings.autoRedirect
-                    if (Vendor.isPerAppProxyAvailable() && Settings.perAppProxyEnabled) {
-                        val appList = Settings.getEffectivePerAppProxyList()
-                        if (Settings.getEffectivePerAppProxyMode() == Settings.PER_APP_PROXY_INCLUDE) {
-                            options.includePackage = (appList + Application.application.packageName).toList()
-                        } else {
-                            options.excludePackage = (appList - Application.application.packageName).toList()
-                        }
-                    }
-                    server.startOrReloadService(content, options)
-                }
+                server.startOrReloadService(content, overrideOptions())
             } catch (e: Exception) {
                 stopAndAlert(Alert.CreateService, e.message)
                 return
@@ -246,18 +234,7 @@ class BoxService(private val service: Service, private val platformInterface: Pl
         lastProfileName = profile.name
         val server = commandServer ?: return
         try {
-            newOverrideOptions().use { options ->
-                options.autoRedirect = Settings.autoRedirect
-                if (Vendor.isPerAppProxyAvailable() && Settings.perAppProxyEnabled) {
-                    val appList = Settings.getEffectivePerAppProxyList()
-                    if (Settings.getEffectivePerAppProxyMode() == Settings.PER_APP_PROXY_INCLUDE) {
-                        options.includePackage = (appList + Application.application.packageName).toList()
-                    } else {
-                        options.excludePackage = (appList - Application.application.packageName).toList()
-                    }
-                }
-                server.startOrReloadService(content, options)
-            }
+            server.startOrReloadService(content, overrideOptions())
         } catch (e: Exception) {
             stopAndAlert(Alert.CreateService, e.message)
             return
@@ -277,16 +254,27 @@ class BoxService(private val service: Service, private val platformInterface: Pl
         }
     }
 
-    override fun getSystemProxyStatus(): SystemProxyStatus {
-        val status = newSystemProxyStatus()
-        if (service is VPNService) {
-            status.available = service.systemProxyAvailable
-            status.enabled = service.systemProxyEnabled
+    private fun overrideOptions(): OverrideOptions {
+        var includePackage = emptyList<String>()
+        var excludePackage = emptyList<String>()
+        if (Vendor.isPerAppProxyAvailable() && Settings.perAppProxyEnabled) {
+            val appList = Settings.getEffectivePerAppProxyList()
+            if (Settings.getEffectivePerAppProxyMode() == Settings.PER_APP_PROXY_INCLUDE) {
+                includePackage = (appList + Application.application.packageName).toList()
+            } else {
+                excludePackage = (appList - Application.application.packageName).toList()
+            }
         }
-        return status
+        return OverrideOptions(Settings.autoRedirect, includePackage, excludePackage)
     }
 
-    override fun setSystemProxyEnabled(isEnabled: Boolean) {
+    override fun getSystemProxyStatus(): SystemProxyStatus = if (service is VPNService) {
+        SystemProxyStatus(service.systemProxyAvailable, service.systemProxyEnabled)
+    } else {
+        SystemProxyStatus(available = false, enabled = false)
+    }
+
+    override fun setSystemProxyEnabled(enabled: Boolean) {
         serviceReload()
     }
 
@@ -429,33 +417,17 @@ class BoxService(private val service: Service, private val platformInterface: Pl
     }
 
     internal fun sendNotification(notification: Notification) {
-        val identifier: String
-        val typeName: String
-        val typeID: Int
-        val title: String
-        val subtitle: String
-        val body: String
-        val openURL: String
-        notification.use {
-            identifier = it.identifier
-            typeName = it.typeName
-            typeID = it.typeID
-            title = it.title
-            subtitle = it.subtitle
-            body = it.body
-            openURL = it.openURL
-        }
-        val channel = "notification-$typeID"
+        val channel = "notification-${notification.typeID}"
         val builder =
             NotificationCompat.Builder(service, channel).setShowWhen(false)
-                .setContentTitle(title).setContentText(body)
+                .setContentTitle(notification.title).setContentText(notification.body)
                 .setOnlyAlertOnce(true).setSmallIcon(R.drawable.ic_menu)
                 .setCategory(NotificationCompat.CATEGORY_EVENT)
                 .setPriority(NotificationCompat.PRIORITY_HIGH).setAutoCancel(true)
-        if (subtitle.isNotBlank()) {
-            builder.setContentInfo(subtitle)
+        if (notification.subtitle.isNotBlank()) {
+            builder.setContentInfo(notification.subtitle)
         }
-        if (openURL.isNotBlank()) {
+        if (notification.openURL.isNotBlank()) {
             builder.setContentIntent(
                 PendingIntent.getActivity(
                     service,
@@ -464,7 +436,7 @@ class BoxService(private val service: Service, private val platformInterface: Pl
                         service,
                         MainActivity::class.java,
                     ).apply {
-                        setAction(Action.OPEN_URL).setData(Uri.parse(openURL))
+                        setAction(Action.OPEN_URL).setData(Uri.parse(notification.openURL))
                         setFlags(Intent.FLAG_ACTIVITY_REORDER_TO_FRONT)
                     },
                     ServiceNotification.flags,
@@ -476,12 +448,12 @@ class BoxService(private val service: Service, private val platformInterface: Pl
                 Application.notification.createNotificationChannel(
                     NotificationChannel(
                         channel,
-                        typeName,
+                        notification.typeName,
                         NotificationManager.IMPORTANCE_HIGH,
                     ),
                 )
             }
-            Application.notification.notify(identifier, typeID, builder.build())
+            Application.notification.notify(notification.identifier, notification.typeID, builder.build())
         }
     }
 

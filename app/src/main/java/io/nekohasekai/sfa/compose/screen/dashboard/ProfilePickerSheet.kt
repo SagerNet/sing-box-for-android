@@ -57,10 +57,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import io.nekohasekai.libbox.ProfileTypeLocal
-import io.nekohasekai.libbox.ProfileTypeRemote
 import io.nekohasekai.libbox.generateRemoteProfileImportLink
-import io.nekohasekai.libbox.newProfileContent
 import io.nekohasekai.sfa.R
 import io.nekohasekai.sfa.compose.component.qr.QRCodeDialog
 import io.nekohasekai.sfa.compose.util.ProfileIcons
@@ -68,6 +65,7 @@ import io.nekohasekai.sfa.compose.util.QRCodeGenerator
 import io.nekohasekai.sfa.compose.util.RelativeTimeFormatter
 import io.nekohasekai.sfa.database.Profile
 import io.nekohasekai.sfa.database.TypedProfile
+import io.nekohasekai.sfa.ktx.encodeContent
 import io.nekohasekai.sfa.ktx.shareProfile
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -185,24 +183,6 @@ fun ProfilePickerSheet(
     }
 }
 
-private suspend fun createProfileContent(profile: Profile): ByteArray = newProfileContent().use { content ->
-    content.name = profile.name
-    when (profile.typed.type) {
-        TypedProfile.Type.Local -> {
-            content.type = ProfileTypeLocal
-        }
-        TypedProfile.Type.Remote -> {
-            content.type = ProfileTypeRemote
-        }
-    }
-    content.config = java.io.File(profile.typed.path).readText()
-    content.remotePath = profile.typed.remoteURL
-    content.autoUpdate = profile.typed.autoUpdate
-    content.autoUpdateInterval = profile.typed.autoUpdateInterval
-    content.lastUpdated = profile.typed.lastUpdated.time
-    content.encode()
-}
-
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun ProfilePickerRow(
@@ -237,7 +217,7 @@ private fun ProfilePickerRow(
         if (uri != null) {
             coroutineScope.launch(Dispatchers.IO) {
                 try {
-                    val profileData = createProfileContent(profile)
+                    val profileData = profile.encodeContent()
                     context.contentResolver.openOutputStream(uri)?.use { outputStream ->
                         outputStream.write(profileData)
                     }

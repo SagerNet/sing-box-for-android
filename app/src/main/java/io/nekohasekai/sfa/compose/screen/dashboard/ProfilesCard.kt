@@ -59,10 +59,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import io.nekohasekai.libbox.ProfileTypeLocal
-import io.nekohasekai.libbox.ProfileTypeRemote
 import io.nekohasekai.libbox.generateRemoteProfileImportLink
-import io.nekohasekai.libbox.newProfileContent
 import io.nekohasekai.sfa.R
 import io.nekohasekai.sfa.compose.component.qr.QRCodeDialog
 import io.nekohasekai.sfa.compose.component.qr.QRSDialog
@@ -74,6 +71,7 @@ import io.nekohasekai.sfa.compose.util.QRCodeGenerator
 import io.nekohasekai.sfa.compose.util.RelativeTimeFormatter
 import io.nekohasekai.sfa.database.Profile
 import io.nekohasekai.sfa.database.TypedProfile
+import io.nekohasekai.sfa.ktx.encodeContent
 import io.nekohasekai.sfa.ktx.errorDialogBuilder
 import io.nekohasekai.sfa.ktx.shareProfile
 import io.nekohasekai.sfa.ktx.shareProfileAsJson
@@ -156,7 +154,7 @@ fun ProfilesCard(
             if (selectedProfile != null) {
                 coroutineScope.launch(Dispatchers.IO) {
                     try {
-                        val profileData = createProfileContent(selectedProfile)
+                        val profileData = selectedProfile.encodeContent()
                         context.contentResolver.openOutputStream(uri)?.use { outputStream ->
                             outputStream.write(profileData)
                         }
@@ -344,7 +342,7 @@ fun ProfilesCard(
                         selectedProfile?.let { profile ->
                             coroutineScope.launch(Dispatchers.IO) {
                                 try {
-                                    val data = createProfileContent(profile)
+                                    val data = profile.encodeContent()
                                     withContext(Dispatchers.Main) {
                                         qrsProfile = profile
                                         qrsProfileData = data
@@ -617,24 +615,6 @@ fun ProfilesCard(
             },
         )
     }
-}
-
-private suspend fun createProfileContent(profile: Profile): ByteArray = newProfileContent().use { content ->
-    content.name = profile.name
-    when (profile.typed.type) {
-        TypedProfile.Type.Local -> {
-            content.type = ProfileTypeLocal
-        }
-        TypedProfile.Type.Remote -> {
-            content.type = ProfileTypeRemote
-        }
-    }
-    content.config = java.io.File(profile.typed.path).readText()
-    content.remotePath = profile.typed.remoteURL
-    content.autoUpdate = profile.typed.autoUpdate
-    content.autoUpdateInterval = profile.typed.autoUpdateInterval
-    content.lastUpdated = profile.typed.lastUpdated.time
-    content.encode()
 }
 
 @Composable

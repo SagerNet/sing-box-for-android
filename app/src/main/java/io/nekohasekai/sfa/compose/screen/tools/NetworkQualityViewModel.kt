@@ -123,8 +123,8 @@ class NetworkQualityViewModel : BaseViewModel<NetworkQualityState, Nothing>() {
             viewModelScope.launch(Dispatchers.IO) {
                 try {
                     val session =
-                        CommandTarget.standaloneClient()
-                            .startNetworkQualityTest(
+                        CommandTarget.useStandaloneClient {
+                            it.startNetworkQualityTest(
                                 configURL,
                                 outboundTag,
                                 serial,
@@ -132,6 +132,7 @@ class NetworkQualityViewModel : BaseViewModel<NetworkQualityState, Nothing>() {
                                 http3,
                                 handler,
                             )
+                        }
                     if (!currentState.isRunning) {
                         runCatching { session?.use { it.goClose() } }
                         return@launch

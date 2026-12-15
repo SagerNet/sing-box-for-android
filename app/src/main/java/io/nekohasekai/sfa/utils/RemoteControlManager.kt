@@ -108,7 +108,7 @@ object RemoteControlManager : CommandClient.Handler {
             _isConnected.value = true
             val serviceStartedAt =
                 withContext(Dispatchers.IO) {
-                    runCatching { CommandTarget.standaloneClient().getStartedAt() }.getOrNull()
+                    runCatching { CommandTarget.useStandaloneClient { it.getStartedAt() } }.getOrNull()
                 }
             if (_isConnected.value) {
                 _startedAt.value = serviceStartedAt?.takeIf { it > 0 }

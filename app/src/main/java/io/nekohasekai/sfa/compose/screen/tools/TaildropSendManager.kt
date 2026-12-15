@@ -6,6 +6,8 @@ import android.net.Uri
 import android.os.ParcelFileDescriptor
 import android.provider.OpenableColumns
 import androidx.core.content.ContextCompat
+import io.nekohasekai.libbox.CommandClient
+import io.nekohasekai.libbox.GoException
 import io.nekohasekai.libbox.TaildropChunkSize
 import io.nekohasekai.libbox.TaildropOutgoingFile
 import io.nekohasekai.libbox.TaildropSendHandler
@@ -32,7 +34,6 @@ import java.io.ByteArrayInputStream
 import java.io.File
 import java.io.FileInputStream
 import java.io.FileNotFoundException
-import java.io.IOException
 import java.io.InputStream
 
 class TaildropSendFile(
@@ -184,7 +185,9 @@ object TaildropSendManager {
         peerStableID: String,
         files: List<TaildropSendFile>,
     ) {
+        var client: CommandClient? = null
         try {
+            client = CommandTarget.ownedStandaloneClient()
             val finish = CompletableDeferred<String>()
             val options = TaildropSendOptions(
                 endpointTag = endpointTag,
@@ -192,7 +195,7 @@ object TaildropSendManager {
                 files = files.map { TaildropOutgoingFile(it.name, it.size) },
             )
             val session = checkNotNull(
-                CommandTarget.standaloneClient().sendTaildropFiles(
+                client.sendTaildropFiles(
                     options,
                     object : TaildropSendHandler {
                         override fun onProgress(fileIndex: Int, sentBytes: Long) {
@@ -211,18 +214,14 @@ object TaildropSendManager {
             )
             holder.set(session)
 
-            var readFailure: IOException? = null
             try {
                 for (file in files) {
-                    writeFile(session, file.open())
+                    file.open().use { writeFile(session, it) }
                 }
-            } catch (e: IOException) {
-                readFailure = e
-            } catch (_: Exception) {
-            }
-            if (readFailure != null) {
-                holder.close()
-                throw readFailure
+            } catch (e: GoException) {
+                // A failed send returns only after libbox has reported the stream
+                // status through onFinish; nothing was reported if the session was closed.
+                if (!finish.isCompleted) throw e
             }
 
             val errorMessage = finish.await()
@@ -245,6 +244,7 @@ object TaildropSendManager {
                 holders.remove(id)
             }
             holder.close()
+            client?.use { runCatching { it.disconnect() } }
             for (file in files) {
                 file.close()
             }

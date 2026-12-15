@@ -516,16 +516,12 @@ class DashboardViewModel :
     private fun reloadSystemProxyStatus() {
         viewModelScope.launch(Dispatchers.IO) {
             try {
-                val (available, enabled) = checkNotNull(newStandaloneCommandClient()).use { client ->
-                    checkNotNull(client.getSystemProxyStatus()).use { status ->
-                        status.available to status.enabled
-                    }
-                }
+                val status = checkNotNull(newStandaloneCommandClient()).use { it.getSystemProxyStatus() }
                 withContext(Dispatchers.Main) {
                     updateState {
                         copy(
-                            systemProxyVisible = available,
-                            systemProxyEnabled = enabled,
+                            systemProxyVisible = status.available,
+                            systemProxyEnabled = status.enabled,
                         )
                     }
                 }
@@ -562,7 +558,7 @@ class DashboardViewModel :
     fun selectClashMode(mode: String) {
         viewModelScope.launch(Dispatchers.IO) {
             try {
-                CommandTarget.standaloneClient().setClashMode(mode)
+                CommandTarget.useStandaloneClient { it.setClashMode(mode) }
                 // Update UI state directly without reconnecting
                 withContext(Dispatchers.Main) {
                     updateState {

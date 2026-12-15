@@ -370,7 +370,7 @@ class QRScanViewModel(application: Application) : AndroidViewModel(application) 
                 data
             }
             Log.d(TAG, "Decoding profile content, size: ${actualData.size}")
-            checkNotNull(decodeProfileContent(actualData)).close()
+            decodeProfileContent(actualData)
             _uiState.update { it.copy(result = QRScanResult.QRSData(actualData)) }
         } catch (e: Exception) {
             _uiState.update { it.copy(errorMessage = e.message ?: e.toString()) }
@@ -384,7 +384,7 @@ class QRScanViewModel(application: Application) : AndroidViewModel(application) 
             require(uri.scheme == "sing-box" && uri.host == "import-remote-profile") {
                 getApplication<Application>().getString(R.string.error_invalid_remote_profile_uri)
             }
-            checkNotNull(parseRemoteProfileImportLink(uri.toString())).close()
+            parseRemoteProfileImportLink(uri.toString())
             _uiState.update { it.copy(result = QRScanResult.RemoteProfile(uri)) }
         } catch (e: Exception) {
             lastRejectedQRCode = value

@@ -12,7 +12,7 @@ import androidx.annotation.RequiresApi
 import io.nekohasekai.libbox.DNSModeDisabled
 import io.nekohasekai.libbox.Notification
 import io.nekohasekai.libbox.RoutePrefix
-import io.nekohasekai.libbox.TunOptionsRef
+import io.nekohasekai.libbox.TunOptions
 import io.nekohasekai.sfa.database.Settings
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.runBlocking
@@ -57,13 +57,13 @@ class VPNService :
     var systemProxyAvailable = false
     var systemProxyEnabled = false
 
-    override fun openTun(options: TunOptionsRef?): Int = requireNotNull(options).use { options ->
+    override fun openTun(options: TunOptions): Int {
         if (prepare(this) != null) error("android: missing vpn permission")
 
         val builder =
             Builder()
                 .setSession("sing-box")
-                .setMtu(options.getMTU())
+                .setMtu(options.mtu)
 
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
             builder.setMetered(false)
@@ -73,25 +73,25 @@ class VPNService :
             builder.allowBypass()
         }
 
-        val inet4Address = options.getInet4Address()
+        val inet4Address = options.inet4Address
         for (address in inet4Address) {
             builder.addAddress(address.address, address.prefix)
         }
 
-        val inet6Address = options.getInet6Address()
+        val inet6Address = options.inet6Address
         for (address in inet6Address) {
             builder.addAddress(address.address, address.prefix)
         }
 
-        if (options.getAutoRoute()) {
-            if (options.getDNSMode() != DNSModeDisabled) {
-                for (dnsServer in options.getDNSServerAddress()) {
+        if (options.autoRoute) {
+            if (options.dnsMode != DNSModeDisabled) {
+                for (dnsServer in options.dnsServerAddress) {
                     builder.addDnsServer(dnsServer)
                 }
             }
 
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
-                val inet4RouteAddress = options.getInet4RouteAddress()
+                val inet4RouteAddress = options.inet4RouteAddress
                 if (inet4RouteAddress.isNotEmpty()) {
                     for (address in inet4RouteAddress) {
                         builder.addRoute(address.toIpPrefix())
@@ -100,7 +100,7 @@ class VPNService :
                     builder.addRoute("0.0.0.0", 0)
                 }
 
-                val inet6RouteAddress = options.getInet6RouteAddress()
+                val inet6RouteAddress = options.inet6RouteAddress
                 if (inet6RouteAddress.isNotEmpty()) {
                     for (address in inet6RouteAddress) {
                         builder.addRoute(address.toIpPrefix())
@@ -109,24 +109,24 @@ class VPNService :
                     builder.addRoute("::", 0)
                 }
 
-                for (address in options.getInet4RouteExcludeAddress()) {
+                for (address in options.inet4RouteExcludeAddress) {
                     builder.excludeRoute(address.toIpPrefix())
                 }
 
-                for (address in options.getInet6RouteExcludeAddress()) {
+                for (address in options.inet6RouteExcludeAddress) {
                     builder.excludeRoute(address.toIpPrefix())
                 }
             } else {
-                for (address in options.getInet4RouteRange()) {
+                for (address in options.inet4RouteRange) {
                     builder.addRoute(address.address, address.prefix)
                 }
 
-                for (address in options.getInet6RouteRange()) {
+                for (address in options.inet6RouteRange) {
                     builder.addRoute(address.address, address.prefix)
                 }
             }
 
-            for (nextPackage in options.getIncludePackage()) {
+            for (nextPackage in options.includePackage) {
                 try {
                     builder.addAllowedApplication(nextPackage)
                     Log.d("VPNService", "addAllowedApplication: $nextPackage")
@@ -135,7 +135,7 @@ class VPNService :
                 }
             }
 
-            for (nextPackage in options.getExcludePackage()) {
+            for (nextPackage in options.excludePackage) {
                 try {
                     builder.addDisallowedApplication(nextPackage)
                     Log.d("VPNService", "addDisallowedApplication: $nextPackage")
@@ -145,15 +145,15 @@ class VPNService :
             }
         }
 
-        if (options.isHTTPProxyEnabled() && Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+        if (options.httpProxyEnabled && Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
             systemProxyAvailable = true
             systemProxyEnabled = Settings.systemProxyEnabled
             if (systemProxyEnabled) {
                 builder.setHttpProxy(
                     ProxyInfo.buildDirectProxy(
-                        options.getHTTPProxyServer(),
-                        options.getHTTPProxyServerPort(),
-                        options.getHTTPProxyBypassDomain(),
+                        options.httpProxyServer,
+                        options.httpProxyServerPort,
+                        options.httpProxyBypassDomain,
                     ),
                 )
             }
@@ -165,13 +165,13 @@ class VPNService :
         val pfd =
             builder.establish() ?: error("android: the application is not prepared or is revoked")
         service.fileDescriptor = pfd
-        pfd.fd
+        return pfd.fd
     }
 
     @RequiresApi(Build.VERSION_CODES.TIRAMISU)
     private fun RoutePrefix.toIpPrefix() = IpPrefix(InetAddress.getByName(address), prefix)
 
-    override fun sendNotification(notification: Notification?) = service.sendNotification(requireNotNull(notification))
+    override fun sendNotification(notification: Notification) = service.sendNotification(notification)
 
     override fun cancelNotification(identifier: String, typeID: Int) = service.cancelNotification(identifier, typeID)
 }

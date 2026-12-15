@@ -31,7 +31,7 @@ abstract class BaseLogViewModel :
     protected val logIdGenerator = AtomicLong(0)
     protected val allLogs = ArrayDeque<LogEntryData>()
     private val displayedLogs = mutableStateListOf<LogEntryData>()
-    override val logs: List<LogEntryData> get() = displayedLogs.toList()
+    override val logs: List<LogEntryData> get() = displayedLogs
 
     private var levelPriority = LogLevel.Default.priority
     private var searchQuery = ""
@@ -79,40 +79,40 @@ abstract class BaseLogViewModel :
         _scrollToBottomTrigger.value++
     }
 
+    protected open fun onPausedChanged(paused: Boolean) {}
+
+    protected fun setPaused(paused: Boolean) {
+        if (_uiState.value.isPaused == paused) return
+        _uiState.update { it.copy(isPaused = paused) }
+        onPausedChanged(paused)
+    }
+
+    override fun togglePause() {
+        setPaused(!_uiState.value.isPaused)
+    }
+
     override fun toggleSelectionMode() {
-        _uiState.update {
-            if (it.isSelectionMode) {
-                it.copy(isSelectionMode = false, selectedLogIndices = emptySet(), isPaused = false)
-            } else {
-                it.copy(isSelectionMode = true, isPaused = true)
-            }
+        if (_uiState.value.isSelectionMode) {
+            clearSelection()
+        } else {
+            _uiState.update { it.copy(isSelectionMode = true) }
+            setPaused(true)
         }
     }
 
     override fun toggleLogSelection(index: Int) {
-        _uiState.update { state ->
-            val newSelection =
-                if (state.selectedLogIndices.contains(index)) {
-                    state.selectedLogIndices - index
-                } else {
-                    state.selectedLogIndices + index
-                }
-            if (newSelection.isEmpty()) {
-                state.copy(
-                    isSelectionMode = false,
-                    selectedLogIndices = emptySet(),
-                    isPaused = false,
-                )
-            } else {
-                state.copy(selectedLogIndices = newSelection)
-            }
+        val selection = _uiState.value.selectedLogIndices
+        val newSelection = if (index in selection) selection - index else selection + index
+        if (newSelection.isEmpty()) {
+            clearSelection()
+        } else {
+            _uiState.update { it.copy(selectedLogIndices = newSelection) }
         }
     }
 
     override fun clearSelection() {
-        _uiState.update {
-            it.copy(isSelectionMode = false, selectedLogIndices = emptySet(), isPaused = false)
-        }
+        _uiState.update { it.copy(isSelectionMode = false, selectedLogIndices = emptySet()) }
+        setPaused(false)
     }
 
     override fun getSelectedLogsText(): String {
@@ -148,7 +148,7 @@ abstract class BaseLogViewModel :
         levelPriority = if (state.filterLogLevel == LogLevel.Default) state.defaultLogLevel.priority else state.filterLogLevel.priority
         searchQuery = state.searchQuery
         val filtered = allLogs.filter(::matches)
-        if (logs == filtered) return
+        if (filtered == displayedLogs) return
         displayedLogs.clear()
         displayedLogs.addAll(filtered)
         if (state.isSelectionMode) {

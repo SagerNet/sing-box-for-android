@@ -65,14 +65,14 @@ class ProfileImportHandler(private val context: Context) {
             // Try to decode as ProfileContent (the old way)
             val content =
                 try {
-                    checkNotNull(decodeProfileContent(data))
+                    decodeProfileContent(data)
                 } catch (e: Exception) {
                     return@withContext ImportResult.Error(
                         context.getString(R.string.error_decode_profile, e.message),
                     )
                 }
 
-            content.use { importProfile(it) }
+            importProfile(content)
         } catch (e: Exception) {
             ImportResult.Error(e.message ?: "Unknown error")
         }
@@ -93,14 +93,14 @@ class ProfileImportHandler(private val context: Context) {
 
             val content =
                 try {
-                    checkNotNull(decodeProfileContent(data))
+                    decodeProfileContent(data)
                 } catch (e: Exception) {
                     return@withContext UriParseResult.Error(
                         context.getString(R.string.error_decode_profile, e.message),
                     )
                 }
 
-            content.use { UriParseResult.Success(name = it.name) }
+            UriParseResult.Success(name = content.name)
         } catch (e: Exception) {
             UriParseResult.Error(e.message ?: "Unknown error")
         }
@@ -111,13 +111,12 @@ class ProfileImportHandler(private val context: Context) {
             // Check if it's a sing-box remote profile import link
             if (data.startsWith("sing-box://import-remote-profile")) {
                 try {
-                    return@withContext checkNotNull(parseRemoteProfileImportLink(data)).use { profileInfo ->
-                        QRCodeParseResult.RemoteProfile(
-                            name = profileInfo.name,
-                            host = profileInfo.host,
-                            url = profileInfo.url,
-                        )
-                    }
+                    val profileInfo = parseRemoteProfileImportLink(data)
+                    return@withContext QRCodeParseResult.RemoteProfile(
+                        name = profileInfo.name,
+                        host = profileInfo.host,
+                        url = profileInfo.url,
+                    )
                 } catch (e: Exception) {
                     return@withContext QRCodeParseResult.Error(
                         context.getString(R.string.error_decode_profile, e.message),
@@ -138,14 +137,14 @@ class ProfileImportHandler(private val context: Context) {
             // Try to decode as profile content
             val content =
                 try {
-                    checkNotNull(decodeProfileContent(data.toByteArray()))
+                    decodeProfileContent(data.toByteArray())
                 } catch (e: Exception) {
                     return@withContext QRCodeParseResult.Error(
                         context.getString(R.string.error_decode_profile, e.message),
                     )
                 }
 
-            return@withContext content.use { QRCodeParseResult.LocalProfile(name = it.name) }
+            return@withContext QRCodeParseResult.LocalProfile(name = content.name)
         } catch (e: Exception) {
             QRCodeParseResult.Error(e.message ?: "Unknown error")
         }
@@ -156,10 +155,8 @@ class ProfileImportHandler(private val context: Context) {
             // Check if it's a sing-box remote profile import link
             if (data.startsWith("sing-box://import-remote-profile")) {
                 try {
-                    val (name, url) = checkNotNull(parseRemoteProfileImportLink(data)).use {
-                        it.name to it.url
-                    }
-                    return@withContext importRemoteProfile(name, url)
+                    val profileInfo = parseRemoteProfileImportLink(data)
+                    return@withContext importRemoteProfile(profileInfo.name, profileInfo.url)
                 } catch (e: Exception) {
                     return@withContext ImportResult.Error(
                         context.getString(R.string.error_decode_profile, e.message),
@@ -176,13 +173,13 @@ class ProfileImportHandler(private val context: Context) {
                 // Try to decode as profile content
                 val content =
                     try {
-                        checkNotNull(decodeProfileContent(data.toByteArray()))
+                        decodeProfileContent(data.toByteArray())
                     } catch (e: Exception) {
                         return@withContext ImportResult.Error(
                             context.getString(R.string.error_decode_profile, e.message),
                         )
                     }
-                content.use { importProfile(it) }
+                importProfile(content)
             }
         } catch (e: Exception) {
             ImportResult.Error(e.message ?: "Unknown error")
@@ -192,13 +189,13 @@ class ProfileImportHandler(private val context: Context) {
     suspend fun parseQRSData(data: ByteArray): QRSParseResult = withContext(Dispatchers.IO) {
         try {
             val content = try {
-                checkNotNull(decodeProfileContent(data))
+                decodeProfileContent(data)
             } catch (e: Exception) {
                 return@withContext QRSParseResult.Error(
                     context.getString(R.string.error_decode_profile, e.message),
                 )
             }
-            content.use { QRSParseResult.Success(name = it.name) }
+            QRSParseResult.Success(name = content.name)
         } catch (e: Exception) {
             QRSParseResult.Error(e.message ?: "Unknown error")
         }
@@ -207,13 +204,13 @@ class ProfileImportHandler(private val context: Context) {
     suspend fun importFromQRSData(data: ByteArray): ImportResult = withContext(Dispatchers.IO) {
         try {
             val content = try {
-                checkNotNull(decodeProfileContent(data))
+                decodeProfileContent(data)
             } catch (e: Exception) {
                 return@withContext ImportResult.Error(
                     context.getString(R.string.error_decode_profile, e.message),
                 )
             }
-            content.use { importProfile(it) }
+            importProfile(content)
         } catch (e: Exception) {
             ImportResult.Error(e.message ?: "Unknown error")
         }
