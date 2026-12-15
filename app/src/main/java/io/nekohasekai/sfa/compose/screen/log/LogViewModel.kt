@@ -100,7 +100,7 @@ class LogViewModel :
         viewModelScope.launch(Dispatchers.Main) {
             allLogs.clear()
             bufferedLogs.clear()
-            setPaused(false)
+            clearSelection()
             updateDisplayedLogs()
         }
     }
