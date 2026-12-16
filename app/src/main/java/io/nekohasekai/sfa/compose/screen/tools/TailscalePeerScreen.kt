@@ -118,27 +118,29 @@ fun TailscalePeerScreen(
                         peer?.displayName ?: "",
                         style = MaterialTheme.typography.titleMedium,
                     )
-                    Row(
-                        verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.spacedBy(4.dp),
-                    ) {
-                        Box(
-                            modifier = Modifier
-                                .size(6.dp)
-                                .clip(CircleShape)
-                                .background(
-                                    if (peer?.online == true) Color(0xFF4CAF50) else Color.Gray,
-                                ),
-                        )
-                        Text(
-                            if (peer?.online == true) {
-                                stringResource(R.string.tailscale_connected)
-                            } else {
-                                stringResource(R.string.tailscale_not_connected)
-                            },
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        )
+                    if (!isSelf) {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(4.dp),
+                        ) {
+                            Box(
+                                modifier = Modifier
+                                    .size(6.dp)
+                                    .clip(CircleShape)
+                                    .background(
+                                        if (peer?.online == true) Color(0xFF4CAF50) else Color.Gray,
+                                    ),
+                            )
+                            Text(
+                                if (peer?.online == true) {
+                                    stringResource(R.string.tailscale_connected)
+                                } else {
+                                    stringResource(R.string.tailscale_not_connected)
+                                },
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            )
+                        }
                     }
                 }
             },
