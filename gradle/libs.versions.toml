@@ -1,5 +1,5 @@
 [versions]
-spotless = "8.8.0"
+spotless = "8.12.0"
 ktlint = "1.8.0"
 
 [plugins]

@@ -186,15 +186,21 @@ dependencies {
     "otherLegacyImplementation"(files("libs/libbox-legacy.aar"))
 
     // API level specific versions
-    val lifecycleVersion24 = "2.11.0"
-    val roomVersion24 = "2.8.4"
-    val workVersion24 = "2.11.2"
-    val cameraVersion24 = "1.6.1"
+    val appCompatVersion24 = "1.8.0"
+    val navigationVersion24 = "2.10.2"
+    val guavaVersion24 = "33.8.0-android"
+    val lifecycleVersion24 = "2.11.1"
+    val roomVersion24 = "2.8.5"
+    val workVersion24 = "2.12.0"
+    val cameraVersion24 = "1.7.0"
     val browserVersion24 = "1.10.0"
-    val webkitVersion24 = "1.16.0"
-    val coreVersion24 = "1.19.0"
+    val webkitVersion24 = "1.18.0"
+    val coreVersion24 = "1.19.1"
     val materialVersion24 = "1.14.0"
 
+    val appCompatVersion21 = "1.7.1"
+    val navigationVersion21 = "2.9.8"
+    val guavaVersion21 = "33.4.8-android"
     val lifecycleVersion21 = "2.9.4"
     val roomVersion21 = "2.7.2"
     val workVersion21 = "2.10.5"
@@ -205,21 +211,21 @@ dependencies {
     val materialVersion21 = "1.13.0"
 
     // Common dependencies (no API level difference)
-    implementation("androidx.appcompat:appcompat:1.7.1")
-    implementation("androidx.constraintlayout:constraintlayout:2.2.1")
-    implementation("androidx.navigation:navigation-fragment-ktx:2.9.8")
-    implementation("androidx.navigation:navigation-ui-ktx:2.9.8")
+    implementation("androidx.constraintlayout:constraintlayout:2.2.2")
     implementation("com.google.zxing:core:3.5.4")
     implementation("androidx.coordinatorlayout:coordinatorlayout:1.3.0")
     implementation("androidx.preference:preference-ktx:1.2.1")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0")
-    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.11.0")
-    implementation("com.android.tools.smali:smali-dexlib2:3.0.9") {
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
+    implementation("com.android.tools.smali:smali-dexlib2:3.0.10") {
         exclude(group = "com.google.guava", module = "guava")
     }
-    implementation("com.google.guava:guava:33.6.0-android")
 
     // API 24+ dependencies (play/other)
+    "playImplementation"("androidx.appcompat:appcompat:$appCompatVersion24")
+    "playImplementation"("androidx.navigation:navigation-fragment-ktx:$navigationVersion24")
+    "playImplementation"("androidx.navigation:navigation-ui-ktx:$navigationVersion24")
+    "playImplementation"("com.google.guava:guava:$guavaVersion24")
     "playImplementation"("androidx.lifecycle:lifecycle-livedata-ktx:$lifecycleVersion24")
     "playImplementation"("androidx.lifecycle:lifecycle-viewmodel-ktx:$lifecycleVersion24")
     "playImplementation"("androidx.lifecycle:lifecycle-process:$lifecycleVersion24")
@@ -235,6 +241,10 @@ dependencies {
     "playAnnotationProcessor"("androidx.room:room-compiler:$roomVersion24")
     "kspPlay"("androidx.room:room-compiler:$roomVersion24")
 
+    "otherImplementation"("androidx.appcompat:appcompat:$appCompatVersion24")
+    "otherImplementation"("androidx.navigation:navigation-fragment-ktx:$navigationVersion24")
+    "otherImplementation"("androidx.navigation:navigation-ui-ktx:$navigationVersion24")
+    "otherImplementation"("com.google.guava:guava:$guavaVersion24")
     "otherImplementation"("androidx.lifecycle:lifecycle-livedata-ktx:$lifecycleVersion24")
     "otherImplementation"("androidx.lifecycle:lifecycle-viewmodel-ktx:$lifecycleVersion24")
     "otherImplementation"("androidx.lifecycle:lifecycle-process:$lifecycleVersion24")
@@ -250,6 +260,10 @@ dependencies {
     "kspOther"("androidx.room:room-compiler:$roomVersion24")
 
     // API 21 dependencies (otherLegacy)
+    "otherLegacyImplementation"("androidx.appcompat:appcompat:$appCompatVersion21")
+    "otherLegacyImplementation"("androidx.navigation:navigation-fragment-ktx:$navigationVersion21")
+    "otherLegacyImplementation"("androidx.navigation:navigation-ui-ktx:$navigationVersion21")
+    "otherLegacyImplementation"("com.google.guava:guava:$guavaVersion21")
     "otherLegacyImplementation"("androidx.lifecycle:lifecycle-livedata-ktx:$lifecycleVersion21")
     "otherLegacyImplementation"("androidx.lifecycle:lifecycle-viewmodel-ktx:$lifecycleVersion21")
     "otherLegacyImplementation"("androidx.lifecycle:lifecycle-process:$lifecycleVersion21")
@@ -266,7 +280,7 @@ dependencies {
 
     // Configuration editor: sora-editor (tree-sitter) for API 24+, EditorKit kept for legacy
     val soraVersion = "0.23.6"
-    val treeSitterVersion = "4.3.2"
+    val treeSitterVersion = "4.3.3"
     "playImplementation"("io.github.Rosemoe.sora-editor:editor:$soraVersion")
     "playImplementation"("io.github.Rosemoe.sora-editor:language-treesitter:$soraVersion")
     "playImplementation"("com.itsaky.androidide.treesitter:android-tree-sitter:$treeSitterVersion")
@@ -299,9 +313,8 @@ dependencies {
     "otherLegacyImplementation"("com.github.topjohnwu.libsu:service:$libsuVersion")
 
     // Compose dependencies - API 24+ (play/other)
-    val composeBom24 = platform("androidx.compose:compose-bom:2026.06.01")
+    val composeBom24 = platform("androidx.compose:compose-bom:2026.12.00")
     val activityVersion24 = "1.13.0"
-    val lifecycleComposeVersion24 = "2.11.0"
 
     "playImplementation"(composeBom24)
     "playImplementation"("androidx.compose.material3:material3")
@@ -310,8 +323,8 @@ dependencies {
     "playImplementation"("androidx.compose.ui:ui-tooling-preview")
     "playImplementation"("androidx.compose.material:material-icons-extended")
     "playImplementation"("androidx.activity:activity-compose:$activityVersion24")
-    "playImplementation"("androidx.navigation:navigation-compose:2.9.8")
-    "playImplementation"("androidx.lifecycle:lifecycle-viewmodel-compose:$lifecycleComposeVersion24")
+    "playImplementation"("androidx.navigation:navigation-compose:$navigationVersion24")
+    "playImplementation"("androidx.lifecycle:lifecycle-viewmodel-compose:$lifecycleVersion24")
     "playImplementation"("androidx.compose.runtime:runtime-livedata")
 
     "otherImplementation"(composeBom24)
@@ -321,14 +334,13 @@ dependencies {
     "otherImplementation"("androidx.compose.ui:ui-tooling-preview")
     "otherImplementation"("androidx.compose.material:material-icons-extended")
     "otherImplementation"("androidx.activity:activity-compose:$activityVersion24")
-    "otherImplementation"("androidx.navigation:navigation-compose:2.9.8")
-    "otherImplementation"("androidx.lifecycle:lifecycle-viewmodel-compose:$lifecycleComposeVersion24")
+    "otherImplementation"("androidx.navigation:navigation-compose:$navigationVersion24")
+    "otherImplementation"("androidx.lifecycle:lifecycle-viewmodel-compose:$lifecycleVersion24")
     "otherImplementation"("androidx.compose.runtime:runtime-livedata")
 
     // Compose dependencies - API 21 (otherLegacy)
-    val composeBom21 = platform("androidx.compose:compose-bom:2025.01.00")
+    val composeBom21 = platform("androidx.compose:compose-bom:2025.10.00")
     val activityVersion21 = "1.11.0"
-    val lifecycleComposeVersion21 = "2.9.4"
 
     "otherLegacyImplementation"(composeBom21)
     "otherLegacyImplementation"("androidx.compose.material3:material3")
@@ -337,8 +349,8 @@ dependencies {
     "otherLegacyImplementation"("androidx.compose.ui:ui-tooling-preview")
     "otherLegacyImplementation"("androidx.compose.material:material-icons-extended")
     "otherLegacyImplementation"("androidx.activity:activity-compose:$activityVersion21")
-    "otherLegacyImplementation"("androidx.navigation:navigation-compose:2.9.8")
-    "otherLegacyImplementation"("androidx.lifecycle:lifecycle-viewmodel-compose:$lifecycleComposeVersion21")
+    "otherLegacyImplementation"("androidx.navigation:navigation-compose:$navigationVersion21")
+    "otherLegacyImplementation"("androidx.lifecycle:lifecycle-viewmodel-compose:$lifecycleVersion21")
     "otherLegacyImplementation"("androidx.compose.runtime:runtime-livedata")
 
     // Debug/Test dependencies
@@ -351,7 +363,7 @@ dependencies {
 
     // Common Compose-related libraries
     implementation("sh.calvin.reorderable:reorderable:3.1.0")
-    implementation("com.github.jeziellago:compose-markdown:0.7.2")
+    implementation("com.github.jeziellago:compose-markdown:0.7.3")
     implementation("org.kodein.emoji:emoji-kt:2.5.0")
 
     // Terminal emulator
