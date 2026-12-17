@@ -467,7 +467,6 @@
     <string name="tool_default_outbound">ค่าเริ่มต้น</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">เอนด์พอยต์</string>
 
     <string name="tailscale_status">สถานะ</string>
     <string name="tailscale_state">สถานะ</string>
@@ -707,6 +706,7 @@
         <item quantity="other">กำลังแชร์อุปกรณ์ USB %1$d เครื่อง</item>
     </plurals>
 
+    <string name="endpoints">เอนด์พอยต์</string>
     <string name="endpoint_status">สถานะ</string>
     <string name="endpoint_state">สถานะ</string>
     <string name="endpoint_authentication">การยืนยันตัวตน</string>
@@ -717,16 +717,14 @@
     <string name="endpoint_cipher">การเข้ารหัส</string>
     <string name="endpoint_flavor">รูปแบบ</string>
     <string name="endpoint_transport">การขนส่ง</string>
+    <string name="endpoint_local_address">ที่อยู่ในเครื่อง</string>
+    <string name="endpoint_remote_address">ที่อยู่ระยะไกล</string>
     <string name="endpoint_connected">เชื่อมต่อแล้ว</string>
     <string name="endpoint_username">ชื่อผู้ใช้</string>
-    <string name="endpoint_password">รหัสผ่าน</string>
-    <string name="endpoint_response">การตอบกลับ</string>
     <string name="endpoint_submit">ส่ง</string>
     <string name="endpoint_continue">ดำเนินการต่อ</string>
     <string name="endpoint_verifying">กำลังตรวจสอบ</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">Android ไม่รองรับการยืนยันตัวตน GlobalProtect SAML ผ่านเบราว์เซอร์</string>
     <string name="endpoint_browser_cookie_missing">การยืนยันตัวตนผ่านเบราว์เซอร์เสร็จสิ้นแต่ไม่มีคุกกี้ VPN ที่จำเป็น</string>
     <string name="endpoint_browser_navigation_failed">การนำทางในเบราว์เซอร์ล้มเหลว: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">หน้าการยืนยันตัวตนเปิดหน้าต่างเบราว์เซอร์มากเกินไป</string>
-    <string name="endpoint_browser_profile_unavailable">การยืนยันตัวตนผ่านเบราว์เซอร์ไม่พร้อมใช้งานบนอุปกรณ์นี้</string>
+    <string name="endpoint_browser_unavailable">การยืนยันตัวตนผ่านเบราว์เซอร์ไม่พร้อมใช้งานบนอุปกรณ์นี้</string>
 </resources>

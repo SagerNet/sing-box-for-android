@@ -479,7 +479,6 @@
     <string name="tool_default_outbound">Domyślne</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">Punkty końcowe</string>
 
     <string name="tailscale_status">Status</string>
     <string name="tailscale_state">Stan</string>
@@ -725,6 +724,7 @@
         <item quantity="other">Udostępnianie %1$d urządzenia USB</item>
     </plurals>
 
+    <string name="endpoints">Punkty końcowe</string>
     <string name="endpoint_status">Status</string>
     <string name="endpoint_state">Stan</string>
     <string name="endpoint_authentication">Uwierzytelnianie</string>
@@ -735,16 +735,14 @@
     <string name="endpoint_cipher">Szyfr</string>
     <string name="endpoint_flavor">Wariant protokołu</string>
     <string name="endpoint_transport">Transport</string>
+    <string name="endpoint_local_address">Adres lokalny</string>
+    <string name="endpoint_remote_address">Adres zdalny</string>
     <string name="endpoint_connected">Połączono</string>
     <string name="endpoint_username">Nazwa użytkownika</string>
-    <string name="endpoint_password">Hasło</string>
-    <string name="endpoint_response">Odpowiedź</string>
     <string name="endpoint_submit">Wyślij</string>
     <string name="endpoint_continue">Dalej</string>
     <string name="endpoint_verifying">Weryfikuję</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">Uwierzytelnianie SAML GlobalProtect w przeglądarce nie jest obsługiwane na Androidzie.</string>
     <string name="endpoint_browser_cookie_missing">Uwierzytelnianie w przeglądarce zakończyło się bez wymaganego pliku cookie VPN.</string>
     <string name="endpoint_browser_navigation_failed">Błąd nawigacji w przeglądarce: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">Strona uwierzytelniania otworzyła zbyt wiele okien przeglądarki.</string>
-    <string name="endpoint_browser_profile_unavailable">Uwierzytelnianie w przeglądarce jest niedostępne na tym urządzeniu.</string>
+    <string name="endpoint_browser_unavailable">Uwierzytelnianie w przeglądarce jest niedostępne na tym urządzeniu.</string>
 </resources>

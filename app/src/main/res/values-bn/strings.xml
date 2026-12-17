@@ -471,7 +471,6 @@
     <string name="tool_default_outbound">ডিফল্ট</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">এন্ডপয়েন্ট</string>
 
     <string name="tailscale_status">স্ট্যাটাস</string>
     <string name="tailscale_state">অবস্থা</string>
@@ -713,6 +712,7 @@
         <item quantity="other">%1$dটি USB ডিভাইস শেয়ার করা হচ্ছে</item>
     </plurals>
 
+    <string name="endpoints">এন্ডপয়েন্ট</string>
     <string name="endpoint_status">স্ট্যাটাস</string>
     <string name="endpoint_state">অবস্থা</string>
     <string name="endpoint_authentication">যাচাইকরণ</string>
@@ -723,16 +723,14 @@
     <string name="endpoint_cipher">সাইফার</string>
     <string name="endpoint_flavor">ফ্লেভার</string>
     <string name="endpoint_transport">ট্রান্সপোর্ট</string>
+    <string name="endpoint_local_address">লোকাল ঠিকানা</string>
+    <string name="endpoint_remote_address">রিমোট ঠিকানা</string>
     <string name="endpoint_connected">কানেক্ট করা আছে</string>
     <string name="endpoint_username">ইউজারনেম</string>
-    <string name="endpoint_password">পাসওয়ার্ড</string>
-    <string name="endpoint_response">প্রতিক্রিয়া</string>
     <string name="endpoint_submit">জমা দিন</string>
     <string name="endpoint_continue">চালিয়ে যান</string>
     <string name="endpoint_verifying">যাচাই করা হচ্ছে</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">Android-এ GlobalProtect SAML ব্রাউজার যাচাইকরণ সমর্থিত নয়।</string>
     <string name="endpoint_browser_cookie_missing">প্রয়োজনীয় VPN কুকি ছাড়াই ব্রাউজার যাচাইকরণ সম্পূর্ণ হয়েছে।</string>
     <string name="endpoint_browser_navigation_failed">ব্রাউজার নেভিগেশন ব্যর্থ হয়েছে: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">যাচাইকরণ পেজটি অনেক বেশি ব্রাউজার উইন্ডো খুলেছে।</string>
-    <string name="endpoint_browser_profile_unavailable">এই ডিভাইসে ব্রাউজার যাচাইকরণ উপলভ্য নয়।</string>
+    <string name="endpoint_browser_unavailable">এই ডিভাইসে ব্রাউজার যাচাইকরণ উপলভ্য নয়।</string>
 </resources>

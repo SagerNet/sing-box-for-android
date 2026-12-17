@@ -471,7 +471,6 @@
     <string name="tool_default_outbound">ଡିଫଲ୍ଟ</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">ଏଣ୍ଡ୍‌ପଏଣ୍ଟ</string>
 
     <string name="tailscale_status">ସ୍ଥିତି</string>
     <string name="tailscale_state">ଅବସ୍ଥା</string>
@@ -713,6 +712,7 @@
         <item quantity="other">%1$d ଟି USB ଡିଭାଇସ୍ ସେୟାର୍ କରାଯାଉଛି</item>
     </plurals>
 
+    <string name="endpoints">ଏଣ୍ଡ୍‌ପଏଣ୍ଟ</string>
     <string name="endpoint_status">ସ୍ଥିତି</string>
     <string name="endpoint_state">ଅବସ୍ଥା</string>
     <string name="endpoint_authentication">ପ୍ରମାଣୀକରଣ</string>
@@ -723,16 +723,14 @@
     <string name="endpoint_cipher">ସାଇଫର୍</string>
     <string name="endpoint_flavor">ଫ୍ଲେଭର୍</string>
     <string name="endpoint_transport">ଟ୍ରାନ୍ସପୋର୍ଟ</string>
+    <string name="endpoint_local_address">ଲୋକାଲ୍ ଠିକଣା</string>
+    <string name="endpoint_remote_address">ରିମୋଟ୍ ଠିକଣା</string>
     <string name="endpoint_connected">ସଂଯୁକ୍ତ</string>
     <string name="endpoint_username">ୟୁଜର୍‌ନେମ୍</string>
-    <string name="endpoint_password">ପାସ୍‌ୱର୍ଡ</string>
-    <string name="endpoint_response">ଉତ୍ତର</string>
     <string name="endpoint_submit">ଦାଖଲ କରନ୍ତୁ</string>
     <string name="endpoint_continue">ଜାରି ରଖନ୍ତୁ</string>
     <string name="endpoint_verifying">ଯାଞ୍ଚ ହେଉଛି</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">Android ରେ GlobalProtect SAML ବ୍ରାଉଜର୍ ପ୍ରମାଣୀକରଣ ସମର୍ଥିତ ନୁହେଁ।</string>
     <string name="endpoint_browser_cookie_missing">ଆବଶ‍୍ୟକ VPN କୁକି ବିନା ବ୍ରାଉଜର୍ ପ୍ରମାଣୀକରଣ ସମ୍ପୂର୍ଣ୍ଣ ହେଲା।</string>
     <string name="endpoint_browser_navigation_failed">ବ୍ରାଉଜର୍ ନେଭିଗେସନ୍ ବିଫଳ: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">ପ୍ରମାଣୀକରଣ ପୃଷ୍ଠା ଅତ‍୍ୟଧିକ ବ୍ରାଉଜର୍ ୱିଣ୍ଡୋ ଖୋଲିଲା।</string>
-    <string name="endpoint_browser_profile_unavailable">ଏହି ଡିଭାଇସ୍‌ରେ ବ୍ରାଉଜର୍ ପ୍ରମାଣୀକରଣ ଉପଲବ୍ଧ ନାହିଁ।</string>
+    <string name="endpoint_browser_unavailable">ଏହି ଡିଭାଇସ୍‌ରେ ବ୍ରାଉଜର୍ ପ୍ରମାଣୀକରଣ ଉପଲବ୍ଧ ନାହିଁ।</string>
 </resources>

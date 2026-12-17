@@ -471,7 +471,6 @@
     <string name="tool_default_outbound">डीफॉल्ट</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">एंडपॉइंट</string>
 
     <string name="tailscale_status">स्टेटस</string>
     <string name="tailscale_state">स्थिती</string>
@@ -713,6 +712,7 @@
         <item quantity="other">%1$d USB डिव्हाइस शेअर केली जात आहेत</item>
     </plurals>
 
+    <string name="endpoints">एंडपॉइंट</string>
     <string name="endpoint_status">स्टेटस</string>
     <string name="endpoint_state">स्थिती</string>
     <string name="endpoint_authentication">प्रमाणीकरण</string>
@@ -723,16 +723,14 @@
     <string name="endpoint_cipher">सायफर</string>
     <string name="endpoint_flavor">फ्लेवर</string>
     <string name="endpoint_transport">ट्रान्सपोर्ट</string>
+    <string name="endpoint_local_address">स्थानिक पत्ता</string>
+    <string name="endpoint_remote_address">रिमोट पत्ता</string>
     <string name="endpoint_connected">कनेक्ट केले</string>
     <string name="endpoint_username">वापरकर्तानाव</string>
-    <string name="endpoint_password">पासवर्ड</string>
-    <string name="endpoint_response">प्रतिसाद</string>
     <string name="endpoint_submit">सबमिट करा</string>
     <string name="endpoint_continue">सुरू ठेवा</string>
     <string name="endpoint_verifying">पडताळणी होत आहे</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">Android वर GlobalProtect SAML ब्राउझर प्रमाणीकरण समर्थित नाही.</string>
     <string name="endpoint_browser_cookie_missing">आवश्यक VPN कुकीशिवाय ब्राउझर प्रमाणीकरण पूर्ण झाले.</string>
     <string name="endpoint_browser_navigation_failed">ब्राउझर नेव्हिगेशन अयशस्वी : %1$s</string>
-    <string name="endpoint_browser_too_many_windows">प्रमाणीकरण पेजने खूप जास्त ब्राउझर विंडो उघडल्या.</string>
-    <string name="endpoint_browser_profile_unavailable">या डिव्हाइसवर ब्राउझर प्रमाणीकरण उपलब्ध नाही.</string>
+    <string name="endpoint_browser_unavailable">या डिव्हाइसवर ब्राउझर प्रमाणीकरण उपलब्ध नाही.</string>
 </resources>

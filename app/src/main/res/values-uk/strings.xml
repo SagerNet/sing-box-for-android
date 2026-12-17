@@ -479,7 +479,6 @@
     <string name="tool_default_outbound">За замовчуванням</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">Кінцеві точки</string>
 
     <string name="tailscale_status">Статус</string>
     <string name="tailscale_state">Стан</string>
@@ -725,6 +724,7 @@
         <item quantity="other">Надається доступ до %1$d USB‑пристрою</item>
     </plurals>
 
+    <string name="endpoints">Кінцеві точки</string>
     <string name="endpoint_status">Статус</string>
     <string name="endpoint_state">Стан</string>
     <string name="endpoint_authentication">Автентифікація</string>
@@ -735,16 +735,14 @@
     <string name="endpoint_cipher">Шифр</string>
     <string name="endpoint_flavor">Варіант</string>
     <string name="endpoint_transport">Транспорт</string>
+    <string name="endpoint_local_address">Локальна адреса</string>
+    <string name="endpoint_remote_address">Віддалена адреса</string>
     <string name="endpoint_connected">Підключено</string>
     <string name="endpoint_username">Імʼя користувача</string>
-    <string name="endpoint_password">Пароль</string>
-    <string name="endpoint_response">Відповідь</string>
     <string name="endpoint_submit">Надіслати</string>
     <string name="endpoint_continue">Продовжити</string>
     <string name="endpoint_verifying">Перевірка</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">Автентифікація GlobalProtect SAML через браузер не підтримується на Android.</string>
     <string name="endpoint_browser_cookie_missing">Автентифікацію в браузері завершено без потрібного файлу cookie VPN.</string>
     <string name="endpoint_browser_navigation_failed">Помилка переходу в браузері: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">Сторінка автентифікації відкрила забагато вікон браузера.</string>
-    <string name="endpoint_browser_profile_unavailable">Автентифікація через браузер недоступна на цьому пристрої.</string>
+    <string name="endpoint_browser_unavailable">Автентифікація через браузер недоступна на цьому пристрої.</string>
 </resources>

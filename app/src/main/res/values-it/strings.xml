@@ -475,7 +475,6 @@
     <string name="tool_default_outbound">Predefinito</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">Endpoint</string>
 
     <string name="tailscale_status">Stato</string>
     <string name="tailscale_state">Condizione</string>
@@ -719,6 +718,7 @@
         <item quantity="other">Condivisione di %1$d dispositivi USB</item>
     </plurals>
 
+    <string name="endpoints">Endpoint</string>
     <string name="endpoint_status">Stato</string>
     <string name="endpoint_state">Condizione</string>
     <string name="endpoint_authentication">Autenticazione</string>
@@ -729,16 +729,14 @@
     <string name="endpoint_cipher">Cifratura</string>
     <string name="endpoint_flavor">Variante</string>
     <string name="endpoint_transport">Trasporto</string>
+    <string name="endpoint_local_address">Indirizzo locale</string>
+    <string name="endpoint_remote_address">Indirizzo remoto</string>
     <string name="endpoint_connected">Connesso</string>
     <string name="endpoint_username">Nome utente</string>
-    <string name="endpoint_password">Password</string>
-    <string name="endpoint_response">Risposta</string>
     <string name="endpoint_submit">Invia</string>
     <string name="endpoint_continue">Continua</string>
     <string name="endpoint_verifying">Verifica in corso</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">L’autenticazione SAML tramite browser di GlobalProtect non è supportata su Android.</string>
     <string name="endpoint_browser_cookie_missing">L’autenticazione tramite browser è terminata senza il cookie VPN richiesto.</string>
     <string name="endpoint_browser_navigation_failed">Navigazione del browser non riuscita: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">La pagina di autenticazione ha aperto troppe finestre del browser.</string>
-    <string name="endpoint_browser_profile_unavailable">L’autenticazione tramite browser non è disponibile su questo dispositivo.</string>
+    <string name="endpoint_browser_unavailable">L’autenticazione tramite browser non è disponibile su questo dispositivo.</string>
 </resources>

@@ -479,7 +479,6 @@
     <string name="tool_default_outbound">Privzeto</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">Končne točke</string>
 
     <string name="tailscale_status">Status</string>
     <string name="tailscale_state">Stanje</string>
@@ -725,6 +724,7 @@
         <item quantity="other">V skupni rabi je %1$d naprav USB</item>
     </plurals>
 
+    <string name="endpoints">Končne točke</string>
     <string name="endpoint_status">Status</string>
     <string name="endpoint_state">Stanje</string>
     <string name="endpoint_authentication">Preverjanje pristnosti</string>
@@ -735,16 +735,14 @@
     <string name="endpoint_cipher">Šifra</string>
     <string name="endpoint_flavor">Različica protokola</string>
     <string name="endpoint_transport">Transport</string>
+    <string name="endpoint_local_address">Lokalni naslov</string>
+    <string name="endpoint_remote_address">Oddaljeni naslov</string>
     <string name="endpoint_connected">Povezano</string>
     <string name="endpoint_username">Uporabniško ime</string>
-    <string name="endpoint_password">Geslo</string>
-    <string name="endpoint_response">Odgovor</string>
     <string name="endpoint_submit">Pošlji</string>
     <string name="endpoint_continue">Nadaljuj</string>
     <string name="endpoint_verifying">Preverjanje</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">Preverjanje pristnosti GlobalProtect SAML v brskalniku v sistemu Android ni podprto.</string>
     <string name="endpoint_browser_cookie_missing">Preverjanje pristnosti v brskalniku se je končalo brez zahtevanega piškotka VPN.</string>
     <string name="endpoint_browser_navigation_failed">Krmarjenje v brskalniku ni uspelo: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">Stran za preverjanje pristnosti je odprla preveč oken brskalnika.</string>
-    <string name="endpoint_browser_profile_unavailable">Preverjanje pristnosti v brskalniku v tej napravi ni na voljo.</string>
+    <string name="endpoint_browser_unavailable">Preverjanje pristnosti v brskalniku v tej napravi ni na voljo.</string>
 </resources>

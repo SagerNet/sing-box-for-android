@@ -471,7 +471,6 @@
     <string name="tool_default_outbound">ડિફૉલ્ટ</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">એન્ડપૉઇન્ટ</string>
 
     <string name="tailscale_status">સ્ટેટસ</string>
     <string name="tailscale_state">સ્થિતિ</string>
@@ -713,6 +712,7 @@
         <item quantity="other">%1$d USB ડિવાઇસ શેર કરી રહ્યાં છીએ</item>
     </plurals>
 
+    <string name="endpoints">એન્ડપૉઇન્ટ</string>
     <string name="endpoint_status">સ્ટેટસ</string>
     <string name="endpoint_state">સ્થિતિ</string>
     <string name="endpoint_authentication">પ્રમાણીકરણ</string>
@@ -723,16 +723,14 @@
     <string name="endpoint_cipher">સાઇફર</string>
     <string name="endpoint_flavor">ફ્લેવર</string>
     <string name="endpoint_transport">ટ્રાન્સપોર્ટ</string>
+    <string name="endpoint_local_address">લોકલ ઍડ્રેસ</string>
+    <string name="endpoint_remote_address">રિમોટ ઍડ્રેસ</string>
     <string name="endpoint_connected">કનેક્ટ થયેલું</string>
     <string name="endpoint_username">વપરાશકર્તાનામ</string>
-    <string name="endpoint_password">પાસવર્ડ</string>
-    <string name="endpoint_response">પ્રતિસાદ</string>
     <string name="endpoint_submit">સબમિટ કરો</string>
     <string name="endpoint_continue">ચાલુ રાખો</string>
     <string name="endpoint_verifying">ચકાસણી થઈ રહી છે</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">Android પર GlobalProtect SAML બ્રાઉઝર પ્રમાણીકરણ સપોર્ટેડ નથી.</string>
     <string name="endpoint_browser_cookie_missing">જરૂરી VPN કુકી વિના બ્રાઉઝર પ્રમાણીકરણ પૂર્ણ થયું.</string>
     <string name="endpoint_browser_navigation_failed">બ્રાઉઝર નૅવિગેશન નિષ્ફળ: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">પ્રમાણીકરણ પેજે ઘણી બધી બ્રાઉઝર વિન્ડો ખોલી.</string>
-    <string name="endpoint_browser_profile_unavailable">આ ડિવાઇસ પર બ્રાઉઝર પ્રમાણીકરણ ઉપલબ્ધ નથી.</string>
+    <string name="endpoint_browser_unavailable">આ ડિવાઇસ પર બ્રાઉઝર પ્રમાણીકરણ ઉપલબ્ધ નથી.</string>
 </resources>

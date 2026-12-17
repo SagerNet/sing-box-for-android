@@ -475,7 +475,6 @@
     <string name="tool_default_outbound">Zadano</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">Krajnje točke</string>
 
     <string name="tailscale_status">Status</string>
     <string name="tailscale_state">Stanje</string>
@@ -719,6 +718,7 @@
         <item quantity="other">Dijeli se %1$d USB uređaja</item>
     </plurals>
 
+    <string name="endpoints">Krajnje točke</string>
     <string name="endpoint_status">Status</string>
     <string name="endpoint_state">Stanje</string>
     <string name="endpoint_authentication">Autentifikacija</string>
@@ -729,16 +729,14 @@
     <string name="endpoint_cipher">Šifra</string>
     <string name="endpoint_flavor">Varijanta</string>
     <string name="endpoint_transport">Prijenos</string>
+    <string name="endpoint_local_address">Lokalna adresa</string>
+    <string name="endpoint_remote_address">Udaljena adresa</string>
     <string name="endpoint_connected">Povezano</string>
     <string name="endpoint_username">Korisničko ime</string>
-    <string name="endpoint_password">Lozinka</string>
-    <string name="endpoint_response">Odgovor</string>
     <string name="endpoint_submit">Pošalji</string>
     <string name="endpoint_continue">Nastavi</string>
     <string name="endpoint_verifying">Provjera</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">GlobalProtect SAML autentifikacija putem preglednika nije podržana na Androidu.</string>
     <string name="endpoint_browser_cookie_missing">Autentifikacija putem preglednika dovršena je bez potrebnog VPN kolačića.</string>
     <string name="endpoint_browser_navigation_failed">Navigacija preglednika nije uspjela: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">Stranica za autentifikaciju otvorila je previše prozora preglednika.</string>
-    <string name="endpoint_browser_profile_unavailable">Autentifikacija putem preglednika nije dostupna na ovom uređaju.</string>
+    <string name="endpoint_browser_unavailable">Autentifikacija putem preglednika nije dostupna na ovom uređaju.</string>
 </resources>

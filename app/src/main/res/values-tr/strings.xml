@@ -471,7 +471,6 @@
     <string name="tool_default_outbound">Varsayılan</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">Uç Noktalar</string>
 
     <string name="tailscale_status">Durum</string>
     <string name="tailscale_state">Durum</string>
@@ -713,6 +712,7 @@
         <item quantity="other">%1$d USB cihazı paylaşılıyor</item>
     </plurals>
 
+    <string name="endpoints">Uç Noktalar</string>
     <string name="endpoint_status">Durum</string>
     <string name="endpoint_state">Durum</string>
     <string name="endpoint_authentication">Kimlik Doğrulama</string>
@@ -723,16 +723,14 @@
     <string name="endpoint_cipher">Şifre Algoritması</string>
     <string name="endpoint_flavor">Varyant</string>
     <string name="endpoint_transport">Aktarım</string>
+    <string name="endpoint_local_address">Yerel Adres</string>
+    <string name="endpoint_remote_address">Uzak Adres</string>
     <string name="endpoint_connected">Bağlı</string>
     <string name="endpoint_username">Kullanıcı Adı</string>
-    <string name="endpoint_password">Parola</string>
-    <string name="endpoint_response">Yanıt</string>
     <string name="endpoint_submit">Gönder</string>
     <string name="endpoint_continue">Devam</string>
     <string name="endpoint_verifying">Doğrulanıyor</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">GlobalProtect SAML tarayıcı kimlik doğrulaması Android’de desteklenmiyor.</string>
     <string name="endpoint_browser_cookie_missing">Tarayıcı kimlik doğrulaması gerekli VPN çerezi olmadan tamamlandı.</string>
     <string name="endpoint_browser_navigation_failed">Tarayıcıda gezinme başarısız oldu: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">Kimlik doğrulama sayfası çok fazla tarayıcı penceresi açtı.</string>
-    <string name="endpoint_browser_profile_unavailable">Tarayıcı kimlik doğrulaması bu cihazda kullanılamıyor.</string>
+    <string name="endpoint_browser_unavailable">Tarayıcı kimlik doğrulaması bu cihazda kullanılamıyor.</string>
 </resources>

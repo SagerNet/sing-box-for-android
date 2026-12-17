@@ -467,7 +467,6 @@
     <string name="tool_default_outbound">Default</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">Endpoint</string>
 
     <string name="tailscale_status">Status</string>
     <string name="tailscale_state">Keadaan</string>
@@ -707,6 +706,7 @@
         <item quantity="other">Membagikan %1$d perangkat USB</item>
     </plurals>
 
+    <string name="endpoints">Endpoint</string>
     <string name="endpoint_status">Status</string>
     <string name="endpoint_state">Keadaan</string>
     <string name="endpoint_authentication">Autentikasi</string>
@@ -717,16 +717,14 @@
     <string name="endpoint_cipher">Cipher</string>
     <string name="endpoint_flavor">Varian</string>
     <string name="endpoint_transport">Transport</string>
+    <string name="endpoint_local_address">Alamat Lokal</string>
+    <string name="endpoint_remote_address">Alamat Jarak Jauh</string>
     <string name="endpoint_connected">Terhubung</string>
     <string name="endpoint_username">Nama Pengguna</string>
-    <string name="endpoint_password">Kata Sandi</string>
-    <string name="endpoint_response">Respons</string>
     <string name="endpoint_submit">Kirim</string>
     <string name="endpoint_continue">Lanjutkan</string>
     <string name="endpoint_verifying">Memverifikasi</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">Autentikasi browser SAML GlobalProtect tidak didukung di Android.</string>
     <string name="endpoint_browser_cookie_missing">Autentikasi browser selesai tanpa cookie VPN yang diperlukan.</string>
     <string name="endpoint_browser_navigation_failed">Navigasi browser gagal: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">Halaman autentikasi membuka terlalu banyak jendela browser.</string>
-    <string name="endpoint_browser_profile_unavailable">Autentikasi browser tidak tersedia di perangkat ini.</string>
+    <string name="endpoint_browser_unavailable">Autentikasi browser tidak tersedia di perangkat ini.</string>
 </resources>
