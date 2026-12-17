@@ -475,7 +475,6 @@
     <string name="tool_default_outbound">ברירת מחדל</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">נקודות קצה</string>
 
     <string name="tailscale_status">סטטוס</string>
     <string name="tailscale_state">מצב</string>
@@ -719,6 +718,7 @@
         <item quantity="other">מתבצע שיתוף של %1$d מכשירי USB</item>
     </plurals>
 
+    <string name="endpoints">נקודות קצה</string>
     <string name="endpoint_status">סטטוס</string>
     <string name="endpoint_state">מצב</string>
     <string name="endpoint_authentication">אימות</string>
@@ -729,16 +729,14 @@
     <string name="endpoint_cipher">צופן</string>
     <string name="endpoint_flavor">גרסה</string>
     <string name="endpoint_transport">תעבורה</string>
+    <string name="endpoint_local_address">כתובת מקומית</string>
+    <string name="endpoint_remote_address">כתובת מרוחקת</string>
     <string name="endpoint_connected">מחובר</string>
     <string name="endpoint_username">שם משתמש</string>
-    <string name="endpoint_password">סיסמה</string>
-    <string name="endpoint_response">תגובה</string>
     <string name="endpoint_submit">שליחה</string>
     <string name="endpoint_continue">המשך</string>
     <string name="endpoint_verifying">באימות</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">אימות GlobalProtect SAML בדפדפן אינו נתמך ב-Android.</string>
     <string name="endpoint_browser_cookie_missing">האימות בדפדפן הסתיים ללא קובץ ה-cookie הנדרש של ה-VPN.</string>
     <string name="endpoint_browser_navigation_failed">הניווט בדפדפן נכשל: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">דף האימות פתח יותר מדי חלונות דפדפן.</string>
-    <string name="endpoint_browser_profile_unavailable">אימות בדפדפן אינו זמין במכשיר הזה.</string>
+    <string name="endpoint_browser_unavailable">אימות בדפדפן אינו זמין במכשיר הזה.</string>
 </resources>

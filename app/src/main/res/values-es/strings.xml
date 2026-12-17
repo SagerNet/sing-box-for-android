@@ -475,7 +475,6 @@
     <string name="tool_default_outbound">Predeterminada</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">Endpoints</string>
 
     <string name="tailscale_status">Estado</string>
     <string name="tailscale_state">Situación</string>
@@ -719,6 +718,7 @@
         <item quantity="other">Compartiendo %1$d dispositivos USB</item>
     </plurals>
 
+    <string name="endpoints">Endpoints</string>
     <string name="endpoint_status">Estado</string>
     <string name="endpoint_state">Situación</string>
     <string name="endpoint_authentication">Autenticación</string>
@@ -729,16 +729,14 @@
     <string name="endpoint_cipher">Cifrado</string>
     <string name="endpoint_flavor">Variante</string>
     <string name="endpoint_transport">Transporte</string>
+    <string name="endpoint_local_address">Dirección local</string>
+    <string name="endpoint_remote_address">Dirección remota</string>
     <string name="endpoint_connected">Conectado</string>
     <string name="endpoint_username">Nombre de usuario</string>
-    <string name="endpoint_password">Contraseña</string>
-    <string name="endpoint_response">Respuesta</string>
     <string name="endpoint_submit">Enviar</string>
     <string name="endpoint_continue">Continuar</string>
     <string name="endpoint_verifying">Verificando</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">La autenticación SAML mediante navegador de GlobalProtect no es compatible con Android.</string>
     <string name="endpoint_browser_cookie_missing">La autenticación mediante navegador ha finalizado sin la cookie de VPN necesaria.</string>
     <string name="endpoint_browser_navigation_failed">Error de navegación del navegador: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">La página de autenticación ha abierto demasiadas ventanas del navegador.</string>
-    <string name="endpoint_browser_profile_unavailable">La autenticación mediante navegador no está disponible en este dispositivo.</string>
+    <string name="endpoint_browser_unavailable">La autenticación mediante navegador no está disponible en este dispositivo.</string>
 </resources>

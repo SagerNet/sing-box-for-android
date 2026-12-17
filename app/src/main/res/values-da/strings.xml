@@ -471,7 +471,6 @@
     <string name="tool_default_outbound">Standard</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">Endepunkter</string>
 
     <string name="tailscale_status">Status</string>
     <string name="tailscale_state">Tilstand</string>
@@ -713,6 +712,7 @@
         <item quantity="other">Deler %1$d USB-enheder</item>
     </plurals>
 
+    <string name="endpoints">Endepunkter</string>
     <string name="endpoint_status">Status</string>
     <string name="endpoint_state">Tilstand</string>
     <string name="endpoint_authentication">Godkendelse</string>
@@ -723,16 +723,14 @@
     <string name="endpoint_cipher">Kryptering</string>
     <string name="endpoint_flavor">Protokolvariant</string>
     <string name="endpoint_transport">Transport</string>
+    <string name="endpoint_local_address">Lokal adresse</string>
+    <string name="endpoint_remote_address">Fjernadresse</string>
     <string name="endpoint_connected">Forbundet</string>
     <string name="endpoint_username">Brugernavn</string>
-    <string name="endpoint_password">Adgangskode</string>
-    <string name="endpoint_response">Svar</string>
     <string name="endpoint_submit">Send</string>
     <string name="endpoint_continue">Fortsæt</string>
     <string name="endpoint_verifying">Bekræfter</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">GlobalProtect SAML-godkendelse i browseren understøttes ikke på Android.</string>
     <string name="endpoint_browser_cookie_missing">Godkendelsen i browseren blev fuldført uden den påkrævede VPN-cookie.</string>
     <string name="endpoint_browser_navigation_failed">Navigation i browseren mislykkedes: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">Godkendelsessiden åbnede for mange browservinduer.</string>
-    <string name="endpoint_browser_profile_unavailable">Godkendelse i browseren er ikke tilgængelig på denne enhed.</string>
+    <string name="endpoint_browser_unavailable">Godkendelse i browseren er ikke tilgængelig på denne enhed.</string>
 </resources>

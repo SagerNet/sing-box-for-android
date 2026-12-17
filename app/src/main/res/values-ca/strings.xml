@@ -471,7 +471,6 @@
     <string name="tool_default_outbound">Predeterminada</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">Punts finals</string>
 
     <string name="tailscale_status">Estat</string>
     <string name="tailscale_state">Estat</string>
@@ -713,6 +712,7 @@
         <item quantity="other">Compartint %1$d dispositius USB</item>
     </plurals>
 
+    <string name="endpoints">Punts finals</string>
     <string name="endpoint_status">Estat</string>
     <string name="endpoint_state">Estat</string>
     <string name="endpoint_authentication">Autenticació</string>
@@ -723,16 +723,14 @@
     <string name="endpoint_cipher">Xifratge</string>
     <string name="endpoint_flavor">Variant</string>
     <string name="endpoint_transport">Transport</string>
+    <string name="endpoint_local_address">Adreça local</string>
+    <string name="endpoint_remote_address">Adreça remota</string>
     <string name="endpoint_connected">Connectat</string>
     <string name="endpoint_username">Nom d’usuari</string>
-    <string name="endpoint_password">Contrasenya</string>
-    <string name="endpoint_response">Resposta</string>
     <string name="endpoint_submit">Envia</string>
     <string name="endpoint_continue">Continua</string>
     <string name="endpoint_verifying">Verificant</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">L’autenticació SAML de GlobalProtect amb el navegador no és compatible amb Android.</string>
     <string name="endpoint_browser_cookie_missing">L’autenticació amb el navegador ha finalitzat sense la galeta de VPN necessària.</string>
     <string name="endpoint_browser_navigation_failed">Error de navegació del navegador: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">La pàgina d’autenticació ha obert massa finestres del navegador.</string>
-    <string name="endpoint_browser_profile_unavailable">L’autenticació amb el navegador no està disponible en aquest dispositiu.</string>
+    <string name="endpoint_browser_unavailable">L’autenticació amb el navegador no està disponible en aquest dispositiu.</string>
 </resources>

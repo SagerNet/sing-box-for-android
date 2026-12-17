@@ -475,7 +475,6 @@
     <string name="tool_default_outbound">Implicit</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">Puncte finale</string>
 
     <string name="tailscale_status">Status</string>
     <string name="tailscale_state">Stare</string>
@@ -719,6 +718,7 @@
         <item quantity="other">Se partajează %1$d de dispozitive USB</item>
     </plurals>
 
+    <string name="endpoints">Puncte finale</string>
     <string name="endpoint_status">Status</string>
     <string name="endpoint_state">Stare</string>
     <string name="endpoint_authentication">Autentificare</string>
@@ -729,16 +729,14 @@
     <string name="endpoint_cipher">Cifru</string>
     <string name="endpoint_flavor">Variantă de protocol</string>
     <string name="endpoint_transport">Transport</string>
+    <string name="endpoint_local_address">Adresă locală</string>
+    <string name="endpoint_remote_address">Adresă la distanță</string>
     <string name="endpoint_connected">Conectat</string>
     <string name="endpoint_username">Nume de utilizator</string>
-    <string name="endpoint_password">Parolă</string>
-    <string name="endpoint_response">Răspuns</string>
     <string name="endpoint_submit">Trimiteți</string>
     <string name="endpoint_continue">Continuați</string>
     <string name="endpoint_verifying">Se verifică</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">Autentificarea GlobalProtect SAML prin browser nu este acceptată pe Android.</string>
     <string name="endpoint_browser_cookie_missing">Autentificarea prin browser s-a încheiat fără cookie-ul VPN necesar.</string>
     <string name="endpoint_browser_navigation_failed">Navigarea în browser nu a reușit: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">Pagina de autentificare a deschis prea multe ferestre de browser.</string>
-    <string name="endpoint_browser_profile_unavailable">Autentificarea prin browser nu este disponibilă pe acest dispozitiv.</string>
+    <string name="endpoint_browser_unavailable">Autentificarea prin browser nu este disponibilă pe acest dispozitiv.</string>
 </resources>

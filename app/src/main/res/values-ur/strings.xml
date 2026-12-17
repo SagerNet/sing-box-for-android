@@ -471,7 +471,6 @@
     <string name="tool_default_outbound">ڈیفالٹ</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">اینڈ پوائنٹ</string>
 
     <string name="tailscale_status">اسٹیٹس</string>
     <string name="tailscale_state">حالت</string>
@@ -713,6 +712,7 @@
         <item quantity="other">%1$d USB ڈیوائسز شیئر کیے جا رہے ہیں</item>
     </plurals>
 
+    <string name="endpoints">اینڈ پوائنٹ</string>
     <string name="endpoint_status">اسٹیٹس</string>
     <string name="endpoint_state">حالت</string>
     <string name="endpoint_authentication">تصدیق</string>
@@ -723,16 +723,14 @@
     <string name="endpoint_cipher">سائفر</string>
     <string name="endpoint_flavor">فلیور</string>
     <string name="endpoint_transport">ٹرانسپورٹ</string>
+    <string name="endpoint_local_address">مقامی پتہ</string>
+    <string name="endpoint_remote_address">ریموٹ پتہ</string>
     <string name="endpoint_connected">منسلک</string>
     <string name="endpoint_username">صارف نام</string>
-    <string name="endpoint_password">پاس ورڈ</string>
-    <string name="endpoint_response">جواب</string>
     <string name="endpoint_submit">جمع کرائیں</string>
     <string name="endpoint_continue">جاری رکھیں</string>
     <string name="endpoint_verifying">تصدیق ہو رہی ہے</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">GlobalProtect SAML براؤزر تصدیق Android پر تعاون یافتہ نہیں ہے۔</string>
     <string name="endpoint_browser_cookie_missing">براؤزر تصدیق مطلوبہ VPN کوکی کے بغیر مکمل ہوئی۔</string>
     <string name="endpoint_browser_navigation_failed">براؤزر نیویگیشن ناکام ہو گئی: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">تصدیقی صفحے نے بہت زیادہ براؤزر ونڈو کھول دیں۔</string>
-    <string name="endpoint_browser_profile_unavailable">اس ڈیوائس پر براؤزر تصدیق دستیاب نہیں ہے۔</string>
+    <string name="endpoint_browser_unavailable">اس ڈیوائس پر براؤزر تصدیق دستیاب نہیں ہے۔</string>
 </resources>

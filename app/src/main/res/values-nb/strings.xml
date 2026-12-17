@@ -471,7 +471,6 @@
     <string name="tool_default_outbound">Standard</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">Endepunkter</string>
 
     <string name="tailscale_status">Status</string>
     <string name="tailscale_state">Tilstand</string>
@@ -713,6 +712,7 @@
         <item quantity="other">Deler %1$d USB-enheter</item>
     </plurals>
 
+    <string name="endpoints">Endepunkter</string>
     <string name="endpoint_status">Status</string>
     <string name="endpoint_state">Tilstand</string>
     <string name="endpoint_authentication">Autentisering</string>
@@ -723,16 +723,14 @@
     <string name="endpoint_cipher">Chiffer</string>
     <string name="endpoint_flavor">Variant</string>
     <string name="endpoint_transport">Transport</string>
+    <string name="endpoint_local_address">Lokal adresse</string>
+    <string name="endpoint_remote_address">Ekstern adresse</string>
     <string name="endpoint_connected">Tilkoblet</string>
     <string name="endpoint_username">Brukernavn</string>
-    <string name="endpoint_password">Passord</string>
-    <string name="endpoint_response">Svar</string>
     <string name="endpoint_submit">Send inn</string>
     <string name="endpoint_continue">Fortsett</string>
     <string name="endpoint_verifying">Bekrefter</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">GlobalProtect SAML-autentisering i nettleser støttes ikke på Android.</string>
     <string name="endpoint_browser_cookie_missing">Autentiseringen i nettleseren ble fullført uten den nødvendige VPN-informasjonskapselen.</string>
     <string name="endpoint_browser_navigation_failed">Navigeringen i nettleseren mislyktes: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">Autentiseringssiden åpnet for mange nettleservinduer.</string>
-    <string name="endpoint_browser_profile_unavailable">Autentisering i nettleser er ikke tilgjengelig på denne enheten.</string>
+    <string name="endpoint_browser_unavailable">Autentisering i nettleser er ikke tilgjengelig på denne enheten.</string>
 </resources>

@@ -475,7 +475,6 @@
     <string name="tool_default_outbound">Padrão</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">Endpoints</string>
 
     <string name="tailscale_status">Status</string>
     <string name="tailscale_state">Estado</string>
@@ -719,6 +718,7 @@
         <item quantity="other">Compartilhando %1$d dispositivos USB</item>
     </plurals>
 
+    <string name="endpoints">Endpoints</string>
     <string name="endpoint_status">Status</string>
     <string name="endpoint_state">Estado</string>
     <string name="endpoint_authentication">Autenticação</string>
@@ -729,16 +729,14 @@
     <string name="endpoint_cipher">Cifra</string>
     <string name="endpoint_flavor">Variante do protocolo</string>
     <string name="endpoint_transport">Transporte</string>
+    <string name="endpoint_local_address">Endereço local</string>
+    <string name="endpoint_remote_address">Endereço remoto</string>
     <string name="endpoint_connected">Conectado</string>
     <string name="endpoint_username">Nome de usuário</string>
-    <string name="endpoint_password">Senha</string>
-    <string name="endpoint_response">Resposta</string>
     <string name="endpoint_submit">Enviar</string>
     <string name="endpoint_continue">Continuar</string>
     <string name="endpoint_verifying">Verificando</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">A autenticação SAML do GlobalProtect pelo navegador não é compatível com o Android.</string>
     <string name="endpoint_browser_cookie_missing">A autenticação pelo navegador foi concluída sem o cookie de VPN necessário.</string>
     <string name="endpoint_browser_navigation_failed">Falha na navegação do navegador: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">A página de autenticação abriu janelas demais no navegador.</string>
-    <string name="endpoint_browser_profile_unavailable">A autenticação pelo navegador não está disponível neste dispositivo.</string>
+    <string name="endpoint_browser_unavailable">A autenticação pelo navegador não está disponível neste dispositivo.</string>
 </resources>

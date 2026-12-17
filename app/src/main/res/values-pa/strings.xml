@@ -471,7 +471,6 @@
     <string name="tool_default_outbound">ਪੂਰਵ-ਨਿਰਧਾਰਿਤ</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">ਐਂਡਪੁਆਇੰਟ</string>
 
     <string name="tailscale_status">ਸਥਿਤੀ</string>
     <string name="tailscale_state">ਅਵਸਥਾ</string>
@@ -713,6 +712,7 @@
         <item quantity="other">%1$d USB ਡੀਵਾਈਸ ਸਾਂਝੇ ਕੀਤੇ ਜਾ ਰਹੇ ਹਨ</item>
     </plurals>
 
+    <string name="endpoints">ਐਂਡਪੁਆਇੰਟ</string>
     <string name="endpoint_status">ਸਥਿਤੀ</string>
     <string name="endpoint_state">ਅਵਸਥਾ</string>
     <string name="endpoint_authentication">ਪ੍ਰਮਾਣੀਕਰਨ</string>
@@ -723,16 +723,14 @@
     <string name="endpoint_cipher">ਸਾਈਫ਼ਰ</string>
     <string name="endpoint_flavor">ਫਲੇਵਰ</string>
     <string name="endpoint_transport">ਟ੍ਰਾਂਸਪੋਰਟ</string>
+    <string name="endpoint_local_address">ਸਥਾਨਕ ਪਤਾ</string>
+    <string name="endpoint_remote_address">ਰਿਮੋਟ ਪਤਾ</string>
     <string name="endpoint_connected">ਕਨੈਕਟ ਹੈ</string>
     <string name="endpoint_username">ਵਰਤੋਂਕਾਰ ਨਾਮ</string>
-    <string name="endpoint_password">ਪਾਸਵਰਡ</string>
-    <string name="endpoint_response">ਜਵਾਬ</string>
     <string name="endpoint_submit">ਦਰਜ ਕਰੋ</string>
     <string name="endpoint_continue">ਜਾਰੀ ਰੱਖੋ</string>
     <string name="endpoint_verifying">ਪੁਸ਼ਟੀ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">Android ʼਤੇ GlobalProtect SAML ਬ੍ਰਾਊਜ਼ਰ ਪ੍ਰਮਾਣੀਕਰਨ ਸਮਰਥਿਤ ਨਹੀਂ ਹੈ।</string>
     <string name="endpoint_browser_cookie_missing">ਬ੍ਰਾਊਜ਼ਰ ਪ੍ਰਮਾਣੀਕਰਨ ਲੋੜੀਂਦੀ VPN ਕੂਕੀ ਤੋਂ ਬਿਨਾਂ ਪੂਰਾ ਹੋਇਆ।</string>
     <string name="endpoint_browser_navigation_failed">ਬ੍ਰਾਊਜ਼ਰ ਨੈਵੀਗੇਸ਼ਨ ਅਸਫਲ: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">ਪ੍ਰਮਾਣੀਕਰਨ ਪੰਨੇ ਨੇ ਬਹੁਤ ਸਾਰੀਆਂ ਬ੍ਰਾਊਜ਼ਰ ਵਿੰਡੋਆਂ ਖੋਲ੍ਹੀਆਂ।</string>
-    <string name="endpoint_browser_profile_unavailable">ਇਸ ਡੀਵਾਈਸ ʼਤੇ ਬ੍ਰਾਊਜ਼ਰ ਪ੍ਰਮਾਣੀਕਰਨ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।</string>
+    <string name="endpoint_browser_unavailable">ਇਸ ਡੀਵਾਈਸ ʼਤੇ ਬ੍ਰਾਊਜ਼ਰ ਪ੍ਰਮਾਣੀਕਰਨ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।</string>
 </resources>

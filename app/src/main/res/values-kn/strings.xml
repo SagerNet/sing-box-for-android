@@ -471,7 +471,6 @@
     <string name="tool_default_outbound">ಡೀಫಾಲ್ಟ್</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">ಎಂಡ್‌ಪಾಯಿಂಟ್‌ಗಳು</string>
 
     <string name="tailscale_status">ಸ್ಥಿತಿ</string>
     <string name="tailscale_state">ಸ್ಥಿತಿ</string>
@@ -713,6 +712,7 @@
         <item quantity="other">%1$d USB ಸಾಧನಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳಲಾಗುತ್ತಿದೆ</item>
     </plurals>
 
+    <string name="endpoints">ಎಂಡ್‌ಪಾಯಿಂಟ್‌ಗಳು</string>
     <string name="endpoint_status">ಸ್ಥಿತಿ</string>
     <string name="endpoint_state">ಸ್ಥಿತಿ</string>
     <string name="endpoint_authentication">ದೃಢೀಕರಣ</string>
@@ -723,16 +723,14 @@
     <string name="endpoint_cipher">ಸೈಫರ್</string>
     <string name="endpoint_flavor">ಫ್ಲೇವರ್</string>
     <string name="endpoint_transport">ಟ್ರಾನ್ಸ್‌ಪೋರ್ಟ್</string>
+    <string name="endpoint_local_address">ಸ್ಥಳೀಯ ವಿಳಾಸ</string>
+    <string name="endpoint_remote_address">ರಿಮೋಟ್ ವಿಳಾಸ</string>
     <string name="endpoint_connected">ಕನೆಕ್ಟ್ ಆಗಿದೆ</string>
     <string name="endpoint_username">ಬಳಕೆದಾರ ಹೆಸರು</string>
-    <string name="endpoint_password">ಪಾಸ್‌ವರ್ಡ್</string>
-    <string name="endpoint_response">ಪ್ರತಿಕ್ರಿಯೆ</string>
     <string name="endpoint_submit">ಸಲ್ಲಿಸಿ</string>
     <string name="endpoint_continue">ಮುಂದುವರಿಸಿ</string>
     <string name="endpoint_verifying">ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">GlobalProtect SAML ಬ್ರೌಸರ್ ದೃಢೀಕರಣವು Android ನಲ್ಲಿ ಬೆಂಬಲಿತವಾಗಿಲ್ಲ.</string>
     <string name="endpoint_browser_cookie_missing">ಅಗತ್ಯವಿರುವ VPN ಕುಕೀ ಇಲ್ಲದೆ ಬ್ರೌಸರ್ ದೃಢೀಕರಣ ಪೂರ್ಣಗೊಂಡಿದೆ.</string>
     <string name="endpoint_browser_navigation_failed">ಬ್ರೌಸರ್ ನ್ಯಾವಿಗೇಶನ್ ವಿಫಲವಾಗಿದೆ: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">ದೃಢೀಕರಣ ಪುಟವು ತುಂಬಾ ಹೆಚ್ಚು ಬ್ರೌಸರ್ ವಿಂಡೋಗಳನ್ನು ತೆರೆದಿದೆ.</string>
-    <string name="endpoint_browser_profile_unavailable">ಈ ಸಾಧನದಲ್ಲಿ ಬ್ರೌಸರ್ ದೃಢೀಕರಣ ಲಭ್ಯವಿಲ್ಲ.</string>
+    <string name="endpoint_browser_unavailable">ಈ ಸಾಧನದಲ್ಲಿ ಬ್ರೌಸರ್ ದೃಢೀಕರಣ ಲಭ್ಯವಿಲ್ಲ.</string>
 </resources>

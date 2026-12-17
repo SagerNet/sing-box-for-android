@@ -467,7 +467,6 @@
     <string name="tool_default_outbound">기본값</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">엔드포인트</string>
 
     <string name="tailscale_status">상태</string>
     <string name="tailscale_state">상태</string>
@@ -707,6 +706,7 @@
         <item quantity="other">USB 기기 %1$d개 공유 중</item>
     </plurals>
 
+    <string name="endpoints">엔드포인트</string>
     <string name="endpoint_status">상태</string>
     <string name="endpoint_state">상태</string>
     <string name="endpoint_authentication">인증</string>
@@ -717,16 +717,14 @@
     <string name="endpoint_cipher">암호화 방식</string>
     <string name="endpoint_flavor">프로토콜 유형</string>
     <string name="endpoint_transport">전송</string>
+    <string name="endpoint_local_address">로컬 주소</string>
+    <string name="endpoint_remote_address">원격 주소</string>
     <string name="endpoint_connected">연결됨</string>
     <string name="endpoint_username">사용자 이름</string>
-    <string name="endpoint_password">암호</string>
-    <string name="endpoint_response">응답</string>
     <string name="endpoint_submit">제출</string>
     <string name="endpoint_continue">계속</string>
     <string name="endpoint_verifying">확인 중</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">Android에서는 GlobalProtect SAML 브라우저 인증을 지원하지 않습니다.</string>
     <string name="endpoint_browser_cookie_missing">브라우저 인증이 완료되었지만 필요한 VPN 쿠키가 없습니다.</string>
     <string name="endpoint_browser_navigation_failed">브라우저 탐색 실패: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">인증 페이지에서 너무 많은 브라우저 창을 열었습니다.</string>
-    <string name="endpoint_browser_profile_unavailable">이 기기에서는 브라우저 인증을 사용할 수 없습니다.</string>
+    <string name="endpoint_browser_unavailable">이 기기에서는 브라우저 인증을 사용할 수 없습니다.</string>
 </resources>

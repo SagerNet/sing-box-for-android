@@ -471,7 +471,6 @@
     <string name="tool_default_outbound">Προεπιλογή</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">Τελικά σημεία</string>
 
     <string name="tailscale_status">Κατάσταση</string>
     <string name="tailscale_state">Κατάσταση</string>
@@ -713,6 +712,7 @@
         <item quantity="other">Κοινή χρήση %1$d συσκευών USB</item>
     </plurals>
 
+    <string name="endpoints">Τελικά σημεία</string>
     <string name="endpoint_status">Κατάσταση</string>
     <string name="endpoint_state">Κατάσταση</string>
     <string name="endpoint_authentication">Έλεγχος ταυτότητας</string>
@@ -723,16 +723,14 @@
     <string name="endpoint_cipher">Κρυπτογράφηση</string>
     <string name="endpoint_flavor">Παραλλαγή</string>
     <string name="endpoint_transport">Μεταφορά</string>
+    <string name="endpoint_local_address">Τοπική διεύθυνση</string>
+    <string name="endpoint_remote_address">Απομακρυσμένη διεύθυνση</string>
     <string name="endpoint_connected">Συνδεδεμένο</string>
     <string name="endpoint_username">Όνομα χρήστη</string>
-    <string name="endpoint_password">Συνθηματικό</string>
-    <string name="endpoint_response">Απόκριση</string>
     <string name="endpoint_submit">Υποβολή</string>
     <string name="endpoint_continue">Συνέχεια</string>
     <string name="endpoint_verifying">Επαλήθευση</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">Ο έλεγχος ταυτότητας GlobalProtect SAML μέσω προγράμματος περιήγησης δεν υποστηρίζεται στο Android.</string>
     <string name="endpoint_browser_cookie_missing">Ο έλεγχος ταυτότητας μέσω προγράμματος περιήγησης ολοκληρώθηκε χωρίς το απαιτούμενο cookie VPN.</string>
     <string name="endpoint_browser_navigation_failed">Αποτυχία πλοήγησης στο πρόγραμμα περιήγησης: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">Η σελίδα ελέγχου ταυτότητας άνοιξε πάρα πολλά παράθυρα του προγράμματος περιήγησης.</string>
-    <string name="endpoint_browser_profile_unavailable">Ο έλεγχος ταυτότητας μέσω προγράμματος περιήγησης δεν είναι διαθέσιμος σε αυτή τη συσκευή.</string>
+    <string name="endpoint_browser_unavailable">Ο έλεγχος ταυτότητας μέσω προγράμματος περιήγησης δεν είναι διαθέσιμος σε αυτή τη συσκευή.</string>
 </resources>

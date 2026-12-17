@@ -471,7 +471,6 @@
     <string name="tool_default_outbound">இயல்பு</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">எண்ட்பாயிண்ட்கள்</string>
 
     <string name="tailscale_status">நிலை</string>
     <string name="tailscale_state">நிலை</string>
@@ -713,6 +712,7 @@
         <item quantity="other">%1$d USB சாதனங்கள் பகிரப்படுகின்றன</item>
     </plurals>
 
+    <string name="endpoints">எண்ட்பாயிண்ட்கள்</string>
     <string name="endpoint_status">நிலை</string>
     <string name="endpoint_state">நிலை</string>
     <string name="endpoint_authentication">அங்கீகரிப்பு</string>
@@ -723,16 +723,14 @@
     <string name="endpoint_cipher">சைஃபர்</string>
     <string name="endpoint_flavor">ஃப்ளேவர்</string>
     <string name="endpoint_transport">டிரான்ஸ்போர்ட்</string>
+    <string name="endpoint_local_address">உள்ளூர் முகவரி</string>
+    <string name="endpoint_remote_address">தொலைநிலை முகவரி</string>
     <string name="endpoint_connected">இணைக்கப்பட்டது</string>
     <string name="endpoint_username">பயனர்பெயர்</string>
-    <string name="endpoint_password">கடவுச்சொல்</string>
-    <string name="endpoint_response">பதில்</string>
     <string name="endpoint_submit">சமர்ப்பி</string>
     <string name="endpoint_continue">தொடர்</string>
     <string name="endpoint_verifying">சரிபார்க்கப்படுகிறது</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">GlobalProtect SAML உலாவி அங்கீகரிப்பு Android-இல் ஆதரிக்கப்படவில்லை.</string>
     <string name="endpoint_browser_cookie_missing">உலாவி அங்கீகரிப்பு முடிந்தது. ஆனால் தேவையான VPN குக்கீ கிடைக்கவில்லை.</string>
     <string name="endpoint_browser_navigation_failed">உலாவி வழிசெலுத்தல் தோல்வியடைந்தது: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">அங்கீகரிப்புப் பக்கம் அதிகமான உலாவிச் சாளரங்களைத் திறந்தது.</string>
-    <string name="endpoint_browser_profile_unavailable">இந்தச் சாதனத்தில் உலாவி அங்கீகரிப்பு கிடைக்கவில்லை.</string>
+    <string name="endpoint_browser_unavailable">இந்தச் சாதனத்தில் உலாவி அங்கீகரிப்பு கிடைக்கவில்லை.</string>
 </resources>

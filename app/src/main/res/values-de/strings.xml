@@ -471,7 +471,6 @@
     <string name="tool_default_outbound">Standard</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">Endpunkte</string>
 
     <string name="tailscale_status">Status</string>
     <string name="tailscale_state">Zustand</string>
@@ -713,6 +712,7 @@
         <item quantity="other">%1$d USB-Geräte werden freigegeben</item>
     </plurals>
 
+    <string name="endpoints">Endpunkte</string>
     <string name="endpoint_status">Status</string>
     <string name="endpoint_state">Zustand</string>
     <string name="endpoint_authentication">Authentifizierung</string>
@@ -723,16 +723,14 @@
     <string name="endpoint_cipher">Verschlüsselung</string>
     <string name="endpoint_flavor">Variante</string>
     <string name="endpoint_transport">Transport</string>
+    <string name="endpoint_local_address">Lokale Adresse</string>
+    <string name="endpoint_remote_address">Remote-Adresse</string>
     <string name="endpoint_connected">Verbunden</string>
     <string name="endpoint_username">Benutzername</string>
-    <string name="endpoint_password">Passwort</string>
-    <string name="endpoint_response">Antwort</string>
     <string name="endpoint_submit">Senden</string>
     <string name="endpoint_continue">Fortfahren</string>
     <string name="endpoint_verifying">Überprüfen</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">Die SAML-Browserauthentifizierung von GlobalProtect wird unter Android nicht unterstützt.</string>
     <string name="endpoint_browser_cookie_missing">Die Browserauthentifizierung wurde ohne das erforderliche VPN-Cookie abgeschlossen.</string>
     <string name="endpoint_browser_navigation_failed">Browsernavigation fehlgeschlagen: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">Die Authentifizierungsseite hat zu viele Browserfenster geöffnet.</string>
-    <string name="endpoint_browser_profile_unavailable">Die Browserauthentifizierung ist auf diesem Gerät nicht verfügbar.</string>
+    <string name="endpoint_browser_unavailable">Die Browserauthentifizierung ist auf diesem Gerät nicht verfügbar.</string>
 </resources>

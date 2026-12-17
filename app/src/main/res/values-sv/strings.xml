@@ -471,7 +471,6 @@
     <string name="tool_default_outbound">Standard</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">Slutpunkter</string>
 
     <string name="tailscale_status">Status</string>
     <string name="tailscale_state">Tillstånd</string>
@@ -713,6 +712,7 @@
         <item quantity="other">Delar %1$d USB-enheter</item>
     </plurals>
 
+    <string name="endpoints">Slutpunkter</string>
     <string name="endpoint_status">Status</string>
     <string name="endpoint_state">Tillstånd</string>
     <string name="endpoint_authentication">Autentisering</string>
@@ -723,16 +723,14 @@
     <string name="endpoint_cipher">Chiffer</string>
     <string name="endpoint_flavor">Variant</string>
     <string name="endpoint_transport">Transport</string>
+    <string name="endpoint_local_address">Lokal adress</string>
+    <string name="endpoint_remote_address">Fjärradress</string>
     <string name="endpoint_connected">Ansluten</string>
     <string name="endpoint_username">Användarnamn</string>
-    <string name="endpoint_password">Lösenord</string>
-    <string name="endpoint_response">Svar</string>
     <string name="endpoint_submit">Skicka</string>
     <string name="endpoint_continue">Fortsätt</string>
     <string name="endpoint_verifying">Verifierar</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">GlobalProtect SAML-autentisering via webbläsare stöds inte på Android.</string>
     <string name="endpoint_browser_cookie_missing">Autentiseringen i webbläsaren slutfördes utan den VPN-cookie som krävs.</string>
     <string name="endpoint_browser_navigation_failed">Navigeringen i webbläsaren misslyckades: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">Autentiseringssidan öppnade för många webbläsarfönster.</string>
-    <string name="endpoint_browser_profile_unavailable">Autentisering via webbläsare är inte tillgänglig på den här enheten.</string>
+    <string name="endpoint_browser_unavailable">Autentisering via webbläsare är inte tillgänglig på den här enheten.</string>
 </resources>

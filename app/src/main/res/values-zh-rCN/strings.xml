@@ -468,7 +468,6 @@
 
     <!-- STUN Test -->
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">端点</string>
     <string name="title_services">服务</string>
 
     <string name="tailscale_status">状态</string>
@@ -683,6 +682,7 @@
     <plurals name="usbip_notification_text">
         <item quantity="other">正在共享 %1$d 个 USB 设备</item>
     </plurals>
+    <string name="endpoints">端点</string>
     <string name="endpoint_status">状态</string>
     <string name="endpoint_state">状态</string>
     <string name="endpoint_authentication">认证</string>
@@ -693,18 +693,16 @@
     <string name="endpoint_cipher">加密算法</string>
     <string name="endpoint_flavor">协议类型</string>
     <string name="endpoint_transport">传输</string>
+    <string name="endpoint_local_address">本地地址</string>
+    <string name="endpoint_remote_address">远程地址</string>
     <string name="endpoint_connected">已连接</string>
     <string name="endpoint_username">用户名</string>
-    <string name="endpoint_password">密码</string>
-    <string name="endpoint_response">响应</string>
     <string name="endpoint_submit">提交</string>
     <string name="endpoint_continue">继续</string>
     <string name="endpoint_verifying">正在验证</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">Android 不支持 GlobalProtect SAML 浏览器认证。</string>
     <string name="endpoint_browser_cookie_missing">浏览器认证已完成，但未取得所需的 VPN Cookie。</string>
     <string name="endpoint_browser_navigation_failed">浏览器导航失败：%1$s</string>
-    <string name="endpoint_browser_too_many_windows">认证页面打开了过多浏览器窗口。</string>
-    <string name="endpoint_browser_profile_unavailable">此设备无法使用浏览器认证。</string>
+    <string name="endpoint_browser_unavailable">此设备无法使用浏览器认证。</string>
 
     <!-- Taildrop -->
     <plurals name="taildrop_file_count">

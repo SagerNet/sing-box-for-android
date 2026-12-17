@@ -471,7 +471,6 @@
     <string name="tool_default_outbound">Standaard</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">Eindpunten</string>
 
     <string name="tailscale_status">Status</string>
     <string name="tailscale_state">Toestand</string>
@@ -713,6 +712,7 @@
         <item quantity="other">%1$d USB-apparaten worden gedeeld</item>
     </plurals>
 
+    <string name="endpoints">Eindpunten</string>
     <string name="endpoint_status">Status</string>
     <string name="endpoint_state">Toestand</string>
     <string name="endpoint_authentication">Authenticatie</string>
@@ -723,16 +723,14 @@
     <string name="endpoint_cipher">Versleuteling</string>
     <string name="endpoint_flavor">Variant</string>
     <string name="endpoint_transport">Transport</string>
+    <string name="endpoint_local_address">Lokaal adres</string>
+    <string name="endpoint_remote_address">Extern adres</string>
     <string name="endpoint_connected">Verbonden</string>
     <string name="endpoint_username">Gebruikersnaam</string>
-    <string name="endpoint_password">Wachtwoord</string>
-    <string name="endpoint_response">Antwoord</string>
     <string name="endpoint_submit">Versturen</string>
     <string name="endpoint_continue">Doorgaan</string>
     <string name="endpoint_verifying">Verifiëren</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">GlobalProtect SAML-authenticatie via de browser wordt niet ondersteund op Android.</string>
     <string name="endpoint_browser_cookie_missing">Browserauthenticatie is voltooid zonder de vereiste VPN-cookie.</string>
     <string name="endpoint_browser_navigation_failed">Browsernavigatie mislukt: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">De authenticatiepagina heeft te veel browservensters geopend.</string>
-    <string name="endpoint_browser_profile_unavailable">Browserauthenticatie is niet beschikbaar op dit apparaat.</string>
+    <string name="endpoint_browser_unavailable">Browserauthenticatie is niet beschikbaar op dit apparaat.</string>
 </resources>

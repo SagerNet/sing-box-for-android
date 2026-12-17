@@ -471,7 +471,6 @@
     <string name="tool_default_outbound">డిఫాల్ట్</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">ఎండ్‌పాయింట్‌లు</string>
 
     <string name="tailscale_status">స్టేటస్</string>
     <string name="tailscale_state">స్థితి</string>
@@ -713,6 +712,7 @@
         <item quantity="other">%1$d USB డివైజ్‌లు షేర్ చేయబడుతున్నాయి</item>
     </plurals>
 
+    <string name="endpoints">ఎండ్‌పాయింట్‌లు</string>
     <string name="endpoint_status">స్టేటస్</string>
     <string name="endpoint_state">స్థితి</string>
     <string name="endpoint_authentication">ప్రామాణీకరణ</string>
@@ -723,16 +723,14 @@
     <string name="endpoint_cipher">సైఫర్</string>
     <string name="endpoint_flavor">ఫ్లేవర్</string>
     <string name="endpoint_transport">ట్రాన్స్‌పోర్ట్</string>
+    <string name="endpoint_local_address">లోకల్ అడ్రస్</string>
+    <string name="endpoint_remote_address">రిమోట్ అడ్రస్</string>
     <string name="endpoint_connected">కనెక్ట్ అయింది</string>
     <string name="endpoint_username">యూజర్‌నేమ్</string>
-    <string name="endpoint_password">పాస్‌వర్డ్</string>
-    <string name="endpoint_response">ప్రతిస్పందన</string>
     <string name="endpoint_submit">సమర్పించండి</string>
     <string name="endpoint_continue">కొనసాగించండి</string>
     <string name="endpoint_verifying">ధృవీకరించబడుతోంది</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">Androidలో GlobalProtect SAML బ్రౌజర్ ప్రామాణీకరణకు సపోర్ట్ లేదు.</string>
     <string name="endpoint_browser_cookie_missing">అవసరమైన VPN కుకీ లేకుండానే బ్రౌజర్ ప్రామాణీకరణ పూర్తయింది.</string>
     <string name="endpoint_browser_navigation_failed">బ్రౌజర్ నావిగేషన్ విఫలమైంది: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">ప్రామాణీకరణ పేజీ చాలా ఎక్కువ బ్రౌజర్ విండోలను తెరిచింది.</string>
-    <string name="endpoint_browser_profile_unavailable">ఈ డివైజ్‌లో బ్రౌజర్ ప్రామాణీకరణ అందుబాటులో లేదు.</string>
+    <string name="endpoint_browser_unavailable">ఈ డివైజ్‌లో బ్రౌజర్ ప్రామాణీకరణ అందుబాటులో లేదు.</string>
 </resources>

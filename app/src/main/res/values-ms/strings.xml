@@ -467,7 +467,6 @@
     <string name="tool_default_outbound">Lalai</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">Titik akhir</string>
 
     <string name="tailscale_status">Status</string>
     <string name="tailscale_state">Keadaan</string>
@@ -707,6 +706,7 @@
         <item quantity="other">Berkongsi %1$d peranti USB</item>
     </plurals>
 
+    <string name="endpoints">Titik akhir</string>
     <string name="endpoint_status">Status</string>
     <string name="endpoint_state">Keadaan</string>
     <string name="endpoint_authentication">Pengesahan</string>
@@ -717,16 +717,14 @@
     <string name="endpoint_cipher">Sifer</string>
     <string name="endpoint_flavor">Varian</string>
     <string name="endpoint_transport">Pengangkutan</string>
+    <string name="endpoint_local_address">Alamat setempat</string>
+    <string name="endpoint_remote_address">Alamat jauh</string>
     <string name="endpoint_connected">Disambungkan</string>
     <string name="endpoint_username">Nama pengguna</string>
-    <string name="endpoint_password">Kata laluan</string>
-    <string name="endpoint_response">Respons</string>
     <string name="endpoint_submit">Serahkan</string>
     <string name="endpoint_continue">Teruskan</string>
     <string name="endpoint_verifying">Mengesahkan</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">Pengesahan pelayar SAML GlobalProtect tidak disokong pada Android.</string>
     <string name="endpoint_browser_cookie_missing">Pengesahan pelayar selesai tanpa kuki VPN yang diperlukan.</string>
     <string name="endpoint_browser_navigation_failed">Navigasi pelayar gagal: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">Halaman pengesahan membuka terlalu banyak tetingkap pelayar.</string>
-    <string name="endpoint_browser_profile_unavailable">Pengesahan pelayar tidak tersedia pada peranti ini.</string>
+    <string name="endpoint_browser_unavailable">Pengesahan pelayar tidak tersedia pada peranti ini.</string>
 </resources>

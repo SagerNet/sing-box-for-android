@@ -471,7 +471,6 @@
     <string name="tool_default_outbound">Әдепкі</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">Соңғы нүктелер</string>
 
     <string name="tailscale_status">Мәртебесі</string>
     <string name="tailscale_state">Күйі</string>
@@ -713,6 +712,7 @@
         <item quantity="other">%1$d USB құрылғысы бөлісілуде</item>
     </plurals>
 
+    <string name="endpoints">Соңғы нүктелер</string>
     <string name="endpoint_status">Мәртебесі</string>
     <string name="endpoint_state">Күйі</string>
     <string name="endpoint_authentication">Аутентификация</string>
@@ -723,16 +723,14 @@
     <string name="endpoint_cipher">Шифр</string>
     <string name="endpoint_flavor">Нұсқасы</string>
     <string name="endpoint_transport">Тасымал</string>
+    <string name="endpoint_local_address">Жергілікті мекенжай</string>
+    <string name="endpoint_remote_address">Қашықтағы мекенжай</string>
     <string name="endpoint_connected">Қосылған</string>
     <string name="endpoint_username">Пайдаланушы аты</string>
-    <string name="endpoint_password">Құпиясөз</string>
-    <string name="endpoint_response">Жауап</string>
     <string name="endpoint_submit">Жіберу</string>
     <string name="endpoint_continue">Жалғастыру</string>
     <string name="endpoint_verifying">Тексерілуде</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">GlobalProtect SAML браузер аутентификациясына Android жүйесінде қолдау көрсетілмейді.</string>
     <string name="endpoint_browser_cookie_missing">Браузер аутентификациясы қажетті VPN cookie файлынсыз аяқталды.</string>
     <string name="endpoint_browser_navigation_failed">Браузерде өту мүмкін болмады: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">Аутентификация беті браузер терезелерін тым көп ашты.</string>
-    <string name="endpoint_browser_profile_unavailable">Бұл құрылғыда браузер аутентификациясы қолжетімсіз.</string>
+    <string name="endpoint_browser_unavailable">Бұл құрылғыда браузер аутентификациясы қолжетімсіз.</string>
 </resources>

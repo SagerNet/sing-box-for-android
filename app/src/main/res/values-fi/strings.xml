@@ -471,7 +471,6 @@
     <string name="tool_default_outbound">Oletus</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">Päätepisteet</string>
 
     <string name="tailscale_status">Tila</string>
     <string name="tailscale_state">Tila</string>
@@ -713,6 +712,7 @@
         <item quantity="other">Jaetaan %1$d USB-laitetta</item>
     </plurals>
 
+    <string name="endpoints">Päätepisteet</string>
     <string name="endpoint_status">Tila</string>
     <string name="endpoint_state">Tila</string>
     <string name="endpoint_authentication">Todennus</string>
@@ -723,16 +723,14 @@
     <string name="endpoint_cipher">Salaus</string>
     <string name="endpoint_flavor">Protokollan muunnelma</string>
     <string name="endpoint_transport">Siirto</string>
+    <string name="endpoint_local_address">Paikallinen osoite</string>
+    <string name="endpoint_remote_address">Etäosoite</string>
     <string name="endpoint_connected">Yhdistetty</string>
     <string name="endpoint_username">Käyttäjänimi</string>
-    <string name="endpoint_password">Salasana</string>
-    <string name="endpoint_response">Vastaus</string>
     <string name="endpoint_submit">Lähetä</string>
     <string name="endpoint_continue">Jatka</string>
     <string name="endpoint_verifying">Vahvistetaan</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">GlobalProtect SAML -selaintodennusta ei tueta Androidissa.</string>
     <string name="endpoint_browser_cookie_missing">Selaintodennus valmistui ilman vaadittua VPN-evästettä.</string>
     <string name="endpoint_browser_navigation_failed">Selaimen siirtyminen epäonnistui: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">Todennussivu avasi liian monta selainikkunaa.</string>
-    <string name="endpoint_browser_profile_unavailable">Selaintodennus ei ole käytettävissä tällä laitteella.</string>
+    <string name="endpoint_browser_unavailable">Selaintodennus ei ole käytettävissä tällä laitteella.</string>
 </resources>

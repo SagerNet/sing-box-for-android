@@ -471,7 +471,6 @@
     <string name="tool_default_outbound">По подразбиране</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">Крайни точки</string>
 
     <string name="tailscale_status">Статус</string>
     <string name="tailscale_state">Състояние</string>
@@ -713,6 +712,7 @@
         <item quantity="other">Споделяне на %1$d USB устройства</item>
     </plurals>
 
+    <string name="endpoints">Крайни точки</string>
     <string name="endpoint_status">Статус</string>
     <string name="endpoint_state">Състояние</string>
     <string name="endpoint_authentication">Удостоверяване</string>
@@ -723,16 +723,14 @@
     <string name="endpoint_cipher">Шифър</string>
     <string name="endpoint_flavor">Вариант</string>
     <string name="endpoint_transport">Транспорт</string>
+    <string name="endpoint_local_address">Локален адрес</string>
+    <string name="endpoint_remote_address">Отдалечен адрес</string>
     <string name="endpoint_connected">Свързано</string>
     <string name="endpoint_username">Потребителско име</string>
-    <string name="endpoint_password">Парола</string>
-    <string name="endpoint_response">Отговор</string>
     <string name="endpoint_submit">Изпрати</string>
     <string name="endpoint_continue">Продължи</string>
     <string name="endpoint_verifying">Проверка</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">Удостоверяването чрез браузър с GlobalProtect SAML не се поддържа на Android.</string>
     <string name="endpoint_browser_cookie_missing">Удостоверяването чрез браузър завърши без необходимата бисквитка за VPN.</string>
     <string name="endpoint_browser_navigation_failed">Неуспешна навигация в браузъра: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">Страницата за удостоверяване отвори твърде много прозорци на браузъра.</string>
-    <string name="endpoint_browser_profile_unavailable">Удостоверяването чрез браузър не е налично на това устройство.</string>
+    <string name="endpoint_browser_unavailable">Удостоверяването чрез браузър не е налично на това устройство.</string>
 </resources>

@@ -467,7 +467,6 @@
     <string name="tool_default_outbound">Mặc định</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">Endpoint</string>
 
     <string name="tailscale_status">Trạng thái</string>
     <string name="tailscale_state">Tình trạng</string>
@@ -707,6 +706,7 @@
         <item quantity="other">Đang chia sẻ %1$d thiết bị USB</item>
     </plurals>
 
+    <string name="endpoints">Endpoint</string>
     <string name="endpoint_status">Trạng thái</string>
     <string name="endpoint_state">Tình trạng</string>
     <string name="endpoint_authentication">Xác thực</string>
@@ -717,16 +717,14 @@
     <string name="endpoint_cipher">Thuật toán mã hóa</string>
     <string name="endpoint_flavor">Loại giao thức</string>
     <string name="endpoint_transport">Truyền tải</string>
+    <string name="endpoint_local_address">Địa chỉ cục bộ</string>
+    <string name="endpoint_remote_address">Địa chỉ từ xa</string>
     <string name="endpoint_connected">Đã kết nối</string>
     <string name="endpoint_username">Tên người dùng</string>
-    <string name="endpoint_password">Mật khẩu</string>
-    <string name="endpoint_response">Phản hồi</string>
     <string name="endpoint_submit">Gửi</string>
     <string name="endpoint_continue">Tiếp tục</string>
     <string name="endpoint_verifying">Đang xác minh</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">Xác thực SAML GlobalProtect qua trình duyệt không được hỗ trợ trên Android.</string>
     <string name="endpoint_browser_cookie_missing">Xác thực qua trình duyệt đã hoàn tất nhưng thiếu cookie VPN cần thiết.</string>
     <string name="endpoint_browser_navigation_failed">Điều hướng trình duyệt thất bại: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">Trang xác thực đã mở quá nhiều cửa sổ trình duyệt.</string>
-    <string name="endpoint_browser_profile_unavailable">Xác thực qua trình duyệt không khả dụng trên thiết bị này.</string>
+    <string name="endpoint_browser_unavailable">Xác thực qua trình duyệt không khả dụng trên thiết bị này.</string>
 </resources>

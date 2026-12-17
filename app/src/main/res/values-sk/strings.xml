@@ -479,7 +479,6 @@
     <string name="tool_default_outbound">Predvolený</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">Koncové body</string>
 
     <string name="tailscale_status">Stav</string>
     <string name="tailscale_state">Stav</string>
@@ -725,6 +724,7 @@
         <item quantity="other">Zdieľa sa %1$d USB zariadení</item>
     </plurals>
 
+    <string name="endpoints">Koncové body</string>
     <string name="endpoint_status">Stav</string>
     <string name="endpoint_state">Stav</string>
     <string name="endpoint_authentication">Overenie</string>
@@ -735,16 +735,14 @@
     <string name="endpoint_cipher">Šifra</string>
     <string name="endpoint_flavor">Variant protokolu</string>
     <string name="endpoint_transport">Transport</string>
+    <string name="endpoint_local_address">Lokálna adresa</string>
+    <string name="endpoint_remote_address">Vzdialená adresa</string>
     <string name="endpoint_connected">Pripojené</string>
     <string name="endpoint_username">Používateľské meno</string>
-    <string name="endpoint_password">Heslo</string>
-    <string name="endpoint_response">Odpoveď</string>
     <string name="endpoint_submit">Odoslať</string>
     <string name="endpoint_continue">Pokračovať</string>
     <string name="endpoint_verifying">Overujem</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">Overenie GlobalProtect SAML v prehliadači nie je v systéme Android podporované.</string>
     <string name="endpoint_browser_cookie_missing">Overenie v prehliadači sa dokončilo bez požadovaného súboru cookie VPN.</string>
     <string name="endpoint_browser_navigation_failed">Navigácia v prehliadači zlyhala: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">Overovacia stránka otvorila príliš veľa okien prehliadača.</string>
-    <string name="endpoint_browser_profile_unavailable">Overenie v prehliadači nie je na tomto zariadení k dispozícii.</string>
+    <string name="endpoint_browser_unavailable">Overenie v prehliadači nie je na tomto zariadení k dispozícii.</string>
 </resources>

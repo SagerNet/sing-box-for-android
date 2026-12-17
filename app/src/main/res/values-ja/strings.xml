@@ -467,7 +467,6 @@
     <string name="tool_default_outbound">デフォルト</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">エンドポイント</string>
 
     <string name="tailscale_status">ステータス</string>
     <string name="tailscale_state">状態</string>
@@ -707,6 +706,7 @@
         <item quantity="other">%1$d台のUSBデバイスを共有中</item>
     </plurals>
 
+    <string name="endpoints">エンドポイント</string>
     <string name="endpoint_status">ステータス</string>
     <string name="endpoint_state">状態</string>
     <string name="endpoint_authentication">認証</string>
@@ -717,16 +717,14 @@
     <string name="endpoint_cipher">暗号方式</string>
     <string name="endpoint_flavor">プロトコルの種類</string>
     <string name="endpoint_transport">トランスポート</string>
+    <string name="endpoint_local_address">ローカルアドレス</string>
+    <string name="endpoint_remote_address">リモートアドレス</string>
     <string name="endpoint_connected">接続済み</string>
     <string name="endpoint_username">ユーザ名</string>
-    <string name="endpoint_password">パスワード</string>
-    <string name="endpoint_response">応答</string>
     <string name="endpoint_submit">送信</string>
     <string name="endpoint_continue">続ける</string>
     <string name="endpoint_verifying">確認中</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">GlobalProtectのSAMLブラウザ認証はAndroidではサポートされていません。</string>
     <string name="endpoint_browser_cookie_missing">ブラウザ認証は完了しましたが、必要なVPN Cookieがありません。</string>
     <string name="endpoint_browser_navigation_failed">ブラウザのナビゲーションに失敗しました: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">認証ページが開いたブラウザウインドウが多すぎます。</string>
-    <string name="endpoint_browser_profile_unavailable">このデバイスではブラウザ認証を利用できません。</string>
+    <string name="endpoint_browser_unavailable">このデバイスではブラウザ認証を利用できません。</string>
 </resources>
