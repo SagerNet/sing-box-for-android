@@ -71,8 +71,7 @@ fun ToolsScreen(
     tailscaleViewModel: TailscaleStatusViewModel,
     sshSharedViewModel: TailscaleSSHSharedViewModel,
     usbIPViewModel: USBIPStatusViewModel,
-    openConnectViewModel: OpenConnectStatusViewModel,
-    openVPNViewModel: OpenVPNStatusViewModel,
+    vpnViewModel: VPNStatusViewModel,
     showStatusBar: Boolean = false,
 ) {
     val remoteServers by rememberRemoteServers()
@@ -112,8 +111,7 @@ fun ToolsScreen(
     val tailscaleState by tailscaleViewModel.uiState.collectAsState()
     val taildropSendSessions by TaildropSendManager.sessions.collectAsState()
     val usbIPState by usbIPViewModel.uiState.collectAsState()
-    val openConnectState by openConnectViewModel.uiState.collectAsState()
-    val openVPNState by openVPNViewModel.uiState.collectAsState()
+    val vpnState by vpnViewModel.uiState.collectAsState()
     val remoteServer by RemoteControlManager.remoteServer.collectAsState()
 
     val scaffoldPadding = LocalScaffoldPadding.current
@@ -127,12 +125,10 @@ fun ToolsScreen(
             .padding(top = 8.dp, bottom = if (showStatusBar) STATUS_BAR_CONTENT_PADDING else 8.dp),
     ) {
         val tailscaleEndpoints = tailscaleState.endpoints
-        val openConnectEndpoints = openConnectState.endpoints
-        val openVPNEndpoints = openVPNState.endpoints
-        val endpointRowCount = tailscaleEndpoints.size + openConnectEndpoints.size + openVPNEndpoints.size
+        val endpointRowCount = tailscaleEndpoints.size + vpnState.endpoints.size
         if (endpointRowCount > 0) {
             Text(
-                text = stringResource(R.string.tailscale_endpoints),
+                text = stringResource(R.string.endpoints),
                 style = MaterialTheme.typography.labelLarge,
                 color = MaterialTheme.colorScheme.primary,
                 modifier = Modifier.padding(horizontal = 32.dp, vertical = 8.dp),
@@ -247,17 +243,10 @@ fun ToolsScreen(
                         }
                     }
                 }
-                openConnectEndpoints.forEachIndexed { index, endpoint ->
+                vpnState.endpoints.forEachIndexed { index, endpoint ->
                     ListItem(
                         headlineContent = {
-                            Text(
-                                if (openConnectEndpoints.size == 1) {
-                                    stringResource(R.string.openconnect)
-                                } else {
-                                    stringResource(R.string.openconnect_with_tag, endpoint.endpointTag)
-                                },
-                                style = MaterialTheme.typography.bodyLarge,
-                            )
+                            Text(vpnState.title(endpoint), style = MaterialTheme.typography.bodyLarge)
                         },
                         leadingContent = {
                             Icon(
@@ -268,41 +257,7 @@ fun ToolsScreen(
                         },
                         modifier = Modifier
                             .clip(endpointRowShape(tailscaleEndpoints.size + index, endpointRowCount))
-                            .clickable {
-                                navController.navigate("tools/openconnect/${Uri.encode(endpoint.endpointTag)}")
-                            },
-                        colors = ListItemDefaults.colors(containerColor = Color.Transparent),
-                    )
-                }
-                openVPNEndpoints.forEachIndexed { index, endpoint ->
-                    ListItem(
-                        headlineContent = {
-                            Text(
-                                if (openVPNEndpoints.size == 1) {
-                                    stringResource(R.string.openvpn)
-                                } else {
-                                    stringResource(R.string.openvpn_with_tag, endpoint.endpointTag)
-                                },
-                                style = MaterialTheme.typography.bodyLarge,
-                            )
-                        },
-                        leadingContent = {
-                            Icon(
-                                imageVector = Icons.Outlined.Route,
-                                contentDescription = null,
-                                tint = MaterialTheme.colorScheme.primary,
-                            )
-                        },
-                        modifier = Modifier
-                            .clip(
-                                endpointRowShape(
-                                    tailscaleEndpoints.size + openConnectEndpoints.size + index,
-                                    endpointRowCount,
-                                ),
-                            )
-                            .clickable {
-                                navController.navigate("tools/openvpn/${Uri.encode(endpoint.endpointTag)}")
-                            },
+                            .clickable { navController.navigate("tools/vpn/${Uri.encode(endpoint.endpointTag)}") },
                         colors = ListItemDefaults.colors(containerColor = Color.Transparent),
                     )
                 }

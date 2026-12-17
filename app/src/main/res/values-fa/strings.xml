@@ -471,14 +471,11 @@
     <string name="tool_default_outbound">پیش‌فرض</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">نقاط پایانی</string>
 
     <string name="tailscale_status">وضعیت</string>
     <string name="tailscale_state">وضعیت</string>
     <string name="tailscale_network">شبکه</string>
     <string name="tailscale_hostname">نام میزبان</string>
-    <string name="tailscale_open_auth_url">باز کردن لینک احراز هویت</string>
-    <string name="tailscale_open_auth_url_qr_code">نمایش QR کد لینک احراز هویت</string>
     <string name="tailscale_this_device">این دستگاه</string>
     <string name="tailscale_logout">خروج از حساب</string>
     <string name="tailscale_reauthenticate">احراز هویت مجدد</string>
@@ -713,26 +710,30 @@
         <item quantity="other">در حال اشتراک‌گذاری %1$d دستگاه USB</item>
     </plurals>
 
+    <string name="endpoints">نقاط پایانی</string>
     <string name="endpoint_status">وضعیت</string>
     <string name="endpoint_state">وضعیت</string>
+    <string name="endpoint_last_error">آخرین خطا</string>
     <string name="endpoint_authentication">احراز هویت</string>
     <string name="endpoint_open_auth_url">باز کردن لینک احراز هویت</string>
     <string name="endpoint_open_auth_url_qr_code">نمایش QR کد لینک احراز هویت</string>
+    <string name="endpoint_request_device_code">دریافت کد دستگاه</string>
+    <string name="endpoint_open_verification_page">باز کردن صفحهٔ تأیید</string>
+    <string name="endpoint_auth_code">کد</string>
+    <string name="endpoint_local_login">صفحه ورود را در دستگاهی که sing-box روی آن اجرا می‌شود باز کنید.</string>
     <string name="endpoint_server">سرور</string>
     <string name="endpoint_network">شبکه</string>
     <string name="endpoint_cipher">الگوریتم رمزنگاری</string>
     <string name="endpoint_flavor">نوع پروتکل</string>
     <string name="endpoint_transport">انتقال</string>
+    <string name="endpoint_local_address">آدرس محلی</string>
+    <string name="endpoint_remote_address">آدرس راه دور</string>
     <string name="endpoint_connected">متصل</string>
     <string name="endpoint_username">نام کاربری</string>
-    <string name="endpoint_password">گذرواژه</string>
-    <string name="endpoint_response">پاسخ</string>
     <string name="endpoint_submit">ارسال</string>
     <string name="endpoint_continue">ادامه</string>
     <string name="endpoint_verifying">در حال تأیید</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">احراز هویت مرورگر SAML در GlobalProtect در Android پشتیبانی نمی‌شود.</string>
     <string name="endpoint_browser_cookie_missing">احراز هویت مرورگر تکمیل شد، اما کوکی VPN موردنیاز دریافت نشد.</string>
     <string name="endpoint_browser_navigation_failed">پیمایش مرورگر ناموفق بود: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">صفحه احراز هویت پنجره‌های مرورگر زیادی باز کرد.</string>
-    <string name="endpoint_browser_profile_unavailable">احراز هویت مرورگر در این دستگاه در دسترس نیست.</string>
+    <string name="endpoint_browser_unavailable">احراز هویت مرورگر در این دستگاه در دسترس نیست.</string>
 </resources>

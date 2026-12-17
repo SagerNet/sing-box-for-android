@@ -479,14 +479,11 @@
     <string name="tool_default_outbound">Numatytasis</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">Galiniai taškai</string>
 
     <string name="tailscale_status">Būklė</string>
     <string name="tailscale_state">Būsena</string>
     <string name="tailscale_network">Tinklas</string>
     <string name="tailscale_hostname">Kompiuterio vardas</string>
-    <string name="tailscale_open_auth_url">Atidaryti autentifikavimo URL</string>
-    <string name="tailscale_open_auth_url_qr_code">Rodyti autentifikavimo URL QR kodą</string>
     <string name="tailscale_this_device">Šis įrenginys</string>
     <string name="tailscale_logout">Atsijungti</string>
     <string name="tailscale_reauthenticate">Autentifikuoti iš naujo</string>
@@ -725,26 +722,30 @@
         <item quantity="other">Bendrinama %1$d USB įrenginių</item>
     </plurals>
 
+    <string name="endpoints">Galiniai taškai</string>
     <string name="endpoint_status">Būklė</string>
     <string name="endpoint_state">Būsena</string>
+    <string name="endpoint_last_error">Paskutinė klaida</string>
     <string name="endpoint_authentication">Autentifikavimas</string>
     <string name="endpoint_open_auth_url">Atidaryti autentifikavimo URL</string>
     <string name="endpoint_open_auth_url_qr_code">Rodyti autentifikavimo URL QR kodą</string>
+    <string name="endpoint_request_device_code">Gauti įrenginio kodą</string>
+    <string name="endpoint_open_verification_page">Atidaryti patvirtinimo puslapį</string>
+    <string name="endpoint_auth_code">Kodas</string>
+    <string name="endpoint_local_login">Atidarykite prisijungimo puslapį įrenginyje, kuriame veikia „sing-box“.</string>
     <string name="endpoint_server">Serveris</string>
     <string name="endpoint_network">Tinklas</string>
     <string name="endpoint_cipher">Šifras</string>
     <string name="endpoint_flavor">Variantas</string>
     <string name="endpoint_transport">Transportas</string>
+    <string name="endpoint_local_address">Vietinis adresas</string>
+    <string name="endpoint_remote_address">Nuotolinis adresas</string>
     <string name="endpoint_connected">Prisijungta</string>
     <string name="endpoint_username">Naudotojo vardas</string>
-    <string name="endpoint_password">Slaptažodis</string>
-    <string name="endpoint_response">Atsakymas</string>
     <string name="endpoint_submit">Pateikti</string>
     <string name="endpoint_continue">Tęsti</string>
     <string name="endpoint_verifying">Tikrinama</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">GlobalProtect SAML autentifikavimas naršyklėje Android sistemoje nepalaikomas.</string>
     <string name="endpoint_browser_cookie_missing">Autentifikavimas naršyklėje baigtas, bet reikiamas VPN slapukas negautas.</string>
     <string name="endpoint_browser_navigation_failed">Nepavyko įkelti puslapio naršyklėje: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">Autentifikavimo puslapis atidarė per daug naršyklės langų.</string>
-    <string name="endpoint_browser_profile_unavailable">Autentifikavimas naršyklėje šiame įrenginyje nepasiekiamas.</string>
+    <string name="endpoint_browser_unavailable">Autentifikavimas naršyklėje šiame įrenginyje nepasiekiamas.</string>
 </resources>

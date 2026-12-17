@@ -480,15 +480,12 @@
 
     <!-- STUN Test -->
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">Точки подключения</string>
     <string name="title_services">Службы</string>
 
     <string name="tailscale_status">Статус</string>
     <string name="tailscale_state">Состояние</string>
     <string name="tailscale_network">Сеть</string>
     <string name="tailscale_hostname">Имя хоста</string>
-    <string name="tailscale_open_auth_url">Открыть URL авторизации</string>
-    <string name="tailscale_open_auth_url_qr_code">Показать QR-код авторизации</string>
     <string name="tailscale_this_device">Это устройство</string>
     <string name="tailscale_logout">Выйти</string>
     <string name="tailscale_reauthenticate">Повторить авторизацию</string>
@@ -699,28 +696,32 @@
         <item quantity="many">Общий доступ к %1$d USB-устройствам</item>
         <item quantity="other">Общий доступ к %1$d USB-устройства</item>
     </plurals>
+    <string name="endpoints">Точки подключения</string>
     <string name="endpoint_status">Статус</string>
     <string name="endpoint_state">Состояние</string>
+    <string name="endpoint_last_error">Последняя ошибка</string>
     <string name="endpoint_authentication">Аутентификация</string>
     <string name="endpoint_open_auth_url">Открыть URL авторизации</string>
     <string name="endpoint_open_auth_url_qr_code">Показать QR-код авторизации</string>
+    <string name="endpoint_request_device_code">Получить код устройства</string>
+    <string name="endpoint_open_verification_page">Открыть страницу подтверждения</string>
+    <string name="endpoint_auth_code">Код</string>
+    <string name="endpoint_local_login">Откройте страницу входа на устройстве, на котором работает sing-box.</string>
     <string name="endpoint_server">Сервер</string>
     <string name="endpoint_network">Сеть</string>
     <string name="endpoint_cipher">Шифр</string>
     <string name="endpoint_flavor">Вариант протокола</string>
     <string name="endpoint_transport">Транспорт</string>
+    <string name="endpoint_local_address">Локальный адрес</string>
+    <string name="endpoint_remote_address">Удалённый адрес</string>
     <string name="endpoint_connected">Подключено</string>
     <string name="endpoint_username">Имя пользователя</string>
-    <string name="endpoint_password">Пароль</string>
-    <string name="endpoint_response">Ответ</string>
     <string name="endpoint_submit">Отправить</string>
     <string name="endpoint_continue">Продолжить</string>
     <string name="endpoint_verifying">Проверка</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">Браузерная аутентификация GlobalProtect SAML не поддерживается на Android.</string>
     <string name="endpoint_browser_cookie_missing">Аутентификация в браузере завершена, но необходимый VPN cookie не получен.</string>
     <string name="endpoint_browser_navigation_failed">Ошибка перехода в браузере: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">Страница аутентификации открыла слишком много окон браузера.</string>
-    <string name="endpoint_browser_profile_unavailable">Аутентификация в браузере недоступна на этом устройстве.</string>
+    <string name="endpoint_browser_unavailable">Аутентификация в браузере недоступна на этом устройстве.</string>
 
     <!-- Taildrop -->
     <plurals name="taildrop_file_count">

@@ -48,10 +48,6 @@ import io.nekohasekai.sfa.compose.screen.tools.OOMReportDetailScreen
 import io.nekohasekai.sfa.compose.screen.tools.OOMReportFileContentScreen
 import io.nekohasekai.sfa.compose.screen.tools.OOMReportListScreen
 import io.nekohasekai.sfa.compose.screen.tools.OOMReportMetadataScreen
-import io.nekohasekai.sfa.compose.screen.tools.OpenConnectEndpointScreen
-import io.nekohasekai.sfa.compose.screen.tools.OpenConnectStatusViewModel
-import io.nekohasekai.sfa.compose.screen.tools.OpenVPNEndpointScreen
-import io.nekohasekai.sfa.compose.screen.tools.OpenVPNStatusViewModel
 import io.nekohasekai.sfa.compose.screen.tools.OutboundPickerScreen
 import io.nekohasekai.sfa.compose.screen.tools.PowerReportDetailScreen
 import io.nekohasekai.sfa.compose.screen.tools.PowerReportFileContentScreen
@@ -68,6 +64,8 @@ import io.nekohasekai.sfa.compose.screen.tools.TailscaleSSHSharedViewModel
 import io.nekohasekai.sfa.compose.screen.tools.TailscaleSSHTerminalScreen
 import io.nekohasekai.sfa.compose.screen.tools.TailscaleStatusViewModel
 import io.nekohasekai.sfa.compose.screen.tools.ToolsScreen
+import io.nekohasekai.sfa.compose.screen.tools.VPNEndpointScreen
+import io.nekohasekai.sfa.compose.screen.tools.VPNStatusViewModel
 import io.nekohasekai.sfa.compose.screen.usbip.USBIPDeviceDetailScreen
 import io.nekohasekai.sfa.compose.screen.usbip.USBIPServerScreen
 import io.nekohasekai.sfa.compose.screen.usbip.USBIPStatusViewModel
@@ -105,8 +103,7 @@ fun NavHost(
     tailscaleStatusViewModel: TailscaleStatusViewModel? = null,
     tailscaleSSHSharedViewModel: TailscaleSSHSharedViewModel? = null,
     usbIPStatusViewModel: USBIPStatusViewModel? = null,
-    openConnectStatusViewModel: OpenConnectStatusViewModel? = null,
-    openVPNStatusViewModel: OpenVPNStatusViewModel? = null,
+    vpnStatusViewModel: VPNStatusViewModel? = null,
     modifier: Modifier = Modifier,
 ) {
     androidx.navigation.compose.NavHost(
@@ -257,9 +254,15 @@ fun NavHost(
             val tailscaleViewModel: TailscaleStatusViewModel = tailscaleStatusViewModel ?: viewModel()
             val sshSharedViewModel: TailscaleSSHSharedViewModel = tailscaleSSHSharedViewModel ?: viewModel()
             val usbIPViewModel: USBIPStatusViewModel = usbIPStatusViewModel ?: viewModel()
-            val openConnectViewModel: OpenConnectStatusViewModel = openConnectStatusViewModel ?: viewModel()
-            val openVPNViewModel: OpenVPNStatusViewModel = openVPNStatusViewModel ?: viewModel()
-            ToolsScreen(navController = navController, tailscaleViewModel = tailscaleViewModel, sshSharedViewModel = sshSharedViewModel, usbIPViewModel = usbIPViewModel, openConnectViewModel = openConnectViewModel, openVPNViewModel = openVPNViewModel, showStatusBar = showStatusBar)
+            val vpnViewModel: VPNStatusViewModel = vpnStatusViewModel ?: viewModel()
+            ToolsScreen(
+                navController = navController,
+                tailscaleViewModel = tailscaleViewModel,
+                sshSharedViewModel = sshSharedViewModel,
+                usbIPViewModel = usbIPViewModel,
+                vpnViewModel = vpnViewModel,
+                showStatusBar = showStatusBar,
+            )
         }
 
         // Tools subscreens with slide animations
@@ -326,29 +329,15 @@ fun NavHost(
         }
 
         composable(
-            route = "tools/openconnect/{endpointTag}",
+            route = "tools/vpn/{endpointTag}",
             arguments = listOf(navArgument("endpointTag") { type = NavType.StringType }),
             enterTransition = slideInFromRight,
             exitTransition = slideOutToLeft,
             popEnterTransition = slideInFromLeft,
             popExitTransition = slideOutToRight,
         ) { backStackEntry ->
-            val endpointTag = Uri.decode(backStackEntry.arguments?.getString("endpointTag") ?: return@composable)
-            val openConnectViewModel: OpenConnectStatusViewModel = openConnectStatusViewModel ?: viewModel()
-            OpenConnectEndpointScreen(navController = navController, viewModel = openConnectViewModel, endpointTag = endpointTag)
-        }
-
-        composable(
-            route = "tools/openvpn/{endpointTag}",
-            arguments = listOf(navArgument("endpointTag") { type = NavType.StringType }),
-            enterTransition = slideInFromRight,
-            exitTransition = slideOutToLeft,
-            popEnterTransition = slideInFromLeft,
-            popExitTransition = slideOutToRight,
-        ) { backStackEntry ->
-            val endpointTag = Uri.decode(backStackEntry.arguments?.getString("endpointTag") ?: return@composable)
-            val openVPNViewModel: OpenVPNStatusViewModel = openVPNStatusViewModel ?: viewModel()
-            OpenVPNEndpointScreen(navController = navController, viewModel = openVPNViewModel, endpointTag = endpointTag)
+            val endpointTag = backStackEntry.arguments?.getString("endpointTag") ?: return@composable
+            VPNEndpointScreen(navController, vpnStatusViewModel ?: viewModel(), endpointTag)
         }
 
         composable(

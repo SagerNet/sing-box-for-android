@@ -479,14 +479,11 @@
     <string name="tool_default_outbound">Výchozí</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">Koncové body</string>
 
     <string name="tailscale_status">Stav</string>
     <string name="tailscale_state">Stav</string>
     <string name="tailscale_network">Síť</string>
     <string name="tailscale_hostname">Název hostitele</string>
-    <string name="tailscale_open_auth_url">Otevřít ověřovací URL</string>
-    <string name="tailscale_open_auth_url_qr_code">Zobrazit QR kód ověřovací URL</string>
     <string name="tailscale_this_device">Toto zařízení</string>
     <string name="tailscale_logout">Odhlásit se</string>
     <string name="tailscale_reauthenticate">Znovu ověřit</string>
@@ -725,26 +722,30 @@
         <item quantity="other">Sdílí se %1$d zařízení USB</item>
     </plurals>
 
+    <string name="endpoints">Koncové body</string>
     <string name="endpoint_status">Stav</string>
     <string name="endpoint_state">Stav</string>
+    <string name="endpoint_last_error">Poslední chyba</string>
     <string name="endpoint_authentication">Ověření</string>
     <string name="endpoint_open_auth_url">Otevřít ověřovací URL</string>
     <string name="endpoint_open_auth_url_qr_code">Zobrazit QR kód ověřovací URL</string>
+    <string name="endpoint_request_device_code">Získat kód zařízení</string>
+    <string name="endpoint_open_verification_page">Otevřít stránku pro ověření</string>
+    <string name="endpoint_auth_code">Kód</string>
+    <string name="endpoint_local_login">Otevřete přihlašovací stránku na zařízení, na kterém běží sing-box.</string>
     <string name="endpoint_server">Server</string>
     <string name="endpoint_network">Síť</string>
     <string name="endpoint_cipher">Šifra</string>
     <string name="endpoint_flavor">Varianta protokolu</string>
     <string name="endpoint_transport">Transport</string>
+    <string name="endpoint_local_address">Místní adresa</string>
+    <string name="endpoint_remote_address">Vzdálená adresa</string>
     <string name="endpoint_connected">Připojeno</string>
     <string name="endpoint_username">Uživatelské jméno</string>
-    <string name="endpoint_password">Heslo</string>
-    <string name="endpoint_response">Odpověď</string>
     <string name="endpoint_submit">Odeslat</string>
     <string name="endpoint_continue">Pokračovat</string>
     <string name="endpoint_verifying">Ověřování</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">Ověřování GlobalProtect SAML v prohlížeči není v systému Android podporováno.</string>
     <string name="endpoint_browser_cookie_missing">Ověření v prohlížeči bylo dokončeno bez požadovaného souboru cookie VPN.</string>
     <string name="endpoint_browser_navigation_failed">Navigace v prohlížeči selhala: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">Ověřovací stránka otevřela příliš mnoho oken prohlížeče.</string>
-    <string name="endpoint_browser_profile_unavailable">Ověření v prohlížeči není na tomto zařízení k dispozici.</string>
+    <string name="endpoint_browser_unavailable">Ověření v prohlížeči není na tomto zařízení k dispozici.</string>
 </resources>

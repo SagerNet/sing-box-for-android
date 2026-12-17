@@ -475,14 +475,11 @@
     <string name="tool_default_outbound">Par défaut</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">Points de terminaison</string>
 
     <string name="tailscale_status">Statut</string>
     <string name="tailscale_state">État</string>
     <string name="tailscale_network">Réseau</string>
     <string name="tailscale_hostname">Nom d’hôte</string>
-    <string name="tailscale_open_auth_url">Ouvrir l’URL d’authentification</string>
-    <string name="tailscale_open_auth_url_qr_code">Afficher le code QR de l’URL d’authentification</string>
     <string name="tailscale_this_device">Cet appareil</string>
     <string name="tailscale_logout">Se déconnecter</string>
     <string name="tailscale_reauthenticate">S’authentifier à nouveau</string>
@@ -719,26 +716,30 @@
         <item quantity="other">Partage de %1$d appareils USB</item>
     </plurals>
 
+    <string name="endpoints">Points de terminaison</string>
     <string name="endpoint_status">Statut</string>
     <string name="endpoint_state">État</string>
+    <string name="endpoint_last_error">Dernière erreur</string>
     <string name="endpoint_authentication">Authentification</string>
     <string name="endpoint_open_auth_url">Ouvrir l’URL d’authentification</string>
     <string name="endpoint_open_auth_url_qr_code">Afficher le code QR de l’URL d’authentification</string>
+    <string name="endpoint_request_device_code">Obtenir un code d’appareil</string>
+    <string name="endpoint_open_verification_page">Ouvrir la page de vérification</string>
+    <string name="endpoint_auth_code">Code</string>
+    <string name="endpoint_local_login">Ouvrez la page de connexion sur l’appareil qui exécute sing-box.</string>
     <string name="endpoint_server">Serveur</string>
     <string name="endpoint_network">Réseau</string>
     <string name="endpoint_cipher">Chiffrement</string>
     <string name="endpoint_flavor">Variante</string>
     <string name="endpoint_transport">Transport</string>
+    <string name="endpoint_local_address">Adresse locale</string>
+    <string name="endpoint_remote_address">Adresse distante</string>
     <string name="endpoint_connected">Connecté</string>
     <string name="endpoint_username">Nom d’utilisateur</string>
-    <string name="endpoint_password">Mot de passe</string>
-    <string name="endpoint_response">Réponse</string>
     <string name="endpoint_submit">Envoyer</string>
     <string name="endpoint_continue">Continuer</string>
     <string name="endpoint_verifying">Vérification</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">L’authentification SAML par navigateur de GlobalProtect n’est pas prise en charge sur Android.</string>
     <string name="endpoint_browser_cookie_missing">L’authentification par navigateur s’est terminée sans le cookie VPN requis.</string>
     <string name="endpoint_browser_navigation_failed">Échec de la navigation : %1$s</string>
-    <string name="endpoint_browser_too_many_windows">La page d’authentification a ouvert trop de fenêtres de navigateur.</string>
-    <string name="endpoint_browser_profile_unavailable">L’authentification par navigateur n’est pas disponible sur cet appareil.</string>
+    <string name="endpoint_browser_unavailable">L’authentification par navigateur n’est pas disponible sur cet appareil.</string>
 </resources>

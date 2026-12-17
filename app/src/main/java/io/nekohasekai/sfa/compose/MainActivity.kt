@@ -129,11 +129,10 @@ import io.nekohasekai.sfa.compose.screen.dashboard.DashboardViewModel
 import io.nekohasekai.sfa.compose.screen.dashboard.GroupsCard
 import io.nekohasekai.sfa.compose.screen.dashboard.groups.GroupsViewModel
 import io.nekohasekai.sfa.compose.screen.log.LogViewModel
-import io.nekohasekai.sfa.compose.screen.tools.OpenConnectStatusViewModel
-import io.nekohasekai.sfa.compose.screen.tools.OpenVPNStatusViewModel
 import io.nekohasekai.sfa.compose.screen.tools.TaildropSendManager
 import io.nekohasekai.sfa.compose.screen.tools.TailscaleSSHSharedViewModel
 import io.nekohasekai.sfa.compose.screen.tools.TailscaleStatusViewModel
+import io.nekohasekai.sfa.compose.screen.tools.VPNStatusViewModel
 import io.nekohasekai.sfa.compose.screen.usbip.USBIPStatusViewModel
 import io.nekohasekai.sfa.compose.theme.Theme
 import io.nekohasekai.sfa.compose.topbar.LocalScaffoldPadding
@@ -860,60 +859,25 @@ class MainActivity :
         val taildropSendSessions by TaildropSendManager.sessions.collectAsState()
         val taildropFailedCount = taildropSendSessions.count { it.errorMessage != null }
 
-        val usbIPStatusViewModel: USBIPStatusViewModel? =
-            if (isToolsRoute) {
-                viewModel()
-            } else {
-                null
-            }
+        val usbIPStatusViewModel: USBIPStatusViewModel? = if (isToolsRoute) viewModel() else null
+        val vpnStatusViewModel: VPNStatusViewModel? = if (isToolsRoute) viewModel() else null
 
-        val openConnectStatusViewModel: OpenConnectStatusViewModel? =
-            if (isToolsRoute) {
-                viewModel()
-            } else {
-                null
+        if (isRemote || currentServiceStatus == Status.Started) {
+            DisposableEffect(remoteServer?.id) {
+                tailscaleStatusViewModel.subscribe()
+                onDispose { tailscaleStatusViewModel.cancel() }
             }
-
-        val openVPNStatusViewModel: OpenVPNStatusViewModel? =
-            if (isToolsRoute) {
-                viewModel()
-            } else {
-                null
-            }
-
-        val statusTargetActive = remoteServer != null || currentServiceStatus == Status.Started
-        val subscribeStatus = {
-            tailscaleStatusViewModel.subscribe()
-            usbIPStatusViewModel?.subscribe()
-            openConnectStatusViewModel?.subscribe()
-            openVPNStatusViewModel?.subscribe()
-        }
-        val cancelStatus = {
-            tailscaleStatusViewModel.cancel()
-            usbIPStatusViewModel?.cancel()
-            openConnectStatusViewModel?.cancel()
-            openVPNStatusViewModel?.cancel()
-        }
-        LaunchedEffect(remoteServer?.id) {
-            cancelStatus()
-            if (statusTargetActive) {
-                subscribeStatus()
+            DisposableEffect(remoteServer?.id, usbIPStatusViewModel, vpnStatusViewModel) {
+                usbIPStatusViewModel?.subscribe()
+                vpnStatusViewModel?.subscribe()
+                onDispose {
+                    usbIPStatusViewModel?.cancel()
+                    vpnStatusViewModel?.cancel()
+                }
             }
         }
-        LaunchedEffect(
-            statusTargetActive,
-            usbIPStatusViewModel,
-            openConnectStatusViewModel,
-            openVPNStatusViewModel,
-        ) {
-            if (statusTargetActive) {
-                subscribeStatus()
-            } else {
-                cancelStatus()
-            }
-        }
-        val showGroupsInNav = dashboardUiState.hasGroups
         val connectionsAvailable = if (isRemote) remoteConnected else currentServiceStatus == Status.Started
+        val showGroupsInNav = dashboardUiState.hasGroups
 
         val railScreens =
             buildList {
@@ -1031,8 +995,7 @@ class MainActivity :
                         tailscaleStatusViewModel = tailscaleStatusViewModel,
                         tailscaleSSHSharedViewModel = tailscaleSSHSharedViewModel,
                         usbIPStatusViewModel = usbIPStatusViewModel,
-                        openConnectStatusViewModel = openConnectStatusViewModel,
-                        openVPNStatusViewModel = openVPNStatusViewModel,
+                        vpnStatusViewModel = vpnStatusViewModel,
                         modifier = Modifier.fillMaxSize(),
                     )
                     if (!useNavigationRail) {

@@ -487,14 +487,11 @@
     <string name="tool_default_outbound">افتراضي</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">نقاط النهاية</string>
 
     <string name="tailscale_status">الحالة</string>
     <string name="tailscale_state">الحالة</string>
     <string name="tailscale_network">الشبكة</string>
     <string name="tailscale_hostname">اسم المضيف</string>
-    <string name="tailscale_open_auth_url">فتح URL المصادقة</string>
-    <string name="tailscale_open_auth_url_qr_code">عرض رمز QR لـ URL المصادقة</string>
     <string name="tailscale_this_device">هذا الجهاز</string>
     <string name="tailscale_logout">تسجيل الخروج</string>
     <string name="tailscale_reauthenticate">إعادة المصادقة</string>
@@ -737,26 +734,30 @@
         <item quantity="other">تجري مشاركة %1$d جهاز USB</item>
     </plurals>
 
+    <string name="endpoints">نقاط النهاية</string>
     <string name="endpoint_status">الحالة</string>
     <string name="endpoint_state">الحالة</string>
+    <string name="endpoint_last_error">آخر خطأ</string>
     <string name="endpoint_authentication">المصادقة</string>
     <string name="endpoint_open_auth_url">فتح URL المصادقة</string>
     <string name="endpoint_open_auth_url_qr_code">عرض رمز QR لـ URL المصادقة</string>
+    <string name="endpoint_request_device_code">الحصول على رمز الجهاز</string>
+    <string name="endpoint_open_verification_page">فتح صفحة التحقق</string>
+    <string name="endpoint_auth_code">الرمز</string>
+    <string name="endpoint_local_login">افتح صفحة تسجيل الدخول على الجهاز الذي يعمل عليه sing-box.</string>
     <string name="endpoint_server">الخادم</string>
     <string name="endpoint_network">الشبكة</string>
     <string name="endpoint_cipher">التشفير</string>
     <string name="endpoint_flavor">النوع</string>
     <string name="endpoint_transport">النقل</string>
+    <string name="endpoint_local_address">العنوان المحلي</string>
+    <string name="endpoint_remote_address">العنوان البعيد</string>
     <string name="endpoint_connected">متصل</string>
     <string name="endpoint_username">اسم المستخدم</string>
-    <string name="endpoint_password">كلمة السر</string>
-    <string name="endpoint_response">الاستجابة</string>
     <string name="endpoint_submit">إرسال</string>
     <string name="endpoint_continue">متابعة</string>
     <string name="endpoint_verifying">يجري التحقق</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">مصادقة GlobalProtect SAML عبر المتصفح غير مدعومة على Android.</string>
     <string name="endpoint_browser_cookie_missing">اكتملت المصادقة عبر المتصفح بدون ملف تعريف ارتباط VPN المطلوب.</string>
     <string name="endpoint_browser_navigation_failed">فشل التنقل في المتصفح: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">فتحت صفحة المصادقة عددًا كبيرًا جدًا من نوافذ المتصفح.</string>
-    <string name="endpoint_browser_profile_unavailable">المصادقة عبر المتصفح غير متاحة على هذا الجهاز.</string>
+    <string name="endpoint_browser_unavailable">المصادقة عبر المتصفح غير متاحة على هذا الجهاز.</string>
 </resources>

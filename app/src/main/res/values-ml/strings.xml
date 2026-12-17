@@ -471,14 +471,11 @@
     <string name="tool_default_outbound">ഡിഫോൾട്ട്</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">എൻഡ്‌പോയിന്റുകൾ</string>
 
     <string name="tailscale_status">സ്റ്റാറ്റസ്</string>
     <string name="tailscale_state">നില</string>
     <string name="tailscale_network">നെറ്റ്‌വർക്ക്</string>
     <string name="tailscale_hostname">ഹോസ്റ്റ്നെയിം</string>
-    <string name="tailscale_open_auth_url">ഓതന്റിക്കേഷൻ URL തുറക്കൂ</string>
-    <string name="tailscale_open_auth_url_qr_code">ഓതന്റിക്കേഷൻ URL QR കോഡ് കാണിക്കൂ</string>
     <string name="tailscale_this_device">ഈ ഡിവൈസ്</string>
     <string name="tailscale_logout">ലോഗ് ഔട്ട് ചെയ്യൂ</string>
     <string name="tailscale_reauthenticate">വീണ്ടും ഓതന്റിക്കേറ്റ് ചെയ്യൂ</string>
@@ -713,26 +710,30 @@
         <item quantity="other">%1$d USB ഡിവൈസുകൾ ഷെയർ ചെയ്യുന്നു</item>
     </plurals>
 
+    <string name="endpoints">എൻഡ്‌പോയിന്റുകൾ</string>
     <string name="endpoint_status">സ്റ്റാറ്റസ്</string>
     <string name="endpoint_state">നില</string>
+    <string name="endpoint_last_error">അവസാനത്തെ പിശക്</string>
     <string name="endpoint_authentication">ഓതന്റിക്കേഷൻ</string>
     <string name="endpoint_open_auth_url">ഓതന്റിക്കേഷൻ URL തുറക്കൂ</string>
     <string name="endpoint_open_auth_url_qr_code">ഓതന്റിക്കേഷൻ URL QR കോഡ് കാണിക്കൂ</string>
+    <string name="endpoint_request_device_code">ഡിവൈസ് കോഡ് നേടൂ</string>
+    <string name="endpoint_open_verification_page">പരിശോധനാ പേജ് തുറക്കൂ</string>
+    <string name="endpoint_auth_code">കോഡ്</string>
+    <string name="endpoint_local_login">sing-box പ്രവർത്തിക്കുന്ന ഡിവൈസിൽ ലോഗിൻ പേജ് തുറക്കൂ.</string>
     <string name="endpoint_server">സെർവർ</string>
     <string name="endpoint_network">നെറ്റ്‌വർക്ക്</string>
     <string name="endpoint_cipher">സൈഫർ</string>
     <string name="endpoint_flavor">ഫ്ലേവർ</string>
     <string name="endpoint_transport">ട്രാൻസ്‌പോർട്ട്</string>
+    <string name="endpoint_local_address">ലോക്കൽ വിലാസം</string>
+    <string name="endpoint_remote_address">റിമോട്ട് വിലാസം</string>
     <string name="endpoint_connected">കണക്റ്റ് ചെയ്തു</string>
     <string name="endpoint_username">ഉപയോക്തൃനാമം</string>
-    <string name="endpoint_password">പാസ്‌വേഡ്</string>
-    <string name="endpoint_response">പ്രതികരണം</string>
     <string name="endpoint_submit">സമർപ്പിക്കൂ</string>
     <string name="endpoint_continue">തുടരൂ</string>
     <string name="endpoint_verifying">പരിശോധിക്കുന്നു</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">GlobalProtect SAML ബ്രൗസർ ഓതന്റിക്കേഷൻ Android-ൽ പിന്തുണയ്ക്കുന്നില്ല.</string>
     <string name="endpoint_browser_cookie_missing">ആവശ്യമായ VPN കുക്കി ഇല്ലാതെ ബ്രൗസർ ഓതന്റിക്കേഷൻ പൂർത്തിയായി.</string>
     <string name="endpoint_browser_navigation_failed">ബ്രൗസർ നാവിഗേഷൻ പരാജയപ്പെട്ടു: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">ഓതന്റിക്കേഷൻ പേജ് വളരെയധികം ബ്രൗസർ വിൻഡോകൾ തുറന്നു.</string>
-    <string name="endpoint_browser_profile_unavailable">ഈ ഡിവൈസിൽ ബ്രൗസർ ഓതന്റിക്കേഷൻ ലഭ്യമല്ല.</string>
+    <string name="endpoint_browser_unavailable">ഈ ഡിവൈസിൽ ബ്രൗസർ ഓതന്റിക്കേഷൻ ലഭ്യമല്ല.</string>
 </resources>

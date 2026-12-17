@@ -471,14 +471,11 @@
     <string name="tool_default_outbound">ڈیفالٹ</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">اینڈ پوائنٹ</string>
 
     <string name="tailscale_status">اسٹیٹس</string>
     <string name="tailscale_state">حالت</string>
     <string name="tailscale_network">نیٹ ورک</string>
     <string name="tailscale_hostname">ہوسٹ نیم</string>
-    <string name="tailscale_open_auth_url">تصدیق کا URL کھولیں</string>
-    <string name="tailscale_open_auth_url_qr_code">تصدیق کے URL کا QR کوڈ دکھائیں</string>
     <string name="tailscale_this_device">یہ ڈیوائس</string>
     <string name="tailscale_logout">لاگ آؤٹ کریں</string>
     <string name="tailscale_reauthenticate">دوبارہ تصدیق کریں</string>
@@ -713,26 +710,30 @@
         <item quantity="other">%1$d USB ڈیوائسز شیئر کیے جا رہے ہیں</item>
     </plurals>
 
+    <string name="endpoints">اینڈ پوائنٹ</string>
     <string name="endpoint_status">اسٹیٹس</string>
     <string name="endpoint_state">حالت</string>
+    <string name="endpoint_last_error">آخری خرابی</string>
     <string name="endpoint_authentication">تصدیق</string>
     <string name="endpoint_open_auth_url">تصدیق کا URL کھولیں</string>
     <string name="endpoint_open_auth_url_qr_code">تصدیق کے URL کا QR کوڈ دکھائیں</string>
+    <string name="endpoint_request_device_code">ڈیوائس کا کوڈ حاصل کریں</string>
+    <string name="endpoint_open_verification_page">تصدیق کا صفحہ کھولیں</string>
+    <string name="endpoint_auth_code">کوڈ</string>
+    <string name="endpoint_local_login">جس ڈیوائس پر sing-box چل رہا ہے، اس پر لاگ ان صفحہ کھولیں۔</string>
     <string name="endpoint_server">سرور</string>
     <string name="endpoint_network">نیٹ ورک</string>
     <string name="endpoint_cipher">سائفر</string>
     <string name="endpoint_flavor">فلیور</string>
     <string name="endpoint_transport">ٹرانسپورٹ</string>
+    <string name="endpoint_local_address">مقامی پتہ</string>
+    <string name="endpoint_remote_address">ریموٹ پتہ</string>
     <string name="endpoint_connected">منسلک</string>
     <string name="endpoint_username">صارف نام</string>
-    <string name="endpoint_password">پاس ورڈ</string>
-    <string name="endpoint_response">جواب</string>
     <string name="endpoint_submit">جمع کرائیں</string>
     <string name="endpoint_continue">جاری رکھیں</string>
     <string name="endpoint_verifying">تصدیق ہو رہی ہے</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">GlobalProtect SAML براؤزر تصدیق Android پر تعاون یافتہ نہیں ہے۔</string>
     <string name="endpoint_browser_cookie_missing">براؤزر تصدیق مطلوبہ VPN کوکی کے بغیر مکمل ہوئی۔</string>
     <string name="endpoint_browser_navigation_failed">براؤزر نیویگیشن ناکام ہو گئی: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">تصدیقی صفحے نے بہت زیادہ براؤزر ونڈو کھول دیں۔</string>
-    <string name="endpoint_browser_profile_unavailable">اس ڈیوائس پر براؤزر تصدیق دستیاب نہیں ہے۔</string>
+    <string name="endpoint_browser_unavailable">اس ڈیوائس پر براؤزر تصدیق دستیاب نہیں ہے۔</string>
 </resources>

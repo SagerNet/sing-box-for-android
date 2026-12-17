@@ -471,14 +471,11 @@
     <string name="tool_default_outbound">Standard</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">Endpunkte</string>
 
     <string name="tailscale_status">Status</string>
     <string name="tailscale_state">Zustand</string>
     <string name="tailscale_network">Netzwerk</string>
     <string name="tailscale_hostname">Hostname</string>
-    <string name="tailscale_open_auth_url">Anmelde-URL öffnen</string>
-    <string name="tailscale_open_auth_url_qr_code">QR-Code der Anmelde-URL anzeigen</string>
     <string name="tailscale_this_device">Dieses Gerät</string>
     <string name="tailscale_logout">Abmelden</string>
     <string name="tailscale_reauthenticate">Erneut anmelden</string>
@@ -713,26 +710,30 @@
         <item quantity="other">%1$d USB-Geräte werden freigegeben</item>
     </plurals>
 
+    <string name="endpoints">Endpunkte</string>
     <string name="endpoint_status">Status</string>
     <string name="endpoint_state">Zustand</string>
+    <string name="endpoint_last_error">Letzter Fehler</string>
     <string name="endpoint_authentication">Authentifizierung</string>
     <string name="endpoint_open_auth_url">Anmelde-URL öffnen</string>
     <string name="endpoint_open_auth_url_qr_code">QR-Code der Anmelde-URL anzeigen</string>
+    <string name="endpoint_request_device_code">Gerätecode abrufen</string>
+    <string name="endpoint_open_verification_page">Bestätigungsseite öffnen</string>
+    <string name="endpoint_auth_code">Code</string>
+    <string name="endpoint_local_login">Öffne die Anmeldeseite auf dem Gerät, auf dem sing-box ausgeführt wird.</string>
     <string name="endpoint_server">Server</string>
     <string name="endpoint_network">Netzwerk</string>
     <string name="endpoint_cipher">Verschlüsselung</string>
     <string name="endpoint_flavor">Variante</string>
     <string name="endpoint_transport">Transport</string>
+    <string name="endpoint_local_address">Lokale Adresse</string>
+    <string name="endpoint_remote_address">Remote-Adresse</string>
     <string name="endpoint_connected">Verbunden</string>
     <string name="endpoint_username">Benutzername</string>
-    <string name="endpoint_password">Passwort</string>
-    <string name="endpoint_response">Antwort</string>
     <string name="endpoint_submit">Senden</string>
     <string name="endpoint_continue">Fortfahren</string>
     <string name="endpoint_verifying">Überprüfen</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">Die SAML-Browserauthentifizierung von GlobalProtect wird unter Android nicht unterstützt.</string>
     <string name="endpoint_browser_cookie_missing">Die Browserauthentifizierung wurde ohne das erforderliche VPN-Cookie abgeschlossen.</string>
     <string name="endpoint_browser_navigation_failed">Browsernavigation fehlgeschlagen: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">Die Authentifizierungsseite hat zu viele Browserfenster geöffnet.</string>
-    <string name="endpoint_browser_profile_unavailable">Die Browserauthentifizierung ist auf diesem Gerät nicht verfügbar.</string>
+    <string name="endpoint_browser_unavailable">Die Browserauthentifizierung ist auf diesem Gerät nicht verfügbar.</string>
 </resources>

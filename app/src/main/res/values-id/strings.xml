@@ -467,14 +467,11 @@
     <string name="tool_default_outbound">Default</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">Endpoint</string>
 
     <string name="tailscale_status">Status</string>
     <string name="tailscale_state">Keadaan</string>
     <string name="tailscale_network">Jaringan</string>
     <string name="tailscale_hostname">Nama Host</string>
-    <string name="tailscale_open_auth_url">Buka URL Autentikasi</string>
-    <string name="tailscale_open_auth_url_qr_code">Tampilkan Kode QR URL Autentikasi</string>
     <string name="tailscale_this_device">Perangkat Ini</string>
     <string name="tailscale_logout">Keluar</string>
     <string name="tailscale_reauthenticate">Autentikasi Ulang</string>
@@ -707,26 +704,30 @@
         <item quantity="other">Membagikan %1$d perangkat USB</item>
     </plurals>
 
+    <string name="endpoints">Endpoint</string>
     <string name="endpoint_status">Status</string>
     <string name="endpoint_state">Keadaan</string>
+    <string name="endpoint_last_error">Kesalahan Terakhir</string>
     <string name="endpoint_authentication">Autentikasi</string>
     <string name="endpoint_open_auth_url">Buka URL Autentikasi</string>
     <string name="endpoint_open_auth_url_qr_code">Tampilkan Kode QR URL Autentikasi</string>
+    <string name="endpoint_request_device_code">Dapatkan Kode Perangkat</string>
+    <string name="endpoint_open_verification_page">Buka Halaman Verifikasi</string>
+    <string name="endpoint_auth_code">Kode</string>
+    <string name="endpoint_local_login">Buka halaman masuk di perangkat yang menjalankan sing-box.</string>
     <string name="endpoint_server">Server</string>
     <string name="endpoint_network">Jaringan</string>
     <string name="endpoint_cipher">Cipher</string>
     <string name="endpoint_flavor">Varian</string>
     <string name="endpoint_transport">Transport</string>
+    <string name="endpoint_local_address">Alamat Lokal</string>
+    <string name="endpoint_remote_address">Alamat Jarak Jauh</string>
     <string name="endpoint_connected">Terhubung</string>
     <string name="endpoint_username">Nama Pengguna</string>
-    <string name="endpoint_password">Kata Sandi</string>
-    <string name="endpoint_response">Respons</string>
     <string name="endpoint_submit">Kirim</string>
     <string name="endpoint_continue">Lanjutkan</string>
     <string name="endpoint_verifying">Memverifikasi</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">Autentikasi browser SAML GlobalProtect tidak didukung di Android.</string>
     <string name="endpoint_browser_cookie_missing">Autentikasi browser selesai tanpa cookie VPN yang diperlukan.</string>
     <string name="endpoint_browser_navigation_failed">Navigasi browser gagal: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">Halaman autentikasi membuka terlalu banyak jendela browser.</string>
-    <string name="endpoint_browser_profile_unavailable">Autentikasi browser tidak tersedia di perangkat ini.</string>
+    <string name="endpoint_browser_unavailable">Autentikasi browser tidak tersedia di perangkat ini.</string>
 </resources>

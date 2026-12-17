@@ -471,14 +471,11 @@
     <string name="tool_default_outbound">Alapértelmezett</string>
 
     <!-- Tailscale -->
-    <string name="tailscale_endpoints">Végpontok</string>
 
     <string name="tailscale_status">Állapot</string>
     <string name="tailscale_state">Állapot</string>
     <string name="tailscale_network">Hálózat</string>
     <string name="tailscale_hostname">Gazdagépnév</string>
-    <string name="tailscale_open_auth_url">Hitelesítési URL megnyitása</string>
-    <string name="tailscale_open_auth_url_qr_code">Hitelesítési URL QR-kódjának megjelenítése</string>
     <string name="tailscale_this_device">Ez az eszköz</string>
     <string name="tailscale_logout">Kijelentkezés</string>
     <string name="tailscale_reauthenticate">Újrahitelesítés</string>
@@ -713,26 +710,30 @@
         <item quantity="other">%1$d USB-eszköz megosztása</item>
     </plurals>
 
+    <string name="endpoints">Végpontok</string>
     <string name="endpoint_status">Állapot</string>
     <string name="endpoint_state">Állapot</string>
+    <string name="endpoint_last_error">Legutóbbi hiba</string>
     <string name="endpoint_authentication">Hitelesítés</string>
     <string name="endpoint_open_auth_url">Hitelesítési URL megnyitása</string>
     <string name="endpoint_open_auth_url_qr_code">Hitelesítési URL QR-kódjának megjelenítése</string>
+    <string name="endpoint_request_device_code">Eszközkód lekérése</string>
+    <string name="endpoint_open_verification_page">Ellenőrző oldal megnyitása</string>
+    <string name="endpoint_auth_code">Kód</string>
+    <string name="endpoint_local_login">Nyissa meg a bejelentkezési oldalt azon az eszközön, amelyen a sing-box fut.</string>
     <string name="endpoint_server">Kiszolgáló</string>
     <string name="endpoint_network">Hálózat</string>
     <string name="endpoint_cipher">Titkosítás</string>
     <string name="endpoint_flavor">Protokollváltozat</string>
     <string name="endpoint_transport">Átvitel</string>
+    <string name="endpoint_local_address">Helyi cím</string>
+    <string name="endpoint_remote_address">Távoli cím</string>
     <string name="endpoint_connected">Csatlakozva</string>
     <string name="endpoint_username">Felhasználónév</string>
-    <string name="endpoint_password">Jelszó</string>
-    <string name="endpoint_response">Válasz</string>
     <string name="endpoint_submit">Küldés</string>
     <string name="endpoint_continue">Folytatás</string>
     <string name="endpoint_verifying">Ellenőrzés</string>
-    <string name="endpoint_globalprotect_sso_unsupported_android">A GlobalProtect SAML böngészős hitelesítés nem támogatott Androidon.</string>
     <string name="endpoint_browser_cookie_missing">A böngészős hitelesítés a szükséges VPN-cookie nélkül fejeződött be.</string>
     <string name="endpoint_browser_navigation_failed">A böngészőben történő navigáció sikertelen: %1$s</string>
-    <string name="endpoint_browser_too_many_windows">A hitelesítési oldal túl sok böngészőablakot nyitott meg.</string>
-    <string name="endpoint_browser_profile_unavailable">A böngészős hitelesítés nem érhető el ezen az eszközön.</string>
+    <string name="endpoint_browser_unavailable">A böngészős hitelesítés nem érhető el ezen az eszközön.</string>
 </resources>
