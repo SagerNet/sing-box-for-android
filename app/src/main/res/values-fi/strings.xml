@@ -602,6 +602,7 @@
 
     <!-- Crash Report -->
     <string name="crash_report">Kaatumisraportti</string>
+    <string name="crash_report_leak">Vuoto</string>
     <string name="crash_report_go_log">Go-kaatumisloki</string>
     <string name="crash_report_jvm_log">JVM-kaatumisloki</string>
     <string name="crash_report_description">Saat raportin, kun tapahtuu kaatuminen.</string>

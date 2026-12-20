@@ -607,6 +607,7 @@
 
     <!-- Crash Report -->
     <string name="crash_report">Report arresti anomali</string>
+    <string name="crash_report_leak">Perdita</string>
     <string name="crash_report_go_log">Log arresti anomali Go</string>
     <string name="crash_report_jvm_log">Log arresti anomali JVM</string>
     <string name="crash_report_description">Riceverai un report quando si verifica un arresto anomalo.</string>

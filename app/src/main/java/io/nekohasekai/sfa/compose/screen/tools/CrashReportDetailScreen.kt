@@ -65,6 +65,15 @@ import org.json.JSONObject
 import java.io.File
 import java.text.DateFormat
 
+@Composable
+private fun CrashReportFile.displayName(): String = when (kind) {
+    CrashReportFile.Kind.METADATA -> stringResource(R.string.report_metadata)
+    CrashReportFile.Kind.GO_LOG -> stringResource(R.string.crash_report_go_log)
+    CrashReportFile.Kind.JVM_LOG -> stringResource(R.string.crash_report_jvm_log)
+    CrashReportFile.Kind.CONFIG -> stringResource(R.string.report_configuration)
+    else -> file.name
+}
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun CrashReportDetailScreen(navController: NavController, reportId: String) {
@@ -215,15 +224,15 @@ fun CrashReportDetailScreen(navController: NavController, reportId: String) {
                             else -> RoundedCornerShape(0.dp)
                         }
                         val icon = when (file.kind) {
-                            CrashReportFile.Kind.METADATA -> Icons.Default.DataObject
-                            CrashReportFile.Kind.GO_LOG -> Icons.Default.Terminal
+                            CrashReportFile.Kind.METADATA, CrashReportFile.Kind.RUNTIME -> Icons.Default.DataObject
+                            CrashReportFile.Kind.GO_LOG, CrashReportFile.Kind.LEAK, CrashReportFile.Kind.PROFILE -> Icons.Default.Terminal
                             CrashReportFile.Kind.JVM_LOG -> Icons.Outlined.BugReport
                             CrashReportFile.Kind.CONFIG -> Icons.Outlined.Settings
                         }
                         ListItem(
                             headlineContent = {
                                 Text(
-                                    file.displayName,
+                                    file.displayName(),
                                     style = MaterialTheme.typography.bodyLarge,
                                 )
                             },
@@ -236,7 +245,7 @@ fun CrashReportDetailScreen(navController: NavController, reportId: String) {
                             },
                             modifier = Modifier
                                 .clip(shape)
-                                .clickable {
+                                .clickable(enabled = file.kind != CrashReportFile.Kind.PROFILE) {
                                     if (file.kind == CrashReportFile.Kind.METADATA) {
                                         navController.navigate("tools/crash_report/$reportId/metadata")
                                     } else {
@@ -327,6 +336,7 @@ fun CrashReportMetadataScreen(navController: NavController, reportId: String) {
                     .fillMaxSize()
                     .background(MaterialTheme.colorScheme.surface)
                     .verticalScroll(rememberScrollState())
+                    .padding(LocalScaffoldPadding.current)
                     .padding(vertical = 8.dp),
             ) {
                 Card(
@@ -392,22 +402,16 @@ private fun loadMetadataEntries(report: CrashReport): List<Pair<String, String>>
 fun CrashReportFileContentScreen(navController: NavController, reportId: String, fileKind: String) {
     val reports by CrashReportManager.reports.collectAsState()
     val report = reports.find { it.id == reportId }
+    var file by remember { mutableStateOf<CrashReportFile?>(null) }
     var content by remember { mutableStateOf("") }
     var isLoading by remember { mutableStateOf(true) }
 
     val kind = runCatching { CrashReportFile.Kind.valueOf(fileKind) }.getOrNull()
-    val displayName = when (kind) {
-        CrashReportFile.Kind.GO_LOG -> stringResource(R.string.crash_report_go_log)
-        CrashReportFile.Kind.JVM_LOG -> stringResource(R.string.crash_report_jvm_log)
-        CrashReportFile.Kind.CONFIG -> stringResource(R.string.report_configuration)
-        else -> fileKind
-    }
-
     LaunchedEffect(report, kind) {
         if (report != null && kind != null) {
             withContext(Dispatchers.IO) {
-                val file = CrashReportManager.availableFiles(report).find { it.kind == kind }
-                content = if (file != null) CrashReportManager.loadFileContent(file) else ""
+                file = CrashReportManager.availableFiles(report).find { it.kind == kind }
+                content = file?.let(CrashReportManager::loadFileContent).orEmpty()
             }
         }
         isLoading = false
@@ -415,7 +419,7 @@ fun CrashReportFileContentScreen(navController: NavController, reportId: String,
 
     OverrideTopBar {
         TopAppBar(
-            title = { Text(displayName) },
+            title = { Text(file?.displayName() ?: fileKind) },
             navigationIcon = {
                 IconButton(onClick = { navController.navigateUp() }) {
                     Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = null)
@@ -452,6 +456,7 @@ fun CrashReportFileContentScreen(navController: NavController, reportId: String,
                     .fillMaxSize()
                     .background(MaterialTheme.colorScheme.surface)
                     .verticalScroll(rememberScrollState())
+                    .padding(LocalScaffoldPadding.current)
                     .padding(16.dp),
             ) {
                 Card(

@@ -602,6 +602,7 @@
 
     <!-- Crash Report -->
     <string name="crash_report">Informe d’errors</string>
+    <string name="crash_report_leak">Fuita</string>
     <string name="crash_report_go_log">Registre d’errors de Go</string>
     <string name="crash_report_jvm_log">Registre d’errors de la JVM</string>
     <string name="crash_report_description">Rebràs un informe quan es produeixi un error greu.</string>

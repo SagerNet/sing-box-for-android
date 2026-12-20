@@ -612,6 +612,7 @@
 
     <!-- Crash Report -->
     <string name="crash_report">Strigčių ataskaita</string>
+    <string name="crash_report_leak">Nutekėjimas</string>
     <string name="crash_report_go_log">Go strigties žurnalas</string>
     <string name="crash_report_jvm_log">JVM strigties žurnalas</string>
     <string name="crash_report_description">Įvykus strigčiai gausite ataskaitą.</string>

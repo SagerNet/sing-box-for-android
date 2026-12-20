@@ -602,6 +602,7 @@
 
     <!-- Crash Report -->
     <string name="crash_report">Αναφορά σφαλμάτων</string>
+    <string name="crash_report_leak">Διαρροή</string>
     <string name="crash_report_go_log">Αρχείο καταγραφής σφαλμάτων Go</string>
     <string name="crash_report_jvm_log">Αρχείο καταγραφής σφαλμάτων JVM</string>
     <string name="crash_report_description">Θα λαμβάνετε αναφορά όταν προκύπτει κατάρρευση.</string>

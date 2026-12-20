@@ -602,6 +602,7 @@
 
     <!-- Crash Report -->
     <string name="crash_report">Отчет за срив</string>
+    <string name="crash_report_leak">Изтичане</string>
     <string name="crash_report_go_log">Журнал на сривовете на Go</string>
     <string name="crash_report_jvm_log">Журнал на сривовете на JVM</string>
     <string name="crash_report_description">Ще получите отчет, когато възникне срив.</string>

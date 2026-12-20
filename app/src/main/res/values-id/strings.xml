@@ -597,6 +597,7 @@
 
     <!-- Crash Report -->
     <string name="crash_report">Laporan Crash</string>
+    <string name="crash_report_leak">Kebocoran</string>
     <string name="crash_report_go_log">Log Crash Go</string>
     <string name="crash_report_jvm_log">Log Crash JVM</string>
     <string name="crash_report_description">Anda akan menerima laporan saat terjadi crash.</string>

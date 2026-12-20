@@ -607,6 +607,7 @@
 
     <!-- Crash Report -->
     <string name="crash_report">Izvješće o rušenju</string>
+    <string name="crash_report_leak">Curenje</string>
     <string name="crash_report_go_log">Go zapisnik rušenja</string>
     <string name="crash_report_jvm_log">JVM zapisnik rušenja</string>
     <string name="crash_report_description">Primit ćete izvješće kada dođe do rušenja.</string>

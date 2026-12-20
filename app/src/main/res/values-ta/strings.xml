@@ -602,6 +602,7 @@
 
     <!-- Crash Report -->
     <string name="crash_report">செயலிழப்பு அறிக்கை</string>
+    <string name="crash_report_leak">கசிவு</string>
     <string name="crash_report_go_log">Go செயலிழப்புப் பதிவு</string>
     <string name="crash_report_jvm_log">JVM செயலிழப்புப் பதிவு</string>
     <string name="crash_report_description">செயலிழப்பு ஏற்படும்போது உங்களுக்கு அறிக்கை கிடைக்கும்.</string>

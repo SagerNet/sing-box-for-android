@@ -602,6 +602,7 @@
 
     <!-- Crash Report -->
     <string name="crash_report">Ақау туралы есеп</string>
+    <string name="crash_report_leak">Ағып кету</string>
     <string name="crash_report_go_log">Go ақау журналы</string>
     <string name="crash_report_jvm_log">JVM ақау журналы</string>
     <string name="crash_report_description">Ақау орын алғанда есеп аласыз.</string>

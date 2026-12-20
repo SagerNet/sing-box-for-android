@@ -607,6 +607,7 @@
 
     <!-- Crash Report -->
     <string name="crash_report">Raport de blocare</string>
+    <string name="crash_report_leak">Scurgere</string>
     <string name="crash_report_go_log">Jurnal de blocare Go</string>
     <string name="crash_report_jvm_log">Jurnal de blocare JVM</string>
     <string name="crash_report_description">Veți primi un raport atunci când apare o blocare.</string>

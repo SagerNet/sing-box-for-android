@@ -607,6 +607,7 @@
 
     <!-- Crash Report -->
     <string name="crash_report">Rapport de plantage</string>
+    <string name="crash_report_leak">Fuite</string>
     <string name="crash_report_go_log">Journal de plantage Go</string>
     <string name="crash_report_jvm_log">Journal de plantage JVM</string>
     <string name="crash_report_description">Vous recevrez un rapport en cas de plantage.</string>

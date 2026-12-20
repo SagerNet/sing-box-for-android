@@ -597,6 +597,7 @@
 
     <!-- Crash Report -->
     <string name="crash_report">รายงานข้อขัดข้อง</string>
+    <string name="crash_report_leak">การรั่วไหล</string>
     <string name="crash_report_go_log">ล็อกข้อขัดข้องของ Go</string>
     <string name="crash_report_jvm_log">ล็อกข้อขัดข้องของ JVM</string>
     <string name="crash_report_description">คุณจะได้รับรายงานเมื่อเกิดข้อขัดข้อง</string>

@@ -597,6 +597,7 @@
 
     <!-- Crash Report -->
     <string name="crash_report">충돌 보고서</string>
+    <string name="crash_report_leak">누수</string>
     <string name="crash_report_go_log">Go 충돌 로그</string>
     <string name="crash_report_jvm_log">JVM 충돌 로그</string>
     <string name="crash_report_description">충돌이 발생하면 보고서를 받게 됩니다.</string>

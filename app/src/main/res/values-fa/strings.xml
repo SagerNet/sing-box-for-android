@@ -602,6 +602,7 @@
 
     <!-- Crash Report -->
     <string name="crash_report">گزارش خرابی</string>
+    <string name="crash_report_leak">نشت</string>
     <string name="crash_report_go_log">لاگ خرابی Go</string>
     <string name="crash_report_jvm_log">لاگ خرابی JVM</string>
     <string name="crash_report_description">هنگام بروز خرابی گزارشی دریافت خواهید کرد.</string>

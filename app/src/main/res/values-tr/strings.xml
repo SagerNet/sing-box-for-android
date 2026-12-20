@@ -602,6 +602,7 @@
 
     <!-- Crash Report -->
     <string name="crash_report">Çökme Raporu</string>
+    <string name="crash_report_leak">Sızıntı</string>
     <string name="crash_report_go_log">Go Çökme Günlüğü</string>
     <string name="crash_report_jvm_log">JVM Çökme Günlüğü</string>
     <string name="crash_report_description">Bir çökme olduğunda rapor alırsınız.</string>

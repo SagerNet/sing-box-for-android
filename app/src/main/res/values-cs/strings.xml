@@ -612,6 +612,7 @@
 
     <!-- Crash Report -->
     <string name="crash_report">Zpráva o pádu</string>
+    <string name="crash_report_leak">Únik</string>
     <string name="crash_report_go_log">Protokol pádu Go</string>
     <string name="crash_report_jvm_log">Protokol pádu JVM</string>
     <string name="crash_report_description">Při pádu aplikace obdržíte zprávu.</string>

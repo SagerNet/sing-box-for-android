@@ -612,6 +612,7 @@
 
     <!-- Crash Report -->
     <string name="crash_report">Raport o awarii</string>
+    <string name="crash_report_leak">Wyciek</string>
     <string name="crash_report_go_log">Log awarii Go</string>
     <string name="crash_report_jvm_log">Log awarii JVM</string>
     <string name="crash_report_description">Gdy wystąpi awaria, otrzymasz raport.</string>

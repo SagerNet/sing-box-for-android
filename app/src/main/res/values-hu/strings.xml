@@ -602,6 +602,7 @@
 
     <!-- Crash Report -->
     <string name="crash_report">Összeomlási jelentés</string>
+    <string name="crash_report_leak">Szivárgás</string>
     <string name="crash_report_go_log">Go-összeomlási napló</string>
     <string name="crash_report_jvm_log">JVM-összeomlási napló</string>
     <string name="crash_report_description">Összeomlás esetén jelentést fog kapni.</string>

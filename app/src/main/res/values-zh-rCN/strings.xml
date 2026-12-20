@@ -577,6 +577,7 @@
 
     <!-- Crash Report -->
     <string name="crash_report">崩溃报告</string>
+    <string name="crash_report_leak">泄漏</string>
     <string name="crash_report_go_log">Go 崩溃日志</string>
     <string name="crash_report_jvm_log">JVM 崩溃日志</string>
     <string name="crash_report_description">发生崩溃时，你将收到报告。</string>

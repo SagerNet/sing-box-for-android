@@ -597,6 +597,7 @@
 
     <!-- Crash Report -->
     <string name="crash_report">Laporan ranap</string>
+    <string name="crash_report_leak">Kebocoran</string>
     <string name="crash_report_go_log">Log ranap Go</string>
     <string name="crash_report_jvm_log">Log ranap JVM</string>
     <string name="crash_report_description">Anda akan menerima laporan apabila berlaku ranap.</string>

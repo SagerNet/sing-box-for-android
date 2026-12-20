@@ -622,6 +622,7 @@
 
     <!-- Crash Report -->
     <string name="crash_report">تقرير الأعطال</string>
+    <string name="crash_report_leak">تسرُّب</string>
     <string name="crash_report_go_log">سجل أعطال Go</string>
     <string name="crash_report_jvm_log">سجل أعطال JVM</string>
     <string name="crash_report_description">ستتلقى تقريرًا عند حدوث عطل.</string>

@@ -607,6 +607,7 @@
 
     <!-- Crash Report -->
     <string name="crash_report">Relatório de falhas</string>
+    <string name="crash_report_leak">Fuga</string>
     <string name="crash_report_go_log">Registo de falhas do Go</string>
     <string name="crash_report_jvm_log">Registo de falhas da JVM</string>
     <string name="crash_report_description">Receberá um relatório quando ocorrer uma falha.</string>

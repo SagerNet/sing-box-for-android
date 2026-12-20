@@ -602,6 +602,7 @@
 
     <!-- Crash Report -->
     <string name="crash_report">Kraschrapport</string>
+    <string name="crash_report_leak">Läcka</string>
     <string name="crash_report_go_log">Go-kraschlogg</string>
     <string name="crash_report_jvm_log">JVM-kraschlogg</string>
     <string name="crash_report_description">Du får en rapport när en krasch inträffar.</string>

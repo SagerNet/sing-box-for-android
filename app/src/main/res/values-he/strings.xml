@@ -607,6 +607,7 @@
 
     <!-- Crash Report -->
     <string name="crash_report">דוח קריסה</string>
+    <string name="crash_report_leak">דליפה</string>
     <string name="crash_report_go_log">יומן קריסות Go</string>
     <string name="crash_report_jvm_log">יומן קריסות JVM</string>
     <string name="crash_report_description">יתקבל דוח כאשר מתרחשת קריסה.</string>

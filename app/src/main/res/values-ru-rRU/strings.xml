@@ -589,6 +589,7 @@
 
     <!-- Crash Report -->
     <string name="crash_report">Отчёт о сбое</string>
+    <string name="crash_report_leak">Утечка</string>
     <string name="crash_report_go_log">Журнал сбоев Go</string>
     <string name="crash_report_jvm_log">Журнал сбоев JVM</string>
     <string name="crash_report_description">Вы получите отчёт при возникновении сбоя.</string>

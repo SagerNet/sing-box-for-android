@@ -597,6 +597,7 @@
 
     <!-- Crash Report -->
     <string name="crash_report">Báo cáo sự cố</string>
+    <string name="crash_report_leak">Rò rỉ</string>
     <string name="crash_report_go_log">Nhật ký sự cố Go</string>
     <string name="crash_report_jvm_log">Nhật ký sự cố JVM</string>
     <string name="crash_report_description">Bạn sẽ nhận được báo cáo khi xảy ra sự cố.</string>

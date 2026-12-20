@@ -602,6 +602,7 @@
 
     <!-- Crash Report -->
     <string name="crash_report">क्रैश रिपोर्ट</string>
+    <string name="crash_report_leak">लीक</string>
     <string name="crash_report_go_log">Go क्रैश लॉग</string>
     <string name="crash_report_jvm_log">JVM क्रैश लॉग</string>
     <string name="crash_report_description">क्रैश होने पर आपको एक रिपोर्ट मिलेगी।</string>

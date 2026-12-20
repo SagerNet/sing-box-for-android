@@ -602,6 +602,7 @@
 
     <!-- Crash Report -->
     <string name="crash_report">Nedbrudsrapport</string>
+    <string name="crash_report_leak">Lækage</string>
     <string name="crash_report_go_log">Go-nedbrudslog</string>
     <string name="crash_report_jvm_log">JVM-nedbrudslog</string>
     <string name="crash_report_description">Du modtager en rapport, når der opstår et nedbrud.</string>

@@ -597,6 +597,7 @@
 
     <!-- Crash Report -->
     <string name="crash_report">クラッシュレポート</string>
+    <string name="crash_report_leak">リーク</string>
     <string name="crash_report_go_log">Goクラッシュログ</string>
     <string name="crash_report_jvm_log">JVMクラッシュログ</string>
     <string name="crash_report_description">クラッシュが発生するとレポートが届きます。</string>
