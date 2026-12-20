@@ -10,7 +10,7 @@ fun checkFDroidUpdate(context: Context): UpdateInfo? {
     @Suppress("DEPRECATION")
     val versionCode = context.packageManager.getPackageInfo(packageName, 0).versionCode
     val result = Libbox.checkFDroidUpdate(
-        Settings.fdroidMirrorUrl,
+        Settings.fdroidMirror.url,
         packageName,
         versionCode,
         context.cacheDir.absolutePath,
