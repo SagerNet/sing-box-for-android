@@ -274,6 +274,11 @@ class RootServer : RootService() {
 
         override fun getMasterFD(): ParcelFileDescriptor = ParcelFileDescriptor.fromFd(session.masterFD())
 
+        override fun getStderrFD(): ParcelFileDescriptor? {
+            val fd = session.stderrFD()
+            return if (fd >= 0) ParcelFileDescriptor.fromFd(fd) else null
+        }
+
         override fun resize(rows: Int, cols: Int) {
             session.resize(rows, cols)
         }
