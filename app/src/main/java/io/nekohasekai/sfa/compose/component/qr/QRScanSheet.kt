@@ -32,7 +32,6 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -85,17 +84,13 @@ fun QRScanSheet(onDismiss: () -> Unit, onScanResult: (QRScanResult) -> Unit, vie
     }
 
     LaunchedEffect(Unit) {
-        viewModel.resetQRSState()
         if (!hasPermission) {
             permissionLauncher.launch(Manifest.permission.CAMERA)
         }
     }
 
     LaunchedEffect(uiState.result) {
-        uiState.result?.let { result ->
-            viewModel.clearResult()
-            onScanResult(result)
-        }
+        uiState.result?.let(onScanResult)
     }
 
     var showMenu by remember { mutableStateOf(false) }
@@ -265,31 +260,24 @@ private fun CameraPreview(
     lifecycleOwner: LifecycleOwner,
     cropArea: QRCodeCropArea?,
 ) {
-    var previewView by remember { mutableStateOf<PreviewView?>(null) }
-
-    DisposableEffect(previewView) {
-        previewView?.let { view ->
-            view.implementationMode = PreviewView.ImplementationMode.COMPATIBLE
-            viewModel.startCamera(lifecycleOwner, view)
-        }
-        onDispose { }
-    }
-
     Box(modifier = modifier) {
         AndroidView(
             modifier = Modifier.fillMaxSize(),
             factory = { ctx ->
                 PreviewView(ctx).apply {
                     implementationMode = PreviewView.ImplementationMode.COMPATIBLE
-                    previewView = this
-
                     previewStreamState.observe(lifecycleOwner) { state ->
                         if (state == PreviewView.StreamState.STREAMING) {
                             viewModel.onPreviewStreamStateChanged(true)
                             implementationMode = PreviewView.ImplementationMode.PERFORMANCE
                         }
                     }
+                    viewModel.startCamera(lifecycleOwner, this)
                 }
+            },
+            onRelease = { view ->
+                view.previewStreamState.removeObservers(lifecycleOwner)
+                viewModel.stopCamera()
             },
         )
 

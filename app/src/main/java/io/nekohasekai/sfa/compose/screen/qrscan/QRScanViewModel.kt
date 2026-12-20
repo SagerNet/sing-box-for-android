@@ -24,7 +24,6 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import java.util.concurrent.ExecutorService
 import java.util.concurrent.Executors
-import java.util.concurrent.atomic.AtomicBoolean
 
 sealed class QRScanResult {
     data class RemoteProfile(val uri: Uri) : QRScanResult()
@@ -71,8 +70,7 @@ class QRScanViewModel(application: Application) : AndroidViewModel(application) 
     private var cameraPreview: Preview? = null
 
     private var qrsDecoder: QRSDecoder? = null
-    private val showingError = AtomicBoolean(false)
-    private val qrsLock = Any()
+    private var lastRejectedQRCode: String? = null
 
     private val vendorAnalyzer: ImageAnalysis.Analyzer? = Vendor.createQRCodeAnalyzer(
         onSuccess = { rawValue -> handleScanSuccess(rawValue) },
@@ -107,7 +105,10 @@ class QRScanViewModel(application: Application) : AndroidViewModel(application) 
         }
     }
 
+    @Synchronized
     private fun handleScanSuccess(rawValue: String) {
+        if (imageAnalysis == null || _uiState.value.errorMessage != null || rawValue == lastRejectedQRCode) return
+
         Log.d(TAG, "Scanned: ${rawValue.take(100)}...")
         val qrsPayload = extractQRSPayload(rawValue)
         Log.d(TAG, "extractQRSPayload result: ${qrsPayload?.size ?: "null"}")
@@ -123,25 +124,17 @@ class QRScanViewModel(application: Application) : AndroidViewModel(application) 
         }
     }
 
+    @Synchronized
     private fun handleScanFailure(exception: Exception) {
-        if (_uiState.value.qrsMode) {
-            return
-        }
+        if (imageAnalysis == null || _uiState.value.qrsMode || _uiState.value.errorMessage != null) return
+
         updateCropArea(null)
         imageAnalysis?.clearAnalyzer()
-        if (showingError.compareAndSet(false, true)) {
-            resetAnalyzer()
-            _uiState.update { it.copy(errorMessage = exception.message) }
-        }
-    }
-
-    private fun resetAnalyzer() {
         if (_uiState.value.useVendorAnalyzer && vendorAnalyzer != null) {
             _uiState.update { it.copy(useVendorAnalyzer = false) }
-            imageAnalysis?.clearAnalyzer()
             imageAnalyzer = ZxingQRCodeAnalyzer(onSuccess, onFailure, onCropArea = ::updateCropArea)
-            imageAnalysis?.setAnalyzer(analysisExecutor, imageAnalyzer!!)
         }
+        _uiState.update { it.copy(errorMessage = exception.message ?: exception.toString()) }
     }
 
     fun startCamera(lifecycleOwner: LifecycleOwner, previewView: PreviewView) {
@@ -153,7 +146,12 @@ class QRScanViewModel(application: Application) : AndroidViewModel(application) 
             return
         }
 
+        val analysis = ImageAnalysis.Builder()
+            .setBackpressureStrategy(ImageAnalysis.STRATEGY_KEEP_ONLY_LATEST)
+            .build()
+        imageAnalysis = analysis
         cameraProviderFuture.addListener({
+            if (imageAnalysis !== analysis) return@addListener
             try {
                 cameraProvider = cameraProviderFuture.get()
 
@@ -161,22 +159,30 @@ class QRScanViewModel(application: Application) : AndroidViewModel(application) 
                     it.setSurfaceProvider(previewView.surfaceProvider)
                 }
 
-                imageAnalysis = ImageAnalysis.Builder()
-                    .setBackpressureStrategy(ImageAnalysis.STRATEGY_KEEP_ONLY_LATEST)
-                    .build()
-
                 imageAnalyzer = if (_uiState.value.useVendorAnalyzer && vendorAnalyzer != null) {
                     vendorAnalyzer
                 } else {
                     ZxingQRCodeAnalyzer(onSuccess, onFailure, onCropArea = ::updateCropArea)
                 }
-                imageAnalysis?.setAnalyzer(analysisExecutor, imageAnalyzer!!)
+                analysis.setAnalyzer(analysisExecutor, imageAnalyzer!!)
 
                 bindCamera(lifecycleOwner)
             } catch (e: Exception) {
                 _uiState.update { it.copy(errorMessage = e.message, isLoading = false) }
             }
         }, ContextCompat.getMainExecutor(context))
+    }
+
+    @Synchronized
+    fun stopCamera() {
+        imageAnalysis?.clearAnalyzer()
+        cameraProvider?.unbindAll()
+        imageAnalysis = null
+        cameraPreview = null
+        camera = null
+        lastRejectedQRCode = null
+        resetQRSState()
+        _uiState.update { it.copy(errorMessage = null, result = null, cropArea = null, isLoading = true, torchEnabled = false) }
     }
 
     private fun bindCamera(lifecycleOwner: LifecycleOwner) {
@@ -246,14 +252,8 @@ class QRScanViewModel(application: Application) : AndroidViewModel(application) 
     }
 
     fun dismissError() {
-        showingError.set(false)
         _uiState.update { it.copy(errorMessage = null) }
-        imageAnalysis?.setAnalyzer(analysisExecutor, imageAnalyzer!!)
-    }
-
-    fun clearResult() {
-        resetQRSState()
-        _uiState.update { it.copy(result = null, cropArea = null) }
+        imageAnalyzer?.let { imageAnalysis?.setAnalyzer(analysisExecutor, it) }
     }
 
     private fun extractQRSPayload(content: String): ByteArray? {
@@ -301,7 +301,7 @@ class QRScanViewModel(application: Application) : AndroidViewModel(application) 
         return decoded
     }
 
-    private fun handleQRSFrame(payload: ByteArray) = synchronized(qrsLock) {
+    private fun handleQRSFrame(payload: ByteArray) {
         Log.d(TAG, "Processing QRS frame")
         if (qrsDecoder == null) {
             qrsDecoder = QRSDecoder()
@@ -314,7 +314,7 @@ class QRScanViewModel(application: Application) : AndroidViewModel(application) 
         Log.d(TAG, "processFrame result: $progress")
         if (progress == null) {
             Log.d(TAG, "processFrame returned null!")
-            return@synchronized
+            return
         }
 
         _uiState.update {
@@ -333,7 +333,7 @@ class QRScanViewModel(application: Application) : AndroidViewModel(application) 
         }
     }
 
-    fun resetQRSState() = synchronized(qrsLock) {
+    private fun resetQRSState() {
         qrsDecoder?.reset()
         qrsDecoder = null
         (imageAnalyzer as? ZxingQRCodeAnalyzer)?.qrsMode = false
@@ -372,31 +372,23 @@ class QRScanViewModel(application: Application) : AndroidViewModel(application) 
             Libbox.decodeProfileContent(actualData)
             _uiState.update { it.copy(result = QRScanResult.QRSData(actualData)) }
         } catch (e: Exception) {
-            _uiState.update { it.copy(errorMessage = e.message) }
+            _uiState.update { it.copy(errorMessage = e.message ?: e.toString()) }
             resetQRSState()
-            imageAnalysis?.setAnalyzer(analysisExecutor, imageAnalyzer!!)
         }
     }
 
-    private fun processQRCode(value: String): Boolean {
+    private fun processQRCode(value: String) {
         try {
             val uri = Uri.parse(value)
-            if (uri.scheme != "sing-box" || uri.host != "import-remote-profile") {
-                _uiState.update {
-                    it.copy(errorMessage = getApplication<Application>().getString(R.string.error_invalid_remote_profile_uri))
-                }
-                imageAnalysis?.setAnalyzer(analysisExecutor, imageAnalyzer!!)
-                return false
+            require(uri.scheme == "sing-box" && uri.host == "import-remote-profile") {
+                getApplication<Application>().getString(R.string.error_invalid_remote_profile_uri)
             }
             Libbox.parseRemoteProfileImportLink(uri.toString())
             _uiState.update { it.copy(result = QRScanResult.RemoteProfile(uri)) }
-            return true
         } catch (e: Exception) {
-            if (showingError.compareAndSet(false, true)) {
-                _uiState.update { it.copy(errorMessage = e.message) }
-            }
+            lastRejectedQRCode = value
+            _uiState.update { it.copy(errorMessage = e.message ?: e.toString()) }
         }
-        return false
     }
 
     override fun onCleared() {
