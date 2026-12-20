@@ -243,6 +243,11 @@ fun CrashReportListScreen(navController: NavController) {
                                 } else {
                                     null
                                 },
+                                trailingContent = if (report.isLeak) {
+                                    { Text(stringResource(R.string.crash_report_leak)) }
+                                } else {
+                                    null
+                                },
                                 modifier = Modifier
                                     .clip(shape)
                                     .clickable {
