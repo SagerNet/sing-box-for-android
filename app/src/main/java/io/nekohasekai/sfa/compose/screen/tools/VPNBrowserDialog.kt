@@ -117,14 +117,12 @@ private class VPNWebViewBrowser(
         "openconnect-browser:${request.storageID}".toByteArray(Charsets.UTF_8),
     )
     private val navigationStates = linkedMapOf<WebView, NavigationState>()
-    private val collectedCookies = linkedMapOf<String, VPNBrowserCookie>()
     private val observedURLs = linkedSetOf<String>()
     private val cookiePoller = object : Runnable {
         override fun run() {
             if (finished) return
-            val currentURL = navigationStates.values.lastOrNull()?.lastURL ?: request.url
             if (navigationStates.values.none(NavigationState::loading)) {
-                captureCookies(currentURL, rebuild = true)
+                captureCookies(navigationStates.values.lastOrNull()?.lastURL, includeObserved = true)
             }
             if (!finished) {
                 container?.postDelayed(this, COOKIE_POLL_DELAY_MILLIS)
@@ -355,17 +353,12 @@ private class VPNWebViewBrowser(
 
     private fun pollCookies(view: WebView, url: String, generation: Int, attempt: Int) {
         if (finished || navigationStates[view]?.generation != generation) return
-        val reachedFinalURL = url == request.cookies.finalURL
-        if (captureCookies(url, reachedFinalURL)) return
-        if (collectedCookies.isNotEmpty() && reachedFinalURL) {
-            complete(VPNBrowserResult(url, collectedCookies.values.toList(), emptyList()))
-            return
-        }
-        if (reachedFinalURL && attempt >= FINAL_COOKIE_RETRY_COUNT) {
+        val reachedFinalURL = request.cookies.finalURL.isNotEmpty() && url == request.cookies.finalURL
+        if (captureCookies(url, includeObserved = reachedFinalURL) || !reachedFinalURL) return
+        if (attempt >= FINAL_COOKIE_RETRY_COUNT) {
             fail(missingCookieMessage)
             return
         }
-        if (!reachedFinalURL) return
         view.postDelayed(
             { pollCookies(view, url, generation, attempt + 1) },
             COOKIE_POLL_DELAY_MILLIS,
@@ -378,30 +371,31 @@ private class VPNWebViewBrowser(
         onResult(result)
     }
 
-    private fun captureCookies(url: String?, rebuild: Boolean = false): Boolean {
+    private fun captureCookies(url: String?, includeObserved: Boolean = false): Boolean {
         if (url.isNullOrEmpty()) return false
-        val cookies = if (rebuild) {
-            buildList {
+        val challenge = request.cookies
+        val cookies = when {
+            challenge.finalURL.isEmpty() -> requestedCookies(request.url)
+            includeObserved -> buildList {
                 val snapshotURLs = linkedSetOf(url)
                 snapshotURLs.addAll(observedURLs.toList().asReversed())
                 for (snapshotURL in snapshotURLs) {
                     addAll(requestedCookies(snapshotURL))
                 }
             }
-        } else {
-            requestedCookies(url)
+            else -> requestedCookies(url)
         }
-        for (name in request.cookies.earlyNames) {
+        for (name in challenge.earlyNames) {
             val cookie = cookies.firstOrNull { it.name == name } ?: continue
             complete(VPNBrowserResult("", listOf(cookie), emptyList()))
             return true
         }
-        if (rebuild) collectedCookies.clear()
-        for (name in request.cookies.names) {
-            val cookie = cookies.firstOrNull { it.name == name } ?: continue
-            collectedCookies[name] = cookie
+        if (challenge.finalURL.isNotEmpty() && url != challenge.finalURL) return false
+        val result = challenge.names.map { name ->
+            cookies.firstOrNull { it.name == name } ?: return false
         }
-        return false
+        complete(VPNBrowserResult(challenge.finalURL, result, emptyList()))
+        return true
     }
 
     private fun requestedCookies(url: String): List<VPNBrowserCookie> {
@@ -418,7 +412,7 @@ private class VPNWebViewBrowser(
     }
 
     private fun observeURL(url: String) {
-        if (!isHTTPURL(url)) return
+        if (request.cookies.finalURL.isEmpty() || !isHTTPURL(url)) return
         observedURLs.remove(url)
         observedURLs.add(url)
     }
