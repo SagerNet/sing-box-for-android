@@ -712,6 +712,7 @@ fun ProfileOverrideScreen(
                                 PackageQueryManager.setQueryMode(Settings.PACKAGE_QUERY_MODE_ROOT)
                                 scope.launch(Dispatchers.IO) {
                                     Settings.perAppProxyPackageQueryMode = Settings.PACKAGE_QUERY_MODE_ROOT
+                                    RootClient.checkRootAvailable()
                                 }
                                 notifyApplyChange(UiEvent.ApplyServiceChange.Mode.Reload)
                                 showModeDialog = false
