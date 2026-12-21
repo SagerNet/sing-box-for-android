@@ -6,6 +6,7 @@ import android.net.NetworkCapabilities
 import android.os.Build
 import android.os.DeadObjectException
 import android.os.IBinder
+import android.os.Parcel
 import android.os.ParcelFileDescriptor
 import android.os.Process
 import android.provider.Settings
@@ -407,35 +408,24 @@ interface PlatformInterfaceWrapper : PlatformInterface {
     ) : IAutoRedirectHandler.Stub() {
         val handle = CloseableLease(handler)
 
+        override fun onTransact(code: Int, data: Parcel, reply: Parcel?, flags: Int): Boolean = marshalBinderTransaction(flags) {
+            super.onTransact(code, data, reply, flags)
+        }
+
         override fun writeLog(level: Int, message: String?) {
             handle.use { it.writeLog(level, message ?: "") }
         }
 
-        // Binder only marshals a handful of exception types; a Go error escaping here
-        // reaches the root service as a bare failure without the message, so it is
-        // converted to IllegalStateException.
         override fun getJudgeFlow(): ParcelFileDescriptor = handle.use {
-            try {
-                ParcelFileDescriptor.adoptFd(it.judgeFlowFileDescriptor())
-            } catch (e: Exception) {
-                throw IllegalStateException(e.message ?: e.toString())
-            }
+            ParcelFileDescriptor.adoptFd(it.judgeFlowFileDescriptor())
         } ?: throw IllegalStateException("auto-redirect handler closed")
 
         override fun getRedirectListener(): ParcelFileDescriptor = handle.use {
-            try {
-                ParcelFileDescriptor.adoptFd(it.redirectListenerFileDescriptor())
-            } catch (e: Exception) {
-                throw IllegalStateException(e.message ?: e.toString())
-            }
+            ParcelFileDescriptor.adoptFd(it.redirectListenerFileDescriptor())
         } ?: throw IllegalStateException("auto-redirect handler closed")
 
         override fun getRouteAddressSet(): ParcelFileDescriptor = handle.use {
-            try {
-                ParcelFileDescriptor.adoptFd(it.routeAddressSetFileDescriptor())
-            } catch (e: Exception) {
-                throw IllegalStateException(e.message ?: e.toString())
-            }
+            ParcelFileDescriptor.adoptFd(it.routeAddressSetFileDescriptor())
         } ?: throw IllegalStateException("auto-redirect handler closed")
     }
 
