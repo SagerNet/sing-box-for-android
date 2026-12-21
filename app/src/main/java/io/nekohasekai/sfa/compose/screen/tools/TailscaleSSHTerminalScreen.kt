@@ -60,6 +60,7 @@ import io.github.sagernet.libghostty.compose.GhosttyExtraKeysBar
 import io.github.sagernet.libghostty.compose.GhosttyProgressIndicator
 import io.github.sagernet.libghostty.compose.GhosttyTerminal
 import io.github.sagernet.libghostty.compose.rememberGhosttyTerminalState
+import io.github.sagernet.libghostty.extras.GhosttyCustomConfig
 import io.github.sagernet.libghostty.extras.GhosttyFontStore
 import io.github.sagernet.libghostty.extras.GhosttyThemeStore
 import io.nekohasekai.sfa.R
@@ -67,7 +68,6 @@ import io.nekohasekai.sfa.compose.topbar.LocalScaffoldPadding
 import io.nekohasekai.sfa.compose.topbar.OverrideTopBar
 import io.nekohasekai.sfa.database.Settings
 import io.nekohasekai.sfa.terminal.DEFAULT_SSH_TERMINAL_TYPE
-import io.nekohasekai.sfa.terminal.GhosttyCustomConfig
 import io.nekohasekai.sfa.terminal.ManagedSession
 import io.nekohasekai.sfa.terminal.TailscaleSSHPresentedSession
 import io.nekohasekai.sfa.terminal.TailscaleSSHSessionStore
@@ -301,9 +301,7 @@ fun TailscaleSSHTerminalScreen(
                 }
                 val typeface = remember(customConfig) {
                     if (Settings.tailscaleSSHFontFollowTheme) {
-                        customConfig?.fontFamily
-                            ?.takeIf { it.isNotBlank() }
-                            ?.let { Typeface.create(it, Typeface.NORMAL) }
+                        customConfig?.fontFamily?.let { Typeface.create(it, Typeface.NORMAL) }
                     } else {
                         GhosttyFontStore.resolveTypeface(
                             Settings.tailscaleSSHFontFamily,
