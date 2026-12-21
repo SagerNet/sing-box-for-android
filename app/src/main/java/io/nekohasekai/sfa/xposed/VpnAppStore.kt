@@ -4,8 +4,11 @@ import android.Manifest
 import android.content.pm.ApplicationInfo
 import android.content.pm.PackageInfo
 import android.content.pm.PackageManager
+import android.content.pm.ProviderInfo
 import android.os.Binder
+import android.os.Build
 import android.os.SystemClock
+import de.robv.android.xposed.XposedHelpers
 import io.nekohasekai.sfa.BuildConfig
 import java.lang.reflect.Method
 import java.util.concurrent.ConcurrentHashMap
@@ -55,6 +58,12 @@ object VpnAppStore {
         val userId = uid / PER_USER_RANGE
         val vpnSet = getVpnPackages(userId)
         return packages.any { vpnSet.contains(it) }
+    }
+
+    fun resolveContentProvider(authority: String, userId: Int): ProviderInfo? = binderLocalScope {
+        val pm = getPackageManager() ?: return@binderLocalScope null
+        val flags: Any = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) 0L else 0
+        XposedHelpers.callMethod(pm, "resolveContentProvider", authority, flags, userId) as? ProviderInfo
     }
 
     fun getPackagesForUid(uid: Int): List<String> {

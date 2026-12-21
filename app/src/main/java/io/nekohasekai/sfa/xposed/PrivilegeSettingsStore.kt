@@ -1,7 +1,6 @@
 package io.nekohasekai.sfa.xposed
 
 import java.io.File
-import java.lang.reflect.Method
 import java.util.concurrent.ConcurrentHashMap
 
 object PrivilegeSettingsStore {
@@ -20,10 +19,6 @@ object PrivilegeSettingsStore {
     @Volatile
     private var interfacePrefix = "en"
     private val uidCache = ConcurrentHashMap<Int, Boolean>()
-
-    private val appGlobalsClass by lazy { Class.forName("android.app.AppGlobals") }
-    private val getPackageManagerMethod by lazy { appGlobalsClass.getMethod("getPackageManager") }
-    private var getPackagesForUidMethod: Method? = null
 
     fun update(enabled: Boolean, packages: Set<String>, interfaceRenameEnabled: Boolean, interfacePrefix: String) {
         this.enabled = enabled
@@ -49,7 +44,7 @@ object PrivilegeSettingsStore {
         if (cached != null) {
             return cached
         }
-        val selected = getPackagesForUid(uid).any { packageSet.contains(it) }
+        val selected = VpnAppStore.getPackagesForUid(uid).any { packageSet.contains(it) }
         uidCache[uid] = selected
         return selected
     }
@@ -106,32 +101,5 @@ object PrivilegeSettingsStore {
         } catch (e: Throwable) {
             HookErrorStore.e("PrivilegeSettingsStore", "Failed to write privilege settings file", e)
         }
-    }
-
-    private fun getPackagesForUid(uid: Int): List<String> {
-        val pm = getPackageManager() ?: return emptyList()
-        return try {
-            val method = getPackagesForUidMethod ?: run {
-                pm.javaClass.getMethod("getPackagesForUid", Int::class.javaPrimitiveType).also {
-                    getPackagesForUidMethod = it
-                }
-            }
-            val result = method.invoke(pm, uid)
-            when (result) {
-                is Array<*> -> result.filterIsInstance<String>()
-                is List<*> -> result.filterIsInstance<String>()
-                else -> emptyList()
-            }
-        } catch (e: Throwable) {
-            HookErrorStore.e("PrivilegeSettingsStore", "getPackagesForUid failed for uid=$uid", e)
-            emptyList()
-        }
-    }
-
-    private fun getPackageManager(): Any? = try {
-        getPackageManagerMethod.invoke(null)
-    } catch (e: Throwable) {
-        HookErrorStore.e("PrivilegeSettingsStore", "getPackageManager failed", e)
-        null
     }
 }

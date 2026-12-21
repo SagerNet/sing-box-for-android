@@ -21,6 +21,8 @@ class HookPackageManagerGetInstalledPackages(private val classLoader: ClassLoade
         private const val PER_USER_RANGE = 100000
     }
 
+    private val uriPermissions = UriPermissionScope(classLoader)
+
     @Volatile
     private var lastPackageNameClass: Class<*>? = null
     private var getPackageNameMethod: Method? = null
@@ -45,6 +47,9 @@ class HookPackageManagerGetInstalledPackages(private val classLoader: ClassLoade
             }
         }
         if (hooked.isNotEmpty()) {
+            if (sdk >= Build.VERSION_CODES.Q) {
+                uriPermissions.install(hooked)
+            }
             HookErrorStore.i(SOURCE, "Hooked hide applist: ${hooked.joinToString()}")
         } else {
             HookErrorStore.w(SOURCE, "Hide applist hook not applied")
@@ -65,10 +70,7 @@ class HookPackageManagerGetInstalledPackages(private val classLoader: ClassLoade
                 object : SafeMethodHook(SOURCE) {
                     override fun beforeHook(param: MethodHookParam) {
                         val callingUid = param.args[1] as Int
-                        val callerPackages = getCallerPackages(callingUid) ?: return
-                        val target = param.args[3]!!
-                        val targetPackage = extractPackageName(target) ?: return
-                        if (shouldHidePackage(callingUid, callerPackages, targetPackage)) {
+                        if (shouldFilterApplication(callingUid, param.args[3], param.args.last() as Int)) {
                             param.result = true
                         }
                     }
@@ -96,10 +98,7 @@ class HookPackageManagerGetInstalledPackages(private val classLoader: ClassLoade
                 object : SafeMethodHook(SOURCE) {
                     override fun beforeHook(param: MethodHookParam) {
                         val callingUid = param.args[0] as Int
-                        val callerPackages = getCallerPackages(callingUid) ?: return
-                        val target = param.args[2]!!
-                        val targetPackage = extractPackageName(target) ?: return
-                        if (shouldHidePackage(callingUid, callerPackages, targetPackage)) {
+                        if (shouldFilterApplication(callingUid, param.args[2], param.args.last() as Int)) {
                             param.result = true
                         }
                     }
@@ -157,10 +156,7 @@ class HookPackageManagerGetInstalledPackages(private val classLoader: ClassLoade
                 object : SafeMethodHook(SOURCE) {
                     override fun beforeHook(param: MethodHookParam) {
                         val callingUid = param.args[1] as Int
-                        val callerPackages = getCallerPackages(callingUid) ?: return
-                        val target = param.args[0]!!
-                        val targetPackage = extractPackageName(target) ?: return
-                        if (shouldHidePackage(callingUid, callerPackages, targetPackage)) {
+                        if (shouldFilterApplication(callingUid, param.args[0], param.args.last() as Int)) {
                             param.result = true
                         }
                     }
@@ -228,6 +224,13 @@ class HookPackageManagerGetInstalledPackages(private val classLoader: ClassLoade
         if (resolutionHooks.isNotEmpty()) {
             hooked.add("PackageManagerService.applyPostResolutionFilter")
         }
+    }
+
+    private fun shouldFilterApplication(callingUid: Int, target: Any?, userId: Int): Boolean {
+        val callerPackages = getCallerPackages(callingUid) ?: return false
+        val targetPackage = extractPackageName(target) ?: return false
+        return shouldHidePackage(callingUid, callerPackages, targetPackage) &&
+            !uriPermissions.allows(callingUid, targetPackage, userId)
     }
 
     private fun getCallerPackages(callingUid: Int): List<String>? {
