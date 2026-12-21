@@ -5,6 +5,7 @@ import android.content.pm.PackageInfo
 import android.content.pm.PackageManager
 import android.os.Build
 import android.os.IBinder
+import android.os.Parcel
 import android.os.ParcelFileDescriptor
 import android.os.RemoteCallbackList
 import android.util.Log
@@ -41,6 +42,10 @@ class RootServer : RootService() {
     private val bridgeSessions = mutableSetOf<BridgeSessionBinder>()
 
     private val binder = object : IRootService.Stub() {
+        override fun onTransact(code: Int, data: Parcel, reply: Parcel?, flags: Int): Boolean = marshalBinderTransaction(flags) {
+            super.onTransact(code, data, reply, flags)
+        }
+
         override fun destroy() {
             stopSelf()
         }
@@ -250,6 +255,10 @@ class RootServer : RootService() {
         private val session: BridgeSession,
     ) : IBridgeSession.Stub() {
 
+        override fun onTransact(code: Int, data: Parcel, reply: Parcel?, flags: Int): Boolean = marshalBinderTransaction(flags) {
+            super.onTransact(code, data, reply, flags)
+        }
+
         override fun getFileDescriptor(): ParcelFileDescriptor = ParcelFileDescriptor.fromFd(session.fileDescriptor())
 
         override fun getName(): String = session.name()
@@ -271,6 +280,10 @@ class RootServer : RootService() {
     private class RootShellSession(
         private val session: ShellSession,
     ) : IRootShellSession.Stub() {
+
+        override fun onTransact(code: Int, data: Parcel, reply: Parcel?, flags: Int): Boolean = marshalBinderTransaction(flags) {
+            super.onTransact(code, data, reply, flags)
+        }
 
         override fun getMasterFD(): ParcelFileDescriptor = ParcelFileDescriptor.fromFd(session.masterFD())
 
