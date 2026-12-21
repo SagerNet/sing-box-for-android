@@ -378,6 +378,10 @@ class RootServer : RootService() {
     ) : IAutoRedirectSession.Stub(),
         IBinder.DeathRecipient {
 
+        override fun onTransact(code: Int, data: Parcel, reply: Parcel?, flags: Int): Boolean = marshalBinderTransaction(flags) {
+            super.onTransact(code, data, reply, flags)
+        }
+
         override fun binderDied() {
             Log.w("RootServer", "auto-redirect handler died, closing session")
             closeSession()
