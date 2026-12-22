@@ -276,6 +276,14 @@ class RootServer : RootService() {
                             throw IOException(e)
                         }
 
+                        override fun redirectPacketFileDescriptor(): Int = try {
+                            val packet = handler.redirectPacket
+                                ?: throw IOException("no redirect packet socket")
+                            packet.detachFd()
+                        } catch (e: RemoteException) {
+                            throw IOException(e)
+                        }
+
                         override fun routeAddressSetFileDescriptor(): Int = try {
                             val addressSet = handler.routeAddressSet
                                 ?: throw IOException("no route address set")
