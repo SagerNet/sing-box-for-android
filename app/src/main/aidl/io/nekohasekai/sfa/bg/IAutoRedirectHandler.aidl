@@ -7,4 +7,5 @@ interface IAutoRedirectHandler {
     ParcelFileDescriptor getJudgeFlow();
     ParcelFileDescriptor getRedirectListener();
     ParcelFileDescriptor getRouteAddressSet();
+    ParcelFileDescriptor getRedirectPacket();
 }
