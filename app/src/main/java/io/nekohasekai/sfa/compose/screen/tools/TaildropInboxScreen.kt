@@ -73,8 +73,14 @@ import androidx.appcompat.R as AppCompatR
 fun TaildropInboxScreen(
     navController: NavController,
     viewModel: TaildropViewModel,
+    tailscaleViewModel: TailscaleStatusViewModel,
     endpointTag: String,
 ) {
+    val tailscale by tailscaleViewModel.uiState.collectAsState()
+    if (tailscale.endpoints.none { it.endpointTag == endpointTag && it.backendState == "Running" }) {
+        if (tailscale.hasUpdate) LaunchedEffect(Unit) { navController.navigateUp() }
+        return
+    }
     val state by viewModel.uiState.collectAsState()
     val sendSessions by TaildropSendManager.sessions.collectAsState()
     val sending = sendSessions.filter { it.endpointTag == endpointTag }

@@ -731,4 +731,11 @@
     <string name="endpoint_browser_cookie_missing">瀏覽器認證已完成，但未取得所需的 VPN Cookie。</string>
     <string name="endpoint_browser_navigation_failed">瀏覽器導覽失敗：%1$s</string>
     <string name="endpoint_browser_unavailable">此裝置無法使用瀏覽器認證。</string>
+
+    <string name="netbird_devices">裝置</string>
+    <string name="netbird_networks">網絡</string>
+    <string name="netbird_addresses">NetBird 位址</string>
+    <string name="netbird_idle">閒置</string>
+    <string name="netbird_relayed">中繼連線</string>
+    <string name="netbird_relay_server">中繼伺服器</string>
 </resources>

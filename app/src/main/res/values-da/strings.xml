@@ -737,4 +737,11 @@
     <string name="endpoint_browser_cookie_missing">Godkendelsen i browseren blev fuldført uden den påkrævede VPN-cookie.</string>
     <string name="endpoint_browser_navigation_failed">Navigation i browseren mislykkedes: %1$s</string>
     <string name="endpoint_browser_unavailable">Godkendelse i browseren er ikke tilgængelig på denne enhed.</string>
+
+    <string name="netbird_devices">Enheder</string>
+    <string name="netbird_networks">Netværk</string>
+    <string name="netbird_addresses">NetBird-adresser</string>
+    <string name="netbird_idle">Inaktiv</string>
+    <string name="netbird_relayed">Forbindelse via relay</string>
+    <string name="netbird_relay_server">Relayserver</string>
 </resources>

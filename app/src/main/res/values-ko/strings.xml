@@ -731,4 +731,11 @@
     <string name="endpoint_browser_cookie_missing">브라우저 인증이 완료되었지만 필요한 VPN 쿠키가 없습니다.</string>
     <string name="endpoint_browser_navigation_failed">브라우저 탐색 실패: %1$s</string>
     <string name="endpoint_browser_unavailable">이 기기에서는 브라우저 인증을 사용할 수 없습니다.</string>
+
+    <string name="netbird_devices">기기</string>
+    <string name="netbird_networks">네트워크</string>
+    <string name="netbird_addresses">NetBird 주소</string>
+    <string name="netbird_idle">유휴</string>
+    <string name="netbird_relayed">릴레이 연결</string>
+    <string name="netbird_relay_server">릴레이 서버</string>
 </resources>

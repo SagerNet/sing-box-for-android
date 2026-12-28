@@ -737,4 +737,11 @@
     <string name="endpoint_browser_cookie_missing">প্রয়োজনীয় VPN কুকি ছাড়াই ব্রাউজার যাচাইকরণ সম্পূর্ণ হয়েছে।</string>
     <string name="endpoint_browser_navigation_failed">ব্রাউজার নেভিগেশন ব্যর্থ হয়েছে: %1$s</string>
     <string name="endpoint_browser_unavailable">এই ডিভাইসে ব্রাউজার যাচাইকরণ উপলভ্য নয়।</string>
+
+    <string name="netbird_devices">ডিভাইস</string>
+    <string name="netbird_networks">নেটওয়ার্ক</string>
+    <string name="netbird_addresses">NetBird ঠিকানা</string>
+    <string name="netbird_idle">নিষ্ক্রিয়</string>
+    <string name="netbird_relayed">রিলে কানেকশন</string>
+    <string name="netbird_relay_server">রিলে সার্ভার</string>
 </resources>

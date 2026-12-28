@@ -737,4 +737,11 @@
     <string name="endpoint_browser_cookie_missing">Autentiseringen i webbläsaren slutfördes utan den VPN-cookie som krävs.</string>
     <string name="endpoint_browser_navigation_failed">Navigeringen i webbläsaren misslyckades: %1$s</string>
     <string name="endpoint_browser_unavailable">Autentisering via webbläsare är inte tillgänglig på den här enheten.</string>
+
+    <string name="netbird_devices">Enheter</string>
+    <string name="netbird_networks">Nätverk</string>
+    <string name="netbird_addresses">NetBird-adresser</string>
+    <string name="netbird_idle">Viloläge</string>
+    <string name="netbird_relayed">Anslutning via relä</string>
+    <string name="netbird_relay_server">Reläserver</string>
 </resources>

@@ -731,4 +731,11 @@
     <string name="endpoint_browser_cookie_missing">ブラウザ認証は完了しましたが、必要なVPN Cookieがありません。</string>
     <string name="endpoint_browser_navigation_failed">ブラウザのナビゲーションに失敗しました: %1$s</string>
     <string name="endpoint_browser_unavailable">このデバイスではブラウザ認証を利用できません。</string>
+
+    <string name="netbird_devices">デバイス</string>
+    <string name="netbird_networks">ネットワーク</string>
+    <string name="netbird_addresses">NetBirdアドレス</string>
+    <string name="netbird_idle">アイドル</string>
+    <string name="netbird_relayed">中継接続</string>
+    <string name="netbird_relay_server">中継サーバー</string>
 </resources>

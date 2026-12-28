@@ -749,4 +749,11 @@
     <string name="endpoint_browser_cookie_missing">Uwierzytelnianie w przeglądarce zakończyło się bez wymaganego pliku cookie VPN.</string>
     <string name="endpoint_browser_navigation_failed">Błąd nawigacji w przeglądarce: %1$s</string>
     <string name="endpoint_browser_unavailable">Uwierzytelnianie w przeglądarce jest niedostępne na tym urządzeniu.</string>
+
+    <string name="netbird_devices">Urządzenia</string>
+    <string name="netbird_networks">Sieci</string>
+    <string name="netbird_addresses">Adresy NetBird</string>
+    <string name="netbird_idle">Bezczynne</string>
+    <string name="netbird_relayed">Połączenie przez przekaźnik</string>
+    <string name="netbird_relay_server">Serwer przekaźnikowy</string>
 </resources>

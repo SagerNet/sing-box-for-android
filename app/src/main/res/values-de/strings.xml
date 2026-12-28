@@ -737,4 +737,11 @@
     <string name="endpoint_browser_cookie_missing">Die Browserauthentifizierung wurde ohne das erforderliche VPN-Cookie abgeschlossen.</string>
     <string name="endpoint_browser_navigation_failed">Browsernavigation fehlgeschlagen: %1$s</string>
     <string name="endpoint_browser_unavailable">Die Browserauthentifizierung ist auf diesem Gerät nicht verfügbar.</string>
+
+    <string name="netbird_devices">Geräte</string>
+    <string name="netbird_networks">Netzwerke</string>
+    <string name="netbird_addresses">NetBird-Adressen</string>
+    <string name="netbird_idle">Inaktiv</string>
+    <string name="netbird_relayed">Weitergeleitete Verbindung</string>
+    <string name="netbird_relay_server">Relay-Server</string>
 </resources>

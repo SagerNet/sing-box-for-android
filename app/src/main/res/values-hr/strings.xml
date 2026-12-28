@@ -743,4 +743,11 @@
     <string name="endpoint_browser_cookie_missing">Autentifikacija putem preglednika dovršena je bez potrebnog VPN kolačića.</string>
     <string name="endpoint_browser_navigation_failed">Navigacija preglednika nije uspjela: %1$s</string>
     <string name="endpoint_browser_unavailable">Autentifikacija putem preglednika nije dostupna na ovom uređaju.</string>
+
+    <string name="netbird_devices">Uređaji</string>
+    <string name="netbird_networks">Mreže</string>
+    <string name="netbird_addresses">NetBird adrese</string>
+    <string name="netbird_idle">U mirovanju</string>
+    <string name="netbird_relayed">Veza preko releja</string>
+    <string name="netbird_relay_server">Relejni poslužitelj</string>
 </resources>

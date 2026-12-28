@@ -9,7 +9,6 @@ import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.draganddrop.dragAndDropTarget
-import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -20,7 +19,6 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -29,23 +27,17 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.ArrowForward
 import androidx.compose.material.icons.automirrored.filled.Logout
-import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Key
-import androidx.compose.material.icons.filled.PlayArrow
-import androidx.compose.material.icons.filled.Stop
 import androidx.compose.material.icons.filled.Terminal
 import androidx.compose.material.icons.filled.UploadFile
-import androidx.compose.material.icons.outlined.ContentCopy
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
-import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.ListItem
 import androidx.compose.material3.ListItemDefaults
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
@@ -65,10 +57,7 @@ import androidx.compose.ui.draganddrop.mimeTypes
 import androidx.compose.ui.draganddrop.toAndroidDragEvent
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.lerp
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.font.FontFamily
-import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.core.app.ActivityCompat
@@ -76,13 +65,10 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavController
 import io.nekohasekai.libbox.formatFQDN
 import io.nekohasekai.sfa.R
-import io.nekohasekai.sfa.compose.LineChart
 import io.nekohasekai.sfa.compose.base.GlobalEventBus
 import io.nekohasekai.sfa.compose.base.UiEvent
-import io.nekohasekai.sfa.compose.theme.LocalStatusColors
 import io.nekohasekai.sfa.compose.topbar.LocalScaffoldPadding
 import io.nekohasekai.sfa.compose.topbar.OverrideTopBar
-import io.nekohasekai.sfa.ktx.clipboardText
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
@@ -97,26 +83,20 @@ fun TailscalePeerScreen(
     peerId: String,
 ) {
     val state by viewModel.uiState.collectAsState()
-    val peer = viewModel.peer(endpointTag, peerId)
-    val endpoint = viewModel.endpoint(endpointTag)
-    val isSelf = endpoint?.selfPeer?.id == peerId
-    val pingViewModel: TailscalePingViewModel = viewModel()
-    val pingState by pingViewModel.uiState.collectAsState()
-
-    DisposableEffect(Unit) {
-        onDispose {
-            if (pingState.isRunning) {
-                pingViewModel.stopPing()
-            }
-        }
+    val endpoint = state.endpoints.firstOrNull { it.endpointTag == endpointTag && it.backendState == "Running" }
+    val peer = endpoint?.peer(peerId)
+    if (peer == null) {
+        LaunchedEffect(Unit) { navController.navigateUp() }
+        return
     }
+    val isSelf = endpoint.selfPeer?.id == peerId
 
     OverrideTopBar {
         TopAppBar(
             title = {
                 Column {
                     Text(
-                        peer?.displayName ?: "",
+                        peer.displayName,
                         style = MaterialTheme.typography.titleMedium,
                     )
                     if (!isSelf) {
@@ -129,11 +109,11 @@ fun TailscalePeerScreen(
                                     .size(6.dp)
                                     .clip(CircleShape)
                                     .background(
-                                        if (peer?.online == true) Color(0xFF4CAF50) else Color.Gray,
+                                        if (peer.online) Color(0xFF4CAF50) else Color.Gray,
                                     ),
                             )
                             Text(
-                                if (peer?.online == true) {
+                                if (peer.online) {
                                     stringResource(R.string.tailscale_connected)
                                 } else {
                                     stringResource(R.string.tailscale_not_connected)
@@ -151,13 +131,6 @@ fun TailscalePeerScreen(
                 }
             },
         )
-    }
-
-    if (peer == null) {
-        LaunchedEffect(Unit) {
-            navController.navigateUp()
-        }
-        return
     }
 
     var copiedAddress by remember { mutableStateOf<String?>(null) }
@@ -199,9 +172,9 @@ fun TailscalePeerScreen(
             .padding(vertical = 8.dp),
     ) {
         // Network section (self peer only): network name + reauthenticate + logout
-        val networkName = endpoint?.networkName
-        val interactiveAuth = isSelf && endpoint?.backendState == "Running" && endpoint?.keyAuth == false
-        if (isSelf && (!networkName.isNullOrEmpty() || interactiveAuth)) {
+        val networkName = endpoint.networkName
+        val interactiveAuth = !endpoint.keyAuth
+        if (isSelf && (networkName.isNotEmpty() || interactiveAuth)) {
             SectionHeader(stringResource(R.string.tailscale_network))
             Card(
                 modifier = Modifier
@@ -212,7 +185,7 @@ fun TailscalePeerScreen(
                 ),
             ) {
                 Column {
-                    if (!networkName.isNullOrEmpty()) {
+                    if (networkName.isNotEmpty()) {
                         Column(
                             modifier = Modifier.padding(16.dp),
                             verticalArrangement = Arrangement.spacedBy(12.dp),
@@ -321,212 +294,32 @@ fun TailscalePeerScreen(
         // Ping section (not for self peer)
         if (!isSelf && peer.online && peer.tailscaleIPs.isNotEmpty()) {
             val peerIP = peer.tailscaleIPs.first()
+            val pingViewModel: TailscalePingViewModel = viewModel()
+            val pingState by pingViewModel.uiState.collectAsState()
+            DisposableEffect(pingViewModel) { onDispose { pingViewModel.stopPing() } }
 
-            Spacer(modifier = Modifier.height(16.dp))
-            Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(horizontal = 32.dp, vertical = 8.dp),
-                horizontalArrangement = Arrangement.SpaceBetween,
-                verticalAlignment = Alignment.CenterVertically,
-            ) {
-                Text(
-                    text = stringResource(R.string.tailscale_ping),
-                    style = MaterialTheme.typography.titleSmall,
-                    color = MaterialTheme.colorScheme.primary,
-                )
-                Surface(
-                    onClick = {
-                        if (pingState.isRunning) {
-                            pingViewModel.stopPing()
-                        } else {
-                            pingViewModel.startPing(endpointTag, peerIP)
-                        }
-                    },
-                    shape = RoundedCornerShape(12.dp),
-                    color = if (isSystemInDarkTheme()) {
-                        lerp(
-                            MaterialTheme.colorScheme.surfaceContainerHighest,
-                            MaterialTheme.colorScheme.surfaceContainerHigh,
-                            0.5f,
-                        )
+            PeerPingSection(
+                isRunning = pingState.isRunning,
+                latencyHistory = pingState.latencyHistory,
+                connection = when {
+                    pingState.latencyHistory.isEmpty() -> null
+                    pingState.isDirect -> PeerConnection.Direct(pingState.endpoint)
+                    pingState.peerRelay.isNotEmpty() -> PeerConnection.PeerRelay(pingState.peerRelay)
+                    else -> PeerConnection.DERP(pingState.derpRegionCode)
+                },
+                error = pingState.error,
+                onToggle = {
+                    if (pingState.isRunning) {
+                        pingViewModel.stopPing()
                     } else {
-                        MaterialTheme.colorScheme.surfaceDim
-                    },
-                    modifier = Modifier.size(width = 44.dp, height = 32.dp),
-                ) {
-                    Box(contentAlignment = Alignment.Center) {
-                        Icon(
-                            imageVector = if (pingState.isRunning) Icons.Default.Stop else Icons.Default.PlayArrow,
-                            contentDescription = if (pingState.isRunning) {
-                                stringResource(R.string.tailscale_ping_stop)
-                            } else {
-                                stringResource(R.string.tailscale_ping_start)
-                            },
-                            modifier = Modifier.size(20.dp),
-                            tint = MaterialTheme.colorScheme.onSurfaceVariant,
-                        )
+                        pingViewModel.startPing(endpointTag, peerIP)
                     }
-                }
-            }
-            Card(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(horizontal = 16.dp),
-                colors = CardDefaults.cardColors(
-                    containerColor = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.3f),
-                ),
-            ) {
-                Column(
-                    modifier = Modifier.padding(16.dp),
-                ) {
-                    if (pingState.hasResult) {
-                        Row(
-                            modifier = Modifier.fillMaxWidth(),
-                            verticalAlignment = Alignment.CenterVertically,
-                        ) {
-                            if (pingState.isDirect) {
-                                Text(
-                                    text = "\u2192 ",
-                                    color = LocalStatusColors.current.good,
-                                )
-                                Text(
-                                    text = stringResource(R.string.tailscale_ping_direct),
-                                    color = LocalStatusColors.current.good,
-                                )
-                            } else if (pingState.peerRelay.isNotEmpty()) {
-                                Text(
-                                    text = "\u21BB ",
-                                    color = LocalStatusColors.current.info,
-                                )
-                                Text(
-                                    text = stringResource(R.string.tailscale_ping_peer_relay),
-                                    color = LocalStatusColors.current.info,
-                                )
-                            } else {
-                                Text(
-                                    text = "\u21BB ",
-                                    color = LocalStatusColors.current.medium,
-                                )
-                                Text(
-                                    text = stringResource(R.string.tailscale_ping_derp),
-                                    color = LocalStatusColors.current.medium,
-                                )
-                            }
-                            Spacer(modifier = Modifier.weight(1f))
-                            Text(
-                                text = "${pingState.latencyMs.toInt()} ms",
-                                style = MaterialTheme.typography.titleMedium,
-                                fontWeight = FontWeight.Bold,
-                            )
-                        }
-                        if (pingState.isDirect && pingState.endpoint.isNotEmpty()) {
-                            Spacer(modifier = Modifier.height(8.dp))
-                            DetailRow(
-                                label = stringResource(R.string.tailscale_ping_endpoint),
-                                value = pingState.endpoint,
-                            )
-                        }
-                        if (!pingState.isDirect && pingState.peerRelay.isNotEmpty()) {
-                            Spacer(modifier = Modifier.height(8.dp))
-                            DetailRow(
-                                label = stringResource(R.string.tailscale_ping_peer_relay_address),
-                                value = pingState.peerRelay,
-                            )
-                        }
-                        if (!pingState.isDirect && pingState.peerRelay.isEmpty() &&
-                            pingState.derpRegionCode.isNotEmpty()
-                        ) {
-                            Spacer(modifier = Modifier.height(8.dp))
-                            DetailRow(
-                                label = stringResource(R.string.tailscale_ping_derp_region),
-                                value = pingState.derpRegionCode,
-                            )
-                        }
-                        if (pingState.isRunning && pingState.latencyHistory.size > 1) {
-                            Spacer(modifier = Modifier.height(8.dp))
-                            Row(
-                                verticalAlignment = Alignment.CenterVertically,
-                            ) {
-                                LineChart(
-                                    data = pingState.latencyHistory,
-                                    lineColor = if (pingState.isDirect) {
-                                        LocalStatusColors.current.good
-                                    } else {
-                                        LocalStatusColors.current.info
-                                    },
-                                    animate = false,
-                                    modifier = Modifier.weight(1f),
-                                )
-                                Spacer(modifier = Modifier.width(8.dp))
-                                val maxMs = (
-                                    (
-                                        pingState.latencyHistory.maxOrNull()
-                                            ?: 1f
-                                        ) * 1.2f
-                                    ).toInt().coerceAtLeast(1)
-                                Column(
-                                    modifier = Modifier.height(80.dp),
-                                    verticalArrangement = Arrangement.SpaceBetween,
-                                ) {
-                                    Text(
-                                        text = "${maxMs}ms",
-                                        style = MaterialTheme.typography.labelSmall,
-                                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                                    )
-                                    Text(
-                                        text = "${maxMs * 2 / 3}ms",
-                                        style = MaterialTheme.typography.labelSmall,
-                                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                                    )
-                                    Text(
-                                        text = "${maxMs / 3}ms",
-                                        style = MaterialTheme.typography.labelSmall,
-                                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                                    )
-                                    Text(
-                                        text = "0ms",
-                                        style = MaterialTheme.typography.labelSmall,
-                                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                                    )
-                                }
-                            }
-                        }
-                    }
-                    if (pingState.error.isNotEmpty()) {
-                        if (pingState.hasResult) {
-                            Spacer(modifier = Modifier.height(8.dp))
-                        }
-                        Text(
-                            text = pingState.error,
-                            color = MaterialTheme.colorScheme.error,
-                        )
-                    } else if (pingState.isRunning && !pingState.hasResult) {
-                        Row(
-                            verticalAlignment = Alignment.CenterVertically,
-                        ) {
-                            CircularProgressIndicator(
-                                modifier = Modifier.size(16.dp),
-                                strokeWidth = 2.dp,
-                            )
-                            Spacer(modifier = Modifier.width(8.dp))
-                            Text(
-                                text = stringResource(R.string.tailscale_ping_connecting),
-                                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            )
-                        }
-                    } else if (!pingState.hasResult) {
-                        Text(
-                            text = stringResource(R.string.tailscale_ping_no_data),
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        )
-                    }
-                }
-            }
+                },
+            )
         }
 
         // Taildrop send zone (not for self peer)
-        val canSendFiles = peer.online && peer.canReceiveFiles && endpoint?.canShareFiles == true && !isSelf
+        val canSendFiles = peer.online && peer.canReceiveFiles && endpoint.canShareFiles && !isSelf
         if (canSendFiles) {
             val activity = LocalActivity.current
             var dropTargeted by remember { mutableStateOf(false) }
@@ -663,8 +456,7 @@ fun TailscalePeerScreen(
             }
         }
 
-        val canSSH = peer.sshHostKeys.isNotEmpty() && peer.online && !isSelf && peer.tailscaleIPs.isNotEmpty()
-        if (canSSH) {
+        if (endpoint.canSSH(peer)) {
             Spacer(modifier = Modifier.height(16.dp))
             Card(
                 modifier = Modifier
@@ -727,71 +519,6 @@ private fun SectionHeader(title: String) {
         color = MaterialTheme.colorScheme.primary,
         modifier = Modifier.padding(horizontal = 32.dp, vertical = 8.dp),
     )
-}
-
-@Composable
-private fun DetailRow(label: String, value: String, valueColor: Color? = null) {
-    Row(
-        modifier = Modifier.fillMaxWidth(),
-        horizontalArrangement = Arrangement.SpaceBetween,
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        Text(
-            text = label,
-            style = MaterialTheme.typography.bodyMedium,
-            color = MaterialTheme.colorScheme.onSurfaceVariant,
-            modifier = Modifier.padding(end = 16.dp),
-        )
-        Text(
-            text = value,
-            style = MaterialTheme.typography.bodyMedium.copy(fontFamily = FontFamily.Monospace),
-            color = valueColor ?: MaterialTheme.colorScheme.onSurface,
-            textAlign = TextAlign.End,
-        )
-    }
-}
-
-@Composable
-private fun AddressRow(
-    address: String,
-    label: String,
-    copied: String?,
-    onCopy: (String) -> Unit,
-) {
-    Row(
-        modifier = Modifier.fillMaxWidth(),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        Column(modifier = Modifier.weight(1f)) {
-            Text(
-                address,
-                style = MaterialTheme.typography.bodyMedium,
-            )
-            Text(
-                label,
-                style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
-        }
-        IconButton(onClick = {
-            clipboardText = address
-            onCopy(address)
-        }) {
-            if (copied == address) {
-                Icon(
-                    Icons.Default.Check,
-                    contentDescription = null,
-                    tint = MaterialTheme.colorScheme.onSurfaceVariant,
-                )
-            } else {
-                Icon(
-                    Icons.Outlined.ContentCopy,
-                    contentDescription = null,
-                    tint = MaterialTheme.colorScheme.primary,
-                )
-            }
-        }
-    }
 }
 
 @Composable

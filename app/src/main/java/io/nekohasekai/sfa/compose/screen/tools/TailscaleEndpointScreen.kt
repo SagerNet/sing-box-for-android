@@ -2,15 +2,11 @@ package io.nekohasekai.sfa.compose.screen.tools
 
 import android.net.Uri
 import android.text.format.DateUtils
-import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.ExperimentalLayoutApi
-import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -120,15 +116,15 @@ fun TailscaleEndpointScreen(
             .padding(scaffoldPadding)
             .padding(vertical = 8.dp),
     ) {
-        val hasThisDevice = endpoint.backendState == "Running" && endpoint.selfPeer != null
-        val hasExitNode = endpoint.backendState == "Running" && endpoint.hasExitNodeCandidates
-        val hasTaildrop = endpoint.backendState == "Running" &&
-            (endpoint.taildropFileCount > 0 || endpointSends.isNotEmpty())
-        val hasAuth = endpoint.authURL.isNotEmpty()
+        val running = endpoint.backendState == "Running"
+        val hasThisDevice = running && endpoint.selfPeer != null
+        val hasExitNode = running && endpoint.hasExitNodeCandidates
+        val hasTaildrop = running && (endpoint.taildropFileCount > 0 || endpointSends.isNotEmpty())
+        val hasAuth = endpoint.backendState != "Stopped" && endpoint.authURL.isNotEmpty()
         val canReauthenticate = state.supportsReauthenticate && endpoint.backendState == "NeedsLogin" && !hasAuth && !endpoint.keyAuth
 
         // Status section
-        SectionHeader(stringResource(R.string.tailscale_status))
+        PeerSectionHeader(stringResource(R.string.tailscale_status))
         Card(
             modifier = Modifier
                 .fillMaxWidth()
@@ -180,7 +176,7 @@ fun TailscaleEndpointScreen(
                     ),
                     colors = ListItemDefaults.colors(containerColor = Color.Transparent),
                 )
-                if (endpoint.backendState == "Running" && endpoint.selfPeer != null) {
+                if (hasThisDevice) {
                     val thisDeviceIsLast = !hasExitNode && !hasTaildrop && !hasAuth
                     ListItem(
                         headlineContent = {
@@ -383,10 +379,12 @@ fun TailscaleEndpointScreen(
             }
         }
 
+        if (!running) return@Column
+
         // User group sections
         for (group in endpoint.userGroups) {
             Spacer(modifier = Modifier.height(16.dp))
-            SectionHeader(group.displayName.ifEmpty { group.loginName })
+            PeerSectionHeader(group.displayName.ifEmpty { group.loginName })
             Card(
                 modifier = Modifier
                     .fillMaxWidth()
@@ -403,12 +401,21 @@ fun TailscaleEndpointScreen(
                                 color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.5f),
                             )
                         }
-                        val canSSH = peer.online && peer.sshHostKeys.isNotEmpty() &&
-                            peer.tailscaleIPs.isNotEmpty() && peer.id != endpoint.selfPeer?.id
-                        var showSSHMenu by remember { mutableStateOf(false) }
+                        val canSSH = endpoint.canSSH(peer)
+                        var showSSHMenu by remember(canSSH) { mutableStateOf(false) }
                         Box {
                             PeerItem(
-                                peer = peer,
+                                name = peer.displayName,
+                                firstIP = peer.tailscaleIPs.firstOrNull(),
+                                badges = peerBadges(peer),
+                                indicator = {
+                                    Box(
+                                        modifier = Modifier
+                                            .size(8.dp)
+                                            .clip(CircleShape)
+                                            .background(if (peer.online) Color(0xFF4CAF50) else Color.Gray),
+                                    )
+                                },
                                 onClick = {
                                     navController.navigate(
                                         "tools/tailscale/${Uri.encode(endpointTag)}/peer/${Uri.encode(peer.id)}",
@@ -457,90 +464,6 @@ fun TailscaleEndpointScreen(
 }
 
 @Composable
-private fun SectionHeader(title: String) {
-    Text(
-        text = title,
-        style = MaterialTheme.typography.labelLarge,
-        color = MaterialTheme.colorScheme.primary,
-        modifier = Modifier.padding(horizontal = 32.dp, vertical = 8.dp),
-    )
-}
-
-@OptIn(ExperimentalFoundationApi::class, ExperimentalLayoutApi::class)
-@Composable
-private fun PeerItem(
-    peer: TailscalePeerData,
-    onClick: () -> Unit,
-    onLongClick: (() -> Unit)? = null,
-    modifier: Modifier = Modifier,
-) {
-    val badges = peerBadges(peer)
-    val firstIP = peer.tailscaleIPs.firstOrNull()
-    Row(
-        modifier = modifier
-            .fillMaxWidth()
-            .combinedClickable(
-                onClick = onClick,
-                onLongClick = onLongClick,
-            )
-            .padding(horizontal = 16.dp, vertical = 12.dp),
-        horizontalArrangement = Arrangement.spacedBy(12.dp),
-        verticalAlignment = Alignment.Top,
-    ) {
-        Box(
-            modifier = Modifier.height(24.dp),
-            contentAlignment = Alignment.Center,
-        ) {
-            Box(
-                modifier = Modifier
-                    .size(8.dp)
-                    .clip(CircleShape)
-                    .background(if (peer.online) Color(0xFF4CAF50) else Color.Gray),
-            )
-        }
-        Column(
-            modifier = Modifier.weight(1f),
-            verticalArrangement = Arrangement.spacedBy(4.dp),
-        ) {
-            Text(
-                peer.displayName,
-                style = MaterialTheme.typography.bodyLarge,
-            )
-            if (firstIP != null) {
-                Text(
-                    firstIP,
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                )
-            }
-            if (badges.isNotEmpty()) {
-                FlowRow(
-                    horizontalArrangement = Arrangement.spacedBy(4.dp),
-                    verticalArrangement = Arrangement.spacedBy(4.dp),
-                ) {
-                    for (badge in badges) {
-                        PeerBadgeView(badge)
-                    }
-                }
-            }
-        }
-        Box(
-            modifier = Modifier.height(24.dp),
-            contentAlignment = Alignment.Center,
-        ) {
-            Icon(
-                imageVector = Icons.AutoMirrored.Filled.KeyboardArrowRight,
-                contentDescription = null,
-                modifier = Modifier.size(20.dp),
-                tint = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
-        }
-    }
-}
-
-private data class PeerBadge(val text: String, val color: Color)
-
-@Composable
 private fun peerBadges(peer: TailscalePeerData): List<PeerBadge> {
     if (!peer.online) return emptyList()
     val badges = mutableListOf<PeerBadge>()
@@ -576,20 +499,6 @@ private fun peerBadges(peer: TailscalePeerData): List<PeerBadge> {
         badges += PeerBadge(stringResource(R.string.tailscale_ssh), Color(0xFF4CAF50))
     }
     return badges
-}
-
-@Composable
-private fun PeerBadgeView(badge: PeerBadge) {
-    Text(
-        text = badge.text,
-        style = MaterialTheme.typography.labelSmall,
-        color = Color.White,
-        maxLines = 1,
-        modifier = Modifier
-            .clip(RoundedCornerShape(50))
-            .background(badge.color)
-            .padding(horizontal = 6.dp, vertical = 2.dp),
-    )
 }
 
 @Composable

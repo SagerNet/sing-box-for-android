@@ -737,4 +737,11 @@
     <string name="endpoint_browser_cookie_missing">உலாவி அங்கீகரிப்பு முடிந்தது. ஆனால் தேவையான VPN குக்கீ கிடைக்கவில்லை.</string>
     <string name="endpoint_browser_navigation_failed">உலாவி வழிசெலுத்தல் தோல்வியடைந்தது: %1$s</string>
     <string name="endpoint_browser_unavailable">இந்தச் சாதனத்தில் உலாவி அங்கீகரிப்பு கிடைக்கவில்லை.</string>
+
+    <string name="netbird_devices">சாதனங்கள்</string>
+    <string name="netbird_networks">நெட்வொர்க்குகள்</string>
+    <string name="netbird_addresses">NetBird முகவரிகள்</string>
+    <string name="netbird_idle">செயலற்றது</string>
+    <string name="netbird_relayed">ரிலே இணைப்பு</string>
+    <string name="netbird_relay_server">ரிலே சர்வர்</string>
 </resources>

@@ -28,6 +28,7 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -56,7 +57,8 @@ fun TailscaleSSHPromptScreen(
     endpointTag: String,
     peerId: String,
 ) {
-    val peer = viewModel.peer(endpointTag, peerId)
+    val state by viewModel.uiState.collectAsState()
+    val peer = state.endpoints.firstOrNull { it.endpointTag == endpointTag && it.backendState == "Running" }?.peer(peerId)
 
     if (peer == null) {
         LaunchedEffect(Unit) { navController.navigateUp() }

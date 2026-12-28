@@ -12,8 +12,6 @@ import kotlinx.coroutines.withContext
 
 data class TailscalePingState(
     val isRunning: Boolean = false,
-    val hasResult: Boolean = false,
-    val latencyMs: Double = 0.0,
     val isDirect: Boolean = false,
     val derpRegionCode: String = "",
     val endpoint: String = "",
@@ -34,7 +32,6 @@ class TailscalePingViewModel : BaseViewModel<TailscalePingState, Nothing>() {
         updateState {
             copy(
                 isRunning = true,
-                hasResult = false,
                 error = "",
                 latencyHistory = emptyList(),
             )
@@ -62,8 +59,6 @@ class TailscalePingViewModel : BaseViewModel<TailscalePingState, Nothing>() {
                                         }
                                         updateState {
                                             copy(
-                                                hasResult = true,
-                                                latencyMs = result.latencyMs,
                                                 isDirect = result.isDirect,
                                                 derpRegionCode = result.derpRegionCode,
                                                 endpoint = result.endpoint,

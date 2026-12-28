@@ -737,4 +737,11 @@
     <string name="endpoint_browser_cookie_missing">L’autenticació amb el navegador ha finalitzat sense la galeta de VPN necessària.</string>
     <string name="endpoint_browser_navigation_failed">Error de navegació del navegador: %1$s</string>
     <string name="endpoint_browser_unavailable">L’autenticació amb el navegador no està disponible en aquest dispositiu.</string>
+
+    <string name="netbird_devices">Dispositius</string>
+    <string name="netbird_networks">Xarxes</string>
+    <string name="netbird_addresses">Adreces de NetBird</string>
+    <string name="netbird_idle">Inactiu</string>
+    <string name="netbird_relayed">Connexió retransmesa</string>
+    <string name="netbird_relay_server">Servidor de retransmissió</string>
 </resources>

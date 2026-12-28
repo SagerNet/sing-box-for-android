@@ -761,4 +761,11 @@
     <string name="endpoint_browser_cookie_missing">اكتملت المصادقة عبر المتصفح بدون ملف تعريف ارتباط VPN المطلوب.</string>
     <string name="endpoint_browser_navigation_failed">فشل التنقل في المتصفح: %1$s</string>
     <string name="endpoint_browser_unavailable">المصادقة عبر المتصفح غير متاحة على هذا الجهاز.</string>
+
+    <string name="netbird_devices">الأجهزة</string>
+    <string name="netbird_networks">الشبكات</string>
+    <string name="netbird_addresses">عناوين NetBird</string>
+    <string name="netbird_idle">خامل</string>
+    <string name="netbird_relayed">اتصال مرحَّل</string>
+    <string name="netbird_relay_server">خادم الترحيل</string>
 </resources>

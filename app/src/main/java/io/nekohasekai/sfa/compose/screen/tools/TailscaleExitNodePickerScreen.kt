@@ -68,7 +68,7 @@ fun TailscaleExitNodePickerScreen(
     val state by viewModel.uiState.collectAsState()
     val endpoint = state.endpoints.firstOrNull { it.endpointTag == endpointTag }
 
-    if (endpoint == null) {
+    if (endpoint?.backendState != "Running") {
         LaunchedEffect(Unit) {
             navController.navigateUp()
         }

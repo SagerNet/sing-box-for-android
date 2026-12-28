@@ -737,4 +737,11 @@
     <string name="endpoint_browser_cookie_missing">જરૂરી VPN કુકી વિના બ્રાઉઝર પ્રમાણીકરણ પૂર્ણ થયું.</string>
     <string name="endpoint_browser_navigation_failed">બ્રાઉઝર નૅવિગેશન નિષ્ફળ: %1$s</string>
     <string name="endpoint_browser_unavailable">આ ડિવાઇસ પર બ્રાઉઝર પ્રમાણીકરણ ઉપલબ્ધ નથી.</string>
+
+    <string name="netbird_devices">ડિવાઇસ</string>
+    <string name="netbird_networks">નેટવર્ક</string>
+    <string name="netbird_addresses">NetBird ઍડ્રેસ</string>
+    <string name="netbird_idle">નિષ્ક્રિય</string>
+    <string name="netbird_relayed">રિલે કનેક્શન</string>
+    <string name="netbird_relay_server">રિલે સર્વર</string>
 </resources>

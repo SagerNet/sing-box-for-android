@@ -737,4 +737,11 @@
     <string name="endpoint_browser_cookie_missing">అవసరమైన VPN కుకీ లేకుండానే బ్రౌజర్ ప్రామాణీకరణ పూర్తయింది.</string>
     <string name="endpoint_browser_navigation_failed">బ్రౌజర్ నావిగేషన్ విఫలమైంది: %1$s</string>
     <string name="endpoint_browser_unavailable">ఈ డివైజ్‌లో బ్రౌజర్ ప్రామాణీకరణ అందుబాటులో లేదు.</string>
+
+    <string name="netbird_devices">డివైజ్‌లు</string>
+    <string name="netbird_networks">నెట్‌వర్క్‌లు</string>
+    <string name="netbird_addresses">NetBird అడ్రస్‌లు</string>
+    <string name="netbird_idle">ఐడిల్</string>
+    <string name="netbird_relayed">రిలే కనెక్షన్</string>
+    <string name="netbird_relay_server">రిలే సర్వర్</string>
 </resources>

@@ -737,4 +737,11 @@
     <string name="endpoint_browser_cookie_missing">Tarayıcı kimlik doğrulaması gerekli VPN çerezi olmadan tamamlandı.</string>
     <string name="endpoint_browser_navigation_failed">Tarayıcıda gezinme başarısız oldu: %1$s</string>
     <string name="endpoint_browser_unavailable">Tarayıcı kimlik doğrulaması bu cihazda kullanılamıyor.</string>
+
+    <string name="netbird_devices">Cihazlar</string>
+    <string name="netbird_networks">Ağlar</string>
+    <string name="netbird_addresses">NetBird Adresleri</string>
+    <string name="netbird_idle">Boşta</string>
+    <string name="netbird_relayed">Aktarmalı bağlantı</string>
+    <string name="netbird_relay_server">Aktarma sunucusu</string>
 </resources>

@@ -6,6 +6,7 @@ import androidx.compose.animation.core.tween
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavHostController
@@ -43,6 +44,9 @@ import io.nekohasekai.sfa.compose.screen.tools.CrashReportDetailScreen
 import io.nekohasekai.sfa.compose.screen.tools.CrashReportFileContentScreen
 import io.nekohasekai.sfa.compose.screen.tools.CrashReportListScreen
 import io.nekohasekai.sfa.compose.screen.tools.CrashReportMetadataScreen
+import io.nekohasekai.sfa.compose.screen.tools.NetBirdExitNodePickerScreen
+import io.nekohasekai.sfa.compose.screen.tools.NetBirdNetworksScreen
+import io.nekohasekai.sfa.compose.screen.tools.NetBirdPeerScreen
 import io.nekohasekai.sfa.compose.screen.tools.NetworkQualityScreen
 import io.nekohasekai.sfa.compose.screen.tools.OOMReportDetailScreen
 import io.nekohasekai.sfa.compose.screen.tools.OOMReportFileContentScreen
@@ -341,6 +345,41 @@ fun NavHost(
         }
 
         composable(
+            route = "tools/netbird/peer/{publicKey}",
+            arguments = listOf(navArgument("publicKey") { type = NavType.StringType }),
+            enterTransition = slideInFromRight,
+            exitTransition = slideOutToLeft,
+            popEnterTransition = slideInFromLeft,
+            popExitTransition = slideOutToRight,
+        ) { entry ->
+            val endpoint = remember(entry) { navController.getBackStackEntry("tools/vpn/{endpointTag}") }
+            val publicKey = entry.arguments?.getString("publicKey") ?: return@composable
+            NetBirdPeerScreen(navController, viewModel(endpoint), publicKey)
+        }
+
+        composable(
+            route = "tools/netbird/exit_node",
+            enterTransition = slideInFromRight,
+            exitTransition = slideOutToLeft,
+            popEnterTransition = slideInFromLeft,
+            popExitTransition = slideOutToRight,
+        ) { entry ->
+            val endpoint = remember(entry) { navController.getBackStackEntry("tools/vpn/{endpointTag}") }
+            NetBirdExitNodePickerScreen(navController, viewModel(endpoint))
+        }
+
+        composable(
+            route = "tools/netbird/networks",
+            enterTransition = slideInFromRight,
+            exitTransition = slideOutToLeft,
+            popEnterTransition = slideInFromLeft,
+            popExitTransition = slideOutToRight,
+        ) { entry ->
+            val endpoint = remember(entry) { navController.getBackStackEntry("tools/vpn/{endpointTag}") }
+            NetBirdNetworksScreen(navController, viewModel(endpoint))
+        }
+
+        composable(
             route = "tools/tailscale/{endpointTag}",
             arguments = listOf(navArgument("endpointTag") { type = NavType.StringType }),
             enterTransition = slideInFromRight,
@@ -364,9 +403,11 @@ fun NavHost(
         ) { backStackEntry ->
             val endpointTag = Uri.decode(backStackEntry.arguments?.getString("endpointTag") ?: return@composable)
             val taildropViewModel: TaildropViewModel = viewModel()
+            val tailscaleViewModel: TailscaleStatusViewModel = tailscaleStatusViewModel ?: viewModel()
             TaildropInboxScreen(
                 navController = navController,
                 viewModel = taildropViewModel,
+                tailscaleViewModel = tailscaleViewModel,
                 endpointTag = endpointTag,
             )
         }

@@ -855,9 +855,13 @@ class MainActivity :
 
         val tailscaleStatusViewModel: TailscaleStatusViewModel = viewModel()
         val tailscaleState by tailscaleStatusViewModel.uiState.collectAsState()
-        val taildropUnreadCount = tailscaleState.endpoints.sumOf { it.unreadFileCount }
+        val runningEndpoints = tailscaleState.endpoints.filter { it.backendState == "Running" }
+        val taildropUnreadCount = runningEndpoints.sumOf { it.unreadFileCount }
         val taildropSendSessions by TaildropSendManager.sessions.collectAsState()
-        val taildropFailedCount = taildropSendSessions.count { it.errorMessage != null }
+        val hasFailedTaildrop =
+            taildropSendSessions.any { session ->
+                session.errorMessage != null && runningEndpoints.any { it.endpointTag == session.endpointTag }
+            }
 
         val usbIPStatusViewModel: USBIPStatusViewModel? = if (isToolsRoute) viewModel() else null
         val vpnStatusViewModel: VPNStatusViewModel? = if (isToolsRoute) viewModel() else null
@@ -1206,7 +1210,7 @@ class MainActivity :
                                             BadgedBox(badge = { Badge(containerColor = MaterialTheme.colorScheme.primary) }) {
                                                 Icon(screen.icon, contentDescription = null)
                                             }
-                                        } else if (screen == Screen.Tools && taildropFailedCount > 0) {
+                                        } else if (screen == Screen.Tools && hasFailedTaildrop) {
                                             BadgedBox(badge = { Badge(containerColor = MaterialTheme.colorScheme.error) { Text("!") } }) {
                                                 Icon(screen.icon, contentDescription = null)
                                             }
@@ -1263,7 +1267,7 @@ class MainActivity :
                                                 BadgedBox(badge = { Badge(containerColor = MaterialTheme.colorScheme.primary) }) {
                                                     Icon(screen.icon, contentDescription = null)
                                                 }
-                                            } else if (screen == Screen.Tools && taildropFailedCount > 0) {
+                                            } else if (screen == Screen.Tools && hasFailedTaildrop) {
                                                 BadgedBox(badge = { Badge(containerColor = MaterialTheme.colorScheme.error) { Text("!") } }) {
                                                     Icon(screen.icon, contentDescription = null)
                                                 }

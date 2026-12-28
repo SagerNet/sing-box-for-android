@@ -749,4 +749,11 @@
     <string name="endpoint_browser_cookie_missing">Autentifikavimas naršyklėje baigtas, bet reikiamas VPN slapukas negautas.</string>
     <string name="endpoint_browser_navigation_failed">Nepavyko įkelti puslapio naršyklėje: %1$s</string>
     <string name="endpoint_browser_unavailable">Autentifikavimas naršyklėje šiame įrenginyje nepasiekiamas.</string>
+
+    <string name="netbird_devices">Įrenginiai</string>
+    <string name="netbird_networks">Tinklai</string>
+    <string name="netbird_addresses">NetBird adresai</string>
+    <string name="netbird_idle">Neaktyvus</string>
+    <string name="netbird_relayed">Ryšys per retransliatorių</string>
+    <string name="netbird_relay_server">Retransliavimo serveris</string>
 </resources>

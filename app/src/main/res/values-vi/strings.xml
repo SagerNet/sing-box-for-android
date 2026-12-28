@@ -731,4 +731,11 @@
     <string name="endpoint_browser_cookie_missing">Xác thực qua trình duyệt đã hoàn tất nhưng thiếu cookie VPN cần thiết.</string>
     <string name="endpoint_browser_navigation_failed">Điều hướng trình duyệt thất bại: %1$s</string>
     <string name="endpoint_browser_unavailable">Xác thực qua trình duyệt không khả dụng trên thiết bị này.</string>
+
+    <string name="netbird_devices">Thiết bị</string>
+    <string name="netbird_networks">Mạng</string>
+    <string name="netbird_addresses">Địa chỉ NetBird</string>
+    <string name="netbird_idle">Rảnh</string>
+    <string name="netbird_relayed">Kết nối chuyển tiếp</string>
+    <string name="netbird_relay_server">Máy chủ chuyển tiếp</string>
 </resources>

@@ -749,4 +749,11 @@
     <string name="endpoint_browser_cookie_missing">Preverjanje pristnosti v brskalniku se je končalo brez zahtevanega piškotka VPN.</string>
     <string name="endpoint_browser_navigation_failed">Krmarjenje v brskalniku ni uspelo: %1$s</string>
     <string name="endpoint_browser_unavailable">Preverjanje pristnosti v brskalniku v tej napravi ni na voljo.</string>
+
+    <string name="netbird_devices">Naprave</string>
+    <string name="netbird_networks">Omrežja</string>
+    <string name="netbird_addresses">Naslovi NetBird</string>
+    <string name="netbird_idle">Nedejavno</string>
+    <string name="netbird_relayed">Povezava prek posrednika</string>
+    <string name="netbird_relay_server">Posredniški strežnik</string>
 </resources>

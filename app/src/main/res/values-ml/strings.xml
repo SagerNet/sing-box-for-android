@@ -737,4 +737,11 @@
     <string name="endpoint_browser_cookie_missing">ആവശ്യമായ VPN കുക്കി ഇല്ലാതെ ബ്രൗസർ ഓതന്റിക്കേഷൻ പൂർത്തിയായി.</string>
     <string name="endpoint_browser_navigation_failed">ബ്രൗസർ നാവിഗേഷൻ പരാജയപ്പെട്ടു: %1$s</string>
     <string name="endpoint_browser_unavailable">ഈ ഡിവൈസിൽ ബ്രൗസർ ഓതന്റിക്കേഷൻ ലഭ്യമല്ല.</string>
+
+    <string name="netbird_devices">ഡിവൈസുകൾ</string>
+    <string name="netbird_networks">നെറ്റ്‌വർക്കുകൾ</string>
+    <string name="netbird_addresses">NetBird വിലാസങ്ങൾ</string>
+    <string name="netbird_idle">നിഷ്ക്രിയം</string>
+    <string name="netbird_relayed">റിലേ കണക്ഷൻ</string>
+    <string name="netbird_relay_server">റിലേ സെർവർ</string>
 </resources>

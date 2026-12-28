@@ -743,4 +743,11 @@
     <string name="endpoint_browser_cookie_missing">האימות בדפדפן הסתיים ללא קובץ ה-cookie הנדרש של ה-VPN.</string>
     <string name="endpoint_browser_navigation_failed">הניווט בדפדפן נכשל: %1$s</string>
     <string name="endpoint_browser_unavailable">אימות בדפדפן אינו זמין במכשיר הזה.</string>
+
+    <string name="netbird_devices">מכשירים</string>
+    <string name="netbird_networks">רשתות</string>
+    <string name="netbird_addresses">כתובות NetBird</string>
+    <string name="netbird_idle">לא פעיל</string>
+    <string name="netbird_relayed">חיבור דרך ממסר</string>
+    <string name="netbird_relay_server">שרת ממסר</string>
 </resources>

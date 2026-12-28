@@ -39,6 +39,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavController
 import io.nekohasekai.libbox.VPNEndpointStatus
 import io.nekohasekai.libbox.VPNTunnelInfo
@@ -76,13 +77,17 @@ fun VPNEndpointScreen(navController: NavController, viewModel: VPNStatusViewMode
             .padding(LocalScaffoldPadding.current)
             .padding(vertical = 8.dp),
     ) {
-        VPNSection(R.string.endpoint_status) {
-            VPNSectionContent {
-                VPNStatusRows(endpoint)
-                if (endpoint.hasTunnelInfo) TunnelInfo(endpoint.tunnelInfo)
+        if (endpoint.endpointType == "netbird") {
+            NetBirdEndpointContent(navController, viewModel(), viewModel, endpoint)
+        } else {
+            VPNSection(R.string.endpoint_status) {
+                VPNSectionContent {
+                    VPNStatusRows(endpoint)
+                    if (endpoint.hasTunnelInfo) TunnelInfo(endpoint.tunnelInfo)
+                }
             }
+            VPNAuthentication(viewModel, endpoint)
         }
-        VPNAuthentication(viewModel, endpoint)
         Spacer(modifier = Modifier.height(24.dp))
     }
 }

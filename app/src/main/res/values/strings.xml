@@ -753,4 +753,12 @@
     <string name="endpoint_browser_cookie_missing">Browser authentication completed without the required VPN cookie.</string>
     <string name="endpoint_browser_navigation_failed">Browser navigation failed: %1$s</string>
     <string name="endpoint_browser_unavailable">Browser authentication is unavailable on this device.</string>
+
+    <string name="netbird_devices">Devices</string>
+    <string name="netbird_networks">Networks</string>
+    <string name="netbird_addresses">NetBird Addresses</string>
+    <string name="netbird_fqdn" translatable="false">FQDN</string>
+    <string name="netbird_idle">Idle</string>
+    <string name="netbird_relayed">Relayed connection</string>
+    <string name="netbird_relay_server">Relay server</string>
 </resources>

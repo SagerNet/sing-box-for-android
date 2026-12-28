@@ -737,4 +737,11 @@
     <string name="endpoint_browser_cookie_missing">Selaintodennus valmistui ilman vaadittua VPN-evästettä.</string>
     <string name="endpoint_browser_navigation_failed">Selaimen siirtyminen epäonnistui: %1$s</string>
     <string name="endpoint_browser_unavailable">Selaintodennus ei ole käytettävissä tällä laitteella.</string>
+
+    <string name="netbird_devices">Laitteet</string>
+    <string name="netbird_networks">Verkot</string>
+    <string name="netbird_addresses">NetBird-osoitteet</string>
+    <string name="netbird_idle">Joutokäynti</string>
+    <string name="netbird_relayed">Välitetty yhteys</string>
+    <string name="netbird_relay_server">Välityspalvelin</string>
 </resources>

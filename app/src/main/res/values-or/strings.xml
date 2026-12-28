@@ -737,4 +737,11 @@
     <string name="endpoint_browser_cookie_missing">ଆବଶ‍୍ୟକ VPN କୁକି ବିନା ବ୍ରାଉଜର୍ ପ୍ରମାଣୀକରଣ ସମ୍ପୂର୍ଣ୍ଣ ହେଲା।</string>
     <string name="endpoint_browser_navigation_failed">ବ୍ରାଉଜର୍ ନେଭିଗେସନ୍ ବିଫଳ: %1$s</string>
     <string name="endpoint_browser_unavailable">ଏହି ଡିଭାଇସ୍‌ରେ ବ୍ରାଉଜର୍ ପ୍ରମାଣୀକରଣ ଉପଲବ୍ଧ ନାହିଁ।</string>
+
+    <string name="netbird_devices">ଡିଭାଇସ୍</string>
+    <string name="netbird_networks">ନେଟ୍‌ୱର୍କ୍‌ଗୁଡ଼ିକ</string>
+    <string name="netbird_addresses">NetBird ଠିକଣା</string>
+    <string name="netbird_idle">ନିଷ୍କ୍ରିୟ</string>
+    <string name="netbird_relayed">ରିଲେ ସଂଯୋଗ</string>
+    <string name="netbird_relay_server">ରିଲେ ସର୍ଭର୍</string>
 </resources>

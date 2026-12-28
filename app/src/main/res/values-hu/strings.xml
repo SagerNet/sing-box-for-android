@@ -737,4 +737,11 @@
     <string name="endpoint_browser_cookie_missing">A böngészős hitelesítés a szükséges VPN-cookie nélkül fejeződött be.</string>
     <string name="endpoint_browser_navigation_failed">A böngészőben történő navigáció sikertelen: %1$s</string>
     <string name="endpoint_browser_unavailable">A böngészős hitelesítés nem érhető el ezen az eszközön.</string>
+
+    <string name="netbird_devices">Eszközök</string>
+    <string name="netbird_networks">Hálózatok</string>
+    <string name="netbird_addresses">NetBird-címek</string>
+    <string name="netbird_idle">Tétlen</string>
+    <string name="netbird_relayed">Továbbított kapcsolat</string>
+    <string name="netbird_relay_server">Továbbítószerver</string>
 </resources>

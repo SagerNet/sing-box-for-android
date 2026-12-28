@@ -737,4 +737,11 @@
     <string name="endpoint_browser_cookie_missing">ಅಗತ್ಯವಿರುವ VPN ಕುಕೀ ಇಲ್ಲದೆ ಬ್ರೌಸರ್ ದೃಢೀಕರಣ ಪೂರ್ಣಗೊಂಡಿದೆ.</string>
     <string name="endpoint_browser_navigation_failed">ಬ್ರೌಸರ್ ನ್ಯಾವಿಗೇಶನ್ ವಿಫಲವಾಗಿದೆ: %1$s</string>
     <string name="endpoint_browser_unavailable">ಈ ಸಾಧನದಲ್ಲಿ ಬ್ರೌಸರ್ ದೃಢೀಕರಣ ಲಭ್ಯವಿಲ್ಲ.</string>
+
+    <string name="netbird_devices">ಸಾಧನಗಳು</string>
+    <string name="netbird_networks">ನೆಟ್‌ವರ್ಕ್‌ಗಳು</string>
+    <string name="netbird_addresses">NetBird ವಿಳಾಸಗಳು</string>
+    <string name="netbird_idle">ನಿಷ್ಕ್ರಿಯ</string>
+    <string name="netbird_relayed">ರಿಲೇ ಕನೆಕ್ಷನ್</string>
+    <string name="netbird_relay_server">ರಿಲೇ ಸರ್ವರ್</string>
 </resources>

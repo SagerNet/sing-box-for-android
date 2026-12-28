@@ -708,6 +708,13 @@
     <string name="endpoint_browser_navigation_failed">浏览器导航失败：%1$s</string>
     <string name="endpoint_browser_unavailable">此设备无法使用浏览器认证。</string>
 
+    <string name="netbird_devices">设备</string>
+    <string name="netbird_networks">网络</string>
+    <string name="netbird_addresses">NetBird 地址</string>
+    <string name="netbird_idle">空闲</string>
+    <string name="netbird_relayed">中继连接</string>
+    <string name="netbird_relay_server">中继服务器</string>
+
     <!-- Taildrop -->
     <plurals name="taildrop_file_count">
         <item quantity="other">%1$d 个文件</item>

@@ -737,4 +737,11 @@
     <string name="endpoint_browser_cookie_missing">Браузер аутентификациясы қажетті VPN cookie файлынсыз аяқталды.</string>
     <string name="endpoint_browser_navigation_failed">Браузерде өту мүмкін болмады: %1$s</string>
     <string name="endpoint_browser_unavailable">Бұл құрылғыда браузер аутентификациясы қолжетімсіз.</string>
+
+    <string name="netbird_devices">Құрылғылар</string>
+    <string name="netbird_networks">Желілер</string>
+    <string name="netbird_addresses">NetBird мекенжайлары</string>
+    <string name="netbird_idle">Бос күйде</string>
+    <string name="netbird_relayed">Ретрансляция арқылы қосылым</string>
+    <string name="netbird_relay_server">Ретрансляция сервері</string>
 </resources>

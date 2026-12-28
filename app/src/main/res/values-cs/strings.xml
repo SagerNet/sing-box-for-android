@@ -749,4 +749,11 @@
     <string name="endpoint_browser_cookie_missing">Ověření v prohlížeči bylo dokončeno bez požadovaného souboru cookie VPN.</string>
     <string name="endpoint_browser_navigation_failed">Navigace v prohlížeči selhala: %1$s</string>
     <string name="endpoint_browser_unavailable">Ověření v prohlížeči není na tomto zařízení k dispozici.</string>
+
+    <string name="netbird_devices">Zařízení</string>
+    <string name="netbird_networks">Sítě</string>
+    <string name="netbird_addresses">Adresy NetBird</string>
+    <string name="netbird_idle">Nečinné</string>
+    <string name="netbird_relayed">Připojení přes relay</string>
+    <string name="netbird_relay_server">Relay server</string>
 </resources>

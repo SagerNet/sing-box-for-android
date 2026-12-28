@@ -731,4 +731,11 @@
     <string name="endpoint_browser_cookie_missing">Autentikasi browser selesai tanpa cookie VPN yang diperlukan.</string>
     <string name="endpoint_browser_navigation_failed">Navigasi browser gagal: %1$s</string>
     <string name="endpoint_browser_unavailable">Autentikasi browser tidak tersedia di perangkat ini.</string>
+
+    <string name="netbird_devices">Perangkat</string>
+    <string name="netbird_networks">Jaringan</string>
+    <string name="netbird_addresses">Alamat NetBird</string>
+    <string name="netbird_idle">Siaga</string>
+    <string name="netbird_relayed">Koneksi melalui relai</string>
+    <string name="netbird_relay_server">Server relai</string>
 </resources>

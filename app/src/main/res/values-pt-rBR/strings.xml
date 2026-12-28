@@ -743,4 +743,11 @@
     <string name="endpoint_browser_cookie_missing">A autenticação pelo navegador foi concluída sem o cookie de VPN necessário.</string>
     <string name="endpoint_browser_navigation_failed">Falha na navegação do navegador: %1$s</string>
     <string name="endpoint_browser_unavailable">A autenticação pelo navegador não está disponível neste dispositivo.</string>
+
+    <string name="netbird_devices">Dispositivos</string>
+    <string name="netbird_networks">Redes</string>
+    <string name="netbird_addresses">Endereços do NetBird</string>
+    <string name="netbird_idle">Ocioso</string>
+    <string name="netbird_relayed">Conexão retransmitida</string>
+    <string name="netbird_relay_server">Servidor de retransmissão</string>
 </resources>

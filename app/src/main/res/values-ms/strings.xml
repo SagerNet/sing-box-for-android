@@ -731,4 +731,11 @@
     <string name="endpoint_browser_cookie_missing">Pengesahan pelayar selesai tanpa kuki VPN yang diperlukan.</string>
     <string name="endpoint_browser_navigation_failed">Navigasi pelayar gagal: %1$s</string>
     <string name="endpoint_browser_unavailable">Pengesahan pelayar tidak tersedia pada peranti ini.</string>
+
+    <string name="netbird_devices">Peranti</string>
+    <string name="netbird_networks">Rangkaian</string>
+    <string name="netbird_addresses">Alamat NetBird</string>
+    <string name="netbird_idle">Melahu</string>
+    <string name="netbird_relayed">Sambungan geganti</string>
+    <string name="netbird_relay_server">Pelayan geganti</string>
 </resources>

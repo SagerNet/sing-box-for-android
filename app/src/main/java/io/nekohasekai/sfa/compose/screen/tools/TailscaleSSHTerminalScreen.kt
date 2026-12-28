@@ -89,11 +89,17 @@ fun TailscaleSSHTerminalScreen(
 
     val terminalState = rememberGhosttyTerminalState()
 
-    LaunchedEffect(Unit) {
+    val tailscaleState by tailscaleViewModel.uiState.collectAsState()
+    val stopped = tailscaleState.endpoints.filter { it.backendState == "Stopped" }.map { it.endpointTag }
+    LaunchedEffect(stopped) {
         val pending = sharedViewModel.consumePendingSession()
-        if (pending != null) {
+        if (pending != null && pending.endpointTag !in stopped) {
             sessionStore.addSession(pending)
         }
+        for (session in sessionStore.state.value.sessions) {
+            if (session.presentedSession.endpointTag in stopped) sessionStore.removeSession(session.id)
+        }
+        if (sessionStore.state.value.activeSession == null) navController.navigateUp()
     }
 
     val activeSession = state.activeSession
@@ -101,7 +107,6 @@ fun TailscaleSSHTerminalScreen(
     var showSessionMenu by remember { mutableStateOf(false) }
     var expandedNewSession by remember { mutableStateOf(false) }
 
-    val tailscaleState by tailscaleViewModel.uiState.collectAsState()
     val quickConnectPeerIDs = Settings.tailscaleSSHQuickConnectPeers
     val activePeerAddress = activeSession?.presentedSession?.peerAddress
     val activeEndpointTag = activeSession?.presentedSession?.endpointTag
@@ -109,9 +114,7 @@ fun TailscaleSSHTerminalScreen(
         tailscaleState.endpoints.flatMap { endpoint ->
             endpoint.userGroups.flatMap { group ->
                 group.peers.filter { peer ->
-                    peer.online && peer.sshHostKeys.isNotEmpty() &&
-                        peer.tailscaleIPs.isNotEmpty() &&
-                        peer.id != endpoint.selfPeer?.id &&
+                    endpoint.canSSH(peer) &&
                         quickConnectPeerIDs.contains(peer.stableID) &&
                         !(endpoint.endpointTag == activeEndpointTag && peer.tailscaleIPs.firstOrNull() == activePeerAddress)
                 }.map { peer -> peer to endpoint.endpointTag }

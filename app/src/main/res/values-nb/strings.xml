@@ -737,4 +737,11 @@
     <string name="endpoint_browser_cookie_missing">Autentiseringen i nettleseren ble fullført uten den nødvendige VPN-informasjonskapselen.</string>
     <string name="endpoint_browser_navigation_failed">Navigeringen i nettleseren mislyktes: %1$s</string>
     <string name="endpoint_browser_unavailable">Autentisering i nettleser er ikke tilgjengelig på denne enheten.</string>
+
+    <string name="netbird_devices">Enheter</string>
+    <string name="netbird_networks">Nettverk</string>
+    <string name="netbird_addresses">NetBird-adresser</string>
+    <string name="netbird_idle">Inaktiv</string>
+    <string name="netbird_relayed">Tilkobling via relé</string>
+    <string name="netbird_relay_server">Reléserver</string>
 </resources>

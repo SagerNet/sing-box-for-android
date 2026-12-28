@@ -737,4 +737,11 @@
     <string name="endpoint_browser_cookie_missing">احراز هویت مرورگر تکمیل شد، اما کوکی VPN موردنیاز دریافت نشد.</string>
     <string name="endpoint_browser_navigation_failed">پیمایش مرورگر ناموفق بود: %1$s</string>
     <string name="endpoint_browser_unavailable">احراز هویت مرورگر در این دستگاه در دسترس نیست.</string>
+
+    <string name="netbird_devices">دستگاه‌ها</string>
+    <string name="netbird_networks">شبکه‌ها</string>
+    <string name="netbird_addresses">آدرس‌های NetBird</string>
+    <string name="netbird_idle">بیکار</string>
+    <string name="netbird_relayed">اتصال رله‌شده</string>
+    <string name="netbird_relay_server">سرور رله</string>
 </resources>

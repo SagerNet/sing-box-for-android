@@ -19,6 +19,7 @@ import androidx.compose.material.icons.filled.Terminal
 import androidx.compose.material.icons.filled.Usb
 import androidx.compose.material.icons.outlined.Bolt
 import androidx.compose.material.icons.outlined.BugReport
+import androidx.compose.material.icons.outlined.DeviceHub
 import androidx.compose.material.icons.outlined.Hub
 import androidx.compose.material.icons.outlined.Memory
 import androidx.compose.material.icons.outlined.NetworkCheck
@@ -145,13 +146,10 @@ fun ToolsScreen(
                 val endpoints = tailscaleEndpoints
                 endpoints.forEachIndexed { index, endpoint ->
                     val shape = endpointRowShape(index, endpointRowCount)
-                    var showSSHMenu by remember { mutableStateOf(false) }
                     val sshPeers = remember(endpoint) {
-                        endpoint.userGroups.flatMap { it.peers }.filter { peer ->
-                            peer.online && peer.sshHostKeys.isNotEmpty() &&
-                                peer.tailscaleIPs.isNotEmpty() && peer.id != endpoint.selfPeer?.id
-                        }
+                        endpoint.userGroups.flatMap { it.peers }.filter(endpoint::canSSH)
                     }
+                    var showSSHMenu by remember(endpoint.endpointTag, sshPeers.isNotEmpty()) { mutableStateOf(false) }
                     Box {
                         ListItem(
                             headlineContent = {
@@ -172,7 +170,9 @@ fun ToolsScreen(
                                 )
                             },
                             trailingContent = {
-                                if (taildropSendSessions.any { it.endpointTag == endpoint.endpointTag && it.errorMessage != null }) {
+                                if (endpoint.backendState == "Stopped") {
+                                    Text(endpoint.stateText)
+                                } else if (taildropSendSessions.any { it.endpointTag == endpoint.endpointTag && it.errorMessage != null }) {
                                     Badge(containerColor = MaterialTheme.colorScheme.error) {
                                         Text("!")
                                     }
@@ -243,17 +243,22 @@ fun ToolsScreen(
                         }
                     }
                 }
-                vpnState.endpoints.forEachIndexed { index, endpoint ->
+                vpnState.endpoints.sortedByDescending { it.endpointType == "netbird" }.forEachIndexed { index, endpoint ->
                     ListItem(
                         headlineContent = {
                             Text(vpnState.title(endpoint), style = MaterialTheme.typography.bodyLarge)
                         },
                         leadingContent = {
                             Icon(
-                                imageVector = Icons.Outlined.Route,
+                                imageVector = if (endpoint.endpointType == "netbird") Icons.Outlined.DeviceHub else Icons.Outlined.Route,
                                 contentDescription = null,
                                 tint = MaterialTheme.colorScheme.primary,
                             )
+                        },
+                        trailingContent = {
+                            if (endpoint.endpointType == "netbird" && endpoint.state == "suspended") {
+                                Text(endpoint.stateText)
+                            }
                         },
                         modifier = Modifier
                             .clip(endpointRowShape(tailscaleEndpoints.size + index, endpointRowCount))

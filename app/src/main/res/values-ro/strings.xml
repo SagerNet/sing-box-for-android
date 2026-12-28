@@ -743,4 +743,11 @@
     <string name="endpoint_browser_cookie_missing">Autentificarea prin browser s-a încheiat fără cookie-ul VPN necesar.</string>
     <string name="endpoint_browser_navigation_failed">Navigarea în browser nu a reușit: %1$s</string>
     <string name="endpoint_browser_unavailable">Autentificarea prin browser nu este disponibilă pe acest dispozitiv.</string>
+
+    <string name="netbird_devices">Dispozitive</string>
+    <string name="netbird_networks">Rețele</string>
+    <string name="netbird_addresses">Adrese NetBird</string>
+    <string name="netbird_idle">Inactiv</string>
+    <string name="netbird_relayed">Conexiune retransmisă</string>
+    <string name="netbird_relay_server">Server releu</string>
 </resources>

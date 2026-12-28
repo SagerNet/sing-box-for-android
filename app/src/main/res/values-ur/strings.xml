@@ -737,4 +737,11 @@
     <string name="endpoint_browser_cookie_missing">براؤزر تصدیق مطلوبہ VPN کوکی کے بغیر مکمل ہوئی۔</string>
     <string name="endpoint_browser_navigation_failed">براؤزر نیویگیشن ناکام ہو گئی: %1$s</string>
     <string name="endpoint_browser_unavailable">اس ڈیوائس پر براؤزر تصدیق دستیاب نہیں ہے۔</string>
+
+    <string name="netbird_devices">ڈیوائس</string>
+    <string name="netbird_networks">نیٹ ورکس</string>
+    <string name="netbird_addresses">NetBird پتے</string>
+    <string name="netbird_idle">غیر مصروف</string>
+    <string name="netbird_relayed">ریلے شدہ کنکشن</string>
+    <string name="netbird_relay_server">ریلے سرور</string>
 </resources>

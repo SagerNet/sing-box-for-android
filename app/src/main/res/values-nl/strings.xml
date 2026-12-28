@@ -737,4 +737,11 @@
     <string name="endpoint_browser_cookie_missing">Browserauthenticatie is voltooid zonder de vereiste VPN-cookie.</string>
     <string name="endpoint_browser_navigation_failed">Browsernavigatie mislukt: %1$s</string>
     <string name="endpoint_browser_unavailable">Browserauthenticatie is niet beschikbaar op dit apparaat.</string>
+
+    <string name="netbird_devices">Apparaten</string>
+    <string name="netbird_networks">Netwerken</string>
+    <string name="netbird_addresses">NetBird-adressen</string>
+    <string name="netbird_idle">Inactief</string>
+    <string name="netbird_relayed">Verbinding via relay</string>
+    <string name="netbird_relay_server">Relayserver</string>
 </resources>

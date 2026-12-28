@@ -737,4 +737,11 @@
     <string name="endpoint_browser_cookie_missing">आवश्यक VPN कुकीशिवाय ब्राउझर प्रमाणीकरण पूर्ण झाले.</string>
     <string name="endpoint_browser_navigation_failed">ब्राउझर नेव्हिगेशन अयशस्वी : %1$s</string>
     <string name="endpoint_browser_unavailable">या डिव्हाइसवर ब्राउझर प्रमाणीकरण उपलब्ध नाही.</string>
+
+    <string name="netbird_devices">डिव्हाइस</string>
+    <string name="netbird_networks">नेटवर्क</string>
+    <string name="netbird_addresses">NetBird पत्ते</string>
+    <string name="netbird_idle">निष्क्रिय</string>
+    <string name="netbird_relayed">रिले कनेक्शन</string>
+    <string name="netbird_relay_server">रिले सर्व्हर</string>
 </resources>

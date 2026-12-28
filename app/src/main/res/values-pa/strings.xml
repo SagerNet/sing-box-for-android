@@ -737,4 +737,11 @@
     <string name="endpoint_browser_cookie_missing">ਬ੍ਰਾਊਜ਼ਰ ਪ੍ਰਮਾਣੀਕਰਨ ਲੋੜੀਂਦੀ VPN ਕੂਕੀ ਤੋਂ ਬਿਨਾਂ ਪੂਰਾ ਹੋਇਆ।</string>
     <string name="endpoint_browser_navigation_failed">ਬ੍ਰਾਊਜ਼ਰ ਨੈਵੀਗੇਸ਼ਨ ਅਸਫਲ: %1$s</string>
     <string name="endpoint_browser_unavailable">ਇਸ ਡੀਵਾਈਸ ʼਤੇ ਬ੍ਰਾਊਜ਼ਰ ਪ੍ਰਮਾਣੀਕਰਨ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।</string>
+
+    <string name="netbird_devices">ਡੀਵਾਈਸ</string>
+    <string name="netbird_networks">ਨੈੱਟਵਰਕ</string>
+    <string name="netbird_addresses">NetBird ਪਤੇ</string>
+    <string name="netbird_idle">ਵਿਹਲਾ</string>
+    <string name="netbird_relayed">ਰਿਲੇ ਕਨੈਕਸ਼ਨ</string>
+    <string name="netbird_relay_server">ਰਿਲੇ ਸਰਵਰ</string>
 </resources>

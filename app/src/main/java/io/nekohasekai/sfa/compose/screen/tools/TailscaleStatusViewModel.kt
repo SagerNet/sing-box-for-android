@@ -60,6 +60,14 @@ data class TailscaleEndpointData(
 ) {
     val taildropFileCount: Int get() = waitingFileCount + receivingFileCount
 
+    fun peer(id: String): TailscalePeerData? {
+        if (selfPeer?.id == id) return selfPeer
+        return userGroups.firstNotNullOfOrNull { group -> group.peers.firstOrNull { it.id == id } }
+    }
+
+    fun canSSH(peer: TailscalePeerData): Boolean = backendState == "Running" && peer.online &&
+        peer.sshHostKeys.isNotEmpty() && peer.tailscaleIPs.isNotEmpty() && peer.id != selfPeer?.id
+
     val hasExitNodeCandidates: Boolean
         get() {
             if (exitNode != null) return true
@@ -168,18 +176,6 @@ class TailscaleStatusViewModel : BaseViewModel<TailscaleStatusState, Nothing>() 
             sendErrorMessage(e.message ?: "reauthenticate failed")
             false
         }
-    }
-
-    fun endpoint(tag: String): TailscaleEndpointData? = currentState.endpoints.firstOrNull { it.endpointTag == tag }
-
-    fun peer(endpointTag: String, peerId: String): TailscalePeerData? {
-        val ep = endpoint(endpointTag) ?: return null
-        if (ep.selfPeer?.id == peerId) return ep.selfPeer
-        for (group in ep.userGroups) {
-            val found = group.peers.firstOrNull { it.id == peerId }
-            if (found != null) return found
-        }
-        return null
     }
 
     override fun onCleared() {

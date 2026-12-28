@@ -737,4 +737,11 @@
     <string name="endpoint_browser_cookie_missing">Удостоверяването чрез браузър завърши без необходимата бисквитка за VPN.</string>
     <string name="endpoint_browser_navigation_failed">Неуспешна навигация в браузъра: %1$s</string>
     <string name="endpoint_browser_unavailable">Удостоверяването чрез браузър не е налично на това устройство.</string>
+
+    <string name="netbird_devices">Устройства</string>
+    <string name="netbird_networks">Мрежи</string>
+    <string name="netbird_addresses">Адреси в NetBird</string>
+    <string name="netbird_idle">Неактивно</string>
+    <string name="netbird_relayed">Връзка през ретранслатор</string>
+    <string name="netbird_relay_server">Сървър за ретранслиране</string>
 </resources>

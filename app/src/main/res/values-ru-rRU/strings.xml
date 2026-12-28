@@ -724,6 +724,13 @@
     <string name="endpoint_browser_navigation_failed">Ошибка перехода в браузере: %1$s</string>
     <string name="endpoint_browser_unavailable">Аутентификация в браузере недоступна на этом устройстве.</string>
 
+    <string name="netbird_devices">Устройства</string>
+    <string name="netbird_networks">Сети</string>
+    <string name="netbird_addresses">Адреса NetBird</string>
+    <string name="netbird_idle">В режиме ожидания</string>
+    <string name="netbird_relayed">Соединение через ретранслятор</string>
+    <string name="netbird_relay_server">Сервер-ретранслятор</string>
+
     <!-- Taildrop -->
     <plurals name="taildrop_file_count">
         <item quantity="one">%1$d файл</item>

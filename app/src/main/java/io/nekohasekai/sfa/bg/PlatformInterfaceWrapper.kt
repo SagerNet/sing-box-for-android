@@ -337,7 +337,7 @@ interface PlatformInterfaceWrapper : PlatformInterface {
         RootClient.lookupSFTPServer()
     }
 
-    override fun tailscaleHostname(): String = Settings.Global.getString(
+    override fun deviceHostname(): String = Settings.Global.getString(
         Application.application.contentResolver,
         Settings.Global.DEVICE_NAME,
     )?.takeIf { it.isNotBlank() }
