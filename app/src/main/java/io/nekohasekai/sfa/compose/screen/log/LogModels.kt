@@ -20,6 +20,7 @@ enum class LogLevel(val label: String, val priority: Int) {
 }
 
 data class LogUiState(
+    val hasRawLogs: Boolean = false,
     val logs: List<ProcessedLogEntry> = emptyList(),
     val isConnected: Boolean = false,
     val serviceStatus: Status = Status.Stopped,

@@ -24,9 +24,9 @@ class HookLogViewModel : BaseLogViewModel() {
             if (result.failure != null) {
                 val detail = buildErrorMessage(context, result)
                 allLogs.clear()
+                updateDisplayedLogs()
                 _uiState.update {
                     it.copy(
-                        logs = emptyList(),
                         isConnected = false,
                         errorTitle = context.getString(R.string.error_title),
                         errorMessage = detail,
@@ -39,7 +39,6 @@ class HookLogViewModel : BaseLogViewModel() {
             allLogs.addAll(logs)
             _uiState.update {
                 it.copy(
-                    logs = emptyList(),
                     isConnected = true,
                     errorTitle = null,
                     errorMessage = null,

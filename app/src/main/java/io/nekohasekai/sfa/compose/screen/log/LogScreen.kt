@@ -62,6 +62,7 @@ import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.MenuDefaults
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -130,6 +131,7 @@ fun LogScreen(
 ) {
     val resolvedViewModel = viewModel ?: viewModel<LogViewModel>()
     val uiState by resolvedViewModel.uiState.collectAsState()
+    val hasVisibleLogs = uiState.logs.isNotEmpty()
     val context = LocalContext.current
     val windowSizeClass = currentWindowAdaptiveInfo().windowSizeClass
     val isTablet = windowSizeClass.isWidthAtLeastBreakpointCompat(WindowSizeClassCompat.WIDTH_DP_MEDIUM_LOWER_BOUND)
@@ -156,7 +158,10 @@ fun LogScreen(
             actions = {
                 if (!uiState.isSelectionMode) {
                     if (showPause) {
-                        IconButton(onClick = { resolvedViewModel.togglePause() }) {
+                        IconButton(
+                            onClick = { resolvedViewModel.togglePause() },
+                            enabled = uiState.hasRawLogs,
+                        ) {
                             Icon(
                                 imageVector =
                                 if (uiState.isPaused) {
@@ -329,19 +334,16 @@ fun LogScreen(
                             IconButton(
                                 onClick = {
                                     val selectedText = resolvedViewModel.getSelectedLogsText()
-                                    if (selectedText.isNotEmpty()) {
-                                        val clipLabel = resolvedTitle
-                                        val clip = ClipData.newPlainText(clipLabel, selectedText)
-                                        Application.clipboard.setPrimaryClip(clip)
-                                        Toast.makeText(
-                                            context,
-                                            context.getString(R.string.copied_to_clipboard),
-                                            Toast.LENGTH_SHORT,
-                                        ).show()
-                                        resolvedViewModel.clearSelection()
-                                    }
+                                    val clip = ClipData.newPlainText(resolvedTitle, selectedText)
+                                    Application.clipboard.setPrimaryClip(clip)
+                                    Toast.makeText(
+                                        context,
+                                        context.getString(R.string.copied_to_clipboard),
+                                        Toast.LENGTH_SHORT,
+                                    ).show()
+                                    resolvedViewModel.clearSelection()
                                 },
-                                enabled = uiState.selectedLogIndices.isNotEmpty(),
+                                enabled = hasVisibleLogs && uiState.selectedLogIndices.isNotEmpty(),
                             ) {
                                 Icon(
                                     imageVector = Icons.Default.ContentCopy,
@@ -478,7 +480,7 @@ fun LogScreen(
                         )
                     }
                 }
-            } else if (uiState.logs.isEmpty()) {
+            } else if (!hasVisibleLogs) {
                 Box(
                     modifier = Modifier.fillMaxSize(),
                     contentAlignment = Alignment.Center,
@@ -673,8 +675,10 @@ fun LogScreen(
                     HorizontalDivider(modifier = Modifier.padding(vertical = 8.dp))
                 }
 
-                // Save section with nested items
+                val exportColors = MenuDefaults.itemColors(leadingIconColor = MaterialTheme.colorScheme.primary)
                 DropdownMenuItem(
+                    enabled = hasVisibleLogs,
+                    colors = exportColors,
                     text = {
                         Text(
                             text = stringResource(R.string.save),
@@ -686,7 +690,6 @@ fun LogScreen(
                         Icon(
                             imageVector = Icons.Default.Save,
                             contentDescription = null,
-                            tint = MaterialTheme.colorScheme.primary,
                         )
                     },
                     trailingIcon = {
@@ -706,27 +709,20 @@ fun LogScreen(
                 if (expandedSave) {
                     // Copy to Clipboard
                     DropdownMenuItem(
+                        enabled = hasVisibleLogs,
+                        colors = exportColors,
                         text = {
                             Text(text = stringResource(R.string.save_to_clipboard))
                         },
                         onClick = {
                             val logsText = resolvedViewModel.getAllLogsText()
-                            if (logsText.isNotEmpty()) {
-                                val clip =
-                                    ClipData.newPlainText(resolvedTitle, logsText)
-                                Application.clipboard.setPrimaryClip(clip)
-                                Toast.makeText(
-                                    context,
-                                    context.getString(R.string.logs_copied_to_clipboard),
-                                    Toast.LENGTH_SHORT,
-                                ).show()
-                            } else {
-                                Toast.makeText(
-                                    context,
-                                    context.getString(R.string.no_logs_to_copy),
-                                    Toast.LENGTH_SHORT,
-                                ).show()
-                            }
+                            val clip = ClipData.newPlainText(resolvedTitle, logsText)
+                            Application.clipboard.setPrimaryClip(clip)
+                            Toast.makeText(
+                                context,
+                                context.getString(R.string.logs_copied_to_clipboard),
+                                Toast.LENGTH_SHORT,
+                            ).show()
                             resolvedViewModel.toggleOptionsMenu()
                             expandedSave = false
                         },
@@ -734,7 +730,6 @@ fun LogScreen(
                             Icon(
                                 imageVector = Icons.Default.ContentCopy,
                                 contentDescription = null,
-                                tint = MaterialTheme.colorScheme.primary,
                                 modifier = Modifier.padding(start = 24.dp),
                             )
                         },
@@ -742,6 +737,8 @@ fun LogScreen(
 
                     // Save to File
                     DropdownMenuItem(
+                        enabled = hasVisibleLogs,
+                        colors = exportColors,
                         text = {
                             Text(text = stringResource(R.string.save_to_file))
                         },
@@ -759,7 +756,6 @@ fun LogScreen(
                             Icon(
                                 imageVector = Icons.Default.Save,
                                 contentDescription = null,
-                                tint = MaterialTheme.colorScheme.primary,
                                 modifier = Modifier.padding(start = 24.dp),
                             )
                         },
@@ -767,45 +763,39 @@ fun LogScreen(
 
                     // Share as File
                     DropdownMenuItem(
+                        enabled = hasVisibleLogs,
+                        colors = exportColors,
                         text = {
                             Text(text = stringResource(R.string.menu_share))
                         },
                         onClick = {
                             val logsText = resolvedViewModel.getAllLogsText()
-                            if (logsText.isNotEmpty()) {
-                                coroutineScope.launch {
-                                    try {
-                                        val uri = withContext(Dispatchers.IO) {
-                                            val logsDir = File(context.cacheDir, "logs").also { it.mkdirs() }
-                                            val timestamp = SimpleDateFormat("yyyyMMdd_HHmmss", Locale.getDefault()).format(Date())
-                                            val logFile = File(logsDir, "${saveFilePrefix}_$timestamp.txt")
-                                            logFile.writeText(logsText)
-                                            FileProvider.getUriForFile(context, "${context.packageName}.cache", logFile)
-                                        }
-                                        val shareIntent = Intent(Intent.ACTION_SEND).apply {
-                                            type = "text/plain"
-                                            putExtra(Intent.EXTRA_STREAM, uri)
-                                            addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
-                                        }
-                                        context.startActivity(
-                                            Intent.createChooser(shareIntent, context.getString(R.string.intent_share_logs)),
-                                        )
-                                    } catch (exception: CancellationException) {
-                                        throw exception
-                                    } catch (exception: Exception) {
-                                        Toast.makeText(
-                                            context,
-                                            context.getString(R.string.failed_share_logs, exception.message),
-                                            Toast.LENGTH_SHORT,
-                                        ).show()
+                            coroutineScope.launch {
+                                try {
+                                    val uri = withContext(Dispatchers.IO) {
+                                        val logsDir = File(context.cacheDir, "logs").also { it.mkdirs() }
+                                        val timestamp = SimpleDateFormat("yyyyMMdd_HHmmss", Locale.getDefault()).format(Date())
+                                        val logFile = File(logsDir, "${saveFilePrefix}_$timestamp.txt")
+                                        logFile.writeText(logsText)
+                                        FileProvider.getUriForFile(context, "${context.packageName}.cache", logFile)
                                     }
+                                    val shareIntent = Intent(Intent.ACTION_SEND).apply {
+                                        type = "text/plain"
+                                        putExtra(Intent.EXTRA_STREAM, uri)
+                                        addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+                                    }
+                                    context.startActivity(
+                                        Intent.createChooser(shareIntent, context.getString(R.string.intent_share_logs)),
+                                    )
+                                } catch (exception: CancellationException) {
+                                    throw exception
+                                } catch (exception: Exception) {
+                                    Toast.makeText(
+                                        context,
+                                        context.getString(R.string.failed_share_logs, exception.message),
+                                        Toast.LENGTH_SHORT,
+                                    ).show()
                                 }
-                            } else {
-                                Toast.makeText(
-                                    context,
-                                    context.getString(R.string.no_logs_to_share),
-                                    Toast.LENGTH_SHORT,
-                                ).show()
                             }
                             resolvedViewModel.toggleOptionsMenu()
                             expandedSave = false
@@ -814,7 +804,6 @@ fun LogScreen(
                             Icon(
                                 imageVector = Icons.Default.Share,
                                 contentDescription = null,
-                                tint = MaterialTheme.colorScheme.primary,
                                 modifier = Modifier.padding(start = 24.dp),
                             )
                         },
@@ -874,7 +863,7 @@ fun LogScreen(
             // Scroll to bottom FAB
             // Use fade animation on API 23 to avoid OpenGLRenderer crash with scale transforms
             AnimatedVisibility(
-                visible = !isAtBottom && !uiState.isSelectionMode && uiState.logs.isNotEmpty(),
+                visible = !isAtBottom && !uiState.isSelectionMode && hasVisibleLogs,
                 enter = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) scaleIn() else fadeIn(),
                 exit = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) scaleOut() else fadeOut(),
             ) {
