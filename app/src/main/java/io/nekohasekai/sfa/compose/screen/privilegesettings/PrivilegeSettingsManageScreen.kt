@@ -373,6 +373,7 @@ fun PrivilegeSettingsManageScreen(
                         contentDescription = stringResource(R.string.search),
                     )
                 }
+                if (isLoading) return@TopAppBar
                 PrivilegeSettingsMenus(
                     sortMode = sortMode,
                     sortReverse = sortReverse,
