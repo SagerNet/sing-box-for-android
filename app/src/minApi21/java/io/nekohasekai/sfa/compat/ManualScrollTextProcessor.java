@@ -84,6 +84,7 @@ public class ManualScrollTextProcessor extends TextProcessor {
       case MotionEvent.ACTION_CANCEL:
         if (userDragging) {
           maybeRestoreSelection();
+          userDragging = false;
         } else {
           resumeAutoScroll();
         }
@@ -123,6 +124,8 @@ public class ManualScrollTextProcessor extends TextProcessor {
         setSelection(downSelectionStart, targetEnd);
         return;
       }
+    } else {
+      allowCursorAutoScroll = true;
     }
 
     downSelectionStart = selStart;
