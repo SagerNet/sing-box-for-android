@@ -88,6 +88,7 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import io.nekohasekai.sfa.R
 import io.nekohasekai.sfa.compat.ProfileCodeEditor
 import io.nekohasekai.sfa.compat.ProfileEditorColors
+import io.nekohasekai.sfa.compose.base.SelectableMessageDialog
 import io.nekohasekai.sfa.compose.topbar.LocalScaffoldPadding
 import io.nekohasekai.sfa.compose.topbar.OverrideTopBar
 import kotlinx.coroutines.delay
@@ -106,38 +107,10 @@ fun EditProfileContentScreen(
             factory = EditProfileContentViewModel.Factory(profileId, isReadOnly),
         )
     val uiState by viewModel.uiState.collectAsState()
-    val context = LocalContext.current
+    val originalContent = uiState.originalContent
+    val isBusy = uiState.isSaving || uiState.isFormatting
+    val canSave = uiState.hasUnsavedChanges && !isBusy
     var showUnsavedChangesDialog by remember { mutableStateOf(false) }
-    val searchFocusRequester = remember { FocusRequester() }
-    val focusManager = LocalFocusManager.current
-    val coroutineScope = rememberCoroutineScope()
-
-    // Handle error messages
-    LaunchedEffect(uiState.errorMessage) {
-        uiState.errorMessage?.let { message ->
-            Toast.makeText(context, message, Toast.LENGTH_LONG).show()
-            viewModel.clearError()
-        }
-    }
-
-    // Focus search field when search bar is shown
-    LaunchedEffect(uiState.showSearchBar) {
-        if (uiState.showSearchBar) {
-            searchFocusRequester.requestFocus()
-        }
-    }
-
-    // Handle save success message
-    LaunchedEffect(uiState.showSaveSuccessMessage) {
-        if (uiState.showSaveSuccessMessage) {
-            Toast.makeText(
-                context,
-                context.getString(R.string.success_configuration_saved),
-                Toast.LENGTH_SHORT,
-            ).show()
-            viewModel.clearSaveSuccessMessage()
-        }
-    }
 
     // Handle back press when there are unsaved changes (not in read-only mode)
     BackHandler(enabled = uiState.hasUnsavedChanges && !uiState.isReadOnly) {
@@ -181,6 +154,7 @@ fun EditProfileContentScreen(
                 }
             },
             actions = {
+                if (originalContent == null) return@TopAppBar
                 // Search/Collapse button (Ctrl/Cmd+F)
                 IconButton(
                     onClick = { viewModel.toggleSearchBar() },
@@ -206,13 +180,13 @@ fun EditProfileContentScreen(
                 if (!uiState.isReadOnly) {
                     IconButton(
                         onClick = { viewModel.saveConfiguration() },
-                        enabled = uiState.hasUnsavedChanges && !uiState.isLoading,
+                        enabled = canSave,
                     ) {
                         Icon(
                             imageVector = Icons.Default.Save,
                             contentDescription = stringResource(R.string.save),
                             tint =
-                            if (uiState.hasUnsavedChanges) {
+                            if (canSave) {
                                 MaterialTheme.colorScheme.primary
                             } else {
                                 MaterialTheme.colorScheme.onSurface.copy(alpha = 0.38f)
@@ -229,6 +203,48 @@ fun EditProfileContentScreen(
     }
 
     val scaffoldPadding = LocalScaffoldPadding.current
+    if (originalContent == null) {
+        val errorMessage = uiState.errorMessage
+        if (errorMessage == null) {
+            LinearProgressIndicator(modifier = modifier.fillMaxWidth().padding(scaffoldPadding))
+        } else {
+            SelectableMessageDialog(
+                title = stringResource(R.string.error_title),
+                message = errorMessage,
+                onDismiss = onNavigateBack,
+            )
+        }
+        return
+    }
+
+    val context = LocalContext.current
+    val searchFocusRequester = remember { FocusRequester() }
+    val focusManager = LocalFocusManager.current
+    val coroutineScope = rememberCoroutineScope()
+
+    LaunchedEffect(uiState.showSearchBar) {
+        if (uiState.showSearchBar) {
+            searchFocusRequester.requestFocus()
+        }
+    }
+
+    LaunchedEffect(uiState.showSaveSuccessMessage) {
+        if (uiState.showSaveSuccessMessage) {
+            Toast.makeText(
+                context,
+                context.getString(R.string.success_configuration_saved),
+                Toast.LENGTH_SHORT,
+            ).show()
+            viewModel.clearSaveSuccessMessage()
+        }
+    }
+
+    LaunchedEffect(uiState.errorMessage) {
+        uiState.errorMessage?.let { message ->
+            Toast.makeText(context, message, Toast.LENGTH_LONG).show()
+            viewModel.clearError()
+        }
+    }
 
     Column(
         modifier =
@@ -257,7 +273,7 @@ fun EditProfileContentScreen(
                         }
                         // Ctrl/Cmd+S - Save
                         modifierPressed && event.key == Key.S && !uiState.isReadOnly -> {
-                            if (uiState.hasUnsavedChanges && !uiState.isLoading) {
+                            if (canSave) {
                                 viewModel.saveConfiguration()
                             }
                             true
@@ -471,7 +487,7 @@ fun EditProfileContentScreen(
             var bottomBarHeight by remember { mutableIntStateOf(0) }
             AndroidView(
                 factory = { context ->
-                    ProfileCodeEditor(context).also { viewModel.attachEditor(it) }.view
+                    ProfileCodeEditor(context).also { viewModel.attachEditor(it, originalContent) }.view
                 },
                 update = { viewModel.applyEditorColors(editorColors) },
                 modifier =
@@ -490,7 +506,7 @@ fun EditProfileContentScreen(
             }
 
             // Simple loading indicator at the top
-            if (uiState.isLoading) {
+            if (isBusy) {
                 LinearProgressIndicator(
                     modifier =
                     Modifier
@@ -879,10 +895,5 @@ fun EditProfileContentScreen(
                 }
             },
         )
-    }
-
-    // Initial loading
-    LaunchedEffect(profileId) {
-        viewModel.loadConfiguration()
     }
 }
