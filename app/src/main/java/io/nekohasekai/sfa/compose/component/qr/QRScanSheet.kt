@@ -143,18 +143,20 @@ fun QRScanSheet(onDismiss: () -> Unit, onScanResult: (QRScanResult) -> Unit, vie
                                 showMenu = false
                             },
                         )
-                        DropdownMenuItem(
-                            text = {
-                                Text(
-                                    (if (uiState.torchEnabled) "✓ " else "   ") +
-                                        stringResource(R.string.profile_add_scan_enable_torch),
-                                )
-                            },
-                            onClick = {
-                                viewModel.toggleTorch()
-                                showMenu = false
-                            },
-                        )
+                        if (uiState.isCameraBound) {
+                            DropdownMenuItem(
+                                text = {
+                                    Text(
+                                        (if (uiState.torchEnabled) "✓ " else "   ") +
+                                            stringResource(R.string.profile_add_scan_enable_torch),
+                                    )
+                                },
+                                onClick = {
+                                    viewModel.toggleTorch()
+                                    showMenu = false
+                                },
+                            )
+                        }
                         if (uiState.vendorAnalyzerAvailable) {
                             DropdownMenuItem(
                                 text = {

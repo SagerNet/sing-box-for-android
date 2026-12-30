@@ -41,6 +41,7 @@ sealed class QRScanResult {
 
 data class QRScanUiState(
     val isLoading: Boolean = true,
+    val isCameraBound: Boolean = false,
     val useFrontCamera: Boolean = false,
     val torchEnabled: Boolean = false,
     val useVendorAnalyzer: Boolean = true,
@@ -182,7 +183,16 @@ class QRScanViewModel(application: Application) : AndroidViewModel(application) 
         camera = null
         lastRejectedQRCode = null
         resetQRSState()
-        _uiState.update { it.copy(errorMessage = null, result = null, cropArea = null, isLoading = true, torchEnabled = false) }
+        _uiState.update {
+            it.copy(
+                errorMessage = null,
+                result = null,
+                cropArea = null,
+                isLoading = true,
+                isCameraBound = false,
+                torchEnabled = false,
+            )
+        }
     }
 
     private fun bindCamera(lifecycleOwner: LifecycleOwner) {
@@ -191,6 +201,8 @@ class QRScanViewModel(application: Application) : AndroidViewModel(application) 
         val analysis = imageAnalysis ?: return
 
         provider.unbindAll()
+        camera = null
+        _uiState.update { it.copy(isCameraBound = false, torchEnabled = false) }
 
         val cameraSelector = if (_uiState.value.useFrontCamera) {
             CameraSelector.DEFAULT_FRONT_CAMERA
@@ -206,7 +218,7 @@ class QRScanViewModel(application: Application) : AndroidViewModel(application) 
                 analysis,
             )
             val maxZoom = camera?.cameraInfo?.zoomState?.value?.maxZoomRatio ?: 1f
-            _uiState.update { it.copy(maxZoomRatio = maxZoom, zoomRatio = 1f) }
+            _uiState.update { it.copy(isCameraBound = true, maxZoomRatio = maxZoom, zoomRatio = 1f) }
         } catch (e: Exception) {
             _uiState.update { it.copy(errorMessage = e.message, isLoading = false) }
         }
