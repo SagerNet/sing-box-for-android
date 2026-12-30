@@ -19,6 +19,9 @@ object AnsiColorUtils {
     private val logBlueLight = Color(0xFF5DADE2)
     private val logWhite = Color(0xFFECF0F1)
 
+    private val basicColors =
+        listOf(Color.Black, logRed, logGreen, logYellow, logBlue, logPurple, logBlueLight, logWhite)
+
     fun ansiToAnnotatedString(text: String): AnnotatedString {
         val cleanText = stripAnsi(text)
         val matches = ansiRegex.findAll(text).toList()
@@ -75,35 +78,20 @@ object AnsiColorUtils {
         var fontStyle: FontStyle? = null
         var textDecoration: TextDecoration? = null
 
-        colorCodes.forEach { codeStr ->
-            when (codeStr) {
+        var index = 0
+        while (index < colorCodes.size) {
+            when (val codeStr = colorCodes[index]) {
                 "0" -> return null // Reset
                 "1" -> fontWeight = FontWeight.Bold
                 "3" -> fontStyle = FontStyle.Italic
                 "4" -> textDecoration = TextDecoration.Underline
-                "30" -> color = Color.Black
-                "31" -> color = logRed
-                "32" -> color = logGreen
-                "33" -> color = logYellow
-                "34" -> color = logBlue
-                "35" -> color = logPurple
-                "36" -> color = logBlueLight
-                "37" -> color = logWhite
-                else -> {
-                    val codeInt = codeStr.toIntOrNull()
-                    if (codeInt != null && codeInt in 38..125) {
-                        val adjustedCode = codeInt % 125
-                        val row = adjustedCode / 36
-                        val column = adjustedCode % 36
-                        color =
-                            Color(
-                                red = row * 51,
-                                green = (column / 6) * 51,
-                                blue = (column % 6) * 51,
-                            )
-                    }
+                "30", "31", "32", "33", "34", "35", "36", "37" -> color = basicColors[codeStr.toInt() - 30]
+                "38" -> if (index + 2 < colorCodes.size && colorCodes[index + 1] == "5") {
+                    colorCodes[index + 2].toUByteOrNull()?.let { color = indexedColor(it.toInt()) }
+                    index += 2
                 }
             }
+            index++
         }
 
         return if (color != null || fontWeight != null || fontStyle != null || textDecoration != null) {
@@ -115,6 +103,22 @@ object AnsiColorUtils {
             )
         } else {
             null
+        }
+    }
+
+    private fun indexedColor(index: Int): Color = when (index) {
+        in 0..15 -> basicColors[index % 8]
+        in 16..231 -> {
+            val value = index - 16
+            Color(
+                red = value / 36 * 51,
+                green = value / 6 % 6 * 51,
+                blue = value % 6 * 51,
+            )
+        }
+        else -> {
+            val gray = 8 + (index - 232) * 10
+            Color(red = gray, green = gray, blue = gray)
         }
     }
 }
