@@ -63,7 +63,7 @@ class LogViewModel :
         val level = LogLevel.entries.find { it.priority == entry.level } ?: LogLevel.Default
         return ProcessedLogEntry(
             id = logIdGenerator.incrementAndGet(),
-            entry = LogEntryData(level = level, message = entry.message),
+            entry = LogEntryData(level = level, message = AnsiColorUtils.stripAnsi(entry.message)),
             annotatedString = AnsiColorUtils.ansiToAnnotatedString(entry.message),
         )
     }
