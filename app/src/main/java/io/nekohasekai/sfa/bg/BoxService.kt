@@ -356,7 +356,14 @@ class BoxService(private val service: Service, private val platformInterface: Pl
     internal fun onStartCommand(): Int {
         if (status.value != Status.Stopped) return Service.START_NOT_STICKY
         status.value = Status.Starting
-        notification.show(lastProfileName, R.string.status_starting)
+        try {
+            notification.show(lastProfileName, R.string.status_starting)
+        } catch (e: SecurityException) {
+            GlobalScope.launch(Dispatchers.IO) {
+                stopAndAlert(Alert.StartService, e.message)
+            }
+            return Service.START_NOT_STICKY
+        }
 
         if (!receiverRegistered) {
             ContextCompat.registerReceiver(
